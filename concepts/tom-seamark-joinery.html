@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tom Seamark Quality Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--parch:#f4eee3;--parch2:#ebe2d2;--oak:#9c6b3c;--oak-d:#7a5129;--oak-l:#d9b98f;--slate:#33475b;--slate-d:#24343f;--ink:#26221e;--mut:#635a50;--line:#dccfbb;--white:#fffcf6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--parch);color:var(--ink);font:400 17px/1.65 "Jost",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+h1,h2,h3{font-family:"EB Garamond",Georgia,serif;font-weight:600;line-height:1.05}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--parch2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.brand svg{width:34px;height:42px;flex:none;color:var(--oak)}
+.brand b{font:600 24px/1 "EB Garamond",serif;color:var(--slate)}
+.brand b small{display:block;font:500 11px "Jost",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--oak-d);margin-top:4px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500;letter-spacing:.04em}
+nav a{text-decoration:none}
+nav a:hover{color:var(--oak-d)}
+.tel{text-decoration:none;font-weight:600;font-size:15px;color:var(--white);background:var(--slate);padding:9px 12px;border-radius:3px;white-space:nowrap}
+.tel:hover{background:var(--slate-d)}
+.hero{background:var(--slate);color:var(--parch);overflow:hidden}
+.hero-in{display:grid;gap:34px;padding-top:44px;padding-bottom:0;align-items:end}
+.hero .over{font:500 13px "Jost",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--oak-l);margin-bottom:14px}
+.hero h1{font-size:clamp(44px,11vw,86px);font-weight:500}
+.hero h1 i{color:var(--oak-l)}
+.hero p{color:#d3dbe2;font-size:18px;max-width:50ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:3px;text-decoration:none;font-weight:600;font-size:16px;letter-spacing:.03em}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.o{background:var(--oak);color:#fff}
+.btn.o:hover{background:var(--oak-d)}
+.btn.l{border:1.5px solid rgba(244,238,227,.6);color:var(--parch)}
+.btn.l:hover{background:var(--parch);color:var(--slate)}
+.arch{position:relative;width:100%;max-width:340px;height:330px;margin:0 auto;border-radius:170px 170px 0 0;background:
+ repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 13px),
+ linear-gradient(180deg,#b88654,#8e5f33);border:10px solid #6f4825;border-bottom:0}
+.arch::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:10px;margin-left:-5px;background:#6f4825}
+.arch::after{content:"";position:absolute;left:18px;right:18px;top:18px;height:140px;border:6px solid #6f4825;border-bottom:0;border-radius:150px 150px 0 0}
+.arch i{position:absolute;right:28px;top:58%;width:14px;height:14px;border-radius:50%;background:#d9b98f;box-shadow:0 0 0 4px #6f4825}
+section{padding:64px 0}
+.kick{font:500 13px "Jost",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--oak-d);margin-bottom:10px}
+h2{font-size:clamp(36px,7.4vw,58px);color:var(--slate)}
+.lead{color:var(--mut);max-width:62ch;margin-top:14px}
+.pillars{display:grid;gap:14px;margin-top:32px}
+.p{background:var(--white);border:1px solid var(--line);padding:24px 22px;border-radius:2px}
+.p h3{font-size:28px;color:var(--slate);margin-bottom:8px}
+.p p{color:var(--mut);font-size:16px}
+.p .n{font:italic 500 18px "EB Garamond",serif;color:var(--oak);display:block;margin-bottom:4px}
+.work{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.cats span{border:1px solid var(--oak);color:var(--oak-d);font-weight:500;font-size:14px;padding:5px 14px;border-radius:999px}
+.ledger{list-style:none;margin-top:30px;border-top:2px solid var(--slate)}
+.ledger li{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ledger b{font:600 24px/1.15 "EB Garamond",serif;color:var(--slate)}
+.ledger span{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--oak-d)}
+.team{display:grid;gap:30px;align-items:center}
+.team blockquote{font:italic 500 clamp(24px,5vw,34px)/1.3 "EB Garamond",serif;color:var(--slate);border-left:3px solid var(--oak);padding-left:20px}
+.trades{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.trades span{background:var(--slate);color:var(--parch);font-size:14px;padding:6px 14px;border-radius:3px}
+.contact{background:var(--slate);color:var(--parch)}
+.contact h2{color:var(--parch)}
+.contact .kick{color:var(--oak-l)}
+.cgrid{display:grid;gap:12px;margin-top:28px}
+.c{border:1px solid rgba(244,238,227,.25);padding:22px;text-decoration:none;display:block;border-radius:2px}
+a.c:hover{border-color:var(--oak-l)}
+.c small{display:block;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--oak-l);margin-bottom:6px}
+.c strong{display:block;font:600 32px/1.1 "EB Garamond",serif}
+.c p{color:#d3dbe2}
+footer{background:var(--slate-d);color:#a9b5bf;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .pillars{grid-template-columns:repeat(3,1fr)}
+ .ledger li{grid-template-columns:1fr auto;align-items:baseline;gap:16px}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero-in{grid-template-columns:1.25fr 1fr;padding-top:84px}
+ .hero-in>div:first-child{padding-bottom:92px}
+ .arch{height:420px;max-width:380px;border-radius:190px 190px 0 0}
+ .arch::after{height:180px;border-radius:170px 170px 0 0}
+ section{padding:96px 0}
+ .team{grid-template-columns:1fr 1fr;gap:56px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Tom Seamark, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Tom Seamark Quality Joinery, home"><svg viewBox="0 0 34 42" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 41V17a14 14 0 0 1 28 0v24z"/><path d="M17 4v37M3 24h28"/></svg><b>Tom Seamark<small>Quality joinery</small></b></a>
+  <nav aria-label="Main"><a href="#craft">Our craft</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+447768661998">07768 661 998</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap hero-in">
+   <div>
+    <p class="over">Wellingborough, Northants</p>
+    <h1>Real craftsmanship <i>&amp; quality</i> joinery</h1>
+    <p>Church and historic building restoration, bespoke windows, doors, cabinets and other one-offs, made in our fully equipped workshop and fitted by our own team.</p>
+    <div class="btns">
+     <a class="btn o" href="tel:+447768661998"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call Tom on 07768 661 998</a>
+     <a class="btn l" href="#work">See our work</a>
+    </div>
+   </div>
+   <div class="arch" aria-hidden="true"><i></i></div>
+  </div>
+ </div>
+
+ <section id="craft">
+  <div class="wrap">
+   <p class="kick">Our craft</p>
+   <h2>Craftsmanship at the core of every project</h2>
+   <p class="lead">We pride ourselves not only on the finished work, but on making sure the whole process runs smoothly and efficiently from start to finish.</p>
+   <div class="pillars">
+    <div class="p"><span class="n">i.</span><h3>Church &amp; historic restoration</h3><p>Challenging on-site restoration commissions for churches and historic buildings.</p></div>
+    <div class="p"><span class="n">ii.</span><h3>Bespoke windows &amp; doors</h3><p>Manufactured in our fully equipped workshop, then fitted by our team of experts.</p></div>
+    <div class="p"><span class="n">iii.</span><h3>Cabinets &amp; one-offs</h3><p>Cabinets and other one-off pieces, from hand made oak benches to gates and stairs.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="work" id="work">
+  <div class="wrap">
+   <p class="kick">From the workshop</p>
+   <h2>A broad portfolio</h2>
+   <div class="cats"><span>Church joinery</span><span>Doors</span><span>Restoration</span><span>Windows</span><span>Misc</span></div>
+   <ul class="ledger">
+    <li><b>New vestry</b><span>Geddington Church</span></li>
+    <li><b>Oak doors</b><span>Toddington Church</span></li>
+    <li><b>Restoration of timber frame wall</b><span>Nag's Head</span></li>
+    <li><b>Barn converted to village store</b><span>Titchmarsh</span></li>
+    <li><b>Oak door and frame</b><span>Doors</span></li>
+    <li><b>Hand made oak bench</b><span>Misc</span></li>
+   </ul>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap team">
+   <blockquote>A complete service, working alongside architects, stonemasons and all the supporting building trades.</blockquote>
+   <div>
+    <p class="kick">Working together</p>
+    <p class="lead" style="margin-top:0">We've worked hard to forge working relationships with fellow professionals, so we can offer a complete service.</p>
+    <div class="trades"><span>Architects</span><span>Stonemasons</span><span>Building trades</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="kick">Contact us</p>
+   <h2>Talk to Tom about your project</h2>
+   <div class="cgrid">
+    <a class="c" href="tel:+447768661998"><small>Telephone</small><strong>07768 661 998</strong></a>
+    <div class="c"><small>Address</small><p>Tom Seamark<br>24 North Street, Wellingborough, Northants NN8&nbsp;4QR</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Tom Seamark.</div></footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>K.F. Electrical – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf7f1;--cream2:#f1e9dd;--tom:#e0462b;--tom-d:#b8341c;--teal:#0f4c5c;--teal2:#155e70;--ink:#1d1a17;--mut:#5e5750;--line:#e5dccd;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--tom);outline-offset:3px}
+h1,h2,h3{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-weight:800;line-height:1.04;letter-spacing:-.025em}
+.mono{font-family:"Space Mono",ui-monospace,monospace}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--cream2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{font:700 18px/1 "Space Mono",monospace;font-style:normal;background:var(--teal);color:#fff;padding:9px 8px;border-radius:6px}
+.brand b{font:800 19px/1 "Schibsted Grotesk",sans-serif}
+.brand b small{display:block;font:400 11px "Space Mono",monospace;letter-spacing:.06em;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--tom)}
+.tel{text-decoration:none;font:700 14px "Space Mono",monospace;color:#fff;background:var(--tom);padding:9px 11px;border-radius:6px;white-space:nowrap}
+.tel:hover{background:var(--tom-d)}
+.hero-in{display:grid;gap:30px;padding-top:40px;padding-bottom:50px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:10px;font:700 13px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--tom-d);margin-bottom:14px}
+.live::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--tom);box-shadow:0 0 0 5px rgba(224,70,43,.2)}
+.hero h1{font-size:clamp(40px,10vw,76px);color:var(--teal)}
+.hero h1 span{color:var(--tom)}
+.hero p{color:var(--mut);font-size:18px;max-width:52ch;margin:18px 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.t{background:var(--tom);color:#fff}
+.btn.t:hover{background:var(--tom-d)}
+.btn.g{background:var(--teal);color:#fff}
+.btn.g:hover{background:var(--teal2)}
+.dial{position:relative;width:260px;height:260px;margin:0 auto;border-radius:50%;background:conic-gradient(var(--tom) 0 25%,var(--teal) 25% 100%);display:grid;place-items:center}
+.dial::before{content:"";position:absolute;inset:14px;border-radius:50%;background:repeating-conic-gradient(var(--cream) 0 1.5deg,transparent 1.5deg 15deg),var(--white)}
+.dial div{position:relative;text-align:center}
+.dial b{display:block;font:700 92px/1 "Space Mono",monospace;color:var(--teal);letter-spacing:-.06em}
+.dial span{font:700 13px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--tom-d)}
+.strip{background:var(--teal);color:#fff}
+.strip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.strip li{padding:18px 10px;border-right:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}
+.strip li:nth-child(2n){border-right:0}
+.strip b{display:block;font:700 18px/1.2 "Space Mono",monospace}
+.strip span{font-size:13px;color:#bfd7dd;display:block;margin-top:4px;line-height:1.35}
+section{padding:60px 0}
+.kick{font:700 13px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--tom-d);margin-bottom:10px}
+h2{font-size:clamp(32px,6.6vw,52px);color:var(--teal);max-width:20ch}
+.lead{color:var(--mut);max-width:62ch;margin-top:12px}
+.sectors{display:grid;gap:12px;margin-top:30px}
+.sec{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 20px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}
+.sec .n{grid-row:span 2;font:700 28px/1 "Space Mono",monospace;color:var(--tom)}
+.sec h3{font-size:24px;color:var(--teal)}
+.sec p{color:var(--mut);font-size:16px}
+.sos{margin-top:14px;background:var(--tom);color:#fff;border-radius:14px;padding:22px 20px;display:grid;gap:12px}
+.sos h3{font-size:26px}
+.sos p{color:#ffe3dc}
+.sos a{font:700 24px "Space Mono",monospace;text-decoration:none;color:#fff;overflow-wrap:anywhere}
+.about{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ab{display:grid;gap:30px}
+.timeline{list-style:none;display:grid;gap:12px}
+.timeline li{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:12px}
+.timeline b{font:700 20px "Space Mono",monospace;color:var(--tom)}
+.timeline span{color:var(--ink);font-size:16px}
+.creds{display:grid;gap:10px;margin-top:24px}
+.cr{border:2px solid var(--teal);border-radius:12px;padding:14px 16px}
+.cr b{display:block;font-weight:800;color:var(--teal);font-size:18px}
+.cr span{font-size:15px;color:var(--mut)}
+.cgrid{display:grid;gap:12px;margin-top:28px}
+.c{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;display:block}
+a.c:hover{border-color:var(--tom)}
+.c small{display:block;font:700 12px "Space Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--tom-d);margin-bottom:6px}
+.c strong{display:block;font:700 26px/1.15 "Space Mono",monospace;color:var(--teal);letter-spacing:-.03em;overflow-wrap:anywhere}
+.c.d{background:var(--teal);border-color:var(--teal)}
+.c.d small{color:#ffb4a5}
+.c.d strong{color:#fff}
+footer{background:var(--teal);color:#b3cdd3;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .strip ul{grid-template-columns:repeat(4,1fr)}
+ .strip li{border-bottom:0;padding:22px 16px}
+ .strip li:nth-child(2n){border-right:1px solid rgba(255,255,255,.15)}
+ .strip li:last-child{border-right:0}
+ .sectors{grid-template-columns:repeat(3,1fr)}
+ .sos{grid-template-columns:1.4fr 1fr;align-items:center}
+ .creds{grid-template-columns:repeat(3,1fr)}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero-in{grid-template-columns:1.4fr 1fr;padding-top:80px;padding-bottom:90px}
+ .dial{width:320px;height:320px}
+ .dial b{font-size:118px}
+ section{padding:90px 0}
+ .ab{grid-template-columns:1fr 1fr;gap:56px}
+ .cgrid{grid-template-columns:1fr 1fr 1.3fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for K.F. Electrical, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="K.F. Electrical, home"><i aria-hidden="true">K.F</i><b>K.F. Electrical<small>Macclesfield, Cheshire</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+447710054826">07710 054826</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap hero-in">
+   <div>
+    <span class="live">24 hour emergency call out</span>
+    <h1>Electrical contractors for <span>homes &amp; business</span></h1>
+    <p>A small family run business using only fully qualified electricians. Commercial contracts and domestic installations, with a 24 hour call out across Cheshire and Manchester.</p>
+    <div class="btns">
+     <a class="btn t" href="tel:+447710054826"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>24 hr: 07710 054826</a>
+     <a class="btn g" href="#contact">Ask for a free quote</a>
+    </div>
+   </div>
+   <div class="dial" aria-hidden="true"><div><b>24</b><span>hour call out</span></div></div>
+  </div>
+ </div>
+
+ <div class="strip">
+  <div class="wrap">
+   <ul>
+    <li><b>Since 1996</b><span>Family run business</span></li>
+    <li><b>NICEIC</b><span>Approved contractor</span></li>
+    <li><b>NICEIC</b><span>Registered domestic installer</span></li>
+    <li><b>TrustMark</b><span>Scheme member</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="kick">Our services</p>
+   <h2>Whatever the size of the job</h2>
+   <p class="lead">From domestic work right through to larger industrial electrical contracts. Whatever the size of the job, we approach our work diligently and professionally.</p>
+   <div class="sectors">
+    <div class="sec"><span class="n">01</span><h3>Domestic</h3><p>Domestic installations, carried out by fully qualified electricians.</p></div>
+    <div class="sec"><span class="n">02</span><h3>Commercial</h3><p>Commercial contracts, including security systems for offices such as intruder and fire alarms and CCTV.</p></div>
+    <div class="sec"><span class="n">03</span><h3>Industrial</h3><p>Larger industrial electrical contracts, available all over the UK.</p></div>
+   </div>
+   <div class="sos">
+    <div><h3>24 hour emergency call out</h3><p>For Cheshire and Manchester, call our mobile any time.</p></div>
+    <a href="tel:+447710054826">07710 054826</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="about" id="about">
+  <div class="wrap ab">
+   <div>
+    <p class="kick">About us</p>
+    <h2>Honest advice from qualified electricians</h2>
+    <p class="lead">Our reputation as reliable and professional electricians is built on excellent quality of work, competitive pricing and accurate, honest advice to all our customers, both existing and new. We have undertaken commercial contracts and domestic installations mainly in Macclesfield.</p>
+    <div class="creds">
+     <div class="cr"><b>NICEIC</b><span>Member as approved contractor</span></div>
+     <div class="cr"><b>Domestic installer</b><span>Registered with NICEIC</span></div>
+     <div class="cr"><b>TrustMark</b><span>Proud scheme member</span></div>
+    </div>
+   </div>
+   <ul class="timeline">
+    <li><b>20 yrs</b><span>Working for Norweb, the regional electricity board.</span></li>
+    <li><b>1996</b><span>K.F. Electrical was started.</span></li>
+    <li><b>Today</b><span>Still a small family run business, providing a first class service throughout the UK.</span></li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="kick">Contact us</p>
+   <h2>Get a free, honest quote</h2>
+   <p class="lead">Tell us what you need and we'll give you a free, honest and reliable quote.</p>
+   <div class="cgrid">
+    <a class="c d" href="tel:+447710054826"><small>Mobile &amp; 24 hr call out</small><strong>07710 054826</strong></a>
+    <a class="c" href="tel:+441260252952"><small>Land line</small><strong>01260 252952</strong></a>
+    <div class="c"><small>Address</small><p>K.F. Electrical<br>4 Dyehouse Cottages, Sutton, Macclesfield, Cheshire SK11&nbsp;0NN</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of K.F. Electrical.</div></footer>
+</body>
+</html>

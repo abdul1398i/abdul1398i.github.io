@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Printexpress Buxton – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--c:#00a3e0;--m:#e6007e;--y:#ffe500;--k:#16161a;--paper:#fffdf8;--stock:#f3f0e8;--ink:#16161a;--mut:#5d5b57;--line:#e4dfd3;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1;letter-spacing:-.03em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--y);color:var(--k);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+.cmyk{height:6px;background:linear-gradient(90deg,var(--c) 0 25%,var(--m) 25% 50%,var(--y) 50% 75%,var(--k) 75%)}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.dots{display:grid;grid-template-columns:repeat(2,10px);gap:3px;flex:none}
+.dots i{width:10px;height:10px;border-radius:50%}
+.dots i:nth-child(1){background:var(--c)}.dots i:nth-child(2){background:var(--m)}.dots i:nth-child(3){background:var(--y)}.dots i:nth-child(4){background:var(--k)}
+.brand b{font:800 22px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em}
+.brand b small{display:block;font:600 11px "Instrument Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+nav{display:none;gap:22px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--m)}
+.tel{text-decoration:none;font-weight:700;font-size:15px;color:#fff;background:var(--k);padding:9px 12px;border-radius:8px;white-space:nowrap}
+.tel:hover{background:var(--m)}
+.hero{padding:34px 0 46px}
+.sheet{position:relative;background:var(--white);border:1px solid var(--line);padding:34px 22px 30px;margin:14px 6px}
+.sheet::before,.sheet::after{content:"";position:absolute;width:22px;height:22px;border:0 solid var(--k)}
+.sheet::before{left:-12px;top:-12px;border-left-width:1px;border-top-width:1px}
+.sheet::after{right:-12px;bottom:-12px;border-right-width:1px;border-bottom-width:1px}
+.reg{position:absolute;right:14px;top:14px;width:26px;height:26px;border:1.5px solid var(--k);border-radius:50%}
+.reg::before,.reg::after{content:"";position:absolute;background:var(--k)}
+.reg::before{left:50%;top:-6px;bottom:-6px;width:1.5px;margin-left:-.75px}
+.reg::after{top:50%;left:-6px;right:-6px;height:1.5px;margin-top:-.75px}
+.label{display:block;padding-right:34px;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--m);margin-bottom:14px}
+.hero h1{font-size:clamp(42px,11vw,92px);max-width:12ch}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--y) 62% 92%,transparent 92%)}
+.hero p{font-size:18px;color:var(--mut);max-width:52ch;margin:18px 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:8px;text-decoration:none;font-weight:700;font-size:16px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.m{background:var(--m);color:#fff}
+.btn.m:hover{background:#b80065}
+.btn.o{border:2px solid var(--k)}
+.btn.o:hover{background:var(--k);color:#fff}
+.swatch{display:flex;margin-top:28px;max-width:360px}
+.swatch span{flex:1;height:34px;display:grid;place-items:center;font:700 12px "Instrument Sans",sans-serif;color:var(--k)}
+.swatch span:nth-child(1){background:var(--c)}
+.swatch span:nth-child(2){background:var(--m);color:#fff}
+.swatch span:nth-child(3){background:var(--y)}
+.swatch span:nth-child(4){background:var(--k);color:#fff}
+section{padding:60px 0}
+.kick{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--m);margin-bottom:10px}
+h2{font-size:clamp(34px,7vw,56px);max-width:20ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.three{display:grid;gap:14px;margin-top:30px}
+.t{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px 20px;border-top:8px solid var(--c)}
+.t:nth-child(2){border-top-color:var(--m)}
+.t:nth-child(3){border-top-color:var(--y)}
+.t h3{font-size:28px;margin-bottom:8px}
+.t p{color:var(--mut);font-size:16px}
+.t p+p{margin-top:8px}
+.stock{background:var(--stock);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.prods{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.prods li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.prods li:nth-child(4n+1){box-shadow:inset 4px 0 0 var(--c)}
+.prods li:nth-child(4n+2){box-shadow:inset 4px 0 0 var(--m)}
+.prods li:nth-child(4n+3){box-shadow:inset 4px 0 0 var(--y)}
+.prods li:nth-child(4n){box-shadow:inset 4px 0 0 var(--k)}
+.send{display:grid;gap:12px;margin-top:26px}
+.send div{background:var(--k);color:#fff;border-radius:14px;padding:18px 20px}
+.send b{display:block;font:800 22px/1.1 "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.send span{color:#c9c7c2;font-size:15px}
+.quotes{display:grid;gap:14px;margin-top:30px}
+blockquote{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 20px;position:relative}
+blockquote::before{content:"\201C";position:absolute;right:16px;top:-6px;font:800 80px/1 "Bricolage Grotesque",serif;color:var(--y)}
+blockquote p{font-size:18px;font-weight:500;position:relative}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:14px;color:var(--m)}
+.contact{background:var(--k);color:#fff}
+.contact h2{color:#fff}
+.contact .kick{color:var(--y)}
+.cgrid{display:grid;gap:12px;margin-top:28px}
+.c{background:#24242a;border-radius:14px;padding:20px;text-decoration:none;display:block}
+a.c:hover{background:#2e2e35}
+.c small{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin-bottom:6px}
+.c strong{display:block;font:800 28px/1.1 "Bricolage Grotesque",sans-serif;overflow-wrap:anywhere}
+.c p{color:#dddbd6}
+.c.free{background:var(--m)}
+.c.free small{color:#ffd1e8}
+footer{background:var(--k);border-top:1px solid #2c2c33;color:#a7a5a0;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .sheet{padding:48px 40px 40px}
+ .three{grid-template-columns:repeat(3,1fr)}
+ .send{grid-template-columns:repeat(3,1fr)}
+ .quotes{grid-template-columns:1fr 1fr}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero{padding:60px 0 76px}
+ .sheet{padding:70px 64px 60px}
+ section{padding:90px 0}
+ .quotes{grid-template-columns:repeat(3,1fr)}
+ .cgrid{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Printexpress, made by Abdul R. This isn't your live website.</div>
+<div class="cmyk" aria-hidden="true"></div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Printexpress, home"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>Printexpress<small>Design, Print &amp; Copy</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#products">Products</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+44129872009">01298 72009</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <div class="sheet">
+    <span class="reg" aria-hidden="true"></span>
+    <span class="label">Buxton &amp; the High Peak, since 1982</span>
+    <h1>Design, print &amp; copy <span>done promptly</span></h1>
+    <p>Printexpress have served the design, printing and copy needs of businesses throughout Buxton and the High Peak since 1982. We pride ourselves on our prompt service and competitive prices.</p>
+    <div class="btns">
+     <a class="btn m" href="tel:+448000746777"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call free 08000 746 777</a>
+     <a class="btn o" href="mailto:sales@printexpressonline.co.uk">Email your files</a>
+    </div>
+    <div class="swatch" aria-hidden="true"><span>C</span><span>M</span><span>Y</span><span>K</span></div>
+   </div>
+  </div>
+ </div>
+
+ <section id="services" style="padding-top:20px">
+  <div class="wrap">
+   <p class="kick">What we do</p>
+   <h2>From first idea to finished print</h2>
+   <div class="three">
+    <div class="t"><h3>Artwork &amp; design</h3><p>Professional design for a contemporary new image, or an upgrade and makeover of your existing look. We specialise in office stationery, forms, leaflets and posters.</p><p>We work on both PC and AppleMac and can always accept your own files and designs.</p></div>
+    <div class="t"><h3>Litho printing</h3><p>Full-colour, high quality lithographic printing with prompt turnaround. We print on glossy paper, heavy card, label stocks and paper up to oversized A3, single or both sides of the sheet.</p></div>
+    <div class="t"><h3>Digital print &amp; copy</h3><p>The fastest service for short run digital colour orders, where it would be uneconomical to make printing plates and set up a litho press. Letterheads, leaflets, business cards, brochures, greetings cards, tickets and more. Plus wide format prints up to A1 and A2.</p></div>
+   </div>
+   <div class="send">
+    <div><b>Paper original</b><span>Bring it in and we'll print or copy from it.</span></div>
+    <div><b>Stick or pen drive</b><span>Your document or image, ready to print.</span></div>
+    <div><b>By email</b><span>Simply email us the files.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="stock" id="products">
+  <div class="wrap">
+   <p class="kick">Products &amp; services</p>
+   <h2>Everything for print in one shop</h2>
+   <ul class="prods">
+    <li>Printing &amp; photocopying</li><li>Disc or attachment to print</li><li>Letterhead &amp; compliment slips</li><li>Business cards</li><li>Glossy leaflets</li><li>Marketing</li><li>Sticky labels</li><li>Books, manuals &amp; programmes</li><li>Rubber stamps</li><li>Duplicate &amp; triplicate sets</li><li>Wedding invitations</li><li>Calendars</li><li>Comb, wire &amp; thermal binding</li><li>A1 &amp; A2 posters</li><li>Greetings cards</li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="testimonials">
+  <div class="wrap">
+   <p class="kick">Testimonials</p>
+   <h2>What our clients say</h2>
+   <div class="quotes">
+    <blockquote><p>Their attention to detail, flexibility, speed and prices have ensured that we have no need to go anywhere else</p><cite>Jez – Peak Electronic Design</cite></blockquote>
+    <blockquote><p>Brilliant. Very knowledgeable. Nothing too much trouble, very professional results</p><cite>Cheryl Mabbott</cite></blockquote>
+    <blockquote><p>Thanks for a great job – I couldn’t believe how quickly you finished it</p><cite>University of Manchester</cite></blockquote>
+    <blockquote><p>Thank you for helping us in an emergency to get the newsletter out on time and doing such a good job. Much appreciated!</p><cite>Trevor BCA</cite></blockquote>
+    <blockquote><p>Helpful cheerful and accommodating. Good to work with. Highly recommended!</p><cite>Carol Wicksteed</cite></blockquote>
+    <blockquote><p>Fast, friendly, efficient service!</p><cite>Nichola Sargeant – One Small Step</cite></blockquote>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="kick">Contact us</p>
+   <h2>Call in, call free or send your files</h2>
+   <div class="cgrid">
+    <a class="c free" href="tel:+448000746777"><small>Freephone</small><strong>08000 746 777</strong></a>
+    <a class="c" href="tel:+44129872009"><small>Telephone</small><strong>01298 72009</strong></a>
+    <a class="c" href="mailto:sales@printexpressonline.co.uk"><small>Email</small><strong style="font-size:19px">sales@<wbr>printexpressonline.co.uk</strong></a>
+    <div class="c"><small>Visit us</small><p>Printexpress Print &amp; Copy Centre (Buxton)<br>The Old Schoolhouse, 12 Market Street, Buxton, Derbyshire SK17&nbsp;6LD</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Printexpress.</div></footer>
+</body>
+</html>
