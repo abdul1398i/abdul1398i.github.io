@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Set up your Autopilot | Front Door Web</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  :root { --bg:#f2f4f7; --surface:#ffffff; --ink:#111a2b; --muted:#56607a; --line:#d9dee7; --accent:#ff5a1f;
+    --display:"Familjen Grotesk", "Arial Narrow", Arial, sans-serif; --body:Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 var(--body); }
+  .wrap { max-width:760px; margin:0 auto; padding:40px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); display:grid; gap:28px; }
+  .brand { font-family:var(--display); font-weight:700; font-size:1.2rem; text-decoration:none; color:var(--ink); }
+  .brand span { color:var(--accent); }
+  h1 { font-family:var(--display); font-size:clamp(2rem, 6vw, 2.8rem); line-height:1.1; margin:0; text-wrap:balance; }
+  h2 { font-family:var(--display); font-size:1.35rem; margin:0; }
+  p { margin:0; } .muted { color:var(--muted); }
+  ol.steps { list-style:none; margin:0; padding:0; display:grid; gap:16px; counter-reset:s; }
+  ol.steps > li { counter-increment:s; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:20px 20px 20px 64px; position:relative; display:grid; gap:8px; }
+  ol.steps > li::before { content:counter(s); position:absolute; left:20px; top:18px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-weight:600; display:grid; place-items:center; }
+  .settings { width:100%; border-collapse:collapse; font-size:.92rem; }
+  .settings th, .settings td { text-align:left; padding:8px 10px; border-top:1px solid var(--line); vertical-align:top; }
+  .settings th { width:42%; font-weight:600; }
+  .note { background:var(--surface); border-left:3px solid var(--accent); padding:14px 16px; border-radius:0 10px 10px 0; }
+  code, .path { font-family:ui-monospace, Consolas, monospace; font-size:.9em; background:#eef1f5; padding:1px 6px; border-radius:5px; }
+  a { color:var(--ink); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="brand" href="./">Front Door <span>Web</span></a>
+  <div style="display:grid; gap:10px">
+    <h1>Set up your Enquiry Autopilot and Review Booster</h1>
+    <p class="muted">About 10 minutes. Everything runs in your own Google account: your customers' details stay with you, and there's nothing to pay each month. Abdul can do this with you over the phone if you'd rather.</p>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <h2>Make your own copy</h2>
+      <p>Open the copy link Abdul sends you (it only works for the Google account you gave him) and click <b>Make a copy</b>. You'll get a Google Sheet called <i>Copy of Front Door Web Autopilot</i>. Rename it to anything you like.</p>
+    </li>
+    <li>
+      <h2>Fill in the Settings tab</h2>
+      <table class="settings">
+        <tr><th>Business name</th><td>Your business name, as customers know it.</td></tr>
+        <tr><th>Email for new-enquiry alerts</th><td>Where you want enquiry alerts. Leave blank to use your Google email.</td></tr>
+        <tr><th>Automatic reply to customers</th><td>What customers get straight away, e.g. "Thanks, we'll call you back today."</td></tr>
+        <tr><th>Enquiry Autopilot</th><td><code>ON</code> or <code>OFF</code></td></tr>
+        <tr><th>Google review link</th><td>From your Google Business Profile: <b>Ask for reviews</b>, then copy the link.</td></tr>
+        <tr><th>Days after a job to ask for a review</th><td>Usually <code>2</code>.</td></tr>
+        <tr><th>Review Booster</th><td><code>ON</code> or <code>OFF</code></td></tr>
+      </table>
+    </li>
+    <li>
+      <h2>Switch it on</h2>
+      <p>In the menu bar, choose <b>Autopilot</b> then <b>Set up (run once)</b>. Google asks for permission. Click <b>Continue</b>, choose your account, then <b>Advanced</b> and <b>Go to Front Door Web Autopilot</b>, then tick <b>Select all</b> and <b>Continue</b>.</p>
+      <p class="muted">Google shows a warning because the tool is your own private copy, not a public app. You can read every line of it under Extensions, then Apps Script.</p>
+    </li>
+    <li>
+      <h2>Share your enquiry form</h2>
+      <p>Set up shows your new enquiry form link (you can see it again any time under <b>Autopilot</b>, then <b>Show my enquiry form link</b>). Put it on your website, Google profile, Facebook and email signature. Abdul adds it to your website for you.</p>
+    </li>
+    <li>
+      <h2>Use it day to day</h2>
+      <p>Every enquiry lands in the <b>Enquiries</b> tab, you get an email alert, and the customer gets your automatic reply. When a job's finished, set its <b>Status</b> to <code>Done</code>: two days later they're asked for a Google review. You can also add customers by hand on the <b>Review requests</b> tab (name, email, date the job finished).</p>
+    </li>
+  </ol>
+
+  <p class="note">Stuck, or want a change? Email Abdul at <span class="path">rjabdul540@gmail.com</span>.</p>
+  <p class="muted">© 2026 Front Door Web · Run by Abdul R., Liverpool</p>
+</main>
+</body>
+</html>
