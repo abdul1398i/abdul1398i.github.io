@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: page title (shown in the browser tab and in Google) -->
+<title>High Street Barbers · Yourtown</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Sign-painter shopfront: midnight navy, gold-leaf lettering, candy-stripe barber pole */
+  :root { --navy:#13203a; --deep:#0c1528; --panel:#1b2b4b; --gold:#d9ab4c; --gold2:#f3d58c; --cream:#f4ecdc; --muted:#b7bfd0; --red:#c8202f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--navy); color:var(--cream); font-family:"Work Sans", sans-serif; line-height:1.6; overflow-wrap:anywhere; }
+  a { color:inherit; }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+  .slab { font-family:"Alfa Slab One", serif; font-weight:400; line-height:.95; }
+  .script { font-family:"Yellowtail", cursive; color:var(--gold); }
+  .leaf { background:linear-gradient(180deg, var(--gold2), var(--gold) 55%, #a87a26); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .eyebrow { text-transform:uppercase; letter-spacing:3px; font-size:.78rem; font-weight:700; color:var(--gold); }
+  .stripe { height:14px; background:repeating-linear-gradient(-45deg, var(--red) 0 14px, var(--cream) 14px 28px, #2b4e9b 28px 42px, var(--cream) 42px 56px); }
+  .btn { display:inline-block; padding:15px 26px; background:var(--gold); color:var(--deep); text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:2px; font-size:.85rem; border:2px solid var(--gold); border-radius:999px; cursor:pointer; font-family:inherit; transition:background .15s, color .15s; }
+  .btn:hover { background:transparent; color:var(--gold); }
+  .btn.ghost { background:transparent; color:var(--cream); border-color:var(--cream); }
+  .btn.ghost:hover { background:var(--cream); color:var(--deep); }
+
+  header.nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-block:16px; }
+  .logo { text-decoration:none; font-size:1.6rem; }
+  .logo .script { font-size:1.9rem; margin-left:4px; }
+  nav { display:flex; gap:22px; align-items:center; font-weight:600; font-size:.95rem; }
+  nav a { text-decoration:none; } nav a:hover { color:var(--gold); }
+
+  .hero { padding:56px 0 72px; background:radial-gradient(ellipse at 30% 0%, #233a66, transparent 65%), var(--navy); }
+  .hero .wrap { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:48px; align-items:center; }
+  .glass { border:3px solid var(--gold); border-radius:18px 18px 4px 4px; padding:clamp(24px,5vw,52px); position:relative; box-shadow:inset 0 0 0 8px var(--navy), inset 0 0 0 10px rgba(217,171,76,.45); }
+  .glass .est { position:absolute; top:-15px; left:50%; transform:translateX(-50%); background:var(--navy); padding:0 14px; white-space:nowrap; }
+  .hero h1 { font-size:clamp(3rem, 12vw, 8.5rem); text-align:center; text-transform:uppercase; letter-spacing:1px; }
+  .hero h1 .script { display:block; font-size:clamp(2.4rem, 8vw, 5.4rem); text-transform:none; letter-spacing:0; margin:6px 0 -4px; }
+  .rule { display:flex; align-items:center; gap:14px; justify-content:center; margin:22px 0; color:var(--gold); }
+  .rule::before, .rule::after { content:""; height:2px; flex:1; max-width:140px; background:var(--gold); }
+  .hero p.lede { text-align:center; color:var(--muted); font-size:1.15rem; max-width:560px; margin:0 auto 28px; }
+  .actions { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+
+  /* barber pole */
+  .pole { width:84px; display:flex; flex-direction:column; align-items:center; }
+  .cap { width:64px; height:30px; background:linear-gradient(90deg,#8a6420,var(--gold2),#8a6420); border-radius:32px 32px 6px 6px; }
+  .cap.b { border-radius:6px 6px 32px 32px; }
+  .tube { width:56px; height:320px; border-radius:6px; overflow:hidden; position:relative; box-shadow:inset -10px 0 18px rgba(0,0,0,.35), inset 8px 0 14px rgba(255,255,255,.35); background:var(--cream); }
+  .tube::before { content:""; position:absolute; inset:-80px 0 0; background:repeating-linear-gradient(-35deg, var(--red) 0 18px, var(--cream) 18px 34px, #2b4e9b 34px 52px, var(--cream) 52px 68px); animation:spin 2.4s linear infinite; }
+  @keyframes spin { to { transform:translateY(82px); } }
+  @media (prefers-reduced-motion:reduce) { .tube::before { animation:none; } }
+
+  section { padding:88px 0; }
+  h2 { font-size:clamp(2.4rem, 7vw, 4.4rem); margin:10px 0 36px; }
+  h2 .script { font-size:1.1em; }
+
+  .menu { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:22px; }
+  .card { background:var(--panel); border:2px solid rgba(217,171,76,.35); border-radius:14px; padding:30px 26px; position:relative; }
+  .card svg { width:54px; height:54px; margin-bottom:16px; }
+  .card h3 { font-family:"Alfa Slab One", serif; font-weight:400; font-size:1.6rem; color:var(--gold); margin-bottom:6px; }
+  .card p { color:var(--muted); }
+  .card .price { margin-top:18px; padding-top:14px; border-top:1px dashed rgba(217,171,76,.45); display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; font-weight:700; text-transform:uppercase; letter-spacing:2px; font-size:.78rem; }
+  .card .price span:last-child { color:var(--gold); }
+
+  .why { background:var(--cream); color:var(--deep); }
+  .why .wrap { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:56px; align-items:center; }
+  .why .eyebrow { color:var(--red); }
+  .badge { aspect-ratio:1; max-width:340px; width:100%; margin:0 auto; border-radius:50%; background:var(--navy); color:var(--cream); display:grid; place-items:center; text-align:center; border:6px double var(--gold); box-shadow:0 0 0 10px var(--cream), 0 0 0 13px var(--navy); padding:30px; }
+  .badge b { font-family:"Alfa Slab One", serif; font-weight:400; font-size:clamp(3.4rem, 14vw, 5.5rem); line-height:1; display:block; }
+  .badge small { text-transform:uppercase; letter-spacing:3px; font-size:.75rem; font-weight:700; }
+  .points { list-style:none; display:grid; gap:14px; margin-top:8px; }
+  .points li { display:flex; gap:14px; align-items:flex-start; font-size:1.1rem; }
+  .points li::before { content:"✂"; color:var(--red); font-size:1.2rem; line-height:1.5; }
+
+  .hours .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:start; }
+  .board { background:var(--deep); border:3px solid var(--gold); border-radius:6px; padding:28px clamp(18px,4vw,36px); }
+  .board .row { display:flex; justify-content:space-between; gap:12px; padding:11px 0; border-bottom:1px dotted rgba(217,171,76,.4); font-size:1.08rem; }
+  .board .row:last-child { border-bottom:0; }
+  .board .row b { font-family:"Alfa Slab One", serif; font-weight:400; letter-spacing:1px; }
+  .board .shut { color:var(--red); font-weight:700; text-transform:uppercase; letter-spacing:2px; font-size:.85rem; align-self:center; }
+  .walkin p { color:var(--muted); font-size:1.1rem; margin-bottom:22px; }
+  .walkin .big { font-family:"Alfa Slab One", serif; font-size:clamp(1.8rem, 6vw, 2.6rem); color:var(--gold); text-decoration:none; display:inline-block; margin-bottom:22px; }
+
+  .contact { background:var(--deep); }
+  .contact .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:40px; }
+  .details { display:grid; gap:2px; margin-bottom:24px; }
+  .details div { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:12px 0; border-bottom:1px solid rgba(244,236,220,.12); }
+  .details span:first-child { color:var(--gold); text-transform:uppercase; letter-spacing:2px; font-size:.78rem; font-weight:700; }
+  form { display:grid; gap:12px; }
+  input, textarea { width:100%; padding:14px 16px; background:var(--panel); border:2px solid rgba(217,171,76,.3); border-radius:10px; color:var(--cream); font:inherit; }
+  input:focus, textarea:focus { outline:none; border-color:var(--gold); }
+  iframe { width:100%; height:100%; min-height:440px; border:3px solid var(--gold); border-radius:14px; filter:sepia(.25) saturate(.8); }
+  footer { padding:26px 0; color:var(--muted); font-size:.9rem; }
+  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+
+  @media (max-width:860px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap { grid-template-columns:minmax(0,1fr); }
+    .pole { display:none; }
+    .menu, .why .wrap, .hours .wrap, .contact .wrap { grid-template-columns:minmax(0,1fr); }
+    section { padding:64px 0; }
+  }
+  @media (max-width:420px) { .btn { padding:13px 20px; letter-spacing:1px; } header.nav .btn { padding:10px 14px; font-size:.75rem; } .logo { font-size:1.3rem; } }
+</style>
+</head>
+<body>
+<!-- EDIT: search this file for "EDIT:" to find every part to change. Colours and fonts are set in :root at the top of the <style> block. -->
+
+<!-- EDIT: logo and WhatsApp link (wa.me/44 + your mobile number without the first 0) -->
+<header class="nav"><div class="wrap">
+  <a class="logo slab" href="#">HS<span class="script">Barbers</span></a>
+  <nav><a href="#services">Services</a><a href="#hours">Hours</a><a href="#contact">Find us</a><a class="btn" href="https://wa.me/441234567890">WhatsApp</a></nav>
+</div></header>
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- EDIT: business name, intro text and phone number -->
+<header class="hero"><div class="wrap">
+  <div class="glass">
+    <span class="eyebrow est">High Street · Yourtown</span>
+    <h1 class="slab"><span class="leaf">High Street</span><span class="script">Barbers</span></h1>
+    <div class="rule eyebrow">Cuts · Beards · Shaves</div>
+    <p class="lede">Sharp men's haircuts, tidy beard trims and clean head shaves at fair prices, right on the High Street in Yourtown.</p>
+    <div class="actions"><a class="btn" href="tel:01234567890">Call 01234 567890</a><a class="btn ghost" href="#hours">Opening hours</a></div>
+  </div>
+  <div class="pole" aria-hidden="true"><div class="cap"></div><div class="tube"></div><div class="cap b"></div></div>
+</div></header>
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- EDIT: services and prices (sample prices: change to yours, or write "Ask in shop") -->
+<section id="services"><div class="wrap">
+  <span class="eyebrow">What we do</span>
+  <h2 class="slab">The <span class="script">chair</span> menu</h2>
+  <div class="menu">
+    <div class="card">
+      <svg viewBox="0 0 64 64" fill="none" stroke="#d9ab4c" stroke-width="3" aria-hidden="true"><circle cx="16" cy="46" r="8"/><circle cx="48" cy="46" r="8"/><path d="M21 40 44 8M43 40 20 8"/></svg>
+      <h3>Men's haircuts</h3>
+      <p>Classic or modern, short back and sides to skin fades. Tell us what you're after and we'll get it right.</p>
+      <div class="price"><span>Price</span><span>From £15</span></div>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 64 64" fill="none" stroke="#d9ab4c" stroke-width="3" aria-hidden="true"><path d="M14 20c4 22 10 34 18 34s14-12 18-34"/><path d="M22 24c2 10 5 18 10 18s8-8 10-18"/><path d="M10 14h44"/></svg>
+      <h3>Beard trims</h3>
+      <p>Shape, line-up and tidy. Keep it neat and sharp between cuts or get it sorted alongside your haircut.</p>
+      <div class="price"><span>Price</span><span>From £8</span></div>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 64 64" fill="none" stroke="#d9ab4c" stroke-width="3" aria-hidden="true"><path d="M8 40h34l14-14H22z"/><path d="M8 40v6h34l14-14v-6"/><path d="M20 32h18"/></svg>
+      <h3>Head shaves</h3>
+      <p>A smooth, clean head shave done properly with care, whether it's a fresh start or your regular look.</p>
+      <div class="price"><span>Price</span><span>From £10</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- EDIT: rating and reasons to choose you -->
+<section class="why"><div class="wrap">
+  <div class="badge"><div><small>Rated</small><b>5.0</b><small>120 reviews</small></div></div>
+  <div>
+    <span class="eyebrow">Why choose us</span>
+    <h2 class="slab" style="margin-bottom:24px">A proper local barbers.</h2>
+    <ul class="points">
+      <li>Rated 5.0 from 120 reviews.</li>
+      <li>Affordable prices for cuts, beards and shaves.</li>
+      <li>Open Monday to Saturday, closed Wednesdays.</li>
+      <li>Call or WhatsApp to check when we're free.</li>
+    </ul>
+  </div>
+</div></section>
+
+<!-- EDIT: opening hours -->
+<section id="hours" class="hours"><div class="wrap">
+  <div class="board" role="table" aria-label="Opening hours">
+    <div class="row"><b>Monday</b><span>9am – 5pm</span></div>
+    <div class="row"><b>Tuesday</b><span>9am – 5pm</span></div>
+    <div class="row"><b>Wednesday</b><span class="shut">Closed</span></div>
+    <div class="row"><b>Thursday</b><span>9am – 5pm</span></div>
+    <div class="row"><b>Friday</b><span>9am – 5:30pm</span></div>
+    <div class="row"><b>Saturday</b><span>9am – 3pm</span></div>
+    <div class="row"><b>Sunday</b><span class="shut">Closed</span></div>
+  </div>
+  <div class="walkin">
+    <span class="eyebrow">Opening hours</span>
+    <h2 class="slab" style="margin-bottom:20px">Pull up a <span class="script">chair</span></h2>
+    <p>Call or drop us a WhatsApp to check availability, or just pop in when you're passing.</p>
+    <a class="big" href="tel:01234567890">01234 567890</a><br>
+    <a class="btn" href="https://wa.me/441234567890">Message on WhatsApp</a>
+  </div>
+</div></section>
+
+<!-- EDIT: address, phone, email and Instagram -->
+<section id="contact" class="contact"><div class="wrap">
+  <div>
+    <span class="eyebrow">Find us</span>
+    <h2 class="slab" style="margin-bottom:20px">Get in <span class="script">touch</span></h2>
+    <div class="details">
+      <div><span>Address</span><span>12 High Street, Yourtown YT1 2AB</span></div>
+      <div><span>Phone / WhatsApp</span><a href="tel:01234567890">01234 567890</a></div>
+      <div><span>Email</span><a href="mailto:hello@yourbusiness.co.uk">hello@yourbusiness.co.uk</a></div>
+      <div><span>Instagram</span><a href="https://instagram.com/yourbusiness">@yourbusiness</a></div>
+    </div>
+    <!-- shortcut: demo form doesn't send anywhere; hook up Formspree or similar before going live -->
+    <!-- EDIT: connect to Formspree (free) — see README -->
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p>Cheers! We\'ll get back to you soon.</p>';">
+      <input name="name" required autocomplete="name" placeholder="Name" aria-label="Name">
+      <input name="phone" type="tel" autocomplete="tel" placeholder="Phone" aria-label="Phone">
+      <textarea name="message" rows="3" placeholder="What are you after?" aria-label="Message"></textarea>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </div>
+  <!-- EDIT: replace q= with your address -->
+  <iframe title="Map of our location" loading="lazy" src="https://maps.google.com/maps?q=London&z=12&output=embed"></iframe>
+</div></section>
+
+<div class="stripe" aria-hidden="true"></div>
+<footer><div class="wrap"><span>© High Street Barbers</span><span>12 High Street · Yourtown</span></div></footer>
+
+</body>
+</html>

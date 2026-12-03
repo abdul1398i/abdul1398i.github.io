@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Walker Bros (Cockermouth) Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#2b3134;--slate2:#363d41;--stone:#a8503a;--stone-d:#8a3f2c;--sand:#d9a68f;--lime:#efe9e0;--lime2:#e5ddd0;--ink:#202426;--mut:#5c6266;--line:#d8cfc1;--white:#fbf8f3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--lime);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.02;letter-spacing:-.005em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--lime2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{background:var(--slate);color:var(--lime)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark i{width:42px;height:42px;border:1.5px solid var(--sand);display:grid;place-items:center;font:700 20px/1 "Cormorant Garamond",serif;font-style:normal;color:var(--sand);letter-spacing:.04em}
+.mark b{font:700 19px/1 "Cormorant Garamond",serif;white-space:nowrap;letter-spacing:.04em;text-transform:uppercase}
+.mark small{display:block;font:500 11px "Karla",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#aab2b6;margin-top:4px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500;letter-spacing:.04em}
+nav a{text-decoration:none;color:#cdd3d6}
+nav a:hover{color:var(--sand)}
+.tel{text-decoration:none;font-weight:700;font-size:15px;color:var(--slate);background:var(--sand);padding:9px 12px;white-space:nowrap}
+.tel:hover{background:var(--lime)}
+.hero{color:var(--lime);background:
+ linear-gradient(180deg,rgba(43,49,52,.9),rgba(43,49,52,.97)),
+ repeating-linear-gradient(0deg,transparent 0 46px,rgba(0,0,0,.35) 46px 48px),
+ repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.3) 118px 120px),
+ linear-gradient(135deg,#5b6266,#3d4448);position:relative;overflow:hidden}
+.hero .wrap{padding-top:50px;padding-bottom:58px;position:relative}
+.est{display:inline-flex;align-items:center;gap:14px;font:600 15px "Karla",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--sand);margin-bottom:18px}
+.est::before,.est::after{content:"";width:30px;height:1px;background:var(--sand)}
+.hero h1{font-size:clamp(44px,11.5vw,92px);max-width:11ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--sand)}
+.hero p{color:#cdd3d6;font-size:18px;max-width:54ch;margin:20px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:.04em}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.s{background:var(--stone);color:#fff}
+.btn.s:hover{background:var(--stone-d)}
+.btn.o{border:1.5px solid rgba(239,233,224,.6);color:var(--lime)}
+.btn.o:hover{background:var(--lime);color:var(--slate)}
+.year{display:none}
+.plaque{background:var(--stone);color:#fff}
+.plaque ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;text-align:center}
+.plaque li{padding:18px 8px;border-right:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)}
+.plaque li:nth-child(2n){border-right:0}
+.plaque b{display:block;font:700 30px/1 "Cormorant Garamond",serif}
+.plaque span{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#f3d9cd;margin-top:6px;line-height:1.3}
+section{padding:62px 0}
+.kick{font:700 12px "Karla",sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--stone);margin-bottom:10px}
+h2{font-size:clamp(36px,7vw,58px);color:var(--slate)}
+.lead{color:var(--mut);max-width:60ch;margin-top:14px}
+.two{display:grid;gap:16px;margin-top:34px}
+.panel{background:var(--white);border:1px solid var(--line);padding:26px 22px;position:relative}
+.panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--stone)}
+.panel h3{font-size:32px;color:var(--slate);margin-bottom:8px}
+.panel p{color:var(--mut);font-size:16px}
+.panel ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.panel li{border:1px solid var(--line);background:var(--lime);padding:5px 12px;font-size:14px;font-weight:500}
+.dark{background:var(--slate);color:var(--lime)}
+.dark h2{color:var(--lime)}
+.dark .kick{color:var(--sand)}
+.dark .lead{color:#b9c0c4}
+.proj{display:grid;gap:12px;margin-top:34px}
+.pj{background:var(--slate2);border:1px solid rgba(255,255,255,.08);padding:22px 20px}
+.pj small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin-bottom:6px}
+.pj h3{font-size:27px;margin-bottom:8px}
+.pj p{color:#b9c0c4;font-size:15px}
+.aw{list-style:none;margin-top:34px;border-top:2px solid var(--slate)}
+.aw li{display:grid;grid-template-columns:64px 1fr;gap:4px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.aw .y{font:700 30px/1 "Cormorant Garamond",serif;color:var(--stone);grid-row:span 2}
+.aw b{font-weight:700;font-size:17px}
+.aw span{color:var(--mut);font-size:15px}
+.tl{list-style:none;margin-top:34px;position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{position:relative;padding-bottom:24px}
+.tl li::before{content:"";position:absolute;left:-26px;top:7px;width:14px;height:14px;background:var(--stone);transform:rotate(45deg)}
+.tl b{font:700 26px/1 "Cormorant Garamond",serif;color:var(--slate);display:block;margin-bottom:4px}
+.tl p{color:var(--mut);font-size:16px}
+.cgrid{display:grid;gap:12px;margin-top:32px}
+.c{background:var(--white);border:1px solid var(--line);padding:20px;text-decoration:none;display:block}
+a.c:hover{border-color:var(--stone)}
+.c small{display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-bottom:6px}
+.c strong{display:block;font:700 27px/1.15 "Cormorant Garamond",serif;color:var(--slate);overflow-wrap:anywhere}
+.c p{font-size:17px}
+footer{background:var(--slate);color:#a3abaf;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .mark b{font-size:22px}
+ .plaque ul{grid-template-columns:repeat(4,1fr)}
+ .plaque li{border-bottom:0}
+ .plaque li:nth-child(2n){border-right:1px solid rgba(255,255,255,.2)}
+ .plaque li:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .proj{grid-template-columns:1fr 1fr}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:96px;padding-bottom:104px}
+ .year{display:block;position:absolute;right:16px;bottom:30px;font:700 200px/1 "Cormorant Garamond",serif;color:transparent;-webkit-text-stroke:1.5px rgba(217,166,143,.35)}
+ section{padding:96px 0}
+ .proj{grid-template-columns:repeat(3,1fr)}
+ .proj .pj:first-child{grid-column:span 2}
+ .hist{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+ .cgrid{grid-template-columns:1fr 1.3fr 1.3fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Walker Bros (Cockermouth) Ltd, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="mark" href="#top" aria-label="Walker Bros (Cockermouth) Ltd, home"><i aria-hidden="true">WB</i><span><b>Walker Bros</b><small>Building Contractors</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#awards">Awards</a><a href="#history">History</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+441900823302">01900 823302</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <span class="year" aria-hidden="true">1870</span>
+   <p class="est">Est 1870</p>
+   <h1>Builders &amp; <em>monumental masons</em> in West Cumbria</h1>
+   <p>A small family firm, now in the fourth generation. Originally established in Cockermouth in 1870, now based in Workington and working across the surrounding area. Our aim: the highest standards, using the best materials.</p>
+   <div class="btns">
+    <a class="btn s" href="tel:+441900823302"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01900 823302</a>
+    <a class="btn o" href="#work">See our work</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="plaque">
+  <div class="wrap">
+   <ul>
+    <li><b>1870</b><span>Established in Cockermouth</span></li>
+    <li><b>4th</b><span>Generation family firm</span></li>
+    <li><b>FMB</b><span>Master Builder regional winner</span></li>
+    <li><b>LABC</b><span>Excellence Award northern winner</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="kick">What we do</p>
+   <h2>Two crafts, one family firm</h2>
+   <p class="lead">All our staff are fully qualified and have years of experience in the building business.</p>
+   <div class="two">
+    <div class="panel"><h3>Building contractors</h3><p>Over the years we have been responsible for numerous works of building conversion, alterations, additions and individual housing in West Cumbria and the Western Lakes.</p><ul><li>Conversions</li><li>Alterations</li><li>Additions</li><li>Individual housing</li></ul></div>
+    <div class="panel"><h3>Monumental masons</h3><p>Supplying lettering and fixing headstones over much of Cumbria. We now operate a lettering machine, ensuring competitive prices while keeping traditional craftsmanship.</p><ul><li>Headstone lettering</li><li>Headstone fixing</li><li>Memorials</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="dark" id="work">
+  <div class="wrap">
+   <p class="kick">Case studies</p>
+   <h2>Selected projects</h2>
+   <p class="lead">New homes and conversions across Cumbria.</p>
+   <div class="proj">
+    <div class="pj"><small>Newlands, Keswick</small><h3>Gutherscale Lodge</h3><p>A new dwelling where a 1960s bungalow once stood. The brief was to give it the appearance of an older building. Winner of an LABC Excellence Award and a Built in Quality Award.</p></div>
+    <div class="pj"><small>Crosby</small><h3>Westlands Farm</h3><p>Nine houses on the site of the old farm, in red sandstone to complement the farmhouse and surrounding stone barns.</p></div>
+    <div class="pj"><small>Market Place, Cockermouth</small><h3>Candle Makers Cottages</h3><p>Derelict town cottages, former candle makers, converted into contemporary accommodation.</p></div>
+    <div class="pj"><small>Windermere</small><h3>Low Wray</h3><p>Conversion of a former Vicarage.</p></div>
+    <div class="pj"><small>Conversion</small><h3>Game Keeper's cottages</h3><p>Conversion of former Game Keeper's cottages.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="awards">
+  <div class="wrap">
+   <p class="kick">Awards</p>
+   <h2>Recognised for quality</h2>
+   <p class="lead">Recognition of high standards of construction and workmanship.</p>
+   <ul class="aw">
+    <li><span class="y">2011</span><b>Building Control Award</b><span>New Village Hall, Embleton. Allerdale Council best community building award.</span></li>
+    <li><span class="y">2009</span><b>LABC Excellence Award, Northern Winner</b><span>Gutherscale Lodge, Newlands, Keswick. Best Northern small housing development.</span></li>
+    <li><span class="y">2009</span><b>Built in Quality Award</b><span>Gutherscale Lodge, Newlands, Keswick. Best small housing development.</span></li>
+    <li><span class="y">2005</span><b>FMB Master Builder, Regional Winner</b><span>Byresteads Farm, Cockermouth. Commercial category.</span></li>
+    <li><span class="y">2005</span><b>Green Apple Award, Bronze Winner</b><span>Byresteads Farm, Cockermouth. Built Environment.</span></li>
+    <li><span class="y">2005</span><b>Built in Quality Awards</b><span>Byresteads Farm, Cockermouth, and Highfield House, Deanscales (Highly Commended).</span></li>
+    <li><span class="y">2002</span><b>Built in Quality Award, Highly Commended</b><span>The Orchard, Tallentire.</span></li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="history" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap hist">
+   <div>
+    <p class="kick">Our history</p>
+    <h2>Building Cumbria since 1870</h2>
+    <p class="lead">The business was established in 1870 by Tom Walker, who took over the business from Messrs. Henry Graves of Aspatria, having been in charge of their Cockermouth Depot while the firm was building Bridekirk Church. The pink sandstone from the quarry the firm worked was used on public buildings including Cockermouth Public Library, which Walker Bros also built.</p>
+   </div>
+   <ul class="tl">
+    <li><b>1870</b><p>Established in Cockermouth by Tom Walker.</p></li>
+    <li><b>1940s</b><p>Extensive work for the Imperial War Graves Commission in cemeteries and churchyards in Cumberland, Northumberland, Lancashire and Yorkshire.</p></li>
+    <li><b>1964</b><p>Pieced together and refixed the statue of Lord Mayo in Main Street, Cockermouth.</p></li>
+    <li><b>1974</b><p>Supplied and fixed a bust of Wordsworth opposite Wordsworth House, for the bicentenary of the poet's birth.</p></li>
+    <li><b>1996</b><p>Converted the former All Saints School into the Kirkgate Centre, a theatre and community venue.</p></li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="kick">Contact</p>
+   <h2>Call in or give us a ring</h2>
+   <p class="lead">Our friendly and experienced team look forward to dealing with all your requirements, over the phone or face to face in our office. Plenty of free customer parking.</p>
+   <div class="cgrid">
+    <a class="c" href="tel:+441900823302"><small>Telephone</small><strong>01900 823302</strong></a>
+    <a class="c" href="mailto:walkerbros@btopenworld.com"><small>Email</small><strong>walkerbros<wbr>@btopenworld.com</strong></a>
+    <div class="c"><small>Office</small><p>Walker Bros (Cockermouth) Ltd<br>11 Pitwood Road, Lillyhall Industrial Estate, Workington, Cumbria CA14&nbsp;4JP</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Walker Bros (Cockermouth) Ltd.</div></footer>
+</body>
+</html>

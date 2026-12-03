@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AKO Electrical – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1220;--panel:#111c2e;--panel2:#16243a;--line:#24344d;--text:#e8edf5;--muted:#a3b0c4;--volt:#ffd02b;--volt-dk:#e6b800;--white:#fff;--light:#f3f5f9;--ink:#0a1220}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.1;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.note{background:var(--volt);color:var(--ink);font-size:14px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{background:var(--volt);color:var(--ink);font:700 18px/1 "Space Grotesk",sans-serif;padding:9px 10px;border-radius:6px;display:flex;align-items:center;gap:4px}
+.logo svg{width:14px;height:14px}
+.brand b{font:600 19px "Space Grotesk",sans-serif;letter-spacing:.02em}
+nav{display:none;gap:26px;font-weight:500;color:var(--muted)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--white)}
+.hdr-call{border:1.5px solid var(--volt);color:var(--volt);text-decoration:none;font-weight:600;padding:8px 13px;border-radius:6px;white-space:nowrap;font-size:15px}
+.hdr-call:hover{background:var(--volt);color:var(--ink)}
+.hero{position:relative;overflow:hidden;background:
+ linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
+ linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
+ radial-gradient(ellipse at 85% 10%,rgba(255,208,43,.16),transparent 55%),var(--bg)}
+.hero-in{display:grid;gap:36px;padding-top:52px;padding-bottom:56px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--volt);border:1px solid rgba(255,208,43,.4);border-radius:999px;padding:5px 12px;margin-bottom:18px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--volt)}
+.hero h1{font-size:clamp(36px,8.4vw,66px);font-weight:700;color:var(--white)}
+.hero h1 span{color:var(--volt)}
+.hero p{color:var(--muted);font-size:clamp(17px,2.3vw,19px);max-width:56ch;margin:18px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:600;font-size:17px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-volt{background:var(--volt);color:var(--ink)}
+.btn-volt:hover{background:var(--volt-dk)}
+.btn-line{border:1.5px solid #4a5b77;color:var(--white)}
+.btn-line:hover{border-color:var(--white)}
+.spec{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;align-self:center}
+.spec-h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font:600 13px "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.spec-h i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ddc84;margin-right:6px}
+.spec dl{margin:0}
+.spec div{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.spec div:last-child{border-bottom:0}
+.spec dt{color:var(--muted);font-size:15px}
+.spec dd{margin:0;font-weight:600;color:var(--white);text-align:right;font-size:15px}
+.spec .yr{font:700 28px/1 "Space Grotesk",sans-serif;color:var(--volt)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tile{background:var(--panel);padding:20px 16px;display:flex;flex-direction:column;gap:10px}
+.tile svg{width:28px;height:28px;color:var(--volt)}
+.tile b{font:600 15px/1.3 "Space Grotesk",sans-serif;color:var(--white);hyphens:auto;overflow-wrap:anywhere}
+section{padding:60px 0}
+.eyebrow{font:600 13px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--volt);margin:0 0 10px}
+h2{font-size:clamp(28px,5.2vw,44px);color:var(--white)}
+.lead{color:var(--muted);max-width:60ch;margin:14px 0 0}
+.cols{display:grid;gap:18px;margin-top:34px}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px 20px}
+.col h3{font-size:24px;color:var(--white);display:flex;align-items:center;gap:10px}
+.col h3 svg{width:26px;height:26px;color:var(--volt)}
+.col p{color:var(--muted);margin:8px 0 16px;font-size:16px}
+.col ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.col li{counter-increment:n;display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.col li::before{content:counter(n,decimal-leading-zero);font:600 14px/1.9 "Space Grotesk",sans-serif;color:var(--volt);flex:none}
+.light{background:var(--light);color:var(--ink)}
+.light h2{color:var(--ink)}
+.light .eyebrow{color:#7a5d00}
+.light .lead{color:#46546a}
+.why{display:grid;gap:14px;margin-top:34px}
+.w{background:var(--white);border:1px solid #dde3ec;border-radius:14px;padding:22px}
+.w svg{width:30px;height:30px;color:var(--ink);background:var(--volt);border-radius:8px;padding:5px;margin-bottom:12px}
+.w h3{font-size:20px;margin-bottom:6px}
+.w p{margin:0;color:#46546a;font-size:16px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--white);border-radius:8px;padding:10px 14px;font-weight:600;font-size:15px}
+.badge svg{width:18px;height:18px;color:var(--volt)}
+.proj{display:grid;gap:12px;margin-top:34px}
+.p{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--volt);border-radius:10px;padding:16px 18px}
+.p svg{width:22px;height:22px;color:var(--volt);grid-row:span 2;margin-top:2px}
+.p b{color:var(--white);font:600 17px/1.3 "Space Grotesk",sans-serif}
+.p span{color:var(--muted);font-size:15px}
+.base{display:flex;align-items:center;gap:14px;margin-top:26px;color:var(--muted)}
+.base b{color:var(--white)}
+.contact{background:var(--volt);color:var(--ink)}
+.contact h2{color:var(--ink)}
+.contact .eyebrow{color:var(--ink);opacity:.75}
+.contact .lead{color:#2a2a1a}
+.cgrid{display:grid;gap:12px;margin-top:30px}
+.c{background:var(--ink);color:var(--white);border-radius:12px;padding:20px;text-decoration:none;display:block}
+a.c:hover{background:#16243a}
+.c small{display:block;color:var(--volt);font:600 12px "Space Grotesk",sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.c strong{display:block;font:600 20px/1.35 "Space Grotesk",sans-serif;overflow-wrap:anywhere}
+.c span{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+footer{background:#060b14;color:#8d9ab0;font-size:14px;text-align:center;padding:22px 0}
+@media (min-width:640px){
+ .tiles{grid-template-columns:repeat(4,1fr)}
+ .why{grid-template-columns:1fr 1fr}
+ .proj{grid-template-columns:1fr 1fr}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:920px){
+ nav{display:flex}
+ .hero-in{grid-template-columns:1.35fr 1fr;gap:56px;padding-top:88px;padding-bottom:96px}
+ section{padding:88px 0}
+ .cols{grid-template-columns:1fr 1fr}
+ .why{grid-template-columns:repeat(3,1fr)}
+ .proj{grid-template-columns:repeat(3,1fr)}
+ .cgrid{grid-template-columns:1fr 1fr 1.45fr 1fr}
+ .tile{padding:26px 22px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for AKO Electrical, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="AKO Electrical, home">
+   <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>AKO</span><b>Electrical</b>
+  </a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#why">Why AKO</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <a class="hdr-call" href="tel:+441159725624">0115 972 5624</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap hero-in">
+   <div>
+    <span class="tag"><i></i>Electrical contractors · Long Eaton</span>
+    <h1>Commercial and domestic electricians, <span>since 1984.</span></h1>
+    <p>NICEIC registered electrical contractors on Nottingham Road, Long Eaton. Established in Nottingham in the mid-80s, providing electrical installation for commercial, industrial and domestic customers.</p>
+    <div class="btns">
+     <a class="btn btn-volt" href="tel:+441159725624"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 0115 972 5624</a>
+     <a class="btn btn-line" href="mailto:sales@akoelectrical.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email us</a>
+    </div>
+   </div>
+   <div class="spec" aria-label="Key facts">
+    <div class="spec-h"><span><i></i>AKO Electrical</span><span>Key facts</span></div>
+    <dl>
+     <div><dt>Established</dt><dd class="yr">1984</dd></div>
+     <div><dt>NICEIC</dt><dd>Approved Contractor</dd></div>
+     <div><dt>Standard</dt><dd>BS 7671 (IEE Wiring Regs)</dd></div>
+     <div><dt>Listed with</dt><dd>Constructionline</dd></div>
+     <div><dt>Based</dt><dd>Long Eaton</dd></div>
+    </dl>
+   </div>
+  </div>
+ </div>
+
+ <div class="tiles">
+  <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg><b>PAT testing &amp; inspection reports</b></div>
+  <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg><b>Commercial lighting &amp; power</b></div>
+  <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><b>Security systems</b></div>
+  <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="6" rx="1"/><rect x="2" y="15" width="20" height="6" rx="1"/><path d="M6 6h.01M6 18h.01M12 9v6"/></svg><b>Telecommunication &amp; data installs</b></div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eyebrow">Services</p>
+   <h2>For businesses and homes</h2>
+   <p class="lead">Highly skilled in numerous aspects of electrical and data installations, offering all the services you would expect from a reliable electrical contractor.</p>
+   <div class="cols">
+    <div class="col">
+     <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>Commercial</h3>
+     <p>Keeping your premises maintained and compliant.</p>
+     <ol>
+      <li>Preventative and scheduled maintenance</li>
+      <li>Emergency service, fault finding &amp; repairs</li>
+      <li>Lighting design, exit &amp; emergency lighting</li>
+      <li>Installations &amp; project management</li>
+      <li>Switchboard labelling, circuit tracing &amp; identification</li>
+      <li>RCD testing, safety switches, testing and tagging</li>
+      <li>Data and communication, audio &amp; visual</li>
+     </ol>
+    </div>
+    <div class="col">
+     <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8M5 10v11h14V10M10 21v-6h4v6"/></svg>Domestic</h3>
+     <p>Repairs and electrical work at your home.</p>
+     <ol>
+      <li>Extra lighting and power points</li>
+      <li>House rewires</li>
+      <li>Electric shower installs / replacements</li>
+      <li>Security, alarms &amp; CCTV</li>
+      <li>Data &amp; communications</li>
+      <li>Emergency call outs</li>
+     </ol>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="why" class="light">
+  <div class="wrap">
+   <p class="eyebrow">Why AKO</p>
+   <h2>Quality electrical engineering since 1984</h2>
+   <p class="lead">Established in Nottingham in the mid-80s, serving commercial, industrial and domestic customers alike.</p>
+   <div class="why">
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 12.8 7 22l5-3 5 3-1.2-9.2"/></svg><h3>NICEIC registered</h3><p>NICEIC members for over 15 years. NICEIC Approved Contractor and Domestic Installer.</p></div>
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg><h3>Work to BS 7671</h3><p>All work complies with the national electrical safety standard (IEE Wiring Regulations) and NICEIC codes of practice.</p></div>
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg><h3>Safety in mind</h3><p>We believe all accidents are preventable. Our contractors keep up to date with Health &amp; Safety practice.</p></div>
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><h3>Prompt callouts</h3><p>We respond promptly to any callout, big or small, from a blown switchboard to a light fitting.</p></div>
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><h3>Experienced electricians</h3><p>Efficient and respectful on your premises. A detailed list of our personnel is available on request.</p></div>
+    <div class="w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg><h3>Constructionline</h3><p>Listed with Constructionline, the UK register of qualified construction services.</p></div>
+   </div>
+   <div class="badges">
+    <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>NICEIC Approved Contractor</span>
+    <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>NICEIC Domestic Installer</span>
+    <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Constructionline</span>
+   </div>
+  </div>
+ </section>
+
+ <section id="projects">
+  <div class="wrap">
+   <p class="eyebrow">Areas &amp; projects</p>
+   <h2>From Long Eaton, across the region and beyond</h2>
+   <p class="lead">Based in Long Eaton. A few of the projects listed on our current site:</p>
+   <div class="proj">
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Long Eaton</b><span>Complete rewire of 2 woodmills, including lighting, emergency lighting, 3-phase machinery and fire alarm system.</span></div>
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Nottingham</b><span>Full rewire of Christ The King Church: lighting, power, underfloor heating and emergency lighting.</span></div>
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Radcliffe on Trent</b><span>Wiring of new extensions, extra power points and lighting.</span></div>
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Leicestershire &amp; Derbyshire</b><span>Oil separator alarm devices at ambulance stations for East Midlands Ambulance Services.</span></div>
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Luton</b><span>New wiring of 6 amenity buildings, including street lighting and sub mains.</span></div>
+    <div class="p"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Leeds</b><span>Office refurbishment: electrical and data cabling works.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" class="contact">
+  <div class="wrap">
+   <p class="eyebrow">Contact</p>
+   <h2>Need an electrician? Call us today.</h2>
+   <p class="lead">For further information or a quotation, contact us any time.</p>
+   <div class="cgrid">
+    <a class="c" href="tel:+441159725624"><small>Tel / Fax</small><strong>0115 972 5624</strong></a>
+    <a class="c" href="tel:+447973498434"><small>Mobile</small><strong>07973 498434</strong></a>
+    <a class="c" href="mailto:sales@akoelectrical.co.uk"><small>Email</small><strong>sales@akoelectrical.co.uk</strong></a>
+    <div class="c"><small>Address</small><span>4 Nottingham Road<br>Long Eaton<br>Nottingham<br>NG10 1HP</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of AKO Electrical.</div></footer>
+</body>
+</html>

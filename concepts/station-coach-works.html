@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Station Coach Works – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0d4d3c;--green2:#14634e;--mint:#e3f0ea;--orange:#ff6a13;--orange-d:#e05300;--ink:#15201c;--mut:#566360;--line:#e2e6e3;--paper:#faf9f6;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3{font-family:"Outfit",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--orange);color:#1b0d00;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:600}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--green2),var(--green));display:grid;place-items:center}
+.logo svg{width:26px;height:26px;color:#fff}
+.brand b{font:800 18px/1 "Outfit",sans-serif;color:var(--green)}
+.brand b small{display:block;font:600 11px "Nunito Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--orange-d)}
+.hcall{text-decoration:none;font:700 15px "Outfit",sans-serif;color:#fff;background:var(--green);padding:10px 14px;border-radius:10px;white-space:nowrap}
+.hcall:hover{background:var(--green2)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--white),var(--paper))}
+.hero-in{display:grid;gap:34px;align-items:center;padding-top:42px;padding-bottom:54px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:var(--green);font-weight:700;font-size:14px;padding:6px 12px;border-radius:8px;margin-bottom:16px}
+.hero h1{font-size:clamp(38px,9.6vw,70px);font-weight:800;color:var(--green)}
+.hero h1 span{color:var(--orange-d)}
+.hero p{color:var(--mut);font-size:18px;max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:12px;text-decoration:none;font:700 17px "Outfit",sans-serif}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.o{background:var(--orange);color:#1b0d00}
+.btn.o:hover{background:var(--orange-d);color:#fff}
+.btn.g{border:2px solid var(--green);color:var(--green)}
+.btn.g:hover{background:var(--green);color:#fff}
+.fan{position:relative;height:280px;max-width:340px;width:100%;margin:0 auto}
+.fan i{position:absolute;left:50%;bottom:10px;width:92px;height:250px;margin-left:-46px;border-radius:14px;transform-origin:50% 92%;box-shadow:0 10px 24px -12px rgba(0,0,0,.35);border:3px solid #fff}
+.fan i::after{content:"";position:absolute;left:50%;bottom:16px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#fff;opacity:.85}
+.fan i:nth-child(1){background:linear-gradient(160deg,#c9d2d6,#8f9ca2);transform:rotate(-36deg)}
+.fan i:nth-child(2){background:linear-gradient(160deg,#2a2f33,#0e1113);transform:rotate(-18deg)}
+.fan i:nth-child(3){background:linear-gradient(160deg,#e23b2a,#9e1b10);transform:rotate(0)}
+.fan i:nth-child(4){background:linear-gradient(160deg,#2f6fd6,#153f8a);transform:rotate(18deg)}
+.fan i:nth-child(5){background:linear-gradient(160deg,var(--green2),var(--green));transform:rotate(36deg)}
+.trust{background:var(--green);color:#fff}
+.trust ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.trust li{padding:18px 10px;display:flex;flex-direction:column;gap:6px;border-right:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}
+.trust li:nth-child(2n){border-right:0}
+.trust b{font:700 18px/1.15 "Outfit",sans-serif}
+.trust span{font-size:13px;color:#bcd9cd;line-height:1.35}
+section{padding:60px 0}
+.eye{font:700 13px "Outfit",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d);margin-bottom:10px}
+h2{font-size:clamp(30px,6vw,48px);font-weight:800;color:var(--green);max-width:22ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:14px}
+.svc{display:grid;gap:16px;margin-top:32px}
+.s{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.s-h{padding:22px 22px 16px;background:linear-gradient(135deg,var(--mint),#f3f8f5)}
+.s-h small{display:block;font:700 12px "Outfit",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d);margin-bottom:6px}
+.s-h h3{font-size:28px;font-weight:800;color:var(--green)}
+.s-h p{color:var(--mut);font-size:15px;margin-top:6px}
+.s ul{list-style:none;padding:8px 22px 20px}
+.s li{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.s li:last-child{border-bottom:0}
+.s li::before{content:"\2713";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--orange);color:#1b0d00;font-size:11px;font-weight:800;line-height:18px;text-align:center}
+.claim{background:var(--ink);color:#fff;border-radius:20px;padding:26px 22px;margin-top:16px;display:grid;gap:10px}
+.claim h3{font-size:24px;font-weight:700}
+.claim p{color:#c5cfcb;font-size:16px}
+.story{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-in{display:grid;gap:30px;align-items:start}
+.road{display:grid;gap:12px}
+.stop{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stop b{grid-row:span 2;font:800 30px/1 "Outfit",sans-serif;color:var(--orange-d);min-width:84px}
+.stop strong{font:700 18px "Outfit",sans-serif;color:var(--green)}
+.stop span{color:var(--mut);font-size:15px;line-height:1.4}
+.eco{display:flex;gap:14px;align-items:flex-start;margin-top:22px;background:var(--mint);border-radius:16px;padding:18px}
+.eco svg{width:28px;height:28px;color:var(--green);flex:none}
+.eco p{font-size:15px;color:var(--ink)}
+.vis{display:grid;gap:14px;margin-top:30px}
+.v{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;display:block}
+a.v:hover{border-color:var(--orange)}
+.v small{display:block;font:700 12px "Outfit",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-d);margin-bottom:6px}
+.v strong{display:block;font:800 24px/1.2 "Outfit",sans-serif;color:var(--green);overflow-wrap:anywhere}
+.v p{font-size:16px}
+.v table{border-collapse:collapse;width:100%;font-size:16px}
+.v td{padding:4px 0}
+.v td+td{text-align:right;font-weight:700}
+.v.call{background:var(--green);border-color:var(--green)}
+.v.call small{color:#ffb88a}
+.v.call strong{color:#fff;font-size:30px}
+.sat{font-size:14px!important;color:var(--mut);margin-top:10px}
+footer{background:var(--ink);color:#9aa7a2;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .trust ul{grid-template-columns:repeat(4,1fr)}
+ .trust li{border-bottom:0;padding:22px 16px}
+ .trust li:nth-child(2n){border-right:1px solid rgba(255,255,255,.15)}
+ .trust li:last-child{border-right:0}
+ .vis{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero-in{grid-template-columns:1.25fr 1fr;padding-top:80px;padding-bottom:90px}
+ .fan{height:340px}
+ .fan i{height:300px;width:108px;margin-left:-54px}
+ section{padding:92px 0}
+ .svc{grid-template-columns:repeat(3,1fr)}
+ .claim{grid-template-columns:1fr 1.6fr;align-items:center;padding:30px 34px}
+ .story-in{grid-template-columns:1fr 1fr;gap:56px}
+ .vis{grid-template-columns:1fr 1.2fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Station Coach Works, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Station Coach Works, home"><span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-3l2-5h14l2 5v3zM3 16h18M7 16v2M17 16v2M6 12h12"/></svg></span><b>Station Coach Works<small>Great Dunmow</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="hcall" href="tel:+441371873131">01371 873131</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap hero-in">
+   <div>
+    <span class="chip">BS10125 accredited body shop</span>
+    <h1>Accident repair specialists in <span>Great Dunmow</span></h1>
+    <p>A third generation, family owned and run vehicle body repair centre. Accident repair, express repair and mechanical services for all makes of car and light commercial vehicles.</p>
+    <div class="btns">
+     <a class="btn o" href="tel:+441371873131"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Free estimate: 01371 873131</a>
+     <a class="btn g" href="mailto:info@stationcoachworks.co.uk">Email us</a>
+    </div>
+   </div>
+   <div class="fan" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+ </div>
+
+ <div class="trust">
+  <div class="wrap">
+   <ul>
+    <li><b>BS10125</b><span>Accredited accident repair</span></li>
+    <li><b>All leading insurers</b><span>Approved by all leading insurance companies</span></li>
+    <li><b>Lifetime guarantee</b><span>On body and paint work, for as long as you own the vehicle</span></li>
+    <li><b>Since 1969</b><span>Third generation family business</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">What we do</p>
+   <h2>From a minor scratch to major accident damage</h2>
+   <p class="lead">All work is carried out with the same level of professional care and attention to detail, by highly trained technicians working to industry approved methods and manufacturer specifications.</p>
+   <div class="svc">
+    <div class="s">
+     <div class="s-h"><small>01</small><h3>Accident Repair</h3><p>It's taken care of. We work closely with all insurance companies to speed up the claim and get you back on the road.</p></div>
+     <ul><li>Courtesy car while your car is off the road (subject to status)</li><li>We liaise with your insurance company and third party</li><li>Mobile estimating: in most cases we can come to you</li><li>Collection and delivery service</li><li>All levels of impact, from major structural damage to a small scuff</li></ul>
+    </div>
+    <div class="s">
+     <div class="s-h"><small>02</small><h3>Express Repair</h3><p>Designed to reduce cost and off-road time on smaller repairs, by SMART trained technicians.</p></div>
+     <ul><li>Dings, dents and scrapes</li><li>Splits and distortions in bumpers</li><li>Exterior and interior trim damage</li><li>Wheel refurbishment and screen chips</li><li>Same-day service for most repairs</li><li>Often cheaper than your insurance excess, and protects your no claims</li></ul>
+    </div>
+    <div class="s">
+     <div class="s-h"><small>03</small><h3>Mechanical Services</h3><p>Full service, maintenance and mechanical repairs by manufacturer trained technicians.</p></div>
+     <ul><li>Manufacturer approved service &amp; MOT</li><li>Tyres, brakes and exhausts</li><li>Air conditioning recharging</li><li>Parking sensors and wheel alignment</li><li>Diagnostics for any make and model</li><li>Valeting</li></ul>
+    </div>
+   </div>
+   <div class="claim">
+    <h3>Had an accident? It's your choice.</h3>
+    <p>Even if you are at fault and decide to claim through your insurer, you are legally entitled to choose who repairs your vehicle, and we'll happily manage the whole claims process as part of our service.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="story" id="about">
+  <div class="wrap story-in">
+   <div>
+    <p class="eye">About us</p>
+    <h2>A professional and friendly team</h2>
+    <p class="lead">We take pride in our work and always provide a friendly, personal service to every customer. Much of our work comes from referrals and repeat business.</p>
+    <div class="eco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg><p><b>Keen on green?</b> So are we. We run a sustainable recycling programme for replaced materials, and use water based, vehicle manufacturer approved paint.</p></div>
+   </div>
+   <div class="road">
+    <div class="stop"><b>1969</b><strong>Station Road, Stansted</strong><span>Where we were established, hence the name.</span></div>
+    <div class="stop"><b>1985</b><strong>Great Dunmow</strong><span>We moved to our current purpose-built workshop.</span></div>
+    <div class="stop"><b>Today</b><strong>Third generation</strong><span>Still a family owned and run business.</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="eye">Contact us</p>
+   <h2>Looking for a quote?</h2>
+   <p class="lead">Pop in, or give us a call. We'll be happy to hear from you.</p>
+   <div class="vis">
+    <a class="v call" href="tel:+441371873131"><small>Telephone</small><strong>01371 873131</strong></a>
+    <div class="v"><small>Find us</small><p>Station Coach Works Ltd<br>Unit 15, Flitch Industrial Estate, Chelmsford Road, Great Dunmow, Essex CM6&nbsp;1XJ</p><p class="sat">Satnav users: some satnavs take you to the B1256, which is close but not close enough. We're on the Flitch Industrial Estate, just off the Chelmsford Road.</p></div>
+    <div class="v"><small>Opening times</small><table><tr><td>Monday – Friday</td><td>9am – 5pm</td></tr><tr><td>Saturday / Sunday</td><td>Closed</td></tr></table></div>
+   </div>
+   <a class="v" href="mailto:info@stationcoachworks.co.uk" style="margin-top:14px"><small>Email</small><strong style="font-size:20px">info@<wbr>stationcoachworks.co.uk</strong></a>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Station Coach Works.</div></footer>
+</body>
+</html>

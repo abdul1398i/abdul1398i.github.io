@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: page title (shown in the browser tab and in Google) -->
+<title>Northgate Electrical · Electrician in Yourtown</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Blueprint schematic: cream drafting paper, cobalt ink lines, copper wire accent, a drawn consumer unit as the hero */
+  :root { --paper:#f3efe4; --paper2:#e9e3d3; --ink:#1b2fc4; --deep:#0f1a6e; --copper:#c96f2d; --text:#141a3a; --muted:#545a78; --grid:rgba(27,47,196,.09); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--paper); color:var(--text); font-family:"Space Grotesk", sans-serif; line-height:1.6; overflow-wrap:anywhere; }
+  a { color:inherit; }
+  .mono { font-family:"JetBrains Mono", monospace; text-transform:uppercase; letter-spacing:1.5px; font-size:.78rem; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  .gridbg { background-image:linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size:28px 28px; }
+  .btn { display:inline-block; background:var(--ink); color:var(--paper); padding:15px 26px; text-decoration:none; font-family:"JetBrains Mono", monospace; font-weight:700; letter-spacing:1px; font-size:.9rem; border:2px solid var(--ink); cursor:pointer; border-radius:999px; transition:background .15s, color .15s; }
+  .btn:hover { background:var(--deep); }
+  .btn.ghost { background:transparent; color:var(--ink); }
+  .btn.ghost:hover { background:var(--ink); color:var(--paper); }
+
+  .strip { background:var(--deep); color:var(--paper); }
+  .strip .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding-block:8px; }
+  .strip b { color:#ffb27a; }
+  header.nav { border-bottom:2px solid var(--ink); }
+  header.nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-block:16px; }
+  .logo { text-decoration:none; font-weight:700; font-size:1.5rem; letter-spacing:-.5px; display:flex; align-items:center; gap:10px; }
+  .logo svg { flex:none; }
+  .logo small { font-weight:400; color:var(--muted); font-size:.95rem; }
+  nav { display:flex; gap:22px; align-items:center; }
+  nav a { text-decoration:none; font-weight:500; } nav a:hover { color:var(--ink); }
+
+  .hero { padding:clamp(48px, 7vw, 96px) 0 clamp(56px, 8vw, 110px); border-bottom:2px solid var(--ink); }
+  .hero .wrap { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:48px; align-items:center; }
+  .tag { display:inline-flex; gap:8px; align-items:center; border:1.5px solid var(--ink); color:var(--ink); padding:6px 12px; border-radius:999px; background:var(--paper); }
+  .tag i { width:8px; height:8px; border-radius:50%; background:var(--copper); box-shadow:0 0 0 4px rgba(201,111,45,.2); }
+  .hero h1 { font-size:clamp(2.6rem, 7.2vw, 5.6rem); line-height:.95; letter-spacing:-2px; margin:22px 0; font-weight:700; }
+  .hero h1 em { font-style:normal; color:var(--ink); position:relative; }
+  .hero h1 em::after { content:""; position:absolute; left:0; right:0; bottom:.04em; height:.12em; background:repeating-linear-gradient(90deg, var(--copper) 0 14px, transparent 14px 20px); }
+  .hero p.lead { font-size:1.15rem; color:var(--muted); max-width:540px; margin-bottom:30px; }
+  .actions { display:flex; gap:14px; flex-wrap:wrap; }
+  .facts { display:flex; gap:28px; flex-wrap:wrap; margin-top:36px; }
+  .facts div b { display:block; font-size:2rem; color:var(--ink); line-height:1; }
+
+  .board { background:var(--paper); border:2px solid var(--ink); border-radius:14px; padding:18px; box-shadow:10px 10px 0 var(--ink); }
+  .board svg { display:block; width:100%; height:auto; }
+  .board .cap { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; color:var(--ink); margin-top:10px; }
+
+  section { padding:clamp(64px, 9vw, 104px) 0; }
+  .label { color:var(--copper); display:block; margin-bottom:10px; }
+  h2 { font-size:clamp(2rem, 5vw, 3.4rem); line-height:1; letter-spacing:-1px; margin-bottom:36px; max-width:760px; }
+
+  .circuits { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 250px), 1fr)); border-top:2px solid var(--ink); border-left:2px solid var(--ink); }
+  .circuit { border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); padding:24px 22px 26px; background:var(--paper); position:relative; }
+  .circuit .mono { color:var(--ink); display:flex; justify-content:space-between; }
+  .circuit .mono span:last-child { color:var(--copper); }
+  .circuit h3 { font-size:1.3rem; margin:14px 0 6px; }
+  .circuit p { color:var(--muted); font-size:.95rem; }
+  .circuit:hover { background:var(--paper2); }
+
+  .about { background:var(--deep); color:var(--paper); }
+  .about .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; align-items:start; }
+  .about h2 { color:var(--paper); }
+  .about p { color:#c9cdf0; font-size:1.08rem; margin-bottom:16px; }
+  .creds { list-style:none; border:1.5px solid #4555d6; border-radius:12px; overflow:hidden; }
+  .creds li { display:grid; grid-template-columns:minmax(0,auto) minmax(0,1fr); gap:18px; padding:18px 22px; border-bottom:1.5px dashed #4555d6; align-items:baseline; }
+  .creds li:last-child { border-bottom:0; }
+  .creds li .mono { color:#ffb27a; }
+
+  .say { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:16px; }
+  .say div { border:2px solid var(--ink); border-radius:12px; padding:22px; background:var(--paper); }
+  .say b { display:block; font-size:1.2rem; color:var(--ink); margin-bottom:4px; }
+  .say p { color:var(--muted); font-size:.95rem; }
+  .areas { display:flex; flex-wrap:wrap; gap:10px; margin-top:36px; }
+  .areas span { border:1.5px solid var(--ink); border-radius:999px; padding:8px 16px; font-family:"JetBrains Mono", monospace; font-size:.85rem; color:var(--ink); background:var(--paper); }
+
+  .contact { border-top:2px solid var(--ink); }
+  .contact .wrap { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:40px; }
+  .card { border:2px solid var(--ink); border-radius:14px; padding:30px; background:var(--paper); }
+  .card .row { display:flex; justify-content:space-between; gap:12px; padding:12px 0; border-bottom:1.5px dashed rgba(27,47,196,.35); flex-wrap:wrap; }
+  .card .row .mono { color:var(--muted); }
+  .card .row a { font-weight:700; color:var(--ink); }
+  form { display:grid; gap:12px; margin-top:24px; }
+  input, textarea, select { width:100%; padding:14px; background:#fbf9f3; border:2px solid var(--ink); border-radius:10px; color:var(--text); font:inherit; }
+  input:focus, textarea:focus, select:focus { outline:3px solid rgba(201,111,45,.45); outline-offset:1px; }
+  iframe { width:100%; height:100%; min-height:440px; border:2px solid var(--ink); border-radius:14px; filter:sepia(.25) hue-rotate(185deg) saturate(.8); }
+  footer { background:var(--deep); color:#c9cdf0; padding:26px 0; }
+  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+
+  @media (max-width:860px) {
+    nav a:not(.btn) { display:none; }
+    .hero .wrap, .about .wrap, .contact .wrap { grid-template-columns:minmax(0,1fr); }
+    .board { box-shadow:6px 6px 0 var(--ink); }
+  }
+  @media (max-width:480px) { .logo small { display:none; } .strip .wrap span:last-child { display:none; } }
+</style>
+</head>
+<body>
+<!-- EDIT: search this file for "EDIT:" to find every part to change. Colours and fonts are set in :root at the top of the <style> block. -->
+<div class="strip mono"><div class="wrap"><span><b>●</b> 24-hour call-out</span><span>Domestic &amp; commercial · Free estimates</span></div></div>
+<!-- EDIT: business name (logo) and phone number -->
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="8" fill="#1b2fc4"/><path d="M19 5 10 19h6l-2 10 10-15h-6z" fill="#f3efe4"/></svg>Northgate <small>Electrical</small></a>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a class="btn" href="tel:01234567890">01234 567890</a></nav>
+</div></header>
+
+<!-- EDIT: hero headline, intro text and key facts -->
+<section class="hero gridbg"><div class="wrap">
+  <div>
+    <span class="tag mono"><i></i> Rated 5.0 · 120 reviews</span>
+    <h1>Safe, tidy electrics from a <em>proper</em> sparky.</h1>
+    <p class="lead">Northgate Electrical is Sam: a fully qualified, approved electrician with 20+ years in the trade. EICRs, fuse boards, rewires and fault finding across Yourtown and the surrounding area.</p>
+    <div class="actions"><a class="btn" href="#contact">Get a free estimate</a><a class="btn ghost" href="tel:01234567890">Call 24 hours</a></div>
+    <div class="facts mono"><div><b>20+</b>years in the trade</div><div><b>5.0</b>from 120 reviews</div><div><b>24h</b>call-out</div></div>
+  </div>
+  <div class="board" aria-label="Illustration of a consumer unit with labelled circuits">
+    <svg viewBox="0 0 420 300" fill="none" stroke="#1b2fc4" stroke-width="2" font-family="JetBrains Mono, monospace">
+      <rect x="10" y="10" width="400" height="230" rx="10" fill="#e9e3d3"/>
+      <rect x="28" y="34" width="364" height="140" rx="6" fill="#f3efe4"/>
+      <g id="sw">
+        <rect x="44" y="58" width="34" height="92" rx="4" fill="#fbf9f3"/><rect x="51" y="68" width="20" height="30" rx="3" fill="#1b2fc4"/>
+      </g>
+      <use href="#sw" x="46"/><use href="#sw" x="92"/><use href="#sw" x="138"/><use href="#sw" x="184"/><use href="#sw" x="230"/>
+      <rect x="320" y="58" width="56" height="92" rx="4" fill="#fbf9f3"/><rect x="330" y="68" width="36" height="30" rx="3" fill="#c96f2d" stroke="#c96f2d"/>
+      <circle cx="348" cy="126" r="8" fill="#f3efe4"/><text x="348" y="130" font-size="9" fill="#1b2fc4" stroke="none" text-anchor="middle">T</text>
+      <g font-size="10" fill="#1b2fc4" stroke="none" text-anchor="middle">
+        <text x="61" y="140">LTS</text><text x="106.5" y="140">SKT</text><text x="153" y="140">CKR</text><text x="199" y="140">SHW</text><text x="245" y="140">ALM</text><text x="291" y="140">FIRE</text><text x="348" y="112">RCD</text>
+        <text x="210" y="200" font-size="12" letter-spacing="2">NORTHGATE · TESTED &amp; CERTIFIED</text>
+      </g>
+      <path d="M61 240v30c0 10 10 14 20 14h80M153 240v44M245 240v20c0 14 14 24 30 24h120M348 240v16" stroke="#c96f2d" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="161" cy="284" r="5" fill="#c96f2d" stroke="#c96f2d"/><circle cx="395" cy="284" r="5" fill="#c96f2d" stroke="#c96f2d"/>
+    </svg>
+    <div class="cap mono"><span>Fig. 1: your fuse board</span><span>Registered &amp; insured</span></div>
+  </div>
+</div></section>
+
+<!-- EDIT: services (copy or delete a .circuit block to add/remove one) -->
+<section id="services"><div class="wrap">
+  <span class="label mono">Circuit schedule</span>
+  <h2>Everything from a new socket to a full rewire.</h2>
+  <div class="circuits">
+    <div class="circuit"><div class="mono"><span>C1</span><span>Safety</span></div><h3>EICRs</h3><p>Electrical safety certificates for homes and businesses.</p></div>
+    <div class="circuit"><div class="mono"><span>C2</span><span>Repair</span></div><h3>Remedial work</h3><p>Putting right anything an inspection flags, explained clearly first.</p></div>
+    <div class="circuit"><div class="mono"><span>C3</span><span>Upgrade</span></div><h3>Fuse boards</h3><p>Consumer unit replacements and upgrades.</p></div>
+    <div class="circuit"><div class="mono"><span>C4</span><span>Install</span></div><h3>Rewires</h3><p>Full and partial rewires, with your home left tidy.</p></div>
+    <div class="circuit"><div class="mono"><span>C5</span><span>24h</span></div><h3>Fault finding</h3><p>Tripping, dead circuits and mystery faults traced and fixed.</p></div>
+    <div class="circuit"><div class="mono"><span>C6</span><span>Install</span></div><h3>Showers &amp; cookers</h3><p>Electric showers and cookers connected safely.</p></div>
+    <div class="circuit"><div class="mono"><span>C7</span><span>Install</span></div><h3>Sockets</h3><p>Extra sockets, moved sockets and replacements.</p></div>
+    <div class="circuit"><div class="mono"><span>C8</span><span>Security</span></div><h3>Burglar &amp; fire alarms</h3><p>Intruder alarms and fire alarm systems.</p></div>
+  </div>
+</div></section>
+
+<!-- EDIT: about you and your qualifications -->
+<section id="about" class="about"><div class="wrap">
+  <div>
+    <span class="label mono">Who you're getting</span>
+    <h2>Sam, owner and electrician.</h2>
+    <p>Sam served a full apprenticeship and has worked in the trade for over 20 years, starting Northgate Electrical in 2015 to do the job properly.</p>
+    <p>Free estimates, card payments accepted, and insurance work welcome. Domestic or commercial, call any time: there's a 24-hour call-out.</p>
+  </div>
+  <ul class="creds">
+    <li><span class="mono">Qualified</span><span>Approved electrician</span></li>
+    <li><span class="mono">Registered</span><span>Competent person scheme member</span></li>
+    <li><span class="mono">Reviews</span><span>5.0 from 120 reviews</span></li>
+    <li><span class="mono">Training</span><span>Full apprenticeship, 20+ years in the trade</span></li>
+    <li><span class="mono">Payment</span><span>Cards accepted · insurance work</span></li>
+  </ul>
+</div></section>
+
+<section id="reviews" class="gridbg"><div class="wrap">
+  <span class="label mono">What customers say</span>
+  <h2>The same things come up again and again.</h2>
+  <div class="say">
+    <div><b>Reliable &amp; punctual</b><p>Turns up when he says he will.</p></div>
+    <div><b>Honest</b><p>Fair prices and straight answers.</p></div>
+    <div><b>Explains the work</b><p>Clear communication from quote to finish.</p></div>
+    <div><b>Leaves it tidy</b><p>Your home left as he found it.</p></div>
+  </div>
+  <!-- EDIT: areas you cover -->
+  <div class="areas" aria-label="Areas covered"><span>Yourtown</span><span>Town centre</span><span>North side</span><span>South side</span><span>East side</span><span>West side</span><span>+ surrounding areas</span></div>
+</div></section>
+
+<!-- EDIT: contact details (phone, email, address) -->
+<section id="contact" class="contact"><div class="wrap">
+  <div class="card">
+    <span class="label mono">Free estimate</span>
+    <h2 style="margin-bottom:20px">Tell Sam what you need.</h2>
+    <div class="row"><span class="mono">Phone (24h)</span><a href="tel:01234567890">01234 567890</a></div>
+    <div class="row"><span class="mono">Email</span><a href="mailto:hello@yourbusiness.co.uk">hello@yourbusiness.co.uk</a></div>
+    <div class="row"><span class="mono">Based</span><span>12 High Street, Yourtown</span></div>
+    <!-- shortcut: demo form doesn't send anywhere; hook up Formspree or similar before going live -->
+    <!-- EDIT: connect to Formspree (free) — see README -->
+    <form onsubmit="event.preventDefault(); this.innerHTML='<p>Thanks! Sam will be in touch soon.</p>';">
+      <input required name="name" placeholder="Your name" aria-label="Your name">
+      <input required name="phone" type="tel" placeholder="Phone number" aria-label="Phone number">
+      <select name="job" aria-label="Type of job"><option>EICR / safety certificate</option><option>Fuse board</option><option>Rewire</option><option>Fault finding</option><option>Something else</option></select>
+      <textarea name="msg" rows="4" placeholder="What's the job and where?" aria-label="Job details"></textarea>
+      <button class="btn" type="submit">Request my free estimate</button>
+    </form>
+  </div>
+  <!-- EDIT: replace q= with your address -->
+  <iframe title="Map of our location" loading="lazy" src="https://maps.google.com/maps?q=London&z=12&output=embed"></iframe>
+</div></section>
+
+<footer class="mono"><div class="wrap"><span>© Northgate Electrical</span><span>Yourtown &amp; surrounding areas</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Howard Plastering – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ee;--card:#fffdfa;--ink:#1d2530;--muted:#4f5864;--line:#e3dbd0;--accent:#a3522a;--accent-d:#86411f;--dark:#1d2530;--sand:#e9dfd2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.notice{background:#111;color:#f2ede6;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+.notice strong{color:#f0b48f;font-weight:700}
+svg{flex:none}
+/* header */
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.mark{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#c97a4d);display:grid;place-items:center;color:#fff;font:400 20px "DM Serif Display",serif}
+.brand b{font:400 21px "DM Serif Display",serif;display:block;line-height:1}
+.hcall span{display:none}
+.brand small{white-space:nowrap;font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:none;gap:28px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.hcall{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid currentColor;flex:none;font-weight:700;font-size:15px;text-decoration:none;color:var(--accent-d)}
+/* hero */
+.hero{padding:40px 0 48px}
+.hero-grid{display:grid;gap:32px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d);margin-bottom:14px}
+.hero h1{font-size:40px;margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.lead{font-size:18px;color:var(--muted);max-width:34em;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:10px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;transition:background .15s,color .15s}
+.btn.pri{background:var(--accent);color:#fff}
+.btn.pri:hover{background:var(--accent-d)}
+.btn.sec{border-color:var(--ink);color:var(--ink)}
+.btn.sec:hover{background:var(--ink);color:#fff}
+.wall{position:relative;border-radius:18px;min-height:300px;overflow:hidden;
+background:
+radial-gradient(120% 80% at 15% 10%,rgba(255,255,255,.75),transparent 60%),
+radial-gradient(90% 70% at 90% 90%,rgba(163,82,42,.22),transparent 65%),
+repeating-linear-gradient(115deg,rgba(0,0,0,.025) 0 2px,transparent 2px 9px),
+linear-gradient(160deg,#efe6da,#dccdba);
+box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
+.wall::before{content:"";position:absolute;left:-10%;right:-10%;top:58%;height:120px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));transform:rotate(-6deg)}
+.badge{position:absolute;left:16px;right:16px;bottom:16px;background:var(--dark);color:#fff;border-radius:14px;padding:18px 20px;display:flex;gap:16px;align-items:center}
+.badge .big{font:400 48px/1 "DM Serif Display",serif;color:#f0b48f}
+.badge p{font-size:15px;line-height:1.4;color:#e8e2da}
+.trowel{position:absolute;top:18px;right:18px;width:110px;height:110px}
+/* proof strip */
+.proof{background:var(--dark);color:#f4efe8}
+.proof ul{list-style:none;display:grid;gap:0}
+.proof li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16px;line-height:1.45}
+.proof li:last-child{border-bottom:0}
+.proof li svg{color:#f0b48f;margin-top:2px}
+.proof b{color:#fff}
+/* sections */
+section.s{padding:56px 0}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d);margin-bottom:10px}
+h2{font-size:34px;margin-bottom:14px}
+.intro{color:var(--muted);max-width:40em;margin-bottom:30px}
+.cols{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px}
+.card h3{font-size:26px;margin-bottom:6px;display:flex;align-items:center;gap:12px}
+.card h3 span{width:40px;height:40px;border-radius:10px;background:var(--sand);display:grid;place-items:center;color:var(--accent-d)}
+.card .sub{font-size:15px;color:var(--muted);margin-bottom:16px}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.list li{position:relative;padding-left:18px;font-weight:500;font-size:16px;line-height:1.35}
+.list li::before{content:"";position:absolute;left:0;top:.45em;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.screed{margin-top:18px;border-radius:16px;padding:22px 20px;background:linear-gradient(120deg,#2a3542,#1d2530);color:#f4efe8;display:flex;gap:16px;align-items:flex-start}
+.screed svg{color:#f0b48f}
+.screed h3{font-size:24px;margin-bottom:4px;color:#fff}
+.screed p{font-size:16px;color:#d9d2c8}
+/* why */
+.why{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.fact .ic{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;flex:none}
+.fact h3{font:700 17px/1.3 "DM Sans",sans-serif;margin-bottom:2px}
+.fact p{font-size:15px;color:var(--muted);line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:15px;font-weight:500}
+.chip svg{color:var(--accent)}
+/* areas */
+.areas{display:grid;gap:24px;align-items:center}
+.map{border-radius:18px;background:
+radial-gradient(circle at 48% 34%,var(--accent) 0 9px,rgba(163,82,42,.25) 10px 34px,transparent 35px),
+radial-gradient(circle at 48% 34%,transparent 0 80px,rgba(163,82,42,.12) 81px 83px,transparent 84px),
+radial-gradient(circle at 48% 34%,transparent 0 130px,rgba(163,82,42,.1) 131px 133px,transparent 134px),
+repeating-linear-gradient(0deg,rgba(29,37,48,.05) 0 1px,transparent 1px 28px),
+repeating-linear-gradient(90deg,rgba(29,37,48,.05) 0 1px,transparent 1px 28px),
+var(--sand);min-height:240px;position:relative;border:1px solid var(--line)}
+.map span{position:absolute;font-size:13px;font-weight:700;background:var(--card);padding:4px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.08);white-space:nowrap}
+.places{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.place{padding:10px 16px;border-radius:10px;background:var(--dark);color:#fff;font-weight:500;font-size:15px}
+.small{font-size:15px;color:var(--muted)}
+/* contact */
+.contact{background:var(--dark);color:#f4efe8}
+.contact h2{color:#fff}
+.contact .kicker{color:#f0b48f}
+.contact .intro{color:#cfc8bf}
+.cgrid{display:grid;gap:14px}
+.ci{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);text-decoration:none}
+a.ci:hover{background:rgba(255,255,255,.1)}
+.ci svg{color:#f0b48f;margin-top:2px}
+.ci small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#bdb5aa;margin-bottom:2px}
+.ci b{font-size:18px;color:#fff;overflow-wrap:anywhere;font-weight:700}
+.ci span{color:#e8e2da;font-size:16px;line-height:1.5}
+.enq{margin-top:22px;font-size:15px;color:#cfc8bf}
+.enq b{color:#fff}
+footer{background:#141a22;color:#b9b2a8;font-size:14px;padding:26px 0;text-align:center;line-height:1.5}
+@media (min-width:720px){
+.wrap{padding:0 32px}
+nav{display:flex}
+.hcall{display:inline-flex;gap:6px;width:auto;height:auto;border:0;border-radius:0}
+.hcall span{display:inline}
+.hero{padding:72px 0 80px}
+.hero-grid{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}
+.hero h1{font-size:58px}
+.wall{min-height:420px}
+.proof ul{grid-template-columns:repeat(3,1fr);gap:32px}
+.proof li{border-bottom:0;padding:26px 0}
+section.s{padding:88px 0}
+h2{font-size:44px}
+.cols{grid-template-columns:1fr 1fr;gap:24px}
+.card{padding:30px 28px}
+.facts{grid-template-columns:1fr 1fr}
+.areas{grid-template-columns:1fr 1fr;gap:48px}
+.map{min-height:340px}
+.cgrid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1000px){.hero h1{font-size:66px}}
+</style>
+</head>
+<body>
+<div class="notice">Free homepage concept for <strong>Howard Plastering</strong>, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="Howard Plastering home">
+<span class="mark" aria-hidden="true">H</span>
+<span><b>Howard Plastering</b><small>Internal &amp; external finishes</small></span>
+</a>
+<nav aria-label="Main">
+<a href="#services">Services</a><a href="#why">Why us</a><a href="#areas">Areas</a><a href="#contact">Contact</a>
+</nav>
+<a class="hcall" href="tel:+441778560680" aria-label="Call 01778 560 680"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>01778 560 680</span></a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="eyebrow">Plastering · Screeding · Renders</span>
+<h1>Internal &amp; external finishes, <em>from Langtoft</em> near Peterborough.</h1>
+<p class="lead">A family owned and operated plastering contractor for residential and commercial work: dry lining, plastering, partitions, traditional and flow screed, renders, ceilings and insulation.</p>
+<div class="btns">
+<a class="btn pri" href="tel:+441778560680"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01778 560 680</a>
+<a class="btn sec" href="mailto:info@howardplastering.co.uk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email us</a>
+</div>
+</div>
+<div class="wall" role="img" aria-label="Smooth plaster texture illustration">
+<svg class="trowel" viewBox="0 0 100 100" aria-hidden="true"><g transform="rotate(-18 50 50)"><path d="M12 62h76l-6 12H18z" fill="#1d2530" opacity=".9"/><path d="M50 62V46" stroke="#1d2530" stroke-width="5" stroke-linecap="round"/><rect x="30" y="34" width="40" height="13" rx="6.5" fill="#a3522a"/></g></svg>
+<div class="badge"><span class="big">65</span><p><b style="color:#fff">Years and three generations</b><br>of plastering experience.</p></div>
+</div>
+</div>
+</section>
+
+<div class="proof">
+<div class="wrap">
+<ul>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg><span><b>NHBC ‘Pride in the Job’</b> award-winning contractor on multiple developments</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span><b>4 Kier Residential</b> ‘Contractor of the Year’ awards</span></li>
+<li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span><b>8 Kier Residential</b> ‘Contractor of the Month’ awards</span></li>
+</ul>
+</div>
+</div>
+
+<section class="s" id="services">
+<div class="wrap">
+<p class="kicker">Sectors &amp; services</p>
+<h2>Residential and commercial finishing</h2>
+<p class="intro">Inside and out, on traditional build and timber frame, from residential housing to education, healthcare, industrial and retail projects.</p>
+<div class="cols">
+<div class="card">
+<h3><span aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span>Residential</h3>
+<p class="sub">Marketable, affordable, shared ownership and multi-storey apartment projects.</p>
+<ul class="list">
+<li>Dry lining</li><li>Plastering</li><li>Partitions</li><li>Traditional screed</li><li>Flow screed</li><li>Suspended ceilings</li><li>External renders</li><li>Through colour renders</li><li>Insulation</li>
+</ul>
+</div>
+<div class="card">
+<h3><span aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 9h1M14 9h1M9 13h1M14 13h1"/></svg></span>Commercial</h3>
+<p class="sub">Education, healthcare, industrial and retail.</p>
+<ul class="list">
+<li>Suspended ceilings</li><li>Partitioning</li><li>Factory walling</li><li>Render and set</li><li>Tape &amp; jointing</li><li>Flow screed</li><li>Insulation</li>
+</ul>
+</div>
+</div>
+<div class="screed">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18h20M2 14c3-2 5 2 8 0s5 2 8 0 3-1 4-1"/><path d="M2 10c3-2 5 2 8 0s5 2 8 0 3-1 4-1"/></svg>
+<div><h3>Traditional &amp; flow screed</h3><p>Both screed types, alongside our plastering and dry lining work.</p></div>
+</div>
+</div>
+</section>
+
+<section class="s why" id="why">
+<div class="wrap">
+<p class="kicker">Why choose us</p>
+<h2>Three generations of plastering</h2>
+<p class="intro">A sizeable team of skilled tradespeople and technical support staff, backed by management and quality control.</p>
+<div class="facts">
+<div class="fact"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><h3>Family owned and operated</h3><p>Sixty-five years and three generations of plastering experience.</p></div></div>
+<div class="fact"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg></span><div><h3>Award-winning contractor</h3><p>NHBC ‘Pride in the Job’ awards on multiple developments, plus 8 Kier Residential ‘Contractor of the Month’ and 4 ‘Contractor of the Year’ awards.</p></div></div>
+<div class="fact"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3>Safety-qualified managers</h3><p>IOSH ‘Managing Safely’ qualified managers and full CSCS compliance.</p></div></div>
+<div class="fact"><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-6h6v6"/></svg></span><div><h3>Housing and commercial</h3><p>Traditional build and timber frame, internal and external work.</p></div></div>
+</div>
+<div class="chips" aria-label="Accreditations">
+<span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>CHAS registered</span>
+<span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>CITB registered</span>
+<span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Full CSCS compliance</span>
+<span class="chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>IOSH ‘Managing Safely’</span>
+</div>
+</div>
+</section>
+
+<section class="s" id="areas">
+<div class="wrap areas">
+<div>
+<p class="kicker">Where we work</p>
+<h2>Based in Langtoft, near Peterborough</h2>
+<p class="intro" style="margin-bottom:0">We're based at King Street Industrial Estate in Langtoft, near Market Deeping and Peterborough.</p>
+<div class="places"><span class="place">Langtoft</span><span class="place">Market Deeping</span><span class="place">Peterborough</span><span class="place">Cambridgeshire</span></div>
+<p class="small">Not sure if we cover your site? Give us a call and ask.</p>
+</div>
+<div class="map" role="img" aria-label="Stylised map centred on Langtoft">
+<span style="left:48%;top:34%;transform:translate(14px,-50%)">Langtoft</span>
+<span style="left:22%;top:70%">Market Deeping</span>
+<span style="right:6%;bottom:6%">Peterborough</span>
+</div>
+</div>
+</section>
+
+<section class="s contact" id="contact">
+<div class="wrap">
+<p class="kicker">Contact</p>
+<h2>Talk to us about your project</h2>
+<p class="intro">Domestic, commercial and trade enquiries. Call or email to talk it through.</p>
+<div class="cgrid">
+<a class="ci" href="tel:+441778560680"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Telephone</small><b>01778 560 680</b></div></a>
+<a class="ci" href="mailto:info@howardplastering.co.uk"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><small>Email</small><b>info<wbr>@howardplastering.co.uk</b></div></a>
+<div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Address</small><span>32 King Street Industrial Estate,<br>Langtoft, Peterborough,<br>Cambridgeshire PE6&nbsp;9NF</span></div></div>
+</div>
+<p class="enq"><b>Howard Plastering Contractors Ltd</b> · Registered in England, company no. 5520436</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Howard Plastering.</div></footer>
+</body>
+</html>

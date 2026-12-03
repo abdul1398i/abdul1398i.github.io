@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SPH Builders Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f2f4;--ink:#15191e;--steel:#22282f;--muted:#4b535d;--y:#f5b800;--y-d:#d99f00;--line:#d9dce1;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Barlow",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;line-height:1;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.notice{background:var(--y);color:#15191e;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+svg{flex:none}
+/* header */
+header{background:var(--ink);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{width:40px;height:40px;background:var(--y);display:grid;place-items:center;clip-path:polygon(50% 0,100% 38%,100% 100%,0 100%,0 38%)}
+.logo b{font:800 26px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em}
+.logo b span{color:var(--y)}
+nav{display:none;gap:26px;font:600 16px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+nav a{text-decoration:none;color:#c9ced5}
+nav a:hover{color:var(--y)}
+.hphone{display:inline-flex;align-items:center;gap:8px;font:700 18px "Barlow Condensed",sans-serif;text-decoration:none;color:var(--y);letter-spacing:.03em}
+/* hero */
+.hero{background:
+linear-gradient(90deg,rgba(21,25,30,.96) 0%,rgba(21,25,30,.85) 60%,rgba(21,25,30,.7) 100%),
+repeating-linear-gradient(0deg,transparent 0 38px,rgba(255,255,255,.05) 38px 40px),
+repeating-linear-gradient(90deg,transparent 0 78px,rgba(255,255,255,.05) 78px 80px),
+#1b2027;color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(-45deg,var(--y) 0 18px,var(--ink) 18px 36px)}
+.hero .wrap{padding-top:48px;padding-bottom:70px;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--y);margin-bottom:16px}
+.tag::before{content:"";width:28px;height:3px;background:var(--y)}
+.hero h1{font-size:52px;font-weight:800;margin-bottom:18px;max-width:12em}
+.hero h1 span{color:var(--y)}
+.hero p.lead{font-size:18px;color:#c9ced5;max-width:34em;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;font:700 19px "Barlow Condensed",sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;border-radius:4px;transition:background .15s,color .15s}
+.btn.y{background:var(--y);color:var(--ink)}
+.btn.y:hover{background:#ffc928}
+.btn.o{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.o:hover{background:#fff;color:var(--ink)}
+.frame{display:none}
+.since{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:4px;padding:12px 16px}
+.pill b{font:800 30px/1 "Barlow Condensed",sans-serif;color:var(--y)}
+.pill span{font-size:14px;line-height:1.3;color:#d5d9de}
+.pill svg{color:var(--y)}
+/* sections */
+section.s{padding:56px 0}
+.kick{font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a6400;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.kick::before{content:"";width:20px;height:3px;background:var(--y)}
+h2{font-size:42px;font-weight:800;margin-bottom:14px}
+.intro{color:var(--muted);max-width:40em;margin-bottom:28px}
+/* services grid */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;list-style:none}
+.tiles li{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--y);padding:14px 12px;font:600 18px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;display:flex;flex-direction:column;gap:6px;min-height:84px}
+.tiles li small{font:700 13px "Barlow Condensed",sans-serif;color:#8a6400;letter-spacing:.1em}
+/* why */
+.why{background:var(--ink);color:#fff}
+.why .kick{color:var(--y)}
+.why .intro{color:#b8bec6}
+.grid4{display:grid;gap:14px}
+.w{background:var(--steel);border-radius:4px;padding:22px 20px;border-top:4px solid var(--y)}
+.w svg{color:var(--y);margin-bottom:12px}
+.w h3{font-size:26px;font-weight:700;margin-bottom:6px}
+.w p{color:#c3c9d0;font-size:16px;line-height:1.5}
+/* projects */
+.proj{list-style:none;display:grid;gap:10px;counter-reset:p}
+.proj li{counter-increment:p;display:flex;align-items:center;gap:16px;background:var(--white);border:1px solid var(--line);padding:16px;border-radius:4px;font:700 20px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.proj li::before{content:counter(p,decimal-leading-zero);font:800 24px "Barlow Condensed",sans-serif;color:var(--ink);background:var(--y);min-width:48px;height:48px;display:grid;place-items:center;border-radius:4px}
+.proj li span{display:block;font:500 15px/1.4 "Barlow",sans-serif;text-transform:none;color:var(--muted);margin-top:4px}
+/* area */
+.area{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-grid{display:grid;gap:28px;align-items:center}
+.pin{position:relative;min-height:240px;border-radius:4px;overflow:hidden;background:
+radial-gradient(circle at 50% 50%,var(--y) 0 10px,rgba(245,184,0,.3) 11px 40px,transparent 41px),
+radial-gradient(circle at 50% 50%,transparent 0 90px,rgba(21,25,30,.12) 91px 93px,transparent 94px),
+radial-gradient(circle at 50% 50%,transparent 0 150px,rgba(21,25,30,.08) 151px 153px,transparent 154px),
+linear-gradient(115deg,transparent 46%,rgba(21,25,30,.1) 46% 48%,transparent 48%),
+linear-gradient(20deg,transparent 60%,rgba(21,25,30,.08) 60% 61.5%,transparent 61.5%),
+#e7e9ec}
+.pin span{position:absolute;left:50%;top:50%;transform:translate(18px,-50%);background:var(--ink);color:#fff;font:700 15px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:3px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chips span{background:var(--ink);color:#fff;padding:8px 14px;border-radius:3px;font:600 17px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+/* contact */
+.cgrid{display:grid;gap:12px}
+.ci{display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:18px;text-decoration:none}
+a.ci:hover{border-color:var(--y);box-shadow:0 0 0 2px var(--y)}
+.ci .ic{width:44px;height:44px;border-radius:4px;background:var(--ink);color:var(--y);display:grid;place-items:center;flex:none}
+.ci small{display:block;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ci b{display:block;font:700 20px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.02em;overflow-wrap:anywhere}
+.ci p{font-size:16px;line-height:1.45}
+.cta{margin-top:26px;background:var(--y);border-radius:4px;padding:22px 20px;display:grid;gap:14px}
+.cta h3{font-size:30px;font-weight:800}
+.cta p{font-size:16px}
+.cta .btn.d{background:var(--ink);color:#fff}
+.cta .btn.d:hover{background:#000}
+footer{background:var(--ink);color:#aab1ba;font-size:14px;padding:26px 0;text-align:center;line-height:1.5}
+@media (min-width:720px){
+.wrap{padding:0 32px}
+nav{display:flex}
+.hero .wrap{padding-top:88px;padding-bottom:110px}
+.hero h1{font-size:80px}
+section.s{padding:88px 0}
+h2{font-size:56px}
+.tiles{grid-template-columns:repeat(4,1fr);gap:12px}
+.tiles li{font-size:20px;padding:18px 16px;min-height:100px}
+.grid4{grid-template-columns:repeat(4,1fr)}
+.proj{grid-template-columns:1fr 1fr}
+.area-grid{grid-template-columns:1fr 1fr;gap:56px}
+.pin{min-height:340px}
+.cgrid{grid-template-columns:repeat(3,1fr)}
+.cta{grid-template-columns:1fr auto;align-items:center;padding:28px 32px}
+}
+@media (min-width:1000px){.hero h1{font-size:96px}}
+@media (min-width:1200px){.frame{display:block;position:absolute;right:32px;bottom:40px;width:340px;height:340px;color:var(--y);opacity:.9}}
+</style>
+</head>
+<body>
+<div class="notice">Free homepage concept for SPH Builders Ltd, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="logo" href="#top" aria-label="SPH Builders Ltd home"><i aria-hidden="true"></i><b>SPH <span>Builders</span></b></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#why">Why us</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="hphone" href="tel:+441773605573"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>01773 605573</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<svg class="frame" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M20 190V90l80-70 80 70v100z"/><path d="M20 90h160M60 55v135M140 55v135M20 140h160M60 90l40 50 40-50M60 140l40 50 40-50" opacity=".45"/><path d="M85 190v-40h30v40" stroke-width="4"/><path d="M0 190h200" stroke-width="5"/></svg>
+<p class="tag">Riddings · Alfreton · Derbyshire</p>
+<h1>Your local builder in <span>Alfreton</span></h1>
+<p class="lead">From complex renovation and restoration projects to the smallest repair jobs, for private and commercial clients. A fully insured building company, serving locally since 2000.</p>
+<div class="btns">
+<a class="btn y" href="tel:+441773605573"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01773 605573</a>
+<a class="btn o" href="mailto:enquiries@sphbuildersltd.co.uk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email us</a>
+</div>
+<div class="since">
+<div class="pill"><b>Since 2000</b><span>Local<br>builder</span></div>
+<div class="pill"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Fully<br>insured</span></div>
+<div class="pill"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Free advice<br>and quotes</span></div>
+</div>
+</div>
+</section>
+
+<section class="s" id="services">
+<div class="wrap">
+<p class="kick">What we do</p>
+<h2>Building services</h2>
+<p class="intro">From roofing, rendering and repointing to kitchens, bathrooms and garage conversions.</p>
+<ul class="tiles">
+<li><small>01</small>Building maintenance, restoration &amp; refurbishment</li>
+<li><small>02</small>Commercial property</li>
+<li><small>03</small>Dry stone walling</li>
+<li><small>04</small>Roofing</li>
+<li><small>05</small>CCTV installation</li>
+<li><small>06</small>Kitchens &amp; bathrooms</li>
+<li><small>07</small>Garage conversion</li>
+<li><small>08</small>UPVC windows &amp; doors</li>
+<li><small>09</small>Floor screeding</li>
+<li><small>10</small>Plastering, dry wall, float &amp; set</li>
+<li><small>11</small>Fascias, soffits &amp; guttering</li>
+<li><small>12</small>Repointing</li>
+<li><small>13</small>Wall &amp; floor tiling</li>
+<li><small>14</small>Rendering</li>
+<li><small>15</small>Damp proofing</li>
+<li><small>16</small>Paths, patios &amp; driveways</li>
+</ul>
+</div>
+</section>
+
+<section class="s why" id="why">
+<div class="wrap">
+<p class="kick">Why choose us</p>
+<h2>Why SPH Builders</h2>
+<p class="intro">Every project completed to a high standard, whatever its size.</p>
+<div class="grid4">
+<div class="w"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h3>Since 2000</h3><p>Serving as a local builder since 2000.</p></div>
+<div class="w"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><h3>Fully insured</h3><p>A fully insured building company.</p></div>
+<div class="w"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg><h3>Big or small</h3><p>Complex renovation and restoration down to small repairs.</p></div>
+<div class="w"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Free advice</h3><p>Practical advice and quotes are free. Call or email to arrange an appointment.</p></div>
+</div>
+</div>
+</section>
+
+<section class="s" id="projects">
+<div class="wrap">
+<p class="kick">Featured projects</p>
+<h2>A selection of our work</h2>
+<p class="intro">Restoration, conversion and modernisation projects.</p>
+<ul class="proj">
+<li><div>Bank Cottage fire restoration<span>A holiday let in the Peak District</span></div></li>
+<li><div>1920s property modernisation<span>With alterations</span></div></li>
+<li><div>Outhouse conversion &amp; renovation</div></li>
+<li><div>Roof restoration</div></li>
+<li><div>Lean-to conversion</div></li>
+</ul>
+</div>
+</section>
+
+<section class="s area" id="areas">
+<div class="wrap area-grid">
+<div>
+<p class="kick">Areas covered</p>
+<h2>Based in Riddings, Alfreton</h2>
+<p class="intro" style="margin-bottom:0">We're a local builder working from Riddings, near Alfreton in Derbyshire.</p>
+<div class="chips"><span>Riddings</span><span>Alfreton</span><span>Derbyshire</span></div>
+<p style="color:var(--muted);font-size:16px">Not sure if we cover you? Call and ask.</p>
+</div>
+<div class="pin" role="img" aria-label="Stylised map centred on Riddings, Alfreton"><span>Riddings</span></div>
+</div>
+</section>
+
+<section class="s" id="contact">
+<div class="wrap">
+<p class="kick">Contact us</p>
+<h2>Get a free quote</h2>
+<p class="intro">Call or email to arrange an appointment.</p>
+<div class="cgrid">
+<a class="ci" href="tel:+441773605573"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Phone</small><b>01773 605573</b></div></a>
+<a class="ci" href="tel:+447977129861"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><small>Mobile</small><b>07977 129861</b></div></a>
+<a class="ci" href="mailto:enquiries@sphbuildersltd.co.uk"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>Email</small><b>enquiries<wbr>@sphbuildersltd.co.uk</b></div></a>
+</div>
+<div class="ci" style="margin-top:12px"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Address</small><p>28 Newlands Road, Riddings, Alfreton, Derbyshire DE55&nbsp;4EQ</p></div></div>
+<div class="cta">
+<div><h3>Free practical advice</h3><p>Tell us about the job and we'll arrange a time to talk it through.</p></div>
+<a class="btn d" href="tel:+441773605573">Call 01773 605573</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of SPH Builders Ltd.</div></footer>
+</body>
+</html>

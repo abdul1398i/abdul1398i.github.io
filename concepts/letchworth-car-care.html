@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Letchworth Car Care Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d42a20;--red-d:#a91d15;--ink:#18191b;--char:#26282c;--mut:#5d6168;--line:#e3e4e7;--paper:#f6f6f4;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Archivo",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#f1f1f1;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.badge{width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 15px/1 "Archivo",sans-serif;letter-spacing:.02em;box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 5px #fff}
+.brand b{font-weight:800;font-size:17px;line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
+.brand b small{display:block;font-weight:500;font-size:12px;color:var(--mut);letter-spacing:.06em}
+nav{display:none;gap:26px;font-weight:600;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--red)}
+.call{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:999px;white-space:nowrap}
+.call:hover{background:var(--red-d)}
+.call svg{width:16px;height:16px}
+.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.08)}
+.hero .wrap{position:relative;padding-top:46px;padding-bottom:62px}
+.kick{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;background:rgba(0,0,0,.2);padding:6px 12px;border-radius:4px;margin-bottom:18px}
+.hero h1{font-weight:900;font-size:clamp(38px,10vw,76px);text-transform:uppercase;max-width:13ch}
+.hero p{font-size:18px;max-width:52ch;margin:18px 0 28px;color:#ffe9e7}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:17px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.w{background:#fff;color:var(--red)}
+.btn.w:hover{background:var(--ink);color:#fff}
+.btn.o{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn.o:hover{background:rgba(0,0,0,.15)}
+.tread{height:26px;background:
+ repeating-linear-gradient(135deg,var(--ink) 0 10px,transparent 10px 20px) 0 0/40px 13px repeat-x,
+ repeating-linear-gradient(45deg,var(--ink) 0 10px,transparent 10px 20px) 0 13px/40px 13px repeat-x,var(--char)}
+.hours{background:var(--white);border-bottom:1px solid var(--line)}
+.hours .wrap{padding-top:16px;padding-bottom:16px;font-weight:600}
+.dot{display:inline-block;vertical-align:middle;margin:0 10px 2px 0;width:10px;height:10px;border-radius:50%;background:#2fb35a;box-shadow:0 0 0 4px rgba(47,179,90,.2);flex:none}
+.hours em{font-style:normal;color:var(--mut);font-weight:500}
+section{padding:58px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+h2{font-weight:900;font-size:clamp(30px,6vw,48px);text-transform:uppercase;max-width:20ch}
+.lead{color:var(--mut);max-width:58ch;margin-top:14px}
+.svc{list-style:none;display:grid;gap:12px;margin-top:32px}
+.svc li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center}
+.svc .ic{grid-row:span 2;width:54px;height:54px;border-radius:12px;background:var(--paper);color:var(--red);display:grid;place-items:center}
+.svc .ic svg{width:28px;height:28px}
+.svc h3{font-size:21px;font-weight:800}
+.svc p{color:var(--mut);font-size:15px;line-height:1.45}
+.dark{background:var(--char);color:#fff}
+.dark .lead{color:#c3c6cc}
+.dark .eye{color:#ff8a80}
+.split{display:grid;gap:14px;margin-top:30px}
+.veh{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:22px;display:flex;align-items:center;gap:16px}
+.veh svg{width:64px;height:40px;color:#ff8a80;flex:none}
+.veh b{display:block;font-size:22px;font-weight:800;text-transform:uppercase}
+.veh span{color:#c3c6cc;font-size:15px}
+.visit{display:grid;gap:14px;margin-top:30px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px;text-decoration:none;display:block}
+a.card:hover{border-color:var(--red)}
+.card small{display:block;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+.card strong{display:block;font-size:24px;font-weight:800;overflow-wrap:anywhere;line-height:1.2}
+.card p{font-size:17px;line-height:1.5}
+.big{background:var(--red);color:#fff;border-color:var(--red)}
+.big small{color:#ffd6d2}
+a.big:hover{background:var(--red-d);border-color:var(--red-d)}
+.big strong{font-size:34px}
+footer{background:var(--ink);color:#9da1a8;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:700px){
+ .svc{grid-template-columns:1fr 1fr}
+ .split{grid-template-columns:1fr 1fr}
+ .visit{grid-template-columns:1.2fr 1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:90px;padding-bottom:110px}
+ .hero::before{width:620px;height:620px;right:-140px;top:-180px;border-width:90px}
+ section{padding:90px 0}
+ .svc{grid-template-columns:repeat(3,1fr)}
+ .svc li:first-child{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}
+ .svc li:first-child p{color:#c3c6cc}
+ .svc li:first-child .ic{background:var(--red);color:#fff}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Letchworth Car Care Ltd, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Letchworth Car Care Ltd, home"><span class="badge" aria-hidden="true">LCC</span><b>Letchworth Car Care<small>Servicing &amp; repair</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#vehicles">Vehicles</a><a href="#contact">Find us</a></nav>
+  <a class="call" href="tel:+441462484846"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>01462 484846</a>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero" style="padding:0">
+  <div class="wrap">
+   <p class="kick">Vehicle servicing &amp; repair specialist</p>
+   <h1>Your garage in Letchworth Garden City</h1>
+   <p>General vehicle repairs including MOT, servicing, air conditioning and full vehicle diagnostics, for all makes and models including light commercial.</p>
+   <div class="btns">
+    <a class="btn w" href="tel:+441462484846"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01462 484846</a>
+    <a class="btn o" href="mailto:info@letchworthcarcare.co.uk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email us</a>
+   </div>
+  </div>
+  <div class="tread" aria-hidden="true"></div>
+ </section>
+
+ <div class="hours"><div class="wrap"><span class="dot" aria-hidden="true"></span>Open Monday to Friday, 8.30am to 5.30pm <em> · Unit 10 Lacre Way, Letchworth Garden City</em></div></div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">What we do</p>
+   <h2>Servicing, MOTs &amp; repairs</h2>
+   <p class="lead">One local garage for the day-to-day work that keeps your vehicle on the road.</p>
+   <ul class="svc">
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span><h3>General vehicle repairs</h3><p>Repairs for all makes and models, including light commercial vehicles.</p></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span><h3>MOT</h3><p>Book your vehicle in for its MOT.</p></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><h3>Servicing</h3><p>Regular servicing for cars and light commercials.</p></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9M9 4l3 2 3-2M9 20l3-2 3 2M4 9l2 3-2 3M20 9l-2 3 2 3"/></svg></span><h3>Air conditioning</h3><p>Air conditioning work to keep your cabin comfortable.</p></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 12l3-3 3 3 3-4 3 3"/></svg></span><h3>Full vehicle diagnostics</h3><p>Full diagnostics for all makes and models.</p></li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="dark" id="vehicles">
+  <div class="wrap">
+   <p class="eye">All makes &amp; models</p>
+   <h2>Cars and light commercial vehicles</h2>
+   <p class="lead">Whatever you drive, for work or at home, bring it to Lacre Way.</p>
+   <div class="split">
+    <div class="veh"><svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 28h52v-6l-8-3-8-9H20l-8 9-6 2z"/><circle cx="18" cy="29" r="5" fill="#26282c"/><circle cx="46" cy="29" r="5" fill="#26282c"/></svg><div><b>Cars</b><span>All makes and models</span></div></div>
+    <div class="veh"><svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 29h56v-9l-6-8H40V6H4z"/><path d="M40 12v17"/><circle cx="16" cy="30" r="5" fill="#26282c"/><circle cx="48" cy="30" r="5" fill="#26282c"/></svg><div><b>Light commercial</b><span>Servicing, MOT &amp; repairs</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <p class="eye">Find us</p>
+   <h2>Book your vehicle in</h2>
+   <p class="lead">Call or email and we'll get your vehicle booked in.</p>
+   <div class="visit">
+    <a class="card big" href="tel:+441462484846"><small>Call</small><strong>01462 484846</strong></a>
+    <a class="card" href="mailto:info@letchworthcarcare.co.uk"><small>Email</small><strong style="font-size:19px">info@<wbr>letchworthcarcare.co.uk</strong></a>
+    <div class="card"><small>Opening hours</small><p><b>Monday to Friday</b><br>8.30am to 5.30pm</p></div>
+   </div>
+   <div class="card" style="margin-top:14px"><small>Address</small><p>Letchworth Car Care Ltd, Unit 10 Lacre Way, Letchworth Garden City, Hertfordshire SG6&nbsp;1NR</p></div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Letchworth Car Care Ltd.</div></footer>
+</body>
+</html>

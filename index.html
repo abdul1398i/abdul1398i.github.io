@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Websites, short video ads and fixes for UK small businesses. Pay only when you're happy.">
+<title>Abdul R. Web Design</title>
+<script>
+  // A link ending #for-<slug> (sent in my emails) opens that business's homepage mock-up from concepts/
+  const forSlug = /^#for-([a-z0-9-]+)$/.exec(location.hash);
+  if (forSlug) location.replace("concepts/" + forSlug[1] + ".html");
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+  /* Layout: a one-person studio's shop window — browser-framed demos as the hero material, then prices, steps, order */
+  :root {
+    --bg:#f2f4f7; --surface:#ffffff; --ink:#111a2b; --muted:#56607a; --line:#d9dee7;
+    --accent:#ff5a1f; --accent-ink:#ffffff; --chip:#e7ebf2;
+    --display:"Familjen Grotesk", "Arial Narrow", Arial, sans-serif;
+    --body:Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg:#0d1320; --surface:#161e2e; --ink:#eef1f6; --muted:#9aa5bb; --line:#2a3447;
+    --accent:#ff7043; --accent-ink:#140a05; --chip:#212b3d; color-scheme:dark } }
+  :root[data-theme="dark"] {
+    --bg:#0d1320; --surface:#161e2e; --ink:#eef1f6; --muted:#9aa5bb; --line:#2a3447;
+    --accent:#ff7043; --accent-ink:#140a05; --chip:#212b3d; color-scheme:dark }
+
+  * { box-sizing:border-box; }
+  body { background:var(--bg); color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.6; }
+  .wrap { max-width:1120px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
+  h1, h2, h3 { font-family:var(--display); line-height:1.05; text-wrap:balance; margin:0; }
+  p { margin:0; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .label { font-family:var(--mono); font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+  .btn { display:inline-flex; align-items:center; gap:8px; background:var(--accent); color:var(--accent-ink); font-weight:600; text-decoration:none; padding:13px 22px; border-radius:10px; border:0; font:inherit; font-weight:600; cursor:pointer; }
+  .btn.ghost { background:transparent; color:var(--ink); box-shadow:inset 0 0 0 2px var(--line); }
+  .btn:hover { filter:brightness(1.06); }
+
+  header .wrap { display:flex; justify-content:space-between; align-items:center; padding-block:18px; gap:16px; }
+  .brand { font-family:var(--display); font-weight:700; font-size:1.25rem; text-decoration:none; }
+  .brand span { color:var(--accent); }
+  nav { display:flex; gap:20px; font-weight:500; }
+  nav a { text-decoration:none; color:var(--muted); } nav a:hover { color:var(--ink); }
+
+  .hero .wrap { padding-block:48px 40px; display:grid; gap:20px; }
+  .hero h1 { font-size:clamp(2.4rem, 7vw, 4.8rem); font-weight:700; max-width:14ch; }
+  .hero h1 em { font-style:normal; color:var(--accent); }
+  .hero p.lead { font-size:1.15rem; color:var(--muted); max-width:56ch; }
+  .facts { display:flex; flex-wrap:wrap; gap:8px; }
+  .facts span { background:var(--chip); border-radius:999px; padding:6px 12px; font-size:.9rem; font-weight:500; }
+  .hero .actions { display:flex; flex-wrap:wrap; gap:12px; }
+
+  section { padding-block:56px; }
+  .sec-head { display:grid; gap:8px; margin-bottom:28px; }
+  .sec-head h2 { font-size:clamp(1.8rem, 4.5vw, 2.8rem); }
+  .sec-head p { color:var(--muted); max-width:60ch; }
+
+  .demos { display:grid; grid-template-columns:minmax(0,1fr); gap:20px; }
+  @media (min-width:560px) { .demos { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+  @media (min-width:1000px) { .demos { grid-template-columns:repeat(5, minmax(0,1fr)); gap:16px; } .demo .meta { flex-direction:column; gap:2px; } }
+  .extras { margin-top:28px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:12px; }
+  .extra { border:1px solid var(--line); border-radius:12px; padding:16px 18px; display:grid; gap:4px; }
+  .extra b { font-family:var(--mono); font-weight:500; font-size:1.2rem; font-variant-numeric:tabular-nums; }
+  .extra span { color:var(--muted); font-size:.92rem; }
+  .demo { background:var(--surface); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; text-decoration:none; transition:transform .15s; }
+  .demo:hover { transform:translateY(-3px); }
+  .chrome { display:flex; align-items:center; gap:6px; padding:9px 12px; border-bottom:1px solid var(--line); }
+  .chrome i { width:9px; height:9px; border-radius:50%; background:var(--line); }
+  .chrome code { margin-left:8px; font-family:var(--mono); font-size:.72rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
+  .demo img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; background:var(--chip); }
+  .demo .meta { padding:14px 16px; display:flex; justify-content:space-between; gap:12px; align-items:baseline; }
+  .demo .meta strong { font-family:var(--display); font-size:1.15rem; }
+  .demo .meta span { color:var(--accent); font-weight:600; font-size:.9rem; white-space:nowrap; }
+
+  .prices { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:20px; align-items:start; }
+  .plan { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:26px; display:grid; gap:14px; }
+  .plan.main { border:2px solid var(--accent); }
+  .plan h3 { font-size:1.35rem; }
+  .plan .price { font-family:var(--mono); font-size:2.4rem; font-weight:500; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .plan .price small { font-family:var(--body); font-size:.95rem; color:var(--muted); letter-spacing:0; }
+  .plan ul { margin:0; padding-left:1.1em; display:grid; gap:6px; color:var(--muted); }
+  .tag { justify-self:start; background:var(--accent); color:var(--accent-ink); font-size:.75rem; font-weight:600; padding:4px 10px; border-radius:999px; }
+
+  .steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:20px; counter-reset:s; }
+  .steps li { counter-increment:s; border-top:2px solid var(--ink); padding-top:14px; display:grid; gap:6px; }
+  .steps li::before { content:"Step " counter(s); font-family:var(--mono); font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+  .steps h3 { font-size:1.2rem; }
+  .steps p { color:var(--muted); }
+
+  .order-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:28px; align-items:start; }
+  form { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:24px; display:grid; gap:14px; }
+  label { display:grid; gap:6px; font-weight:500; font-size:.95rem; }
+  input, select, textarea { font:inherit; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:8px; padding:11px 12px; width:100%; }
+  textarea { resize:vertical; }
+  .out { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:24px; display:grid; gap:12px; }
+  .out pre { margin:0; white-space:pre-wrap; overflow-wrap:anywhere; font-family:var(--mono); font-size:.85rem; background:var(--bg); border-radius:8px; padding:14px; min-height:120px; }
+  .email { font-family:var(--mono); font-size:1rem; user-select:all; overflow-wrap:anywhere; }
+  .note { color:var(--muted); font-size:.9rem; }
+
+  footer .wrap { padding-block:32px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+
+  .reel { display:grid; grid-template-columns:minmax(0,1fr); gap:28px; align-items:center; }
+  @media (min-width:860px) { .reel { grid-template-columns:minmax(0,330px) minmax(0,1fr); } }
+  video { width:100%; display:block; background:#000; border-radius:14px; }
+  .reel video, .clip video { aspect-ratio:9/16; }
+  .reel ul { margin:0; padding-left:1.1em; display:grid; gap:6px; color:var(--muted); }
+  .reel .copy { display:grid; gap:16px; }
+  .clips { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; margin-top:32px; }
+  @media (min-width:760px) { .clips { grid-template-columns:repeat(4, minmax(0,1fr)); } }
+  .clip { display:grid; gap:6px; }
+  .clip strong { font-family:var(--display); font-size:1.05rem; }
+  .clip span { color:var(--muted); font-size:.85rem; }
+  .wide { margin-top:32px; display:grid; gap:10px; max-width:720px; }
+  .wide video { aspect-ratio:16/9; }
+  .disclaimer { margin-top:20px; color:var(--muted); font-size:.9rem; }
+
+  @media (max-width:760px) { nav { display:none; } .order-grid { grid-template-columns:minmax(0,1fr); } section { padding-block:40px; } }
+  @media (prefers-reduced-motion: reduce) { .demo { transition:none; } .demo:hover { transform:none; } }
+</style>
+
+<header><div class="wrap">
+  <a class="brand" href="#top">Abdul R.<span>/</span>web</a>
+  <nav><a href="#work">Websites</a><a href="#video">Video</a><a href="#prices">Prices</a><a href="#order">Order</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <p class="label">Web design · Liverpool</p>
+  <h1>Your business online <em>in 48 hours.</em></h1>
+  <p class="lead">I build fast, good-looking websites for barbers, salons, cafés and tradespeople. Look at the demos below, pick a style, and you pay nothing until your site is live and you're happy with it.</p>
+  <div class="facts"><span>Website from £149</span><span>Short-form video from £75</span><span>Google listing fix £39</span><span>Pay by bank transfer when happy</span></div>
+  <div class="actions"><a class="btn" href="#order">Order a website</a><a class="btn ghost" href="#video">Watch the video samples</a></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="sec-head"><p class="label">Demos</p><h2>Pick a style. I'll make it yours.</h2><p>Each demo is a real, working site. Open one on your phone. Yours gets your name, photos, prices, hours and contact details.</p></div>
+  <div class="demos" id="demos"></div>
+</div></section>
+
+<section id="video"><div class="wrap">
+  <div class="sec-head"><p class="label">Video &amp; social</p><h2>Short videos that stop the scroll.</h2><p>TikTok, Reels and YouTube Shorts edited from your footage, or animated ads made from scratch. Hooks, captions, music and every size each platform needs.</p></div>
+  <div class="reel">
+    <video controls playsinline preload="none" poster="video/showreel.jpg" src="video/showreel.mp4" aria-label="Showreel"></video>
+    <div class="copy">
+      <h3>Every video includes</h3>
+      <ul>
+        <li>A hook in the first second, so people stop scrolling</li>
+        <li>Burned-in captions (most people watch on mute)</li>
+        <li>Licensed or original music, safe for business use</li>
+        <li>9:16, 1:1 and 16:9 versions for TikTok, Instagram and YouTube</li>
+        <li>Delivered by Google Drive link within 72 hours, 2 rounds of changes</li>
+      </ul>
+      <div class="actions"><a class="btn" href="#order">Order videos</a><a class="btn ghost" href="#video-prices">See video prices</a></div>
+    </div>
+  </div>
+  <div class="clips">
+    <div class="clip"><video controls playsinline preload="none" poster="video/restaurant.jpg" src="video/restaurant.mp4"></video><strong>Restaurant</strong><span>Smash burger launch ad</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/streetwear.jpg" src="video/streetwear.mp4"></video><strong>Clothing brand</strong><span>Limited drop countdown</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/fitness.jpg" src="video/fitness.mp4"></video><strong>Fitness</strong><span>First class free offer</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/tech.jpg" src="video/tech.mp4"></video><strong>Tech product</strong><span>Earbuds pre-order</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/gaming.jpg" src="video/gaming.mp4"></video><strong>Gaming</strong><span>Season 2 trailer</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/realestate.jpg" src="video/realestate.mp4"></video><strong>Real estate</strong><span>New listing promo</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/beauty.jpg" src="video/beauty.mp4"></video><strong>Beauty</strong><span>Serum launch</span></div>
+    <div class="clip"><video controls playsinline preload="none" poster="video/short.jpg" src="video/short.mp4"></video><strong>YouTube Short</strong><span>Faceless explainer with captions</span></div>
+  </div>
+  <div class="wide">
+    <video controls playsinline preload="none" poster="video/restaurant-16x9.jpg" src="video/restaurant-16x9.mp4" aria-label="The restaurant ad resized to 16:9"></video>
+    <span class="note">Same ad, resized automatically to 16:9 for YouTube.</span>
+  </div>
+  <p class="disclaimer">All samples are spec work for made-up brands, built from my own graphics and original music. They are not paid client work.</p>
+
+  <div class="sec-head" id="video-prices" style="margin-top:48px"><p class="label">Video prices</p><h2>Pick a package.</h2></div>
+  <div class="prices">
+    <div class="plan">
+      <h3>Starter</h3>
+      <div class="price">£75</div>
+      <ul><li>5 short-form videos (up to 30s)</li><li>Edited from your clips and photos</li><li>Captions and music</li><li>Delivered in 3 days</li></ul>
+    </div>
+    <div class="plan main">
+      <span class="tag">Best value</span>
+      <h3>Growth</h3>
+      <div class="price">£149</div>
+      <ul><li>10 short-form videos</li><li>Scroll-stopping hooks written for you</li><li>Captions, music and on-screen text</li><li>Sized for TikTok, Reels and Shorts</li></ul>
+    </div>
+    <div class="plan">
+      <h3>Premium</h3>
+      <div class="price">£349 <small>a month</small></div>
+      <ul><li>20 short-form videos a month</li><li>Monthly content calendar</li><li>Captions and copy for each post</li><li>Ongoing creative support, cancel any time</li></ul>
+    </div>
+  </div>
+  <div class="extras" aria-label="Video extras">
+    <div class="extra"><b>£60</b><strong>Animated ad</strong><span>A 10–15 second motion-graphics ad like the samples above, for one product or offer.</span></div>
+    <div class="extra"><b>£90</b><strong>Podcast to clips</strong><span>Your episode turned into 5 captioned vertical clips of the best moments.</span></div>
+    <div class="extra"><b>£80</b><strong>YouTube edit</strong><span>One video up to 10 minutes: cuts, titles, music and captions.</span></div>
+    <div class="extra"><b>£12</b><strong>YouTube thumbnail</strong><span>A bold, readable thumbnail sized 1280×720.</span></div>
+    <div class="extra"><b>£249</b><strong>Social media management</strong><span>A month of posting on 2 platforms: planning, captions and scheduling.</span></div>
+  </div>
+</div></section>
+
+<section id="prices"><div class="wrap">
+  <div class="sec-head"><p class="label">Prices</p><h2>Simple prices. No contracts.</h2></div>
+  <div class="prices">
+    <div class="plan">
+      <h3>Google listing fix</h3>
+      <div class="price">£39</div>
+      <ul><li>Hours, phone, address and services checked and fixed</li><li>Christmas and New Year hours added</li><li>New listing set up with you if you don't have one</li></ul>
+    </div>
+    <div class="plan main">
+      <span class="tag">Most popular</span>
+      <h3>Website</h3>
+      <div class="price">£149 <small>one-off</small></div>
+      <ul><li>One-page site in the style you choose</li><li>Live within 48 hours of getting your details</li><li>Your own web address, first year included</li><li>Contact form, map, hours, prices</li><li>Pay only once it's live and you're happy</li></ul>
+    </div>
+    <div class="plan">
+      <h3>Updates</h3>
+      <div class="price">£15 <small>a month</small></div>
+      <ul><li>Optional, after your site is live</li><li>Price changes, new photos, holiday hours</li><li>Domain renewal handled for you</li><li>Cancel any time</li></ul>
+    </div>
+  </div>
+  <div class="extras" aria-label="Extras">
+    <div class="extra"><b>£29</b><strong>Price list or menu</strong><span>A clean printable price list or menu, plus a phone-friendly version for Instagram.</span></div>
+    <div class="extra"><b>£49</b><strong>12 social media posts</strong><span>A month of ready-made posts in your colours: offers, opening hours, reviews.</span></div>
+    <div class="extra"><b>£19</b><strong>Christmas offer poster</strong><span>A window poster and matching social post for your Christmas deals and hours.</span></div>
+    <div class="extra"><b>£25</b><strong>Online booking button</strong><span>Your Fresha, Treatwell or booking link added to your Google listing and Instagram.</span></div>
+    <div class="extra"><b>£19</b><strong>DIY template pack</strong><span>All 10 demo sites as editable files with a step-by-step guide to publishing for free. For freelancers or owners who'd rather do it themselves.</span></div>
+    <div class="extra"><b>£12</b><strong>Notion job tracker</strong><span>Enquiries, quotes, jobs, invoices and receipts in one Notion workspace, built for trade businesses. Set up in 5 minutes.</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><p class="label">How it works</p><h2>Three steps.</h2></div>
+  <ol class="steps">
+    <li><h3>Tell me about your business</h3><p>Fill in the order form below with your style and details.</p></li>
+    <li><h3>I build it in 48 hours</h3><p>I send you a private link to check it on your phone.</p></li>
+    <li><h3>You pay when you're happy</h3><p>Once it's live on your address, I send an invoice. Pay by bank transfer.</p></li>
+  </ol>
+</div></section>
+
+<section id="order"><div class="wrap">
+  <div class="sec-head"><p class="label">Order</p><h2>Start your website.</h2><p>Fill this in and it writes your order for you. Copy it and send it to me by email.</p></div>
+  <div class="order-grid">
+    <form id="f">
+      <label for="name">Your name<input id="name" required autocomplete="name"></label>
+      <label for="biz">Business name<input id="biz" required></label>
+      <label for="type">What do you need?<select id="type">
+        <option>Website (£149)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>DIY template pack (£19)</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
+      </select></label>
+      <label for="style">Which demo style do you like?<select id="style"></select></label>
+      <label for="msg">Anything else? (hours, what you sell, website you have now)<textarea id="msg" rows="4"></textarea></label>
+      <button class="btn" type="submit">Write my order</button>
+    </form>
+    <div class="out" aria-live="polite">
+      <p class="label">Your order</p>
+      <pre id="preview">Fill in the form and your order appears here, ready to copy.</pre>
+      <button class="btn ghost" type="button" id="copy" disabled>Copy order</button>
+      <p class="note">Then email it to:</p>
+      <p class="email" id="email"></p>
+      <p class="note" id="copied" hidden>Copied. Paste it into an email to the address above.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Abdul R. · Web design, Liverpool</span><span>Demo sites use made-up businesses.</span></div></footer>
+
+<script>
+  // Edit here: contact email shown to customers.
+  const CONTACT_EMAIL = "rjabdul540@gmail.com";
+  const DEMOS = [
+    ["electrician", "Electrician"], ["decorator-classic", "Decorator, classic"], ["decorator-bold", "Decorator, bold"],
+    ["driving-instructor", "Driving instructor"], ["barber", "Barber"], ["hair-salon", "Hair salon"],
+    ["cafe-deco", "Café, Art Deco"], ["cafe-modern", "Café, modern"], ["nail-salon-luxe", "Nail salon, luxe"], ["nail-salon-gloss", "Nail salon, gloss"]
+  ];
+  const grid = document.getElementById("demos"), style = document.getElementById("style");
+  for (const [slug, name] of DEMOS) {
+    const a = document.createElement("a");
+    a.className = "demo"; a.href = "demos/" + slug + ".html"; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = '<div class="chrome"><i></i><i></i><i></i><code></code></div><img alt="" loading="lazy"><div class="meta"><strong></strong><span>Open demo →</span></div>';
+    a.querySelector("code").textContent = slug + ".co.uk";
+    a.querySelector("img").src = "previews/" + slug + ".png";
+    a.querySelector("img").alt = name + " demo website";
+    a.querySelector("strong").textContent = name;
+    grid.append(a);
+    const o = document.createElement("option"); o.textContent = name; style.append(o);
+  }
+  style.append(Object.assign(document.createElement("option"), { textContent: "Not sure, suggest one" }));
+
+  const emailEl = document.getElementById("email");
+  emailEl.textContent = CONTACT_EMAIL || "Email address coming soon";
+
+  const f = document.getElementById("f"), pre = document.getElementById("preview"), copy = document.getElementById("copy"), copied = document.getElementById("copied");
+  f.addEventListener("submit", e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    pre.textContent = "Hi Abdul,\n\nI'd like to order: " + v("type") + "\nBusiness: " + v("biz") + "\nStyle: " + v("style") +
+      (v("msg") ? "\n\n" + v("msg") : "") + "\n\nThanks,\n" + v("name");
+    copy.disabled = false; copied.hidden = true;
+  });
+  copy.addEventListener("click", () => {
+    const done = () => { copied.hidden = false; };
+    try {
+      navigator.clipboard.writeText(pre.textContent).then(done, () => { selectPre(); done(); });
+    } catch { selectPre(); done(); }
+  });
+  function selectPre() { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+</script>
