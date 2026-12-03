@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Apex Roofing – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#1e2124;--char2:#2b2f33;--sky:#2f9be0;--sky-d:#1a7cbf;--ice:#eaf3f9;--ink:#16191c;--mut:#596169;--line:#dbe2e8;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ice);color:var(--char);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:40px;height:30px;flex:none}
+.brand b{font:900 21px/1 "Red Hat Display",sans-serif;color:var(--char);letter-spacing:-.01em}
+.brand b span{color:var(--sky-d)}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--sky-d)}
+.tel{text-decoration:none;font-weight:700;font-size:15px;color:#fff;background:var(--char);padding:9px 13px;border-radius:999px;white-space:nowrap}
+.tel:hover{background:var(--sky-d)}
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-1px;height:70px;background:var(--white);clip-path:polygon(0 100%,50% 0,100% 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:110px}
+.since{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--char);background:var(--sky);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,10.5vw,78px);font-weight:900;max-width:14ch}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero p{color:#c3cad1;font-size:18px;max-width:54ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.sky{background:var(--sky);color:var(--char)}
+.btn.sky:hover{background:#5ab3ea}
+.btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.peaks{position:absolute;right:-40px;top:30px;width:300px;height:200px;opacity:.18;display:none}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:-50px;position:relative;z-index:2}
+.fact{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 12px 30px -20px rgba(0,0,0,.4)}
+.fact b{display:block;font:900 26px/1 "Red Hat Display",sans-serif;color:var(--sky-d)}
+.fact span{display:block;font-size:13px;color:var(--mut);margin-top:6px;line-height:1.35}
+section{padding:60px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky-d);margin-bottom:8px}
+h2{font-size:clamp(32px,7vw,52px);font-weight:900;color:var(--char);max-width:20ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.svc{display:grid;gap:14px;margin-top:30px}
+.s{background:var(--ice);border-radius:18px;padding:24px 20px;position:relative;overflow:hidden}
+.s::before{content:"";position:absolute;right:-18px;top:-18px;width:70px;height:70px;background:var(--sky);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:.25}
+.s h3{font-size:24px;font-weight:900;color:var(--char);margin-bottom:8px}
+.s p{color:var(--mut);font-size:16px}
+.s ul{list-style:none;margin-top:12px}
+.s li{font-size:15px;padding:5px 0 5px 22px;position:relative}
+.s li::before{content:"";position:absolute;left:0;top:12px;width:12px;height:8px;border-left:2.5px solid var(--sky-d);border-bottom:2.5px solid var(--sky-d);transform:rotate(-45deg)}
+.epdm{background:var(--char);color:#fff}
+.epdm h2{color:#fff}
+.epdm .eye{color:var(--sky)}
+.epdm .lead{color:#c3cad1}
+.ep-in{display:grid;gap:34px}
+.layers{display:grid;gap:8px}
+.ly{border-radius:10px;padding:14px 16px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ly small{font-weight:400;font-size:13px;opacity:.8;text-align:right}
+.ly.a{background:#0f1113;border:1px solid #3a4046}
+.ly.b{background:#3a4046}
+.ly.c{background:#545b62}
+.ly.d{background:repeating-linear-gradient(90deg,#8b6a43 0 22px,#7b5c38 22px 24px);color:#fff}
+.feat{list-style:none;display:grid;gap:8px;margin-top:22px}
+.feat li{background:var(--char2);border:1px solid #3a4046;border-radius:10px;padding:10px 14px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;background:var(--white)}
+.quotes{display:grid;gap:14px;margin-top:30px}
+.q{border-left:4px solid var(--sky);padding:4px 0 4px 18px}
+.q p{font-size:17px}
+.q b{display:block;margin-top:8px;font-size:14px;color:var(--mut)}
+.offices{display:grid;gap:14px;margin-top:30px}
+.o{border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.o h3{font-size:22px;font-weight:900;margin-bottom:6px}
+.o p{color:var(--mut);font-size:16px}
+.o a.big{display:block;margin-top:12px;font:900 26px/1.1 "Red Hat Display",sans-serif;color:var(--sky-d);text-decoration:none}
+.o a.big+a.big{font-size:20px;margin-top:4px}
+.mail{display:block;margin-top:14px;background:var(--char);color:#fff;border-radius:18px;padding:20px;text-decoration:none}
+.mail small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);font-weight:700}
+.mail strong{font:900 26px/1.2 "Red Hat Display",sans-serif;overflow-wrap:anywhere}
+.legal{font-size:14px;color:var(--mut);margin-top:16px}
+footer{background:var(--char);color:#9aa3ab;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .facts{grid-template-columns:repeat(4,1fr)}
+ .svc{grid-template-columns:1fr 1fr}
+ .quotes{grid-template-columns:1fr 1fr}
+ .offices{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:84px;padding-bottom:150px}
+ .hero::after{height:110px}
+ .peaks{display:block;right:6%;top:70px;width:420px;height:280px}
+ section{padding:90px 0}
+ .svc{grid-template-columns:repeat(4,1fr)}
+ .ep-in{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+ .quotes{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Apex Roofing, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Apex Roofing, home"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 28 20 3l18 25" fill="none" stroke="#1e2124" stroke-width="4" stroke-linejoin="round"/><path d="M11 28 20 15l9 13" fill="none" stroke="#2f9be0" stroke-width="4" stroke-linejoin="round"/></svg><b>Apex <span>Roofing</span></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#flat">Flat roofing</a><a href="#reviews">Testimonials</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+441189784987">0118 978 4987</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <svg class="peaks" viewBox="0 0 420 280" aria-hidden="true"><path d="M0 280 140 60l140 220M140 280 280 20l140 260" fill="none" stroke="#2f9be0" stroke-width="10"/></svg>
+  <div class="wrap">
+   <span class="since">Established since 1970</span>
+   <h1>Specialist <em>flat roofing</em> for Berkshire &amp; Bucks</h1>
+   <p>A family run business serving domestic and commercial customers, from the initial site inspection right through to the completed job. Flat roofs, fascias, soffits and guttering along the M4 Corridor and Thames Valley.</p>
+   <div class="btns">
+    <a class="btn sky" href="tel:+441189784987"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Free written quotation</a>
+    <a class="btn ghost" href="#flat">Why EPDM?</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="wrap">
+  <div class="facts">
+   <div class="fact"><b>1970</b><span>Established since</span></div>
+   <div class="fact"><b>50%+</b><span>Of new work from previous client recommendations</span></div>
+   <div class="fact"><b>2 offices</b><span>Wokingham and Flackwell Heath</span></div>
+   <div class="fact"><b>Approved</b><span>RubberBond FleeceBack EPDM contractor</span></div>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Our services</p>
+   <h2>We’ve got you covered</h2>
+   <p class="lead">Between our two offices we cover a large area, which encompasses all of Bucks, Berks and Oxfordshire. Every project is assessed and reviewed with strict adherence to the latest health and safety regulations.</p>
+   <div class="svc">
+    <div class="s"><h3>Flat roofs</h3><p>Traditional 3 layer felt and the RubberBond FleeceBack EPDM system.</p><ul><li>New and replacement flat roofs</li><li>Dome roof lights: the Trade &amp; the Ultra</li></ul></div>
+    <div class="s"><h3>Fascias, soffits &amp; guttering</h3><p>A roofline system that enhances your property and protects it from weathering.</p><ul><li>Fascias and bargeboards</li><li>Soffits</li><li>Half round, square line or moulded guttering</li></ul></div>
+    <div class="s"><h3>Tile &amp; slate repairs</h3><p>Any problems associated with your roof, we should be able to help.</p><ul><li>Slipped tiles and slates</li><li>Ridge tile rebedding and repointing</li><li>Chimney repointing, cowls and vents</li><li>Lead work, verges and valleys</li></ul></div>
+    <div class="s"><h3>PVC-U cladding</h3><p>PVC-U cladding for domestic and commercial customers.</p><ul><li>Free no obligation written quotation</li></ul></div>
+   </div>
+   <div class="chips" aria-label="Memberships"><span>Approved Contractor, RubberBond FleeceBack EPDM</span><span>Registered Ruberoid Roofmasters</span><span>Members of Rated People</span></div>
+  </div>
+ </section>
+
+ <section class="epdm" id="flat">
+  <div class="wrap ep-in">
+   <div>
+    <p class="eye">Flat roofing</p>
+    <h2>RubberBond FleeceBack EPDM</h2>
+    <p class="lead">A unique polyester fleece-backed EPDM membrane. It’s laid with cold applied adhesives, so no heat or welding are used during installation, which is safer for the installer and the property owner.</p>
+    <ul class="feat">
+     <li>A very thick 2.54mm sheet, tough enough to walk on</li>
+     <li>Will not tear, split or crack, and does not become brittle with age</li>
+     <li>Not affected by extremes of temperature; ultraviolet and ozone resistant</li>
+     <li>Moss and fungus resistant, in unique 3 metre wide rolls</li>
+    </ul>
+   </div>
+   <div class="layers" aria-label="Flat roof build-up">
+    <div class="ly a">EPDM membrane <small>2.54mm sheet</small></div>
+    <div class="ly b">FleeceBack reinforcement <small>polyester fleece</small></div>
+    <div class="ly c">Cold applied adhesive <small>no heat, no flame</small></div>
+    <div class="ly d">Roof deck</div>
+   </div>
+  </div>
+ </section>
+
+ <section id="clients" style="padding-bottom:0">
+  <div class="wrap">
+   <p class="eye">Larger contracts</p>
+   <h2>Trusted on bigger jobs too</h2>
+   <p class="lead">As well as serving domestic clients, we have successfully completed contracts for, amongst others:</p>
+   <div class="chips"><span>National Trust</span><span>Wokingham Utility</span><span>Chiltern Council</span><span>Slough Council</span><span>Lexmark</span><span>Pangbourne College</span><span>Great Marlow School</span><span>Flackwell Heath Golf Course</span></div>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <p class="eye">Testimonials</p>
+   <h2>From our customers</h2>
+   <div class="quotes">
+    <div class="q"><p>Thank you for carrying out the replacement of our flat roof. The work was carried out with the minimum of fuss and looks neat and tidy, we were very impressed and will be recommending Apex in the future.</p><b>Mr and Mrs M, Bourne End</b></div>
+    <div class="q"><p>Your chaps were obviously very efficient and tidy, no complaints at all! We will keep you in mind for the future and certainly recommend you to others.</p><b>Mrs R, Tylers Green</b></div>
+    <div class="q"><p>I would like to take this opportunity to thank you for undertaking the work on my flat roof so promptly, the roof looks terrific.</p><b>Mr B, Twyford</b></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" style="background:var(--ice)">
+  <div class="wrap">
+   <p class="eye">Contact us</p>
+   <h2>Call now for a free quotation</h2>
+   <p class="lead">We offer a free no obligation written quotation, with friendly advice on what is required.</p>
+   <div class="offices">
+    <div class="o" style="background:var(--white)"><h3>Wokingham</h3><p>32 Waterloo Road, Wokingham, Berkshire RG40&nbsp;2JH</p><a class="big" href="tel:+441189784987">0118 978 4987</a><a class="big" href="tel:+441189639615">0118 963 9615</a></div>
+    <div class="o" style="background:var(--white)"><h3>Flackwell Heath</h3><p>53 Fennels Way, Flackwell Heath, High Wycombe, Buckinghamshire HP10&nbsp;9BX</p><a class="big" href="tel:+441628527300">01628 527300</a></div>
+   </div>
+   <a class="mail" href="mailto:info@apex-roof.com"><small>Email</small><strong>info@apex-roof.com</strong></a>
+   <p class="legal">Apex Roofing is a trading name of Apex Building and Roofing Ltd.</p>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Apex Roofing.</div></footer>
+</body>
+</html>

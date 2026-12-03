@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SW Plumbing and Heating – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2545;--navy2:#13315c;--aqua:#13c4d9;--aqua-d:#0a8ea0;--aqua-l:#e0f7fa;--hot:#ff6b2c;--hot-d:#d94e12;--hot-l:#fff0e8;--ink:#0d1b2a;--mut:#51606f;--line:#dfe6ee;--bg:#f7f9fc;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.6 "Mukta",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+h1,h2,h3{font-family:"Poppins",system-ui,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--aqua-l);color:var(--navy);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.drop{width:38px;height:38px;flex:none;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:linear-gradient(135deg,var(--aqua),var(--hot));display:grid;place-items:center}
+.drop span{transform:rotate(45deg);font:700 13px/1 "Poppins",sans-serif;color:#fff}
+.brand b{font:700 17px/1.1 "Poppins",sans-serif;color:var(--navy)}
+.brand small{display:block;font:500 12px "Mukta",sans-serif;color:var(--mut);letter-spacing:.06em}
+nav{display:none;gap:24px;font-weight:500;font-size:16px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--aqua-d)}
+.tel{text-decoration:none;font:600 14px "Poppins",sans-serif;color:#fff;background:var(--navy);padding:9px 12px;border-radius:999px;white-space:nowrap}
+.tel:hover{background:var(--navy2)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;padding-top:46px;padding-bottom:150px}
+.gs{display:inline-flex;align-items:center;gap:8px;background:#ffd84d;color:#1d1a00;font:600 13px "Poppins",sans-serif;padding:6px 12px;border-radius:6px;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,9.4vw,66px);max-width:15ch}
+.hero h1 .cold{color:var(--aqua)}
+.hero h1 .hot{color:var(--hot)}
+.hero p{color:#c3cfdd;font-size:19px;max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;text-decoration:none;font:600 16px "Poppins",sans-serif}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.h{background:var(--hot);color:#1f0b00}
+.btn.h:hover{background:#ff8a55}
+.btn.o{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn.o:hover{border-color:var(--aqua);color:var(--aqua)}
+.pipes{position:absolute;left:0;right:0;bottom:64px;height:60px;overflow:hidden}
+.pipes i{position:absolute;left:-10px;right:-10px;height:12px;border-radius:6px}
+.pipes i:nth-child(1){top:8px;background:linear-gradient(90deg,var(--hot-d),var(--hot))}
+.pipes i:nth-child(2){top:38px;background:linear-gradient(90deg,var(--aqua-d),var(--aqua))}
+.pipes b{position:absolute;top:0;width:18px;height:52px;border-radius:4px;background:#c9d6e3}
+.pipes b:nth-of-type(1){left:22%}
+.pipes b:nth-of-type(2){left:62%}
+.four{display:grid;gap:12px;margin-top:-56px;position:relative}
+.f{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 14px 30px -24px rgba(11,37,69,.6)}
+.f .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:12px}
+.f .ic svg{width:24px;height:24px}
+.f.fc .ic{background:var(--aqua-l);color:var(--aqua-d)}
+.f.fh .ic{background:var(--hot-l);color:var(--hot-d)}
+.f h3{font-size:20px;color:var(--navy);margin-bottom:4px}
+.f p{font-size:16px;color:var(--mut);line-height:1.5}
+section{padding:60px 0}
+.eye{font:600 13px "Poppins",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--hot-d);margin-bottom:8px}
+h2{font-size:clamp(30px,6.6vw,48px);color:var(--navy);max-width:20ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.sect{display:grid;gap:14px;margin-top:30px}
+.sc{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.sc h3{font-size:21px;color:var(--navy);display:flex;align-items:center;gap:10px}
+.sc h3::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--aqua);flex:none}
+.sc:nth-child(2n) h3::before{background:var(--hot)}
+.sc p{font-size:16px;color:var(--mut);margin-top:6px}
+.sc ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.sc li{font-size:15px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px 10px}
+.work{background:var(--navy);color:#fff}
+.work h2{color:#fff}
+.work .eye{color:var(--aqua)}
+.work .lead{color:#c3cfdd}
+.cl{display:grid;gap:12px;margin-top:30px}
+.client{background:var(--navy2);border-radius:18px;padding:22px 20px}
+.client h3{font-size:24px;margin-bottom:4px}
+.client small{display:block;color:var(--aqua);font-size:15px;margin-bottom:10px}
+.client p{font-size:15px;color:#c3cfdd}
+.story{display:grid;gap:30px}
+.van{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px 20px}
+.van ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:14px}
+.van li{background:var(--bg);border-radius:14px;padding:14px 4px}
+.van b{display:block;font:700 30px/1 "Poppins",sans-serif;color:var(--hot-d)}
+.van span{font-size:14px;color:var(--mut)}
+.van .yr{font:700 18px "Poppins",sans-serif;color:var(--navy)}
+.rev{margin-top:18px;border-left:4px solid var(--aqua);padding:4px 0 4px 16px}
+.rev p{font-size:17px}
+.rev b{display:block;margin-top:8px;font:600 14px "Poppins",sans-serif;color:var(--aqua-d)}
+.cg{display:grid;gap:12px;margin-top:30px}
+.c{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;display:block}
+a.c:hover{border-color:var(--aqua)}
+.c small{display:block;font:600 12px "Poppins",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--hot-d);margin-bottom:4px}
+.c strong{display:block;font:700 26px/1.2 "Poppins",sans-serif;color:var(--navy);overflow-wrap:anywhere}
+.c p{font-size:17px}
+.c.main{background:linear-gradient(120deg,var(--navy),var(--navy2));border:0}
+.c.main small{color:var(--aqua)}
+.c.main strong{color:#fff;font-size:32px}
+footer{background:var(--ink);color:#9fb0c2;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .four{grid-template-columns:1fr 1fr}
+ .sect{grid-template-columns:1fr 1fr}
+ .cl{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:84px;padding-bottom:190px}
+ .four{grid-template-columns:repeat(4,1fr)}
+ section{padding:90px 0}
+ .cl{grid-template-columns:repeat(4,1fr)}
+ .story{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+ .cg{grid-template-columns:1.2fr 1fr 1.2fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for SW Plumbing and Heating, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="SW Plumbing and Heating, home"><span class="drop" aria-hidden="true"><span>SW</span></span><b>SW Plumbing<small>and Heating</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+441922415817">01922 415817</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <span class="gs">Gas Safe registered engineers</span>
+   <h1><span class="cold">Plumbing</span> &amp; <span class="hot">heating</span> from Great Wyrley</h1>
+   <p>Need a leak repairing or a new boiler installation? Our trained plumbing and heating engineers cover all areas of Staffordshire and the West Midlands, and up and down the UK.</p>
+   <div class="btns">
+    <a class="btn h" href="tel:+441922415817"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 01922 415817</a>
+    <a class="btn o" href="mailto:office@swplumbing.org">Email us</a>
+   </div>
+  </div>
+  <div class="pipes" aria-hidden="true"><i></i><i></i><b></b><b></b></div>
+ </div>
+
+ <div class="wrap">
+  <div class="four" id="services">
+   <div class="f fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7S5 10 5 14.5a7 7 0 0 0 14 0C19 10 12 2.7 12 2.7z"/></svg></span><h3>Plumbing</h3><p>Hot and cold water systems, above ground waste, re-piping, bathroom suites, showers, wet rooms, cloakrooms and en suites.</p></div>
+   <div class="f fh"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-6.8 0-4.4-3.5-6.7-4.6-10.2-2.4 1.6-3.3 4-3.4 6-1-.8-1.8-2-2-3.3C7.300 9.700 5 12.200 5 15.200 5 19.300 8 22 12 22z"/></svg></span><h3>Central heating</h3><p>Full central heating systems and “boiler only” systems from well known manufacturers including Worcester and Glow-Worm.</p></div>
+   <div class="f fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><h3>Servicing</h3><p>A boiler needs yearly care to keep it in tip top condition, running at its most efficient and meeting regulations.</p></div>
+   <div class="f fh"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></svg></span><h3>Repairs</h3><p>If the unfortunate happens, we’re at hand to give swift repairs for water, waste and gas leaks.</p></div>
+  </div>
+ </div>
+
+ <section>
+  <div class="wrap">
+   <p class="eye">Who we work for</p>
+   <h2>Homes, building sites and businesses</h2>
+   <p class="lead">Our reputation for reliability, quality and service has grown throughout the residential, construction and commercial industry.</p>
+   <div class="sect">
+    <div class="sc"><h3>Residential</h3><p>A range of services for your home.</p><ul><li>Central heating systems</li><li>Boiler only installations</li><li>Bathroom suites</li><li>Showers &amp; wet rooms</li><li>Cloakrooms &amp; en suites</li><li>Extensions &amp; conservatories</li><li>Re-pipe work</li><li>Radiator relocation</li><li>Lead work</li><li>Guttering &amp; downpipes</li></ul></div>
+    <div class="sc"><h3>Construction</h3><p>We work on construction sites throughout the UK.</p><ul><li>Central heating systems</li><li>Bathroom suites</li><li>Showers &amp; wet rooms</li><li>Cloakrooms &amp; en suites</li><li>Drainage</li><li>Lead work</li><li>Guttering &amp; downpipes</li></ul></div>
+    <div class="sc"><h3>Commercial</h3><p>A dedicated team working on new and re-fitting of commercial properties.</p><ul><li>Toilet cubicles, including disabled</li><li>Drainage</li><li>Plant &amp; boiler rooms</li><li>Hot &amp; cold water systems</li><li>Ceiling mounted radiators</li><li>Low surface contact radiators</li><li>Blended hot water systems</li><li>Sinks &amp; coffee machines</li></ul></div>
+    <div class="sc"><h3>Maintenance</h3><p>A full package of plumbing and heating after care for residents, landlords and maintenance contractors.</p><ul><li>Gas &amp; water leaks</li><li>Burst pipes &amp; radiators</li><li>Gas safety inspections</li><li>Gas landlord inspections</li><li>Boiler repairs &amp; servicing</li><li>Boiler fans &amp; PCBs</li><li>Heating system flushing</li><li>Chlorination certification</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="work" id="work">
+  <div class="wrap">
+   <p class="eye">Our work</p>
+   <h2>Trusted by well known names</h2>
+   <p class="lead">Plumbing and heating for national retailers, schools and office blocks across the UK.</p>
+   <div class="cl">
+    <div class="client"><h3>Greggs</h3><small>Bakeries up and down the UK</small><p>Sinks, coffee machine installation, toilet and disabled toilet cubicles, central heating, hot and cold water systems and drainage.</p></div>
+    <div class="client"><h3>Lloyds Pharmacy</h3><small>Pharmacies up and down the UK</small><p>Sinks, hot and cold water systems, toilet and disabled toilet cubicles, pump waste systems and repairs.</p></div>
+    <div class="client"><h3>Elliot</h3><small>Schools and office blocks</small><p>Hot and cold water systems, central heating, low surface contact radiators and blended hot water systems.</p></div>
+    <div class="client"><h3>Modular UK</h3><small>Schools and office blocks</small><p>Infant, junior and senior toilet cubicles, plant and boiler rooms, ceiling mounted radiators and blended hot water systems.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="wrap story">
+   <div>
+    <p class="eye">About us</p>
+    <h2>Started in November 1987</h2>
+    <p class="lead">SW Plumbing and Heating began with just one plumber, one apprentice and one van, and has grown gradually and consistently since. Based in South Staffordshire, we work across the UK.</p>
+    <div class="rev"><p>We had a new boiler systems and radiators installed. The service was excellent, friendly and honest. They have been back since then to help with re-pipe work after while we were decorating. Many Thanks</p><b>Nikki Thorpe</b></div>
+   </div>
+   <div class="van" aria-label="How it started in 1987">
+    <p class="yr">Where it began, 1987</p>
+    <ul><li><b>1</b><span>plumber</span></li><li><b>1</b><span>apprentice</span></li><li><b>1</b><span>van</span></li></ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+   <p class="eye">Contact us</p>
+   <h2>Just off the A5 in Cannock</h2>
+   <p class="lead">SW Plumbing and Heating is situated in Great Wyrley, Staffordshire. We cover all areas of Staffordshire and the West Midlands, and up and down the UK.</p>
+   <div class="cg">
+    <a class="c main" href="tel:+441922415817"><small>Telephone</small><strong>01922 415817</strong></a>
+    <a class="c" href="mailto:office@swplumbing.org"><small>Email</small><strong>office@<wbr>swplumbing.org</strong></a>
+    <div class="c"><small>Address</small><p>19 Saint Marks Close, Great Wyrley, Walsall. WS6&nbsp;6PZ</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of SW Plumbing and Heating.</div></footer>
+</body>
+</html>

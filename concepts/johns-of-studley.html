@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Johns of Studley – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ind:#1c1f4a;--ind2:#272b63;--ind3:#353a7a;--lime:#c8f03c;--lime-d:#a9d01e;--ink:#15172e;--mut:#55587a;--line:#dcdeea;--bg:#f4f5fa;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Rubik",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:.95;letter-spacing:.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--lime);color:var(--ind);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+header{background:var(--ind);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:6px;font:400 28px/1 "Bebas Neue",sans-serif;letter-spacing:.03em}
+.logo em{font-style:normal;color:var(--lime)}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#c9cbe6}
+nav a:hover{color:var(--lime)}
+.call{text-decoration:none;font-weight:700;font-size:15px;background:var(--lime);color:var(--ind);padding:9px 13px;border-radius:4px;white-space:nowrap}
+.hero{background:var(--ind);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{padding-top:40px;padding-bottom:0;position:relative}
+.tag{display:inline-block;border:1px solid rgba(200,240,60,.5);color:var(--lime);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:3px;margin-bottom:18px}
+.hero h1{font-size:clamp(56px,16vw,120px);max-width:9ch}
+.hero h1 span{color:var(--lime)}
+.hero p{color:#c9cbe6;font-size:18px;max-width:50ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:4px;text-decoration:none;font-weight:700;font-size:16px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.l{background:var(--lime);color:var(--ind)}
+.btn.l:hover{background:var(--lime-d)}
+.btn.w{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn.w:hover{border-color:var(--lime);color:var(--lime)}
+.road{margin-top:44px;height:92px;background:#121433;position:relative;border-top:4px solid #2e3270}
+.road::before{content:"";position:absolute;left:0;right:0;top:44px;height:5px;background:repeating-linear-gradient(90deg,var(--lime) 0 46px,transparent 46px 86px)}
+.truck{position:absolute;left:16px;bottom:52px;display:flex;align-items:flex-end}
+.truck .box{width:150px;height:62px;background:linear-gradient(180deg,#f3f4fb,#d5d8ee);border-radius:3px;position:relative}
+.truck .box::after{content:"JOHNS";position:absolute;inset:0;display:grid;place-items:center;font:400 26px/1 "Bebas Neue",sans-serif;color:var(--ind);letter-spacing:.12em}
+.truck .cab{width:48px;height:46px;background:var(--lime);border-radius:3px 14px 3px 3px;margin-left:4px;position:relative}
+.truck .cab::before{content:"";position:absolute;right:6px;top:7px;width:20px;height:14px;background:var(--ind2);border-radius:2px 8px 2px 2px}
+.stats{background:var(--ind2);color:#fff}
+.stats ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.stats li{padding:18px 12px;border-right:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.stats li:nth-child(2n){border-right:0}
+.stats b{display:block;font:400 32px/1 "Bebas Neue",sans-serif;color:var(--lime);letter-spacing:.02em}
+.stats span{display:block;font-size:13px;color:#c9cbe6;margin-top:4px;line-height:1.35}
+section{padding:60px 0}
+.kick{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ind3);margin-bottom:8px}
+h2{font-size:clamp(42px,9vw,72px);color:var(--ind)}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.svc{display:grid;gap:14px;margin-top:30px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px 20px;border-top:6px solid var(--ind)}
+.card:nth-child(2){border-top-color:var(--lime-d)}
+.card:nth-child(3){border-top-color:var(--ind3)}
+.card h3{font-size:36px;color:var(--ind);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px}
+.card ul{list-style:none;margin-top:14px}
+.card li{font-size:15px;padding:7px 0 7px 26px;border-top:1px dashed var(--line);position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:13px;width:12px;height:10px;background:var(--lime-d);border-radius:2px}
+.racks{background:var(--ind);color:#fff}
+.racks h2{color:#fff}
+.racks .kick{color:var(--lime)}
+.racks .lead{color:#c9cbe6}
+.rk-in{display:grid;gap:30px;align-items:center}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px;border:4px solid #f08a24;border-top:0;border-bottom:0;background:repeating-linear-gradient(180deg,transparent 0 58px,#f08a24 58px 62px)}
+.shelf i{height:52px;background:linear-gradient(180deg,#c9a46a,#a7834b);border-radius:2px;position:relative}
+.shelf i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:#7a5a2b}
+.shelf i:nth-child(3n){background:linear-gradient(180deg,#e9eaf4,#c6c9df)}
+.shelf i:nth-child(5n){visibility:hidden}
+.clients{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.clients span{background:var(--ind2);border:1px solid var(--ind3);padding:6px 12px;border-radius:3px;font-size:14px}
+.revs{display:grid;gap:14px;margin-top:30px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px 20px;position:relative}
+.rev::before{content:"\201C";position:absolute;right:16px;top:-6px;font:400 80px/1 "Bebas Neue",sans-serif;color:var(--lime-d)}
+.rev p{font-size:16px;color:var(--ink)}
+.rev b{display:block;margin-top:12px;font-size:14px;color:var(--ind3);letter-spacing:.06em;text-transform:uppercase}
+.cgrid{display:grid;gap:12px;margin-top:30px}
+.c{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:20px;text-decoration:none;display:block}
+a.c:hover{border-color:var(--ind)}
+.c small{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+.c strong{display:block;font:400 34px/1.05 "Bebas Neue",sans-serif;color:var(--ind);letter-spacing:.02em;overflow-wrap:anywhere}
+.c p{font-size:16px}
+.c.main{background:var(--ind);border-color:var(--ind)}
+.c.main small{color:var(--lime)}
+.c.main strong{color:#fff;font-size:44px}
+footer{background:var(--ink);color:#a3a6c4;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .stats ul{grid-template-columns:repeat(4,1fr)}
+ .stats li{border-bottom:0}
+ .stats li:nth-child(2n){border-right:1px solid rgba(255,255,255,.12)}
+ .stats li:last-child{border-right:0}
+ .revs,.cgrid{grid-template-columns:1fr 1fr}
+ .truck .box{width:220px;height:78px}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:80px}
+ .truck{left:auto;right:16px}
+ section{padding:92px 0}
+ .svc{grid-template-columns:repeat(3,1fr)}
+ .rk-in{grid-template-columns:1.1fr 1fr;gap:56px}
+ .revs{grid-template-columns:repeat(3,1fr)}
+ .cgrid{grid-template-columns:1.2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Johns of Studley, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="Johns of Studley, home">Johns <em>of Studley</em></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#storage">Storage</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="call" href="tel:+441527525005">01527 525005</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <span class="tag">Redditch, Worcestershire</span>
+   <h1>On the move? Let us <span>lighten the load</span></h1>
+   <p>Haulage, distribution and commercial storage from Lakeside, Redditch. Road haulage from transit vans up to articulated vehicles, plus safe and secure palletised storage.</p>
+   <div class="btns">
+    <a class="btn l" href="tel:+441527525005"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Get a quote</a>
+    <a class="btn w" href="mailto:enquiries@johnsofstudley.co.uk">Email us</a>
+   </div>
+  </div>
+  <div class="road" aria-hidden="true"><div class="truck"><span class="box"></span><span class="cab"></span></div></div>
+ </div>
+
+ <div class="stats">
+  <div class="wrap">
+   <ul>
+    <li><b>8,500 sq ft</b><span>Warehouse space</span></li>
+    <li><b>Van to artic</b><span>Sprinter vans up to articulated vehicles</span></li>
+    <li><b>Local to international</b><span>Road haulage specialists</span></li>
+    <li><b>1 pallet or many</b><span>Single to multiple pallet deliveries</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="kick">What we do</p>
+   <h2>Make the right move</h2>
+   <p class="lead">From large loads to single items, help is at hand from Johns of Studley. Our punctual and professional service ensures your items reach their destination on time and safely.</p>
+   <div class="svc">
+    <div class="card"><h3>Haulage</h3><p>With our combination of articulated and rigid vehicles we ensure a reliable and prompt delivery service nationally and internationally.</p><ul><li>Local, national or international</li><li>Curtain siders &amp; box vans</li><li>One pallet to multiple pallet deliveries</li></ul></div>
+    <div class="card"><h3>Distribution</h3><p>Whether you need short or long term storage, we can tailor to your specific needs, from a simple storage base up to a fully operational distribution point for your product.</p><ul><li>Short or long term</li><li>Tailored to your product</li><li>Competitive rates</li></ul></div>
+    <div class="card"><h3>Palletised storage</h3><p>A safe and secure storage service for commercial customers looking to store palletised goods, with first class customer care.</p><ul><li>Conventional storage</li><li>Palletised storage</li><li>Packing materials</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="racks" id="storage">
+  <div class="wrap rk-in">
+   <div>
+    <p class="kick">Our warehouse</p>
+    <h2>8,500 square feet of storage space</h2>
+    <p class="lead">Our warehouse offers both conventional and palletised storage. With competitive rates and first class customer care, our storage service delivers excellent value for money.</p>
+    <p class="lead">Our experienced road haulage service has a wide variety of clients, including companies in the food sector, automobile industry, engineering, leisure and retail, and companies such as:</p>
+    <div class="clients"><span>Rolls Royce</span><span>London 2012</span><span>Shell UK</span></div>
+   </div>
+   <div class="shelf" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <p class="kick">What our clients think</p>
+   <h2>In their words</h2>
+   <div class="revs">
+    <div class="rev"><p>Fantastic experienced service at a very competitive price. All of the stress of the moving day was taken care of by the professional team at Johns.</p><b>Paul G</b></div>
+    <div class="rev"><p>The team handled our furniture and possessions with the utmost care ensuring that nothing was damaged during the move – even our sofas were individually wrapped…! I would highly recommend John’s of Studley for their professional service, attention to detail, friendly disposition and competitiveness.</p><b>Steve</b></div>
+    <div class="rev"><p>Thank you all for the excellent service I have received from you. In such a hard time you have been so helpful and efficient, I will recommend you very highly.</p><b>Marie Pinfield</b></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+   <p class="kick">Contact us</p>
+   <h2>Get a competitive quote</h2>
+   <p class="lead">We’re always happy to help and we welcome all bookings and enquiries. Get in touch for a speedy response.</p>
+   <div class="cgrid">
+    <a class="c main" href="tel:+441527525005"><small>Telephone</small><strong>01527 525005</strong></a>
+    <a class="c" href="tel:+441527853377"><small>Office</small><strong>01527 853 377</strong></a>
+    <a class="c" href="tel:+441527527960"><small>Warehouse</small><strong>01527 527 960</strong></a>
+    <a class="c" href="mailto:enquiries@johnsofstudley.co.uk"><small>Email</small><strong style="font-size:26px">enquiries@<wbr>johnsofstudley.co.uk</strong></a>
+    <a class="c" href="mailto:info@johnsofstudley.co.uk"><small>Email</small><strong style="font-size:26px">info@<wbr>johnsofstudley.co.uk</strong></a>
+    <div class="c"><small>Address</small><p>Johns of Studley (Removals &amp; Transport) Ltd<br>Shawbank Road, Redditch, Worcestershire B98&nbsp;8YN</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Johns of Studley.</div></footer>
+</body>
+</html>

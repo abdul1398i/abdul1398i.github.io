@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Goodman Electrical Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#20262e;--slate2:#2b333d;--brown:#8a5a2b;--blue:#1f5fbf;--gy:#2e9b46;--yel:#f2c230;--bg:#f5f6f7;--ink:#161a1f;--mut:#555e69;--line:#dfe2e6;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Manrope",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:"Rajdhani",system-ui,sans-serif;font-weight:700;line-height:1;letter-spacing:.005em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--slate);color:#e4e7eb;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand .g{width:40px;height:40px;border-radius:8px;background:var(--slate);display:grid;place-items:center;flex:none}
+.brand .g svg{width:22px;height:22px}
+.brand b{font:700 19px/1 "Rajdhani",sans-serif;color:var(--slate);text-transform:uppercase;letter-spacing:.03em}
+.brand b small{display:block;font:500 11px "Manrope",sans-serif;letter-spacing:.14em;color:var(--mut);margin-top:3px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--blue)}
+.tel{text-decoration:none;font:700 17px "Rajdhani",sans-serif;color:#fff;background:var(--blue);padding:8px 12px;border-radius:6px;white-space:nowrap;letter-spacing:.03em}
+.tel:hover{background:#174a96}
+.hero{background:var(--white)}
+.hero .wrap{padding-top:44px;padding-bottom:40px}
+.est{display:inline-flex;gap:8px;align-items:center;font:700 16px "Rajdhani",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--brown);margin-bottom:14px}
+.hero h1{font-size:clamp(46px,12vw,96px);color:var(--slate);text-transform:uppercase;max-width:12ch}
+.hero h1 span{color:var(--blue)}
+.hero p{color:var(--mut);font-size:18px;max-width:56ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:6px;text-decoration:none;font:700 18px "Rajdhani",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.b{background:var(--slate);color:#fff}
+.btn.b:hover{background:var(--slate2)}
+.btn.o{border:2px solid var(--slate);color:var(--slate)}
+.btn.o:hover{background:var(--slate);color:#fff}
+.cables{background:var(--white);padding-bottom:6px}
+.cable{display:flex;align-items:center;gap:10px;height:30px}
+.cable i{flex:1;height:14px;border-radius:7px}
+.cable b{font:700 14px "Rajdhani",sans-serif;width:22px;text-align:center;color:var(--slate)}
+.cable.l i{background:var(--brown)}
+.cable.n i{background:var(--blue)}
+.cable.e i{background:repeating-linear-gradient(115deg,var(--gy) 0 14px,var(--yel) 14px 24px)}
+.creds{background:var(--slate);color:#fff}
+.creds ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.creds li{padding:18px 12px;border-right:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.creds li:nth-child(2n){border-right:0}
+.creds b{display:block;font:700 26px/1 "Rajdhani",sans-serif;letter-spacing:.02em}
+.creds span{display:block;font-size:13px;color:#b6bec8;margin-top:5px;line-height:1.35}
+section{padding:60px 0}
+.eye{font:700 15px "Rajdhani",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+h2{font-size:clamp(38px,8vw,62px);color:var(--slate);text-transform:uppercase;max-width:18ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.sectors{display:grid;gap:14px;margin-top:30px}
+.sec{background:var(--white);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sec .hd{padding:18px 20px;color:#fff;display:flex;justify-content:space-between;align-items:center}
+.sec .hd h3{font-size:30px;text-transform:uppercase}
+.sec .hd span{font:700 14px "Rajdhani",sans-serif;letter-spacing:.12em;opacity:.85}
+.sec.ind .hd{background:var(--brown)}
+.sec.com .hd{background:var(--blue)}
+.sec.dom .hd{background:linear-gradient(90deg,#24803a,#2e9b46)}
+.sec ul{list-style:none;padding:8px 20px 18px}
+.sec li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sec li:last-child{border-bottom:0}
+.cert{display:grid;gap:12px;margin-top:16px}
+.ct{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--yel);border-radius:10px;padding:18px 20px}
+.ct b{font:700 22px "Rajdhani",sans-serif;text-transform:uppercase;color:var(--slate)}
+.ct p{font-size:15px;color:var(--mut)}
+.acc{background:var(--slate);color:#fff}
+.acc h2{color:#fff}
+.acc .eye{color:var(--yel)}
+.acc .lead{color:#b6bec8}
+.badges{display:grid;gap:12px;margin-top:30px}
+.bd{background:var(--slate2);border-radius:10px;padding:20px;border:1px solid #3a4450}
+.bd b{display:block;font:700 34px/1 "Rajdhani",sans-serif;color:var(--yel)}
+.bd p{font-size:15px;color:#cdd3da;margin-top:8px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.areas span{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:6px 14px;font-weight:500;font-size:15px}
+.cg{display:grid;gap:12px;margin-top:30px}
+.c{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:20px;text-decoration:none;display:block}
+a.c:hover{border-color:var(--blue)}
+.c small{display:block;font:700 14px "Rajdhani",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+.c strong{display:block;font:700 34px/1.1 "Rajdhani",sans-serif;color:var(--slate);overflow-wrap:anywhere}
+.c.main{background:var(--blue);border-color:var(--blue)}
+.c.main small{color:#cfe0fb}
+.c.main strong{color:#fff}
+.reg{font-size:14px;color:var(--mut);margin-top:16px}
+footer{background:var(--ink);color:#9aa3ae;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .brand b{font-size:22px}
+ .creds ul{grid-template-columns:repeat(4,1fr)}
+ .creds li{border-bottom:0}
+ .creds li:nth-child(2n){border-right:1px solid rgba(255,255,255,.12)}
+ .creds li:last-child{border-right:0}
+ .cert{grid-template-columns:1fr 1fr}
+ .badges{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero .wrap{padding-top:84px;padding-bottom:56px}
+ section{padding:90px 0}
+ .sectors{grid-template-columns:repeat(3,1fr)}
+ .badges{grid-template-columns:repeat(4,1fr)}
+ .cg{grid-template-columns:1fr 1fr 1.3fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Goodman Electrical Ltd, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Goodman Electrical Ltd, home"><span class="g" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#f2c230"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><b>Goodman Electrical<small>Copthorne, West Sussex</small></b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#accreditations">Accreditations</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+441342714334">01342 714 334</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <p class="est">Established in 1982</p>
+   <h1>Industrial, commercial <span>&amp; domestic</span> electricians</h1>
+   <p>An accredited electrical contractor based in Copthorne, West Sussex, providing installation and ongoing maintenance across Sussex, Surrey and the surrounding area. Skilled, experienced and fully insured.</p>
+   <div class="btns">
+    <a class="btn b" href="tel:+441342714334"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Quote or call out</a>
+    <a class="btn o" href="tel:+447860284677">Mobile 07860 284 677</a>
+   </div>
+  </div>
+  <div class="cables" aria-hidden="true">
+   <div class="wrap">
+    <div class="cable l"><b>L</b><i></i></div>
+    <div class="cable n"><b>N</b><i></i></div>
+    <div class="cable e"><b>E</b><i></i></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="creds">
+  <div class="wrap">
+   <ul>
+    <li><b>Since 1982</b><span>Established electrical contractor</span></li>
+    <li><b>ECA</b><span>Approved contractor</span></li>
+    <li><b>BS 7671</b><span>18th edition IEE Wiring Regulations</span></li>
+    <li><b>2391</b><span>Testing of electrical installations</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Services</p>
+   <h2>Installation &amp; maintenance</h2>
+   <p class="lead">Specialists in the provision of electrical services for industrial, commercial and domestic customers alike, covering initial installation and ongoing maintenance.</p>
+   <div class="sectors">
+    <div class="sec ind"><div class="hd"><h3>Industrial</h3><span>01</span></div><ul><li>Three phase distribution up to 800 amp</li><li>Busbars up to 800 amp</li><li>Hi &amp; low bay LED lighting</li><li>Lighting and metal trunking</li><li>Steel wired armoured cables and cable tray</li><li>Dedicated and general power supplies</li><li>Floor boxes and switch socket outlets</li><li>Compound / car park lighting</li><li>UPS systems</li></ul></div>
+    <div class="sec com"><div class="hd"><h3>Commercial</h3><span>02</span></div><ul><li>Warehouse lighting</li><li>Hi &amp; low bay LED lighting</li><li>Security lighting, photocell, PIR sensors</li><li>Lamp-posts / bollards and car park lighting</li><li>Office and modular lighting</li><li>Office power</li><li>Dado &amp; skirting trunking</li><li>Power / data floor boxes</li><li>Switch socket outlets / ring circuits</li></ul></div>
+    <div class="sec dom"><div class="hd"><h3>Domestic</h3><span>03</span></div><ul><li>Total rewires</li><li>Extensions / alterations</li><li>Consumer units</li><li>Extra power points</li><li>LED, outside and security lighting</li><li>Garden lighting</li><li>Electric showers</li><li>Smoke alarms</li><li>Underfloor heating</li></ul></div>
+   </div>
+   <div class="cert">
+    <div class="ct"><b>Full certification</b><p>Provided across our industrial, commercial and domestic work.</p></div>
+    <div class="ct"><b>EICR</b><p>Electrical Installation Condition Reports.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="acc" id="accreditations">
+  <div class="wrap">
+   <p class="eye">Accreditations</p>
+   <h2>Work you can rely on</h2>
+   <p class="lead">You can be assured of a quality service from our skilled and experienced electricians, and find peace of mind knowing that Goodman Electrical Ltd is fully insured.</p>
+   <div class="badges">
+    <div class="bd"><b>ECA</b><p>ECA members have undergone rigorous inspection of their work and business procedures to ensure technical competence and business ability.</p></div>
+    <div class="bd"><b>ELECSA</b><p>One of our accreditations, alongside the ECA.</p></div>
+    <div class="bd"><b>BS 7671</b><p>All work complies with the 18th edition IEE Wiring Regulations.</p></div>
+    <div class="bd"><b>2391</b><p>Accredited with Electrical Testing of Electrical Installations 2391.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="areas">
+  <div class="wrap">
+   <p class="eye">Areas covered</p>
+   <h2>Sussex, Surrey &amp; around</h2>
+   <p class="lead">Based in Copthorne, West Sussex, we provide electrical services to Sussex, Surrey and the surrounding area, including:</p>
+   <div class="areas"><span>Crawley</span><span>East Grinstead</span><span>Horley</span><span>Horsham</span><span>Redhill</span><span>Copthorne</span></div>
+  </div>
+ </section>
+
+ <section id="contact" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+   <p class="eye">Contact</p>
+   <h2>Get a quote or call out</h2>
+   <div class="cg">
+    <a class="c main" href="tel:+441342714334"><small>Phone</small><strong>01342 714 334</strong></a>
+    <a class="c" href="tel:+447860284677"><small>Mobile</small><strong>07860 284 677</strong></a>
+    <a class="c" href="mailto:phil@goodmanelectrical.co.uk"><small>Email</small><strong style="font-size:26px">phil@<wbr>goodmanelectrical.co.uk</strong></a>
+   </div>
+   <p class="reg">Goodman Electrical Ltd. Registered company 4519736.</p>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Goodman Electrical Ltd.</div></footer>
+</body>
+</html>

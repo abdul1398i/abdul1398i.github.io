@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Southern Counties Roofing Contractors Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--asp:#24272b;--asp2:#30343a;--lead:#6b737a;--verd:#2f8f83;--verd-d:#226d63;--verd-l:#d9eeeb;--bg:#f2f3f1;--ink:#191b1e;--mut:#545a60;--line:#d8dbd8;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--verd);outline-offset:3px}
+h1,h2,h3{font-family:"Saira Condensed",sans-serif;font-weight:800;line-height:.98;text-transform:uppercase;letter-spacing:.005em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--verd-l);color:var(--asp);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--asp);color:#fff;border-bottom:3px solid var(--verd)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{text-decoration:none;line-height:1}
+.brand b{display:block;font:800 23px/1 "Saira Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#9fd6ce;margin-top:4px}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#cfd3d6}
+nav a:hover{color:#9fd6ce}
+.tel{text-decoration:none;font-weight:700;font-size:15px;background:var(--verd);color:#fff;padding:9px 12px;white-space:nowrap}
+.tel:hover{background:var(--verd-d)}
+.hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.06) 1px,transparent 1.5px) 0 0/7px 7px,linear-gradient(160deg,#2c3035,#1c1e21);color:#fff}
+.hero-in{display:grid;gap:30px;padding-top:44px;padding-bottom:54px}
+.hero .k{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#9fd6ce;margin-bottom:14px}
+.hero h1{font-size:clamp(46px,12.5vw,104px)}
+.hero h1 span{color:#7cc9be}
+.hero p{color:#c6cbcf;font-size:18px;max-width:54ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;text-decoration:none;font-weight:700;font-size:16px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.v{background:var(--verd);color:#fff}
+.btn.v:hover{background:var(--verd-d)}
+.btn.g{border:2px solid #5d656d;color:#fff}
+.btn.g:hover{border-color:#9fd6ce}
+.plate{border:2px solid #4a5158;background:rgba(0,0,0,.25);align-self:end}
+.plate div{display:flex;justify-content:space-between;gap:14px;padding:14px 16px;border-bottom:1px solid #3d4349}
+.plate div:last-child{border-bottom:0}
+.plate span{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9aa2a9;padding-top:4px}
+.plate b{font:700 24px/1.1 "Saira Condensed",sans-serif;text-align:right;color:#fff}
+.plate .hd{background:var(--verd);border-bottom:0}
+.plate .hd span{color:#fff}
+section{padding:60px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--verd-d);margin-bottom:8px}
+h2{font-size:clamp(38px,8vw,66px);color:var(--asp)}
+.lead{color:var(--mut);max-width:62ch;margin-top:12px}
+.disc{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+.d{background:var(--white);padding:20px 18px}
+.d h3{font-size:24px;color:var(--asp);display:flex;align-items:center;gap:10px}
+.d h3::before{content:"";width:10px;height:10px;background:var(--verd);flex:none}
+.d p{font-size:14px;color:var(--mut);margin-top:8px;line-height:1.5}
+.extra{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.extra span{background:var(--asp);color:#fff;font-size:14px;padding:6px 12px}
+.cases{background:var(--asp);color:#fff}
+.cases h2{color:#fff}
+.cases .eye{color:#9fd6ce}
+.cases .lead{color:#c6cbcf}
+.cs{display:grid;gap:12px;margin-top:30px;counter-reset:c}
+.case{background:var(--asp2);border-top:4px solid var(--verd);padding:22px 20px;counter-increment:c;position:relative}
+.case::after{content:counter(c,decimal-leading-zero);position:absolute;right:16px;top:14px;font:800 30px/1 "Saira Condensed",sans-serif;color:#454b52}
+.case small{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9fd6ce;margin-bottom:6px}
+.case h3{font-size:28px;margin-bottom:8px;padding-right:44px}
+.case p{color:#c6cbcf;font-size:15px}
+.policy{display:grid;gap:14px;margin-top:30px}
+.pol{background:var(--white);border:1px solid var(--line);padding:24px 20px}
+.pol h3{font-size:30px;color:var(--asp);margin-bottom:8px}
+.pol p{color:var(--mut);font-size:16px}
+.pol ul{list-style:none;margin-top:12px}
+.pol li{padding:8px 0 8px 22px;border-top:1px solid var(--line);font-size:15px;position:relative}
+.pol li::before{content:"";position:absolute;left:0;top:16px;width:10px;height:3px;background:var(--verd)}
+.contact{background:var(--verd);color:#fff}
+.contact h2{color:#fff}
+.contact .eye{color:#d9eeeb}
+.cg{display:grid;gap:12px;margin-top:28px}
+.cc{background:rgba(0,0,0,.18);padding:20px;text-decoration:none;display:block}
+a.cc:hover{background:rgba(0,0,0,.28)}
+.cc small{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#d9eeeb;margin-bottom:4px}
+.cc strong{display:block;font:800 30px/1.1 "Saira Condensed",sans-serif;overflow-wrap:anywhere}
+.cc p{font-size:17px}
+footer{background:var(--ink);color:#9aa2a9;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .disc{grid-template-columns:1fr 1fr}
+ .cs{grid-template-columns:1fr 1fr}
+ .policy{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:1fr 1fr}
+}
+@media (min-width:940px){
+ nav{display:flex}
+ .hero-in{grid-template-columns:1.5fr 1fr;gap:50px;padding-top:84px;padding-bottom:90px}
+ section{padding:90px 0}
+ .disc{grid-template-columns:repeat(4,1fr)}
+ .cs{grid-template-columns:repeat(3,1fr)}
+ .cg{grid-template-columns:1fr 1.3fr 1.3fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Southern Counties Roofing Contractors Ltd, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Southern Counties Roofing Contractors Ltd, home"><b>Southern Counties</b><small>Roofing Contractors Ltd</small></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#cases">Case studies</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="tel" href="tel:+441245241333">01245 241333</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap hero-in">
+   <div>
+    <p class="k">Roofing contractors · Chelmsford, Essex</p>
+    <h1>From a <span>simple repair</span> to contracts up to £2.5m</h1>
+    <p>Incorporated in 1984, we have grown from a relatively small company into a large, well established company with an excellent reputation for quality and service, with a wide client base of organisations throughout Greater London and the surrounding area.</p>
+    <div class="btns">
+     <a class="btn v" href="tel:+441245241333"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Make an enquiry</a>
+     <a class="btn g" href="#cases">View case studies</a>
+    </div>
+   </div>
+   <div class="plate">
+    <div class="hd"><span>At a glance</span></div>
+    <div><span>Incorporated</span><b>1984</b></div>
+    <div><span>Contracts</span><b>Up to £2,500,000</b></div>
+    <div><span>Based</span><b>Essex</b></div>
+    <div><span>Working</span><b>London, Home Counties, East Anglia &amp; the South East</b></div>
+   </div>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Services</p>
+   <h2>Trained, licensed and experienced</h2>
+   <p class="lead">The management team and workforce are fully qualified in all aspects of the roofing industry and the associated construction industry. Our staff and operatives are trained, licensed and experienced in these roofing disciplines:</p>
+   <div class="disc">
+    <div class="d"><h3>Mastic asphalt</h3><p>IKO Permanite, pure asphalt and polymer modified asphalt grades</p></div>
+    <div class="d"><h3>High performance felt</h3><p>Bauder, Esha, Langley, IKO, Marley Gold, Bailey, Pluvitec, Soprema</p></div>
+    <div class="d"><h3>Single ply membranes</h3><p>Sarnafil, Sureweld / Monarplan, Bailey Atlantic</p></div>
+    <div class="d"><h3>Cold applied liquids</h3><p>Kemper Systems, Triflex, Liquid Plastics, Tor Coatings</p></div>
+    <div class="d"><h3>Hot melts</h3><p>IKO Permanaquik</p></div>
+    <div class="d"><h3>Slating and tiling</h3><p>Redland, Marley Eternit, SSQ natural slate, Welsh Slate, Keymer hand made clay tiles</p></div>
+    <div class="d"><h3>Metal work</h3><p>Lead, copper, stainless steel and zinc work</p></div>
+    <div class="d"><h3>Industrial roofing &amp; cladding</h3><p>Trim Form, Decra, Bitmec, Redland, Kami, Speedeck</p></div>
+   </div>
+   <p class="lead" style="margin-top:26px">With our experience, industry knowledge and reliable sub-contractors we also offer the full services of roofing and associated works:</p>
+   <div class="extra"><span>Flat to pitch conversions</span><span>Rainwater systems</span><span>Fascias and soffits</span><span>Handrail and Mansafe systems</span><span>Brickwork repairs</span><span>Render repairs</span><span>Carpentry</span><span>Scaffolding</span></div>
+  </div>
+ </section>
+
+ <section class="cases" id="cases">
+  <div class="wrap">
+   <p class="eye">Case studies</p>
+   <h2>Selected projects</h2>
+   <p class="lead">The size of contracts has never been a governing factor in our attitude towards seeking and carrying out works.</p>
+   <div class="cs">
+    <div class="case"><small>Henley-on-Thames</small><h3>Laura Ashley</h3><p>A new-build green roof on a busy high street in a conservation area, with tiling, leadwork and rooflight installation.</p></div>
+    <div class="case"><small>Asphalt</small><h3>Charlwood House</h3><p>Existing system stripped in full, then a full asphalt system with tapered insulation, and the paving slabs re-installed.</p></div>
+    <div class="case"><small>Chelmsford</small><h3>Melbourne Court</h3><p>Complete renovation of this landmark building: extensive asphalt works, metal cladded fascias and a re-enforced liquid system.</p></div>
+    <div class="case"><small>Re-roofing</small><h3>Conybeare House</h3><p>Removal and replacement of all roof coverings: slated pitched roofs, lead and copper clad dormers, lead flat roofs and gutters.</p></div>
+    <div class="case"><small>Newham</small><h3>2-16 Warrior Square</h3><p>A flat to pitch conversion with timber trusses and a concrete interlocking tile finish.</p></div>
+    <div class="case"><small>North London</small><h3>The Weymarks Estate</h3><p>A flat to pitch conversion using a metal truss system with a metal tiled finish, plus fascias, soffits and rainwater goods.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="wrap">
+   <p class="eye">About us</p>
+   <h2>Safe sites, responsible roofing</h2>
+   <p class="lead">Although based in Essex, our area of operations extends throughout Greater London and the Home Counties, East Anglia and the South East. We also undertake contracts on a nationwide basis for specific customer requirements.</p>
+   <div class="policy">
+    <div class="pol"><h3>Health and safety</h3><p>Of paramount importance in all the work we undertake.</p><ul><li>Health and safety inspections by the management team on all works</li><li>A specific risk assessment for every job, with issues solved before work starts</li><li>We employ a health and safety consultant, McCormack Benson Health and Safety Ltd</li><li>Regular management meetings to discuss and action any issues</li></ul></div>
+    <div class="pol"><h3>Environment</h3><p>Fully committed to reducing the impact of our carbon footprint.</p><ul><li>Every step taken to avoid disruption to nearby natural environments</li><li>Reduced material wastage through recycling and other techniques</li><li>Environmentally friendly products used or suggested where possible</li><li>Car sharing and alternative transport where possible</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="eye">Contact us</p>
+   <h2>Make an enquiry</h2>
+   <div class="cg">
+    <a class="cc" href="tel:+441245241333"><small>Telephone</small><strong>01245 241333</strong></a>
+    <a class="cc" href="mailto:info@southerncountiesroofing.com"><small>Email</small><strong style="font-size:24px">info@<wbr>southerncountiesroofing.com</strong></a>
+    <div class="cc"><small>Address</small><p>Southern Counties Roofing Contractors<br>36 Church Street, Chelmsford, Essex CM2&nbsp;7HY</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Southern Counties Roofing Contractors Ltd.</div></footer>
+</body>
+</html>
