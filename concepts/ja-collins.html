@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>J.A. Collins Ltd – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Overpass+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bp:#123a63;--bp2:#0d2d4e;--bp3:#1a4a7a;--grid:rgba(160,200,240,.13);--cu:#d9823b;--cu-d:#b8661f;--paper:#f2f5f8;--white:#fff;--ink:#11263b;--mut:#506274;--line:#d6dee7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.62 "Jost",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:-.01em}
+.mono{font-family:"Overpass Mono",ui-monospace,monospace}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--white);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+.bpbg{background-color:var(--bp);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(rgba(160,200,240,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(160,200,240,.06) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px}
+header{color:#fff;border-bottom:1px solid rgba(160,200,240,.25)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:38px;height:38px;flex:none;color:var(--cu)}
+.brand b{display:block;font-size:20px;font-weight:700;letter-spacing:.02em;line-height:1}
+.brand small{display:block;font:500 10px "Overpass Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#a9c3dd;margin-top:4px}
+nav{display:none;gap:26px;font-weight:500;font-size:16px}
+nav a{text-decoration:none;color:#cfe0f0}
+nav a:hover{color:var(--cu)}
+.hcall{text-decoration:none;font:600 14px "Overpass Mono",monospace;color:var(--bp2);background:#fff;padding:9px 11px;border-radius:4px;white-space:nowrap}
+.hcall:hover{background:var(--cu);color:#fff}
+.hero{color:#fff}
+.hero .wrap{padding-top:44px;padding-bottom:56px;display:grid;gap:36px}
+.tag{display:inline-block;font:600 12px "Overpass Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--cu);border:1px solid var(--cu);padding:5px 10px;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,9.4vw,70px);font-weight:600}
+.hero h1 span{color:var(--cu)}
+.hero p{color:#cfe0f0;font-size:18px;max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:4px;text-decoration:none;font-weight:600;font-size:17px}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.c{background:var(--cu);color:#fff}
+.btn.c:hover{background:var(--cu-d)}
+.btn.o{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn.o:hover{background:#fff;color:var(--bp2)}
+.dwg{border:1.5px solid rgba(160,200,240,.5);padding:18px;position:relative;max-width:440px}
+.dwg svg{display:block;width:100%;height:auto}
+.dwg .tb{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid rgba(160,200,240,.5);margin:14px -18px -18px;font:500 11px/1.3 "Overpass Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:#a9c3dd}
+.dwg .tb span{padding:9px 12px;border-right:1.5px solid rgba(160,200,240,.5)}
+.dwg .tb span:last-child{border-right:0}
+.dwg .tb b{display:block;color:#fff;font-weight:600;font-size:13px}
+.reg{background:var(--white);border-bottom:1px solid var(--line)}
+.reg ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.reg li{padding:18px 10px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.reg li:nth-child(2n){border-right:0}
+.reg b{display:block;font-size:24px;font-weight:700;color:var(--bp);line-height:1}
+.reg span{display:block;font-size:13px;color:var(--mut);line-height:1.35;margin-top:6px}
+section{padding:60px 0}
+.lab{font:600 12px "Overpass Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cu-d);margin-bottom:10px}
+h2{font-size:clamp(30px,6.4vw,50px);color:var(--bp2);max-width:20ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:14px}
+.circ{display:grid;gap:0;margin-top:32px;border:1px solid var(--line);background:var(--white)}
+.cx{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:20px 18px;border-bottom:1px solid var(--line)}
+.cx:last-child{border-bottom:0}
+.cx i{grid-row:span 2;font:600 13px/52px "Overpass Mono",monospace;font-style:normal;text-align:center;width:52px;height:52px;border-radius:50%;border:2px solid var(--bp);color:var(--bp)}
+.cx h3{font-size:22px;color:var(--bp2)}
+.cx p{color:var(--mut);font-size:16px}
+.cdm{margin-top:16px;background:var(--bp2);color:#cfe0f0;padding:20px;font-size:16px;border-left:4px solid var(--cu)}
+.cdm b{color:#fff}
+.test{color:#fff}
+.test h2{color:#fff}
+.test .lab{color:var(--cu)}
+.test .lead{color:#cfe0f0}
+.tgrid{display:grid;gap:14px;margin-top:32px}
+.tc{background:rgba(13,45,78,.85);border:1px solid rgba(160,200,240,.3);padding:22px 20px}
+.tc small{display:block;font:600 12px "Overpass Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--cu);margin-bottom:8px}
+.tc h3{font-size:22px;margin-bottom:8px}
+.tc p{color:#cfe0f0;font-size:16px}
+.hist{display:grid;gap:30px}
+.tl{list-style:none;margin-top:8px}
+.tl li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:18px 0;border-top:1px dashed #b7c6d6}
+.tl li:last-child{border-bottom:1px dashed #b7c6d6}
+.tl b{font:600 26px/1 "Overpass Mono",monospace;color:var(--cu-d)}
+.tl p{color:var(--ink);font-size:16px}
+.cgrid{display:grid;gap:12px;margin-top:30px}
+.cc{background:var(--white);border:1px solid var(--line);padding:20px;text-decoration:none;display:block;border-top:4px solid var(--bp)}
+a.cc:hover{border-top-color:var(--cu)}
+.cc small{display:block;font:600 12px "Overpass Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--cu-d);margin-bottom:6px}
+.cc strong{display:block;font-size:26px;font-weight:600;color:var(--bp2);overflow-wrap:anywhere;line-height:1.2}
+.cc p{font-size:17px}
+.cc .q{margin-top:10px;font-size:15px;color:var(--mut)}
+footer{background:var(--bp2);color:#9fb6cc;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .reg ul{grid-template-columns:repeat(4,1fr)}
+ .reg li{border-bottom:0}
+ .reg li:nth-child(2n){border-right:1px solid var(--line)}
+ .reg li:last-child{border-right:0}
+ .circ{grid-template-columns:1fr 1fr}
+ .cx:nth-child(odd){border-right:1px solid var(--line)}
+ .tgrid{grid-template-columns:1fr 1fr}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero .wrap{grid-template-columns:1.3fr 1fr;align-items:center;padding-top:88px;padding-bottom:96px;gap:56px}
+ section{padding:92px 0}
+ .tgrid{grid-template-columns:repeat(3,1fr)}
+ .hist{grid-template-columns:1fr 1fr;gap:56px}
+ .cgrid{grid-template-columns:1fr 1.4fr 1.2fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for J.A. Collins Ltd, made by Abdul R. This isn't your live website.</div>
+
+<div class="bpbg">
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="J.A. Collins Ltd, home"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M22 7l-8 15h7l-3 11 9-16h-7z" fill="currentColor" stroke="none"/></svg><span><b>J.A. Collins Ltd</b><small>Electrical Engineers &amp; Contractors</small></span></a>
+  <nav aria-label="Main"><a href="#work">Work undertaken</a><a href="#testing">Testing</a><a href="#history">History</a><a href="#contact">Contact</a></nav>
+  <a class="hcall" href="tel:+441603810899">01603 810899</a>
+ </div>
+</header>
+
+<div class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <span class="tag">Established 1950</span>
+   <h1>Electrical engineers &amp; <span>contractors</span> in Norfolk</h1>
+   <p>A family business since 1950. Domestic, commercial, industrial and agricultural electrical work, plus inspection and testing, from our base at Great Melton.</p>
+   <div class="btns">
+    <a class="btn c" href="tel:+441603810899"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Free quote: 01603 810899</a>
+    <a class="btn o" href="#work">Work we undertake</a>
+   </div>
+  </div>
+  <div class="dwg" aria-hidden="true">
+   <svg viewBox="0 0 400 210" fill="none" stroke="#cfe0f0" stroke-width="2" stroke-linecap="round">
+    <path d="M20 40h90M150 40h80M270 40h110M380 40v130H20V40"/>
+    <path d="M110 30l40 10-40 10z" stroke="#d9823b"/>
+    <circle cx="250" cy="40" r="20"/><path d="M236 26l28 28M264 26l-28 28"/>
+    <path d="M20 100h60M120 100h50M210 100h170"/>
+    <rect x="80" y="88" width="40" height="24"/>
+    <path d="M170 88v24M178 92v16M186 88v24M194 92v16M202 88v24" stroke="#d9823b"/>
+    <circle cx="300" cy="170" r="14"/><path d="M290 170h20M300 160v20"/>
+    <circle cx="80" cy="170" r="5" fill="#cfe0f0"/><circle cx="160" cy="170" r="5" fill="#cfe0f0"/><circle cx="20" cy="100" r="5" fill="#cfe0f0"/><circle cx="380" cy="100" r="5" fill="#cfe0f0"/>
+   </svg>
+   <div class="tb"><span>Drawing<b>J.A. Collins Ltd</b></span><span>Est.<b>1950</b></span></div>
+  </div>
+ </div>
+</div>
+</div>
+
+<main>
+ <div class="reg">
+  <div class="wrap">
+   <ul>
+    <li><b>ECA</b><span>Electrical Contractors' Association member</span></li>
+    <li><b>NICEIC</b><span>Member, including Part P</span></li>
+    <li><b>JIB</b><span>Joint Industry Board registered</span></li>
+    <li><b>Free</b><span>No obligation quotations</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="work">
+  <div class="wrap">
+   <p class="lab">01 / Work undertaken</p>
+   <h2>From rewires to grain driers</h2>
+   <p class="lead">We provide free, no obligation quotations for electrical work of every kind, across homes, businesses, factories and farms.</p>
+   <div class="circ">
+    <div class="cx"><i>DOM</i><h3>Domestic</h3><p>New installations and rewiring.</p></div>
+    <div class="cx"><i>COM</i><h3>Commercial</h3><p>New installations, shop refits and maintenance.</p></div>
+    <div class="cx"><i>IND</i><h3>Industrial</h3><p>Factory installations and maintenance.</p></div>
+    <div class="cx"><i>AGR</i><h3>Agricultural</h3><p>All farm installations, grain driers and maintenance.</p></div>
+    <div class="cx"><i>FIRE</i><h3>Fire alarms</h3><p>Fire alarm installations.</p></div>
+    <div class="cx"><i>EML</i><h3>Emergency lighting</h3><p>Emergency lighting installations.</p></div>
+   </div>
+   <p class="cdm"><b>Paperwork sorted.</b> We can provide all CDM documentation where required, together with method statements, generic risk assessments and all necessary health and safety file documentation.</p>
+  </div>
+ </section>
+
+ <section class="test bpbg" id="testing">
+  <div class="wrap">
+   <p class="lab">02 / Testing &amp; inspection</p>
+   <h2>Inspected, tested and certified</h2>
+   <p class="lead">We carry out inspection and testing of fixed electrical installations, and portable appliance testing, with the right certificates for each.</p>
+   <div class="tgrid">
+    <div class="tc"><small>Fixed installations</small><h3>Inspection &amp; testing</h3><p>National inspection council electrical installation certificates and periodic inspection reports.</p></div>
+    <div class="tc"><small>PAT</small><h3>Portable appliance testing</h3><p>Portable appliance testing, with appropriate certificates provided.</p></div>
+    <div class="tc"><small>ECA</small><h3>Guarantee &amp; bond</h3><p>We have the ECA guarantee of work and the ECA bond, covering compliance of members' work with relevant standards and regulations, and the final completion of works.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="history">
+  <div class="wrap hist">
+   <div>
+    <p class="lab">03 / Our history</p>
+    <h2>Three generations, one family firm</h2>
+    <p class="lead">J.A. Collins was established in 1950 by John Collins, and has been run by the family ever since. We are fortunate to still carry out electrical work for some long-standing, loyal customers.</p>
+   </div>
+   <ul class="tl">
+    <li><b>1950</b><p>Established by John Collins.</p></li>
+    <li><b>1966</b><p>Became a limited company when his son, Brian Collins, took over the running of the business.</p></li>
+    <li><b>Then</b><p>On Brian's retirement, his daughter and son-in-law took on the running of the business.</p></li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="contact" style="background:var(--white);border-top:1px solid var(--line)">
+  <div class="wrap">
+   <p class="lab">04 / Contact</p>
+   <h2>Ask for a free quotation</h2>
+   <div class="cgrid">
+    <a class="cc" href="tel:+441603810899"><small>Telephone</small><strong>01603 810899</strong></a>
+    <a class="cc" href="mailto:enquiries@jacollinsltd.co.uk"><small>Email</small><strong style="font-size:21px">enquiries@<wbr>jacollinsltd.co.uk</strong></a>
+    <div class="cc"><small>Address</small><p>J.A. Collins Ltd<br>3 Hall Farm Barn, Pockthorpe Road, Great Melton, Norwich NR9&nbsp;3BW</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of J.A. Collins Ltd.</div></footer>
+</body>
+</html>

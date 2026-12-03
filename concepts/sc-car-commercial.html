@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>S&amp;C Car and Commercial Repairs – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;0,800;1,800&family=Asap:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gr:#14161b;--gr2:#1d2027;--gr3:#2a2e37;--blue:#2f6bff;--blue-d:#1f52d6;--ice:#eaf0ff;--red:#e8353b;--ink:#14161b;--mut:#5a606c;--line:#e1e4ea;--bg:#f5f6f8;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Asap",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:"Exo 2",system-ui,sans-serif;line-height:1.04;letter-spacing:-.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.note{background:var(--ice);color:var(--gr);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid #cfdafc}
+header{background:var(--gr);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo i{font:italic 800 26px/1 "Exo 2",sans-serif;background:var(--blue);color:#fff;padding:7px 10px 8px;transform:skewX(-10deg);display:inline-block}
+.logo span{font:700 13px/1.15 "Exo 2",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#c6cbd6}
+nav{display:none;gap:26px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:#c6cbd6}
+nav a:hover{color:#fff}
+.hcall{text-decoration:none;font:700 15px "Exo 2",sans-serif;background:var(--red);color:#fff;padding:9px 13px;white-space:nowrap;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.hcall:hover{background:#c8242a}
+.hero{background:var(--gr);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:-20px;right:-20px;bottom:0;height:12px;background:linear-gradient(90deg,var(--blue) 0 62%,transparent 62% 66%,var(--red) 66%);transform:skewX(-18deg)}
+.hero .wrap{position:relative;padding-top:46px;padding-bottom:54px}
+.since{display:inline-flex;align-items:center;gap:10px;font:700 13px "Exo 2",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9fb6ff;margin-bottom:16px}
+.since::before{content:"";width:26px;height:3px;background:var(--red)}
+.hero h1{font-size:clamp(36px,9.4vw,74px);font-weight:800;max-width:13ch}
+.hero h1 em{font-style:italic;color:var(--blue)}
+.hero p{color:#c6cbd6;font-size:18px;max-width:50ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;text-decoration:none;font:700 17px "Exo 2",sans-serif;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.b{background:var(--blue);color:#fff}
+.btn.b:hover{background:var(--blue-d)}
+.btn.w{background:#fff;color:var(--gr)}
+.btn.w:hover{background:var(--ice)}
+.approved{background:var(--gr2);border-top:1px solid var(--gr3)}
+.approved .wrap{padding-top:18px;padding-bottom:18px}
+.approved p{font:700 12px "Exo 2",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8d94a3;margin-bottom:10px}
+.approved ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.approved li{border:1px solid var(--gr3);background:var(--gr);color:#fff;padding:10px 12px;font:700 15px/1.2 "Exo 2",sans-serif}
+.approved li small{display:block;font:500 12px "Asap",sans-serif;color:#9fb6ff;margin-top:2px}
+section{padding:60px 0}
+.eye{font:700 13px "Exo 2",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--blue-d);margin-bottom:10px}
+h2{font-size:clamp(30px,6.4vw,50px);font-weight:800;max-width:20ch}
+.lead{color:var(--mut);max-width:60ch;margin-top:14px}
+.tiles{display:grid;gap:14px;margin-top:32px}
+.t{background:var(--white);border:1px solid var(--line);padding:24px 22px;position:relative;overflow:hidden}
+.t::after{content:"";position:absolute;left:0;top:0;width:56px;height:4px;background:var(--blue)}
+.t svg{width:34px;height:34px;color:var(--blue);margin-bottom:12px}
+.t h3{font-size:25px;font-weight:800;margin-bottom:8px}
+.t p{color:var(--mut);font-size:16px}
+.t ul{list-style:none;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+.t li{background:var(--bg);border:1px solid var(--line);font-size:14px;padding:4px 10px}
+.dark{background:var(--gr);color:#fff}
+.dark .eye{color:#9fb6ff}
+.dark .lead{color:#b3b9c5}
+.bs{display:grid;gap:28px;margin-top:32px}
+.perks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.perks li{background:var(--gr2);border:1px solid var(--gr3);padding:16px 14px;font:700 17px/1.2 "Exo 2",sans-serif}
+.perks li b{display:block;color:var(--blue);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.fine{font-size:13px;color:#8d94a3;margin-top:10px}
+.why{background:var(--gr2);border-left:4px solid var(--red);padding:24px 22px}
+.why h3{font-size:24px;font-weight:800;margin-bottom:10px}
+.why p{color:#c6cbd6;font-size:16px;margin-bottom:12px}
+.why ul{list-style:none;display:grid;gap:9px}
+.why li{display:flex;gap:10px;font-size:15px;color:#e6e9ef}
+.why li::before{content:"";flex:none;width:10px;height:10px;margin-top:7px;background:var(--blue);transform:skewX(-14deg)}
+.rec{display:grid;gap:22px;align-items:center}
+.rec ol{list-style:none;display:grid;gap:10px;counter-reset:r}
+.rec li{counter-increment:r;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;background:var(--white);border:1px solid var(--line);padding:14px 16px;font-size:16px}
+.rec li::before{content:counter(r);font:800 22px/44px "Exo 2",sans-serif;text-align:center;background:var(--ice);color:var(--blue-d)}
+.cbox{background:var(--blue);color:#fff;padding:30px 22px;display:grid;gap:22px}
+.cbox h2{color:#fff}
+.cbox .lead{color:#dfe7ff}
+.cl{display:grid;gap:12px}
+.ci{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:16px 18px;text-decoration:none;display:block}
+a.ci:hover{background:rgba(255,255,255,.18)}
+.ci small{display:block;font:700 12px "Exo 2",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#cfdcff;margin-bottom:4px}
+.ci strong{display:block;font:800 26px/1.15 "Exo 2",sans-serif;overflow-wrap:anywhere}
+.ci p{font-size:17px}
+.ci .sm{font-size:18px}
+footer{background:var(--gr);color:#8d94a3;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+@media (min-width:640px){
+ .approved ul{grid-template-columns:repeat(4,1fr)}
+ .tiles{grid-template-columns:1fr 1fr}
+ .cl{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .logo span{font-size:15px}
+ .hero::before{left:auto;right:40px;top:0;bottom:0;height:auto;width:420px;background:linear-gradient(90deg,var(--blue) 0 34%,transparent 34% 46%,var(--red) 46% 58%,transparent 58%);opacity:.9}
+ .hero .wrap{padding-top:96px;padding-bottom:104px}
+ section{padding:92px 0}
+ .tiles{grid-template-columns:repeat(4,1fr)}
+ .bs{grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ .rec{grid-template-columns:1fr 1fr;gap:56px}
+ .cbox{grid-template-columns:1fr 1.3fr;padding:48px;align-items:center}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for S&amp;C Car and Commercial Repairs, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="S&amp;C Car and Commercial Repairs, home"><i aria-hidden="true">S&amp;C</i><span>Car &amp; Commercial<br>Repairs</span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#bodyshop">Body shop</a><a href="#recovery">Recovery</a><a href="#contact">Contact</a></nav>
+  <a class="hcall" href="tel:+441502515765">01502 515765</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <p class="since">Lowestoft &middot; Established 1982</p>
+   <h1>MOTs, servicing &amp; <em>accident repair</em></h1>
+   <p>Whether your car or light commercial vehicle needs an MOT test, service or accident repair, don't hesitate to call us for a free quotation. Conscientious staff, up to date methods and equipment, and a wealth of experience.</p>
+   <div class="btns">
+    <a class="btn b" href="tel:+441502515765"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call for a free quote</a>
+    <a class="btn w" href="#services">What we do</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="approved">
+  <div class="wrap">
+   <p>Approved accident repair centre</p>
+   <ul>
+    <li>Renault<small>Approved bodyshop</small></li>
+    <li>Honda<small>Approved bodyshop</small></li>
+    <li>Dacia<small>Approved bodyshop</small></li>
+    <li>Insurance<small>Approved company</small></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Our services</p>
+   <h2>Cars, 4x4s and vans, all makes</h2>
+   <p class="lead">When you entrust S&amp;C to carry out repairs on your vehicle, you can be sure your vehicle is in good hands. All staff work to the highest standard.</p>
+   <div class="tiles">
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><h3>MOT testing</h3><p>A fair and impartial MOT test on all makes of cars and vans. If defects need putting right, our modern, well-equipped workshop can carry out the repair for you.</p></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg><h3>Servicing &amp; repairs</h3><p>Carried out by highly trained technicians, so your vehicle is maintained to manufacturers' recommendations.</p><ul><li>Clutch replacement</li><li>Brakes</li><li>Steering &amp; suspension</li><li>Cambelt changes</li><li>Diagnostics</li><li>Air conditioning</li><li>Tyres supplied &amp; fitted</li><li>Wheel alignment</li></ul></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-3l2-5h14l2 5v3zM3 16h18M7 16v2M17 16v2M6 12h12"/></svg><h3>Body shop</h3><p>Whether your car, van or motorcycle has a small stone chip or needs a major accident repair, you can rest assured when you choose us.</p></div>
+    <div class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><h3>Recovery</h3><p>A local recovery service: we can collect your vehicle if it's accident damaged, won't start, or you just need a simple collection and drop off.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="dark" id="bodyshop">
+  <div class="wrap">
+   <p class="eye">The body shop</p>
+   <h2>S&amp;C Accident Repair Centre</h2>
+   <p class="lead">The latest technology used alongside highly skilled people. Computerised estimating and paint mixing mean you get the best results at the correct price.</p>
+   <div class="bs">
+    <div>
+     <ul class="perks">
+      <li><b>Paint</b>5 year paint guarantee</li>
+      <li><b>Estimates</b>Free estimates**</li>
+      <li><b>While you wait</b>Free loan car**</li>
+      <li><b>Any vehicle</b>All makes repaired</li>
+      <li><b>Finish</b>Water based paint</li>
+      <li><b>Pricing</b>Audatex estimating</li>
+     </ul>
+     <p class="fine">** Subject to terms and conditions.</p>
+    </div>
+    <div class="why">
+     <h3>It's your choice who repairs your car</h3>
+     <p>If you have the misfortune to be involved in an accident, you, and not your insurer, are entirely free to choose where your bodywork repairs are carried out. As an approved bodyshop for Renault, Honda &amp; Dacia, choosing us means:</p>
+     <ul>
+      <li>A bodyshop that specialises in repairing Honda, Renault &amp; Dacia vehicles</li>
+      <li>Only genuine replacement parts, to maintain your vehicle's safety and integrity</li>
+      <li>We keep you updated at all times during the repair</li>
+      <li>Your vehicle's residual value is maximised</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="recovery">
+  <div class="wrap rec">
+   <div>
+    <p class="eye">Recovery</p>
+    <h2>Stuck? We can collect your vehicle</h2>
+    <p class="lead">Please contact us to discuss whether we can recover your vehicle for you, and for pricing. Subject to conditions.</p>
+   </div>
+   <ol>
+    <li>Your vehicle is accident damaged and unsafe to be driven</li>
+    <li>Your vehicle won't start or has developed drivability concerns</li>
+    <li>You need a simple collection and drop off service</li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="contact" style="padding-top:0">
+  <div class="wrap">
+   <div class="cbox">
+    <div>
+     <p class="eye" style="color:#cfdcff">Contact S&amp;C</p>
+     <h2>Call us for a free quotation</h2>
+     <p class="lead">We are happy to answer any queries and comments you may have about S&amp;C or the services we offer.</p>
+    </div>
+    <div class="cl">
+     <a class="ci" href="tel:+441502515765"><small>Telephone</small><strong>01502 515765</strong></a>
+     <a class="ci" href="mailto:enquiries@sccarcommercialrepair.co.uk"><small>Email</small><strong class="sm">enquiries@<wbr>sccarcommercialrepair.co.uk</strong></a>
+     <div class="ci" style="grid-column:1/-1"><small>Find us</small><p>S&amp;C Car and Commercial Repairs Limited<br>21-29 Raglan Street, Lowestoft, Suffolk, NR32&nbsp;2JP</p></div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of S&amp;C Car and Commercial Repairs.</div></footer>
+</body>
+</html>
