@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NaJLaGiVOXPZLkt3WHz4AelXXSl8hCH8btshNbyBpOg=' 'sha256-BQUmiT7ENkJjGnr21WAIkpOcxpShpXTukR4CPdOegws='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NaJLaGiVOXPZLkt3WHz4AelXXSl8hCH8btshNbyBpOg=' 'sha256-BQUmiT7ENkJjGnr21WAIkpOcxpShpXTukR4CPdOegws=' 'sha256-3hZ4c88I0RirBfKpw9cjT7REhkRNvMyIA46ANzP4snQ='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Front Door Web builds fast, phone-friendly websites for UK small businesses. Live in 48 hours, and you only pay when you're happy.">
 <title>Front Door Web | Websites for local businesses</title>
@@ -29,7 +29,7 @@
     --accent:#ff7043; --accent-ink:#140a05; --chip:#212b3d; color-scheme:dark }
 
   * { box-sizing:border-box; }
-  body { background:var(--bg); color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.6; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.6; }
   .wrap { max-width:1120px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
   h1, h2, h3 { font-family:var(--display); line-height:1.05; text-wrap:balance; margin:0; }
   p { margin:0; }
@@ -46,7 +46,6 @@
   nav { display:flex; gap:20px; font-weight:500; }
   nav a { text-decoration:none; color:var(--muted); } nav a:hover { color:var(--ink); }
 
-  .hero .wrap { padding-block:48px 40px; display:grid; gap:20px; }
   .hero h1 { font-size:clamp(2.4rem, 7vw, 4.8rem); font-weight:700; max-width:14ch; }
   .hero h1 em { font-style:normal; color:var(--accent); }
   .hero p.lead { font-size:1.15rem; color:var(--muted); max-width:56ch; }
@@ -121,22 +120,115 @@
   .reel ul { margin:0; padding-left:1.1em; display:grid; gap:6px; color:var(--muted); }
   .reel .copy { display:grid; gap:16px; max-width:60ch; }
 
+  /* Sticky glass header */
+  header { position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--bg) 84%, transparent); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:1px solid color-mix(in srgb, var(--line) 70%, transparent); }
+  section[id], main [id] { scroll-margin-top:76px; }
+
+  /* Cinematic hero: the front door opens as you scroll, then the camera flies through it.
+     JS sets --door (0→1 open), --zoom (0→1 fly-through) and --fade (0→1 copy away) from scroll. */
+  :root { --door-wood:#1f3a5f; --door-dark:#142843; --brass:#e0a64b; --wall:#e7e2da; --wall-line:#d8d1c6; --frame:#fbfaf7; --glow:#ffd9a8; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --door-wood:#24477a; --door-dark:#172f52; --wall:#1b2333; --wall-line:#232d40; --frame:#2b3549; --glow:#ffb36b; } }
+  :root[data-theme="dark"] { --door-wood:#24477a; --door-dark:#172f52; --wall:#1b2333; --wall-line:#232d40; --frame:#2b3549; --glow:#ffb36b; }
+  .cine { --door:0; --zoom:0; --fade:0; height:250vh; position:relative; padding:0; }
+  .cine-stage { position:sticky; top:0; height:100vh; height:100svh; overflow:hidden; display:grid; align-items:center; padding-top:64px; }
+  .cine-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:32px; align-items:center; width:100%; }
+  .cine-copy { display:grid; gap:20px; opacity:calc(1 - var(--fade)); transform:translateX(calc(var(--fade) * -48px)); }
+  .door-scene { display:grid; place-items:center; height:min(72vh, 620px); }
+  .house { position:relative; height:100%; aspect-ratio:.78; max-width:100%; border-radius:18px 18px 6px 6px;
+    background:repeating-linear-gradient(0deg, var(--wall) 0 22px, var(--wall-line) 22px 24px), var(--wall);
+    transform:scale(calc(1 + var(--zoom) * var(--zoom) * 14)); transform-origin:50% 60%; will-change:transform; }
+  .frame { position:absolute; left:19%; right:19%; top:9%; bottom:9%; background:var(--frame); border-radius:999px 999px 4px 4px / 120px 120px 4px 4px; padding:5% 6% 0; display:grid; grid-template-rows:20% 1fr; gap:3%; box-shadow:0 18px 40px -18px rgb(0 0 0 / .35); }
+  .fan { border-radius:999px 999px 0 0; background:repeating-conic-gradient(from -90deg at 50% 100%, color-mix(in srgb, var(--glow) calc(30% + var(--door) * 60%), #9fb4cc) 0 9deg, var(--frame) 9deg 11deg); }
+  .opening { position:relative; perspective:900px; background:radial-gradient(ellipse at 50% 45%, var(--glow), var(--bg) 78%); overflow:visible; }
+  .inside { position:absolute; inset:0; display:grid; place-content:center; text-align:center; gap:4px; padding:8px; opacity:clamp(0, calc(1 - var(--zoom) * 2.2), 1); }
+  .inside b { font-family:var(--display); font-size:clamp(1rem, 2.6vw, 1.6rem); color:#2a1a08; }
+  .inside span { font-size:clamp(.55rem, 1.2vw, .8rem); color:#5b4126; }
+  .inside .addr { font-family:var(--mono); background:rgb(255 255 255 / .7); border-radius:999px; padding:2px 8px; justify-self:center; margin-bottom:4px; }
+  .door { position:absolute; inset:0; transform-origin:0 50%; transform:rotateY(calc(var(--door) * 108deg)); transform-style:preserve-3d;
+    background:linear-gradient(90deg, var(--door-dark), var(--door-wood) 12%, var(--door-wood) 88%, var(--door-dark)); border-radius:3px; padding:12% 11%; box-shadow:inset 0 0 0 3px rgb(0 0 0 / .18); }
+  .panels { height:100%; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1.6fr; gap:10%; }
+  .panels i { border-radius:3px; box-shadow:inset 3px 3px 0 rgb(255 255 255 / .08), inset -3px -3px 0 rgb(0 0 0 / .25); }
+  .plaque { position:absolute; top:5%; left:50%; translate:-50% 0; font-family:var(--display); font-weight:700; font-size:clamp(.7rem, 1.6vw, 1rem); color:var(--door-dark); background:var(--brass); border-radius:4px; padding:0 6px; }
+  .letterbox { position:absolute; left:30%; right:30%; top:44%; height:3.5%; background:var(--brass); border-radius:2px; }
+  .knob { position:absolute; right:12%; top:52%; width:7%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle at 35% 35%, #fff3d6, var(--brass) 55%, #8a5a16); }
+  .step { position:absolute; left:14%; right:14%; bottom:4%; height:5%; background:var(--frame); border-radius:3px; box-shadow:0 6px 14px -8px rgb(0 0 0 / .4); }
+  .spill { position:absolute; left:19%; right:19%; bottom:-6%; height:16%; background:radial-gradient(ellipse at 50% 0%, var(--glow), transparent 70%); opacity:calc(var(--door) * .9); pointer-events:none; }
+  .cine-stage::after { content:""; position:absolute; inset:0; background:var(--bg); pointer-events:none; opacity:clamp(0, calc((var(--zoom) - .55) * 2.4), 1); } /* the light dissolves into the page */
+  .scroll-hint { position:absolute; bottom:18px; left:50%; translate:-50% 0; font-family:var(--mono); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); opacity:calc(1 - var(--door) * 3); }
+
+  /* 3D websites: vertical scroll moves the steps sideways, like a road, and ticks a day counter */
+  .journey { --jp:0; height:300vh; position:relative; padding:0; }
+  .journey-stage { position:sticky; top:0; height:100vh; height:100svh; overflow:hidden; display:grid; grid-template-columns:minmax(0,1fr); align-content:center; gap:28px; padding-top:64px; }
+  .journey-head { width:100%; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:16px 32px; }
+  .journey-head .sec-head { margin:0; min-width:0; }
+  @media (max-width:760px) { .journey-head { grid-template-columns:minmax(0,1fr); } }
+  .daybar { display:grid; gap:8px; min-width:200px; }
+  .daybar b { color:var(--accent); font-weight:500; font-variant-numeric:tabular-nums; }
+  .bar { height:4px; background:var(--line); border-radius:4px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:calc(var(--jp) * 100%); background:var(--accent); }
+  .track { list-style:none; margin:0; display:flex; gap:20px; width:max-content; padding:0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, calc((100vw - 1120px) / 2 + 16px));
+    transform:translateX(calc(var(--jp) * var(--shift, 0px) * -1)); will-change:transform; }
+  .track li { width:min(78vw, 400px); background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:26px; display:grid; gap:10px; align-content:start; min-height:240px; }
+  .track li .label { color:var(--accent); }
+  .track h3 { font-size:1.35rem; }
+  .track li p:last-child { color:var(--muted); }
+
+  @media (max-width:760px) {
+    .cine-grid { grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr); gap:12px; height:100%; padding-block:16px 40px; }
+    .cine-stage { align-items:stretch; }
+    .cine .facts, .cine .lead { display:none; }
+    .door-scene { height:100%; min-height:0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cine, .journey { height:auto; }
+    .cine-stage, .journey-stage { position:relative; height:auto; padding-block:64px 32px; }
+    .cine { --door:.28; }
+    .door-scene { height:min(60vh, 520px); }
+    .cine .facts, .cine .lead { display:flex; } .cine .lead { display:block; }
+    .scroll-hint, .daybar { display:none; }
+    .track { width:auto; max-width:1120px; margin-inline:auto; flex-wrap:wrap; transform:none; padding:0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); }
+    .track li { flex:1 1 300px; width:auto; }
+  }
+
   @media (max-width:760px) { nav { display:none; } .order-grid { grid-template-columns:minmax(0,1fr); } section { padding-block:40px; } }
 </style>
 
 <header><div class="wrap">
   <a class="brand" href="#top">Front Door <span>Web</span></a>
-  <nav><a href="#work">Websites</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order</a></nav>
+  <nav><a href="#work">Websites</a><a href="#cinematic">3D sites</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order</a></nav>
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
-  <p class="label">Front Door Web · Liverpool</p>
-  <h1>Your business online <em>in 48 hours.</em></h1>
-  <p class="lead">Your website is your business's front door. I design every site from scratch around your business: your name, your services, your prices, your photos. Before you pay anything, I make you a free mock-up of your homepage, and you only pay once your site is live and you're happy with it.</p>
-  <div class="facts"><span>Website from £149</span><span>Free homepage mock-up first</span><span>Short-form video from £75</span><span>Pay by bank transfer when happy</span></div>
-  <div class="actions"><a class="btn" href="#order">Get your free mock-up</a><a class="btn ghost" href="#how">How it works</a></div>
-</div></section>
+<section class="hero cine" id="cine">
+  <div class="cine-stage">
+    <div class="wrap cine-grid">
+      <div class="cine-copy">
+        <p class="label">Front Door Web · Liverpool</p>
+        <h1>Your business online <em>in 48 hours.</em></h1>
+        <p class="lead">Your website is your business's front door. I design every site from scratch around your business, make you a free mock-up of your homepage first, and you only pay once it's live and you're happy.</p>
+        <div class="facts"><span>Website from £149</span><span>Cinematic 3D sites $899</span><span>Free mock-up first</span><span>Pay when happy</span></div>
+        <div class="actions"><a class="btn" href="#order">Get your free mock-up</a><a class="btn ghost" href="#cinematic">See 3D websites</a></div>
+      </div>
+      <div class="door-scene" aria-hidden="true">
+        <div class="house">
+          <div class="frame">
+            <div class="fan"></div>
+            <div class="opening">
+              <div class="inside"><span class="addr">yourbusiness.co.uk</span><b>Come in.</b><span>You're open for business.</span></div>
+              <div class="door">
+                <div class="panels"><i></i><i></i><i></i><i></i></div>
+                <span class="plaque">48</span><span class="letterbox"></span><span class="knob"></span>
+              </div>
+            </div>
+          </div>
+          <div class="step"></div>
+          <div class="spill"></div>
+        </div>
+      </div>
+    </div>
+    <p class="scroll-hint" aria-hidden="true">Scroll to step inside</p>
+  </div>
+</section>
 
 <section id="work"><div class="wrap">
   <div class="sec-head"><p class="label">Made for you</p><h2>No templates. Your business, your site.</h2><p>I don't sell off-the-shelf designs. Every site starts from your business: what you do, where you work, and what your customers want to know before they call.</p></div>
@@ -147,6 +239,39 @@
     <div class="point"><h3>One tap to reach you</h3><p>Call, email or find you in one tap on any phone, which is where most customers will look you up.</p></div>
   </div>
   <p class="callout">See it before you spend a penny: send me your business name and current website (if you have one), and I'll make a free mock-up of your homepage using your own details.</p>
+</div></section>
+
+<section class="journey" id="cinematic" aria-labelledby="cine-title">
+  <div class="journey-stage">
+    <div class="wrap journey-head">
+      <div class="sec-head"><p class="label">Cinematic 3D websites · $899</p><h2 id="cine-title">A website people scroll through like a film.</h2><p>For businesses that want to be remembered. Your building, product or venue comes alive in 3D as people scroll. The door at the top of this page is a small taste.</p></div>
+      <div class="daybar" aria-hidden="true"><span class="label">Day <b class="day">01</b> of 07</span><span class="bar"><i></i></span></div>
+    </div>
+    <ol class="track">
+      <li><p class="label">Day 1</p><h3>Your story, planned as a scroll</h3><p>We pick the thing that makes you special, like a building, a product, a vehicle or a venue, and plan the page as a short film around it.</p></li>
+      <li><p class="label">Days 2–3</p><h3>Your hero in 3D</h3><p>It's built and animated right in the browser: a door that opens, a building that rises floor by floor, a car that turns as people scroll. No heavy video files, so it stays sharp and fast.</p></li>
+      <li><p class="label">Days 4–5</p><h3>Scenes that react</h3><p>Content that slides past like a road, before-and-after photos that blend as you scroll, counters that tick up, and parts people can tap to explore: floors, rooms, models or menus.</p></li>
+      <li><p class="label">Days 6–7</p><h3>Live, fast and secure</h3><p>Tested on phones, live on your own address with HTTPS, a strict security policy and no tracking. A calmer version shows for anyone who turns motion off.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="cinematic-offer"><div class="wrap">
+  <div class="prices">
+    <div class="plan main">
+      <span class="tag">New</span>
+      <h3>Cinematic 3D website</h3>
+      <div class="price">$899 <small>one-off</small></div>
+      <ul><li>A 3D opening scene built around your business</li><li>Up to 5 scroll-animated sections</li><li>Works on phones, tablets and computers</li><li>Free preview of your 3D opening first</li><li>Live on your own address within 7 days of getting your details</li><li>Your own web address, first year included</li><li>Pay only once it's live and you're happy</li></ul>
+      <a class="btn" href="#order">Ask for a free 3D preview</a>
+    </div>
+    <div class="point">
+      <h3>Who it's for</h3>
+      <p>Builders and developers, architects, car dealers and garages, venues, gyms, restaurants and product brands: anyone whose work looks better when people can explore it.</p>
+      <h3 style="margin-top:12px">What you send me</h3>
+      <p>Your logo, a few photos, your services and what you'd like people to remember. Use the form below and choose "Cinematic 3D website".</p>
+    </div>
+  </div>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -267,7 +392,7 @@
       </fieldset>
       <fieldset><legend>Your site</legend>
         <label for="type">What do you need?<select id="type" name="need">
-        <option>Free homepage mock-up, then a website (£149)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
+        <option>Free homepage mock-up, then a website (£149)</option><option>Cinematic 3D website ($899)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
         </select></label>
         <div class="group" role="group" aria-labelledby="sections-label"><span id="sections-label" class="group-label">Sections you want</span>
           <div class="checks" id="sections">
@@ -392,4 +517,34 @@
       send.disabled = false; send.textContent = "Send my order";
     }
   });
+</script>
+
+<script>
+  // Scroll-driven scenes: the front door opens and the camera flies through it; then the 3D-websites steps slide sideways.
+  (() => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return; // CSS shows a still version
+    const hero = document.getElementById("cine"), journey = document.getElementById("cinematic");
+    const track = journey.querySelector(".track"), day = journey.querySelector(".day");
+    const clamp = x => Math.min(1, Math.max(0, x));
+    const ease = t => (t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+    const progress = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / (r.height - innerHeight)); };
+    let queued = false;
+    function draw() {
+      queued = false;
+      const p = progress(hero);
+      hero.style.setProperty("--door", ease(clamp(p / .45)).toFixed(4));
+      hero.style.setProperty("--zoom", ease(clamp((p - .4) / .6)).toFixed(4));
+      hero.style.setProperty("--fade", clamp((p - .3) / .3).toFixed(4));
+      const j = progress(journey);
+      journey.style.setProperty("--jp", j.toFixed(4));
+      day.textContent = String(Math.round(1 + j * 6)).padStart(2, "0");
+    }
+    function measure() {
+      journey.style.setProperty("--shift", Math.max(0, track.scrollWidth - document.documentElement.clientWidth) + "px");
+      draw();
+    }
+    addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(draw); } }, { passive: true });
+    addEventListener("resize", measure);
+    measure();
+  })();
 </script>
