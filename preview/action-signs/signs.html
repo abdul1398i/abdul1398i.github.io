@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-EF/6BE+gXbcKT7pOIVjpdSxMpOx6fcLFHlR68/iUDHc=' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-efElkvLXtliUCjE7IsW6dxUTepYFJ1U9lxtlpa4Agm8=' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Signs we make | Action Signs, South Harrow</title>
@@ -372,7 +372,7 @@ dialog#lb figcaption{text-align:center;padding:12px;font-weight:600}
  if(!window.gsap||reduce) return;
  gsap.registerPlugin(ScrollTrigger);
  // Lenis smooth scrolling, driven by GSAP's ticker so ScrollTrigger stays in sync
- var lenis=null;if(window.Lenis){lenis=new Lenis({lerp:0.11,smoothWheel:true,wheelMultiplier:1});lenis.on('scroll',ScrollTrigger.update);window.__lenis=lenis;
+ var lenis=null;if(window.Lenis){lenis=new Lenis({lerp:0.22,smoothWheel:true,wheelMultiplier:1.35,touchMultiplier:1.5});lenis.on('scroll',ScrollTrigger.update);window.__lenis=lenis;
   gsap.ticker.add(function(t){lenis.raf(t*1000);});gsap.ticker.lagSmoothing(0);
   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-90});}});});}
  if(dlg&&lenis){new MutationObserver(function(){dlg.open?lenis.stop():lenis.start();}).observe(dlg,{attributes:true,attributeFilter:['open']});}
@@ -414,7 +414,7 @@ dialog#lb figcaption{text-align:center;padding:12px;font-weight:600}
  // Horizontal scroll gallery (pinned) on wide screens
  var track=document.querySelector('.htrack');
  if(track&&innerWidth>900){var sec=track.closest('.hscroll');
-  gsap.to(track,{x:function(){return -(track.scrollWidth-innerWidth+64);},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+(track.scrollWidth-innerWidth);},pin:true,scrub:1,invalidateOnRefresh:true}});}
+  gsap.to(track,{x:function(){return -(track.scrollWidth-innerWidth+64);},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+Math.round((track.scrollWidth-innerWidth)*0.45);},pin:true,scrub:0.6,invalidateOnRefresh:true}});}
  if(!fine) return;
  // Magnet buttons
  document.querySelectorAll('.btn.main,.hcall').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
