@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-qlsE8D7Csdz20gg845EwTIEZu7npXY+E2iIBefGKABA=' https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>MAP Developments – 3D homepage concept</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+  :root { --ink:#f4efe6; --muted:#cfc6b8; --panel:rgba(16,21,27,.8); --line:rgba(255,255,255,.14); --yellow:#f2b705; --brick:#b4502f; --slate:#11171d;
+    --display:"Barlow Condensed", "Arial Narrow", Arial, sans-serif; --body:Barlow, system-ui, -apple-system, "Segoe UI", sans-serif; color-scheme:dark; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--slate); color:var(--ink); font:16px/1.55 var(--body); }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+  h1, h2, h3 { font-family:var(--display); line-height:1; margin:0; text-wrap:balance; }
+  p { margin:0; }
+  .label { font-size:.78rem; letter-spacing:.16em; text-transform:uppercase; color:var(--yellow); font-weight:600; }
+  .btn { display:inline-flex; align-items:center; gap:8px; background:var(--yellow); color:#1a1405; text-decoration:none; padding:12px 18px; border-radius:8px; border:0; font:inherit; font-weight:600; cursor:pointer; }
+  .btn.ghost { background:rgba(255,255,255,.08); color:#fff; box-shadow:inset 0 0 0 1px rgba(255,255,255,.35); }
+  .actions { display:flex; flex-wrap:wrap; gap:10px; }
+  .panel { background:var(--panel); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border:1px solid var(--line); border-radius:14px; padding:22px; }
+
+  .fixedtop { position:fixed; inset:0 0 auto; z-index:30; pointer-events:none; }
+  .banner { pointer-events:auto; background:#0b0f13; color:#e8e8e8; font-size:.8rem; text-align:center;
+    padding:6px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px)); }
+  #scene { position:fixed; inset:0; width:100%; height:100%; display:block; z-index:0; touch-action:pan-y; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:12px;
+    padding:12px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px)); pointer-events:none; }
+  .top > * { pointer-events:auto; }
+  .brand { font-family:var(--display); font-weight:700; font-size:1.45rem; letter-spacing:.03em; color:#fff; text-decoration:none; text-shadow:0 1px 10px rgba(0,0,0,.45); }
+  .brand b { color:var(--yellow); }
+  .top .btn { padding:9px 14px; }
+
+  /* The 3D story: the page scrolls 900vh while the scene and these overlays stay on screen */
+  #story { position:relative; height:900vh; z-index:1; pointer-events:none; }
+  .stage { position:sticky; top:0; height:100vh; height:100svh; overflow:hidden; }
+  .ov { position:absolute; opacity:0; visibility:hidden; }
+  .ov a, .ov button, .ov-pick { pointer-events:auto; }
+  .ov-hero { left:max(16px, 4vw); top:108px; width:min(520px, calc(100vw - 32px)); display:grid; gap:14px; }
+  .ov-hero h1 { font-size:clamp(2.6rem, 7vw, 4.6rem); text-transform:uppercase; letter-spacing:.01em; }
+  .ov-hero p.lead { color:var(--muted); font-size:1.08rem; }
+  .ov-caption { left:max(16px, 4vw); bottom:34px; right:16px; font-family:var(--display); font-weight:700; font-size:clamp(1.5rem, 3.6vw, 2.4rem);
+    text-transform:uppercase; text-shadow:0 2px 18px rgba(0,0,0,.6); }
+  .ov-caption span { color:var(--yellow); }
+  .ov-road { left:0; right:0; bottom:0; height:46%; display:grid; align-content:center; gap:14px; background:linear-gradient(to bottom, transparent, rgba(12,16,20,.55) 22%, rgba(12,16,20,.82)); }
+  .ov-road .head { padding:0 max(16px, 4vw); display:flex; justify-content:space-between; align-items:end; gap:12px; flex-wrap:wrap; }
+  .ov-road h2 { font-size:clamp(1.6rem, 3.6vw, 2.4rem); text-transform:uppercase; text-shadow:0 2px 14px rgba(0,0,0,.5); }
+  .track { list-style:none; margin:0; display:flex; gap:16px; width:max-content; padding:0 max(16px, 4vw); will-change:transform; }
+  .track li { width:min(74vw, 330px); display:grid; gap:8px; align-content:start; }
+  .track h3 { font-size:1.6rem; text-transform:uppercase; }
+  .track .n { font-family:var(--display); font-size:1rem; color:var(--yellow); }
+  .ov-pick { right:max(16px, 3vw); top:50%; translate:0 -50%; width:min(380px, calc(100vw - 32px)); display:grid; gap:12px; }
+  .ov-pick h2 { font-size:2rem; text-transform:uppercase; }
+  .parts { display:flex; flex-wrap:wrap; gap:6px; }
+  .parts button { font:inherit; font-size:.88rem; color:var(--ink); background:rgba(255,255,255,.06); border:1px solid var(--line); border-radius:999px; padding:6px 11px; cursor:pointer; }
+  .parts button[aria-pressed="true"] { background:var(--yellow); color:#1a1405; border-color:var(--yellow); }
+  .picked { display:grid; gap:6px; min-height:7.5em; }
+  .picked h3 { font-size:1.7rem; color:var(--yellow); text-transform:uppercase; }
+  .picked ul { margin:0; padding-left:1.1em; color:var(--muted); }
+  .ov-fade { inset:0; background:#140e09; }
+  .ov-door { inset:0; display:grid; place-content:center; justify-items:center; text-align:center; gap:16px; padding:16px; }
+  .ov-door h2 { font-size:clamp(3rem, 10vw, 6rem); text-transform:uppercase; }
+  .ov-door p { color:var(--muted); font-size:1.1rem; }
+  .ov-door .actions { justify-content:center; }
+
+  .wrap { max-width:1120px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
+  section.flow { position:relative; z-index:2; background:var(--slate); padding-block:80px; }
+  .proj { display:grid; grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr); gap:40px; align-items:start; }
+  .yearbox { position:sticky; top:110px; display:grid; gap:10px; }
+  .year { font-family:var(--display); font-weight:700; font-size:clamp(5rem, 16vw, 10rem); line-height:.9; color:var(--yellow); font-variant-numeric:tabular-nums; }
+  .plist { list-style:none; margin:0; padding:0; display:grid; gap:14px; }
+  .plist li { padding:22px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.03); display:grid; gap:4px; transition:border-color .3s, background .3s; }
+  .plist li.on { border-color:var(--yellow); background:rgba(242,183,5,.07); }
+  .plist b { font-family:var(--display); font-size:1rem; color:var(--yellow); letter-spacing:.06em; }
+  .plist span { font-family:var(--display); font-size:1.6rem; text-transform:uppercase; }
+  #contact { background:#1a130d; }
+  .contact { display:grid; gap:24px; }
+  .contact h2 { font-size:clamp(2.4rem, 7vw, 4.4rem); text-transform:uppercase; }
+  .contact .lead { color:var(--muted); max-width:60ch; font-size:1.1rem; }
+  .ways { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:14px; }
+  .ways a { text-decoration:none; display:grid; gap:4px; }
+  .ways b { font-family:var(--display); font-size:1.7rem; overflow-wrap:anywhere; }
+  footer { position:relative; z-index:2; background:#0b0f13; color:var(--muted); font-size:.85rem; padding-block:28px; }
+
+  @media (max-width:760px) {
+    .ov-hero { top:122px; }
+    .ov-pick { top:auto; bottom:14px; left:16px; right:16px; width:auto; translate:none; padding:16px; }
+    .picked { min-height:0; }
+    .ov-pick h2 { font-size:1.5rem; }
+    .proj { grid-template-columns:minmax(0, 1fr); }
+    .yearbox { position:relative; top:0; }
+  }
+  /* Still version: motion turned off, or no 3D support */
+  body.still #story { height:auto; pointer-events:auto; }
+  body.still .stage { position:relative; height:auto; overflow:visible; display:grid; gap:20px; padding:110px 0 40px; }
+  body.still .ov { position:relative; opacity:1; visibility:visible; inset:auto; left:auto; right:auto; top:auto; bottom:auto; translate:none; height:auto; width:auto; margin:0 max(16px, 4vw); }
+  body.still .ov-road { margin:0; } body.still .track { width:auto; flex-wrap:wrap; transform:none !important; }
+  body.still .ov-fade, body.still .ov-door, body.still .ov-caption { display:none; }
+  body.still .ov-road .head .label { display:none; }
+  body.no3d #scene { display:none; }
+  body.no3d { background:linear-gradient(#24323d, #11171d 60%); }
+</style>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="fixedtop">
+<div class="banner">Free homepage concept for MAP Developments, made by Abdul R. This isn't your live website.</div>
+<header class="top">
+  <a class="brand" href="#story">MAP <b>Developments</b></a>
+  <a class="btn" href="tel:01978449209">Call 01978 449 209</a>
+</header>
+</div>
+
+<main>
+<div id="story">
+  <div class="stage">
+    <div class="ov ov-hero panel" data-ov="hero">
+      <p class="label">Wrexham &amp; North Wales</p>
+      <h1>MAP Developments</h1>
+      <p class="lead">A local family business specialising in all aspects of brickwork and general construction, throughout Wrexham and North Wales.</p>
+      <div class="actions"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost" href="#projects">See our projects</a></div>
+    </div>
+    <p class="ov ov-caption" data-ov="caption" aria-hidden="true"><span class="cap">Brickwork, course by course.</span></p>
+
+    <div class="ov ov-road" data-ov="road">
+      <div class="head"><h2>Our capabilities include</h2><p class="label">Scroll to drive past</p></div>
+      <ol class="track">
+        <li class="panel"><span class="n">01</span><h3>Brickwork</h3><p>Specialists in all aspects of brickwork and general construction.</p></li>
+        <li class="panel"><span class="n">02</span><h3>Driveways, Paving and Patios</h3><p>Past projects include a driveway in Erddig and a patio with a retaining wall.</p></li>
+        <li class="panel"><span class="n">03</span><h3>Groundwork and Extensions</h3><p>From a dining and kitchen extension to a new build in Marford.</p></li>
+        <li class="panel"><span class="n">04</span><h3>Landscaping</h3><p>Whole gardens landscaped, and patio areas to go with them.</p></li>
+        <li class="panel"><span class="n">05</span><h3>Fencing and Renovations</h3><p>Fencing, like our job in Acton, and property renovations.</p></li>
+        <li class="panel"><span class="n">06</span><h3>Property and Roofing Repairs</h3><p>Chimney repairs and sweeping, and repairs to farm buildings.</p></li>
+      </ol>
+    </div>
+
+    <div class="ov ov-pick panel" data-ov="pick">
+      <p class="label">Explore the house</p>
+      <h2>Tap any part to see what we do</h2>
+      <div class="parts" role="group" aria-label="Parts of the house">
+        <button type="button" data-part="roof" aria-pressed="false">Roof</button>
+        <button type="button" data-part="walls" aria-pressed="false">Walls</button>
+        <button type="button" data-part="extension" aria-pressed="false">Extension</button>
+        <button type="button" data-part="driveway" aria-pressed="false">Driveway</button>
+        <button type="button" data-part="garden" aria-pressed="false">Garden</button>
+        <button type="button" data-part="fence" aria-pressed="false">Fence</button>
+      </div>
+      <div class="picked" aria-live="polite"><h3>Pick a part</h3><p>Roof, walls, extension, driveway, garden or fence.</p></div>
+    </div>
+
+    <div class="ov ov-fade" data-ov="fade" aria-hidden="true"></div>
+    <div class="ov ov-door" data-ov="door">
+      <h2>Come in.</h2>
+      <p>Free quotes throughout Wrexham and North Wales.</p>
+      <div class="actions"><a class="btn" href="tel:01978449209">Call 01978 449 209</a><a class="btn ghost" href="#contact">All the ways to reach us</a></div>
+    </div>
+  </div>
+</div>
+
+<section class="flow" id="projects"><div class="wrap proj">
+  <div class="yearbox"><p class="label">Projects</p><div class="year" aria-hidden="true">2005</div><p>Some of the jobs on our projects page, from 2005 to 2012.</p></div>
+  <ol class="plist">
+    <li data-year="2005"><b>2005</b><span>Patio and Retaining Wall</span></li>
+    <li data-year="2006"><b>2006</b><span>Dining and Kitchen Extension</span></li>
+    <li data-year="2006"><b>2006</b><span>Driveway, Erddig</span></li>
+    <li data-year="2007"><b>2007</b><span>Landscaping Entire Garden</span></li>
+    <li data-year="2007"><b>2007</b><span>Repairs to Farm Buildings</span></li>
+    <li data-year="2009"><b>2009</b><span>Radius Wall</span></li>
+    <li data-year="2010"><b>2010</b><span>Fitted Stove and Brick Inglenook</span></li>
+    <li data-year="2011"><b>2011</b><span>Fencing, Acton</span></li>
+    <li data-year="2011"><b>2011</b><span>Landscaping and Patio Area</span></li>
+    <li data-year="2011"><b>2011</b><span>Repairs and Swept Chimney</span></li>
+    <li data-year="2012"><b>2012</b><span>New Build, Marford</span></li>
+  </ol>
+</div></section>
+
+<section class="flow" id="contact"><div class="wrap contact">
+  <p class="label">Free quotes</p>
+  <h2>Get a free quote</h2>
+  <p class="lead">New builds, property renovations, extensions and maintenance, throughout Wrexham and North Wales. Much of our work comes through recommendations from satisfied customers.</p>
+  <div class="ways">
+    <a class="panel" href="tel:01978449209"><span class="label">Telephone</span><b>01978 449 209</b></a>
+    <a class="panel" href="tel:07803044630"><span class="label">Mobile</span><b>07803 044 630</b></a>
+    <a class="panel" href="mailto:info@mapdevelopments.com"><span class="label">Email</span><b>info@mapdevelopments.com</b></a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Not the official website of MAP Developments. Homepage concept by Abdul R., Front Door Web.</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous"></script>
+<script>
+(() => {
+  // ---------- scroll story: one 3D scene, four acts ----------
+  // A: a crane lifts the "A" out of the brick name and sets it on a house as its roof truss; the walls rise course by course.
+  // B: the van drives past the plot while the capabilities slide sideways (the page becomes the road).
+  // C: tap any part of the finished house.  D: the front door opens and the camera flies inside.
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const clamp = x => Math.min(1, Math.max(0, x)), lerp = (a, b, t) => a + (b - a) * t;
+  const ease = t => (t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const story = $("#story"), canvas = $("#scene");
+
+  // projects year counter works with or without 3D
+  const yearEl = $(".year");
+  let shownYear = 2005, wantYear = 2005;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    $$(".plist li").forEach(li => li.classList.toggle("on", li === e.target));
+    wantYear = +e.target.dataset.year;
+    if (reduce) { shownYear = wantYear; yearEl.textContent = wantYear; }
+  }), { rootMargin: "-45% 0px -45% 0px" });
+  $$(".plist li").forEach(li => io.observe(li));
+  setInterval(() => { if (shownYear !== wantYear) { shownYear += Math.sign(wantYear - shownYear); yearEl.textContent = shownYear; } }, 90);
+
+  const PARTS = {
+    roof: ["Property and Roofing Repairs", "Roof and chimney work, and repairs to existing buildings.", ["Repairs and Swept Chimney – 2011", "Repairs to Farm Buildings – 2007"]],
+    walls: ["Brickwork", "Specialists in all aspects of brickwork and general construction.", ["Radius Wall – 2009", "Fitted Stove and Brick Inglenook – 2010"]],
+    extension: ["Groundwork and Extensions", "New builds, extensions and the groundwork underneath them.", ["Dining and Kitchen Extension – 2006", "New Build, Marford – 2012"]],
+    driveway: ["Driveways, Paving and Patios", "Driveways, paving and patios, laid to last.", ["Driveway, Erddig – 2006", "Patio and Retaining Wall – 2005", "Landscaping and Patio Area – 2011"]],
+    garden: ["Landscaping", "Whole gardens, from lawns to planting.", ["Landscaping Entire Garden – 2007", "Landscaping and Patio Area – 2011"]],
+    fence: ["Fencing and Renovations", "Fencing and property renovations.", ["Fencing, Acton – 2011"]],
+  };
+  let selected = null;
+  function select(part) {
+    selected = part;
+    $$(".parts button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.part === part)));
+    const [title, text, jobs] = PARTS[part], box = $(".picked");
+    box.replaceChildren();
+    const h = document.createElement("h3"); h.textContent = title;
+    const p = document.createElement("p"); p.textContent = text;
+    const ul = document.createElement("ul");
+    for (const j of jobs) { const li = document.createElement("li"); li.textContent = j; ul.append(li); }
+    box.append(h, p, ul);
+  }
+  $$(".parts button").forEach(b => b.addEventListener("click", () => select(b.dataset.part)));
+
+  let gl = null;
+  try { if (window.THREE) gl = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" }); } catch (e) { gl = null; }
+  if (!gl) { document.body.classList.add("still", "no3d"); return; }
+  if (reduce) document.body.classList.add("still");
+
+  gl.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  gl.outputEncoding = THREE.sRGBEncoding;
+  gl.shadowMap.enabled = true;
+  gl.shadowMap.type = THREE.PCFSoftShadowMap;
+  gl.localClippingEnabled = true;
+
+  const scene = new THREE.Scene();
+  const sky = new THREE.Color("#b9cfdc");
+  scene.background = sky;
+  scene.fog = new THREE.Fog(sky, 70, 170);
+  const cam = new THREE.PerspectiveCamera(40, 1, .1, 400);
+  scene.add(new THREE.HemisphereLight("#e4f1ff", "#5f7444", .8));
+  const sun = new THREE.DirectionalLight("#fff0d4", 1.05);
+  sun.position.set(-28, 46, 34);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);
+  Object.assign(sun.shadow.camera, { left: -45, right: 45, top: 45, bottom: -45, near: 1, far: 150 });
+  sun.shadow.bias = -.0005;
+  scene.add(sun);
+
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const clip = new THREE.Plane(V(0, -1, 0), 0); // keeps everything below y = clip.constant: walls rise course by course
+  const std = (color, o = {}) => { const m = new THREE.MeshStandardMaterial({ color, roughness: .85, ...o }); m.color.convertSRGBToLinear(); return m; }; // hex colours are sRGB
+  const pickables = [], byPart = {};
+  function tag(m, part) { m.userData.part = part; pickables.push(m); (byPart[part] = byPart[part] || []).push(m); return m; }
+  function box(w, h, d, mat, x = 0, y = 0, z = 0, parent = scene) {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+    m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m); return m;
+  }
+  function tex(w, h, draw) {
+    const c = document.createElement("canvas"); c.width = w; c.height = h; draw(c.getContext("2d"), w, h);
+    const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t;
+  }
+  const brickTex = tex(256, 128, (g, w, h) => {
+    g.fillStyle = "#cdbfac"; g.fillRect(0, 0, w, h);
+    const rows = 8, bh = h / rows, bw = w / 4;
+    for (let r = 0; r < rows; r++) for (let c = -1; c < 5; c++) {
+      const v = (r * 7 + c * 13 + 20) % 6;
+      g.fillStyle = `rgb(${168 + v * 7},${72 + v * 4},${52 + v * 3})`;
+      g.fillRect(c * bw + (r % 2 ? bw / 2 : 0) + 2, r * bh + 2, bw - 4, bh - 4);
+    }
+  });
+  function brick(rx, ry, clipped = true) {
+    const t = brickTex.clone(); t.needsUpdate = true; t.repeat.set(rx, ry);
+    return std("#ffffff", { map: t, clippingPlanes: clipped ? [clip] : null });
+  }
+  const paveTex = tex(128, 128, (g, w, h) => {
+    g.fillStyle = "#4b4f55"; g.fillRect(0, 0, w, h);
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) {
+      g.fillStyle = (x + y) % 3 ? "#7b7f86" : "#8d8478";
+      if ((x + y) % 2) g.fillRect(x * 32 + 2, y * 16 + 2, 28, 12); else g.fillRect(x * 32 + 2, y * 16 + 2, 12, 12), g.fillRect(x * 32 + 16, y * 16 + 2, 14, 12);
+    }
+  });
+
+  // ---------- the world ----------
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(420, 420), std("#7f9f58"));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+  box(240, .06, 6.4, std("#3a3e44", { roughness: .95 }), 20, .03, 12.2);
+  box(240, .12, 1.6, std("#b9b5ad"), 20, .06, 8.3);
+  for (let x = -90; x < 130; x += 5) box(2.2, .07, .16, std("#e9e4d6"), x, .07, 12.2).castShadow = false;
+  for (let i = 0; i < 26; i++) { // trees and hills in the distance
+    const x = -70 + i * 6.3 + ((i * 37) % 7), z = -34 - ((i * 53) % 24);
+    box(.5, 2.6, .5, std("#6b4c33"), x, 1.3, z);
+    const f = new THREE.Mesh(new THREE.ConeGeometry(2.2 + (i % 3) * .5, 6 + (i % 4), 7), std(i % 2 ? "#4f7a3d" : "#5d8a46"));
+    f.position.set(x, 5.4 + (i % 4) / 2, z); f.castShadow = true; scene.add(f);
+  }
+  for (const [x, r] of [[-60, 40], [10, 55], [90, 45]]) {
+    const hill = new THREE.Mesh(new THREE.SphereGeometry(r, 24, 12), std("#7fa06a"));
+    hill.scale.y = .32; hill.position.set(x, -2, -120); scene.add(hill);
+  }
+
+  // house: walls rise through the clipping plane, so bricks appear course by course
+  const house = new THREE.Group(); scene.add(house);
+  box(7.6, .25, 9.6, std("#a8a49c"), 0, .12, 0, house); // foundation slab
+  const W = 7, D = 9, H = 5;
+  const wall = (w, h, d, x, y, z) => tag(box(w, h, d, brick(Math.max(w, d) / 2, h / 1.2), x, y + h / 2, z, house), "walls");
+  wall(2.9, H, .3, -2.05, 0, 4.35); wall(2.9, H, .3, 2.05, 0, 4.35); wall(1.2, H - 2.3, .3, 0, 2.3, 4.35);
+  wall(W, H, .3, 0, 0, -4.35); wall(.3, H, D, -3.35, 0, 0); wall(.3, H, D, 3.35, 0, 0);
+  const glass = std("#273742", { roughness: .2, metalness: .3, clippingPlanes: [clip] }), frame = std("#f3efe6", { clippingPlanes: [clip] });
+  for (const [x, y] of [[-2.1, 1.35], [2.1, 1.35], [-2.1, 3.6], [2.1, 3.6], [0, 3.6]]) {
+    tag(box(1.3, 1.15, .12, frame, x, y, 4.53, house), "walls");
+    tag(box(1.04, .9, .14, glass, x, y, 4.56, house), "walls");
+  }
+  for (const z of [-2, 2]) for (const y of [1.35, 3.6]) {
+    tag(box(.12, 1.15, 1.3, frame, -3.53, y, z, house), "walls"); tag(box(.14, .9, 1.04, glass, -3.56, y, z, house), "walls");
+  }
+  box(6.4, .06, 8.4, std("#7a5639"), 0, .3, 0, house); // floor inside
+  const indoor = new THREE.PointLight("#ffb466", 0, 16, 2); indoor.position.set(0, 2.4, 0); house.add(indoor);
+  const doorPivot = new THREE.Group(); doorPivot.position.set(-.6, .25, 4.44); house.add(doorPivot);
+  const door = tag(box(1.2, 2.3, .09, std("#2e5a4c", { clippingPlanes: [clip] }), .6, 1.15, 0, doorPivot), "walls");
+  box(.09, .09, .12, std("#d9a441", { metalness: .7, roughness: .3, clippingPlanes: [clip] }), .42, -.05, .08, door);
+  const gable = new THREE.Shape([new THREE.Vector2(-3.5, 0), new THREE.Vector2(3.5, 0), new THREE.Vector2(0, 5.6)]);
+  for (const z of [4.2, -4.5]) {
+    const g = tag(new THREE.Mesh(new THREE.ExtrudeGeometry(gable, { depth: .3, bevelEnabled: false }), brick(.5, 1 / 1.2)), "walls");
+    g.position.set(0, H, z); g.castShadow = g.receiveShadow = true; house.add(g);
+  }
+  // roof: two slabs that grow from the front once the truss is on
+  const roof = new THREE.Group(); house.add(roof);
+  const slate = std("#3b444d", { roughness: .7 }), pitch = Math.atan2(6, 3.8), slope = Math.hypot(3.8, 6) + .5;
+  for (const s of [-1, 1]) {
+    const g = new THREE.BoxGeometry(slope, .26, 10); g.translate(0, 0, -5);
+    const m = tag(new THREE.Mesh(g, slate), "roof");
+    m.position.set(s * 1.9 - s * .02, 8.15, 5.05); m.rotation.z = -s * pitch; m.castShadow = m.receiveShadow = true; roof.add(m);
+  }
+  const chimney = tag(box(.9, 2.4, .9, brick(.5, 2, false), 1.7, 9.8, -2.6, house), "roof");
+  // single-storey extension on the right
+  const ext = new THREE.Group(); scene.add(ext);
+  tag(box(4, 3, 5, brick(2.5, 2.5), 5.5, 1.5, 1.5, ext), "extension");
+  tag(box(4.4, .25, 5.4, std("#e8e4dc", { clippingPlanes: [clip] }), 5.5, 3.1, 1.5, ext), "extension");
+  tag(box(2.2, 2.1, .1, std("#26343e", { roughness: .2, metalness: .3, clippingPlanes: [clip] }), 5.5, 1.1, 4.02, ext), "extension");
+  // driveway, radius wall, garden, fence
+  paveTex.repeat.set(4, 3);
+  tag(box(5.4, .05, 3.8, std("#ffffff", { map: paveTex }), .4, .03, 6.5), "driveway");
+  const patioTex = paveTex.clone(); patioTex.needsUpdate = true; patioTex.repeat.set(2, 2);
+  tag(box(4.4, .06, 3, std("#d8c9ad", { map: patioTex }), 5.5, .03, 5.9), "driveway");
+  const radius = new THREE.Mesh(new THREE.CylinderGeometry(3, 3, 1, 24, 1, true, Math.PI, Math.PI / 2), brick(3, .9, false));
+  radius.material.side = THREE.DoubleSide; radius.position.set(-2.6, .5, 8.6); radius.castShadow = true; scene.add(radius); tag(radius, "walls");
+  tag(box(10.5, .04, 13.5, std("#8fb763"), 13.3, .02, .8), "garden");
+  for (const [x, z, s] of [[10.5, -3, 1], [15.2, -1.5, 1.2], [14.4, 4.2, .9], [10.2, 2.2, .8]]) {
+    tag(box(.35 * s, 2 * s, .35 * s, std("#6b4c33"), x, s, z), "garden");
+    const f = tag(new THREE.Mesh(new THREE.IcosahedronGeometry(1.5 * s, 0), std("#4f8a3f")), "garden");
+    f.position.set(x, 2.6 * s, z); f.castShadow = true; scene.add(f);
+  }
+  tag(box(3, .4, 1.1, std("#7a5a3a"), 12.5, .2, 6.6), "garden");
+  for (let i = 0; i < 4; i++) tag(new THREE.Mesh(new THREE.SphereGeometry(.28, 8, 6), std(["#e2574c", "#f2c14e", "#e88fb3", "#f2c14e"][i])), "garden").position.set(11.5 + i * .65, .55, 6.6), scene.add(byPart.garden[byPart.garden.length - 1]);
+  const wood = std("#8a6a45");
+  for (let z = -6; z <= 7.5; z += 1.9) { tag(box(.16, 1.8, .16, wood, 18.6, .9, z), "fence"); if (z < 7) tag(box(.07, 1.5, 1.74, wood, 18.6, .95, z + .95), "fence"); }
+  for (let x = 8.6; x < 18.6; x += 2) { tag(box(.16, 1.8, .16, wood, x, .9, -6.2), "fence"); tag(box(1.84, 1.5, .07, wood, x + 1, .95, -6.2), "fence"); }
+
+  // the brick name: M and P made of bricks; the A between them is a timber roof truss
+  const LET = { M: ["1...1", "11.11", "1.1.1", "1...1", "1...1", "1...1", "1...1"], P: ["1111.", "1...1", "1...1", "1111.", "1....", "1....", "1...."] };
+  const cells = [];
+  for (const [ch, x0] of [["M", -27], ["P", -12]]) LET[ch].forEach((row, r) => [...row].forEach((c, k) => { if (c === "1") cells.push([x0 + k, 6.5 - r, 2]); }));
+  const letters = tag(new THREE.InstancedMesh(new THREE.BoxGeometry(.96, .96, .96), std("#ffffff", { roughness: .9 }), cells.length), "walls");
+  const tmp = new THREE.Object3D(), col = new THREE.Color();
+  cells.forEach(([x, y, z], i) => {
+    tmp.position.set(x, y, z); tmp.updateMatrix(); letters.setMatrixAt(i, tmp.matrix);
+    letters.setColorAt(i, col.setRGB(.62 + (i * 7 % 5) * .03, .27 + (i * 3 % 4) * .02, .19).convertSRGBToLinear());
+  });
+  letters.castShadow = letters.receiveShadow = true; scene.add(letters);
+
+  const timber = std("#c98f3d", { roughness: .6 });
+  const hang = new THREE.Group(); scene.add(hang); // hook point; the truss hangs 7.4 m below it
+  const truss = new THREE.Group(); truss.position.y = -7.4; hang.add(truss);
+  for (const s of [-1, 1]) { const l = tag(box(.4, Math.hypot(3.8, 6) + .3, .4, timber, s * 1.9, 3, 0, truss), "roof"); l.rotation.z = s * Math.atan2(3.8, 6); }
+  tag(box(5.1, .36, .4, timber, 0, 2.2, 0, truss), "roof");
+  box(.7, .5, .5, timber, 0, 6.05, 0, truss);
+
+  // tower crane
+  const yellow = std("#f2b705", { roughness: .55 }), grey = std("#6a717b");
+  const crane = new THREE.Group(); crane.position.set(-1, 0, -13); scene.add(crane);
+  box(3.2, .6, 3.2, std("#9a9da2"), 0, .3, 0, crane);
+  const mastH = 24;
+  box(1.3, mastH, 1.3, yellow, 0, mastH / 2, 0, crane);
+  for (let y = 2; y < mastH; y += 2) box(1.45, .12, 1.45, std("#c99800"), 0, y, 0, crane);
+  const slew = new THREE.Group(); slew.position.y = mastH; crane.add(slew);
+  box(23.5, .9, .9, yellow, 11, 1.6, 0, slew);
+  box(8, .9, 1.2, yellow, -4, 1.6, 0, slew);
+  box(2.4, 2, 1.8, std("#8c9097"), -7, .6, 0, slew);
+  box(1.8, 1.6, 1.8, std("#efeae0"), 1, .5, 1.4, slew);
+  box(.8, 4.4, .8, yellow, 0, 3.6, 0, slew);
+  const trolley = box(1.1, .5, 1.2, grey, 10, .95, 0, slew);
+  const cable = box(.07, 1, .07, std("#1d1f22"));
+  const hook = box(.8, .7, .8, std("#d24a2c"));
+
+  // van with the company name on its sides
+  const drawDecal = (g, w, h) => {
+    g.fillStyle = "#f6f6f2"; g.fillRect(0, 0, w, h);
+    g.fillStyle = "#b4502f"; g.font = "700 78px 'Barlow Condensed', 'Arial Narrow', sans-serif"; g.fillText("MAP", 22, 82);
+    g.fillStyle = "#1e2730"; g.font = "600 44px Barlow, Arial, sans-serif"; g.fillText("Developments", 160, 78);
+    g.fillStyle = "#e0a400"; g.fillRect(22, 100, 470, 6);
+    g.fillStyle = "#1e2730"; g.font = "600 38px Barlow, Arial, sans-serif"; g.fillText("01978 449 209", 22, 152);
+  };
+  const decal = tex(512, 170, drawDecal);
+  document.fonts.ready.then(() => { drawDecal(decal.image.getContext("2d"), 512, 170); decal.needsUpdate = true; });
+  const van = new THREE.Group(); scene.add(van);
+  const white = std("#f6f6f2", { roughness: .4 });
+  box(3.7, 2.1, 2, white, -.5, 1.55, 0, van);
+  box(1.5, 1.6, 1.96, white, 2.05, 1.3, 0, van);
+  box(.06, .8, 1.7, glass.clone(), 2.8, 1.65, 0, van).material.clippingPlanes = null;
+  for (const s of [1, -1]) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.13), std("#ffffff", { map: decal, roughness: .5 }));
+    m.position.set(-.5, 1.7, s * 1.01); if (s < 0) m.rotation.y = Math.PI; van.add(m);
+  }
+  const wheels = [];
+  for (const x of [-1.6, 1.9]) for (const z of [-.92, .92]) {
+    const wgeo = new THREE.CylinderGeometry(.46, .46, .34, 20); wgeo.rotateX(Math.PI / 2);
+    const wh = new THREE.Mesh(wgeo, std("#1c1d20")); wh.position.set(x, .46, z); wh.castShadow = true; van.add(wh); wheels.push(wh);
+    const hub = new THREE.Mesh(new THREE.BoxGeometry(.5, .12, .36), std("#9aa0a8")); wh.add(hub); // spinning hub shows the wheel turning
+  }
+
+  // ---------- timeline ----------
+  const crPos = crane.position, S = V(-17.5, 0, 2), G = V(0, H, 4.62);
+  const polar = p => ({ a: Math.atan2(p.z - crPos.z, p.x - crPos.x), r: Math.hypot(p.x - crPos.x, p.z - crPos.z) });
+  const PS = polar(S), PG = polar(G);
+  const ACTS = { A: [0, .28], B: [.28, .56], C: [.56, .76], D: [.76, 1] };
+  const tOf = (s, [a, b]) => clamp((s - a) / (b - a));
+  const mix = (a, b, t) => ({ p: a.p.clone().lerp(b.p, t), q: a.q.clone().lerp(b.q, t) });
+  const pose = (p, q) => ({ p, q });
+  const vanX = t => lerp(-40, 25, t);
+  const wide = () => cam.aspect >= 1; // desktop: text panels sit beside the scene; phone: above or below it
+  const camA = t => mix(wide() ? pose(V(-27, 6.5, 33), V(-23, 4.2, 2)) : pose(V(-17.5, 4, 40), V(-17.5, 9, 2)),
+    wide() ? pose(V(4, 11, 35), V(-3, 6.5, -1)) : pose(V(-1, 11, 40), V(-2, 6, -1)), ease(clamp(t * 1.15)));
+  const camB = t => { const x = vanX(t); return pose(V(x - 3, 5.5, 33), V(x + 1.5, 2.6, 4)); };
+  const camC = t => { const a = lerp(.55, -.6, t), r = wide() ? 28 : 36, c = wide() ? V(6.5, 4.5, 0) : V(2, 1.5, 0);
+    return pose(V(c.x - 5 + Math.sin(a) * r, 12.5, Math.cos(a) * r), c); };
+  const camD = t => {
+    const k = [[0, V(0, 3.2, 18), V(0, 2, 4.5)], [.45, V(0, 1.6, 8), V(0, 1.45, 0)], [1, V(0, 1.55, .6), V(0, 1.5, -4)]];
+    for (let i = 1; i < k.length; i++) if (t <= k[i][0]) { const u = ease((t - k[i - 1][0]) / (k[i][0] - k[i - 1][0])); return pose(k[i - 1][1].clone().lerp(k[i][1], u), k[i - 1][2].clone().lerp(k[i][2], u)); }
+    return pose(k[2][1], k[2][2]);
+  };
+  const order = [["A", camA], ["B", camB], ["C", camC], ["D", camD]];
+  function camAt(s) {
+    for (let i = order.length - 1; i >= 0; i--) {
+      const [name, f] = order[i], t = tOf(s, ACTS[name]);
+      if (s >= ACTS[name][0] || i === 0) {
+        const cur = f(t);
+        return i && t < .2 ? mix(order[i - 1][1](1), cur, ease(t / .2)) : cur;
+      }
+    }
+  }
+
+  const caption = $(".cap"), ovs = Object.fromEntries($$("[data-ov]").map(e => [e.dataset.ov, e]));
+  const track = $(".track");
+  const fadeIn = (t, a, b) => clamp((t - a) / (b - a));
+  function setOv(name, o) { const e = ovs[name]; e.style.opacity = o.toFixed(3); e.style.visibility = o > .01 ? "visible" : "hidden"; }
+  let pickOn = false, hovered = null;
+
+  function apply(s, time) {
+    // act A: truss path (lift, swing across, lower), walls, roof
+    const a = tOf(s, ACTS.A);
+    const lift = ease(fadeIn(a, 0, .28)), move = ease(fadeIn(a, .28, .62)), lower = ease(fadeIn(a, .62, .84)), placed = fadeIn(a, .84, .9);
+    const ang = lerp(PS.a, PG.a, move), rad = lerp(PS.r, PG.r, move), y = lerp(lerp(0, 13.5, lift), H, lower);
+    const base = V(crPos.x + Math.cos(ang) * rad, y, crPos.z + Math.sin(ang) * rad);
+    hang.position.set(base.x, base.y + 7.4, base.z);
+    const amp = .035 * (1 - placed) * (lift > 0 ? 1 : 0) * (reduce ? 0 : 1);
+    hang.rotation.z = Math.sin(time * 2) * amp; hang.rotation.x = Math.sin(time * 1.4 + 1) * amp * .6;
+    slew.rotation.y = -ang; trolley.position.x = rad;
+    const up = ease(fadeIn(a, .9, 1)) * 7, hookY = hang.position.y + .35 + up, topY = mastH + .7;
+    hook.position.set(hang.position.x, hookY, hang.position.z);
+    const low = up > .05 ? hookY : hang.position.y - 1.15; // while attached, the cable runs down to the truss apex
+    cable.position.set(hook.position.x, (low + topY) / 2, hook.position.z); cable.scale.y = Math.max(.01, topY - low);
+    const walls = ease(fadeIn(a, .05, .6)), gableUp = fadeIn(a, .88, 1);
+    const h = walls < 1 ? Math.floor(walls * H / .3) * .3 + .25 : H + .25 + gableUp * 6;
+    clip.constant = Math.max(.001, h);
+    roof.scale.z = Math.max(.001, ease(fadeIn(a, .9, 1)));
+    roof.visible = chimney.visible = a > .9;
+    caption.textContent = a < .58 ? "Brickwork, course by course." : a < .86 ? "Lifting the A into place." : "A complete service, from the ground up.";
+
+    // act B: the van drives; the capabilities slide sideways
+    const b = tOf(s, ACTS.B), vx = s < ACTS.B[0] ? -60 : vanX(b);
+    van.position.set(vx, 0, 12.9);
+    wheels.forEach(w => { w.rotation.z = -(vx + 60) / .46; });
+    track.style.transform = `translateX(${(-b * Math.max(0, track.scrollWidth - innerWidth)).toFixed(1)}px)`;
+
+    // act D: the front door opens, warm light inside, fade to the welcome
+    const d = tOf(s, ACTS.D);
+    doorPivot.rotation.y = 1.95 * ease(fadeIn(d, .2, .55)); // front doors open inwards
+    indoor.intensity = 3.2 * fadeIn(d, .15, .5);
+
+    // camera, with the road act framed in the top half of the screen
+    const c = camAt(s);
+    cam.position.copy(c.p); cam.lookAt(c.q);
+    const split = b > 0 && b < 1 ? Math.min(fadeIn(b, 0, .15), 1 - fadeIn(b, .85, 1)) : 0;
+    if (split > .001) cam.setViewOffset(innerWidth, innerHeight, 0, innerHeight * .24 * split, innerWidth, innerHeight);
+    else cam.clearViewOffset();
+
+    // overlays
+    if (!document.body.classList.contains("still")) {
+      setOv("hero", 1 - fadeIn(s, .015, .06));
+      setOv("caption", Math.min(fadeIn(s, .07, .1), 1 - fadeIn(s, .25, .28)));
+      setOv("road", Math.min(fadeIn(b, .04, .14), 1 - fadeIn(b, .9, 1)));
+      const pk = Math.min(fadeIn(s, .58, .62), 1 - fadeIn(s, .74, .77));
+      setOv("pick", pk); pickOn = pk > .5;
+      setOv("fade", fadeIn(d, .62, .8));
+      setOv("door", fadeIn(d, .76, .88));
+    } else pickOn = true;
+
+    // highlight the hovered or chosen part
+    const glow = .35 + .15 * Math.sin(time * 4);
+    for (const [part, ms] of Object.entries(byPart)) {
+      const on = pickOn && (part === hovered || part === selected);
+      for (const m of ms) { m.material.emissive.setHex(on ? 0xff8a2a : 0); m.material.emissiveIntensity = on ? glow : 0; }
+    }
+  }
+
+  // picking
+  const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+  function partAt(e) {
+    const r = canvas.getBoundingClientRect();
+    ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ptr, cam);
+    for (const hit of ray.intersectObjects(pickables, false)) if (hit.object.userData.part) return hit.object.userData.part;
+    return null;
+  }
+  canvas.addEventListener("pointermove", e => { if (!pickOn || e.pointerType === "touch") return; hovered = partAt(e); canvas.style.cursor = hovered ? "pointer" : ""; });
+  canvas.addEventListener("click", e => { if (!pickOn) return; const p = partAt(e); if (p) select(p); });
+
+  // ---------- loop ----------
+  let target = 0, cur = 0, last = performance.now(), visible = true;
+  const progress = () => clamp(-story.getBoundingClientRect().top / (story.offsetHeight - innerHeight));
+  addEventListener("scroll", () => { target = progress(); }, { passive: true });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { rootMargin: "200px" }).observe(story);
+  function resize() {
+    const w = innerWidth, h = innerHeight, aspect = w / h;
+    gl.setSize(w, h, false); cam.aspect = aspect;
+    cam.fov = Math.min(72, Math.max(38, 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(27)) / aspect) * 180 / Math.PI));
+    cam.updateProjectionMatrix();
+  }
+  addEventListener("resize", resize); resize();
+  target = cur = reduce ? .66 : progress();
+  function tick(now) {
+    const dt = Math.min(.1, (now - last) / 1000); last = now;
+    cur += (target - cur) * (1 - Math.exp(-dt * 7));
+    if (visible) { apply(reduce ? .66 : cur, reduce ? 0 : now / 1000); gl.render(scene, cam); }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
