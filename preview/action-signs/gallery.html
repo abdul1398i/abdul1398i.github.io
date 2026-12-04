@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fMCjDM896zxFbBwlIt2QDKJjUF8H2YEkX5l948XnJG4=' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Our work | Action Signs gallery</title>
+<meta name="description" content="Photos of shop signs, illuminated signs, reception signs, vehicle graphics, metal and glass signs made and installed by Action Signs.">
+<meta name="theme-color" content="#0e1015">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0e1015;--night2:#151820;--panel:#1b1f28;--panel2:#222733;--line:#2d3240;--ink:#f4f1ea;--mut:#a9afbb;--amber:#ffb627;--amber2:#ff8a3d;--pink:#ff3d7f;--cyan:#3ee6ff;--cream:#f7f3ea;--dark:#15171c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--night);color:var(--ink);font:400 17px/1.65 "Outfit",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95;text-wrap:balance}
+p{max-width:68ch}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.note{background:#000;color:#d9d4c8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+.note a{color:var(--amber)}
+.skip{position:absolute;left:-999px;top:0;background:var(--amber);color:#000;padding:10px 14px;z-index:50}
+.skip:focus{left:8px;top:8px}
+
+/* header = shop fascia */
+header{position:sticky;top:0;z-index:20;background:linear-gradient(#232731,#16191f);border-bottom:3px solid #000;box-shadow:0 4px 0 #2a2f39}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1;flex:none}
+.brand b{font:400 clamp(26px,7vw,32px)/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.06em;color:#fff;text-shadow:0 0 6px rgba(255,182,39,.9),0 0 18px rgba(255,182,39,.5)}
+.brand small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+.nav{display:none;gap:24px;font-weight:600;font-size:15px}
+.nav a{text-decoration:none;color:#d8dbe2;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current=page]{color:var(--amber);border-color:var(--amber)}
+.hright{display:flex;align-items:center;gap:10px}
+.hcall .full{display:none}
+@media (min-width:480px){.hcall .full{display:inline}.hcall .short{display:none}}
+.hcall{text-decoration:none;font-weight:700;font-size:15px;background:var(--amber);color:#1b1404;padding:10px 15px;border-radius:999px;white-space:nowrap}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;width:44px;height:44px;border-radius:12px;border:1px solid #3a4050;display:grid;place-items:center}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary span,.menu summary span::before,.menu summary span::after{display:block;width:18px;height:2px;background:#fff;position:relative}
+.menu summary span::before,.menu summary span::after{content:"";position:absolute;left:0}
+.menu summary span::before{top:-6px}.menu summary span::after{top:6px}
+.menu[open] summary{background:#2a2f3a}
+.menu nav{position:absolute;right:0;top:54px;background:#1b1f28;border:1px solid var(--line);border-radius:14px;padding:8px;min-width:220px;display:grid;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.menu nav a{text-decoration:none;padding:12px 14px;border-radius:10px;font-weight:600}
+.menu nav a:hover,.menu nav a[aria-current=page]{background:#262b36;color:var(--amber)}
+
+/* type + layout helpers */
+section{padding:72px 0}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:14px}
+.sec-h{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.sec-h h2{font-size:clamp(46px,8vw,76px)}
+.sec-h p{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:12px;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--amber);color:#1b1404;box-shadow:0 10px 30px rgba(255,182,39,.22)}
+.btn.main:hover{background:#ffc552}
+.btn.ghost{border:2px solid #4a5060;color:#fff;background:transparent}
+.btn.ghost:hover{border-color:var(--cyan)}
+.btn.dark{background:#15171c;color:#fff}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 75% 0%,#2a2140 0%,#15141d 45%,var(--night) 75%);padding:60px 0 70px}
+.hero .wrap{position:relative}
+.neon{font-size:clamp(66px,16vw,170px);color:#fff7fb;text-shadow:0 0 4px #fff,0 0 12px var(--pink),0 0 28px var(--pink),0 0 60px rgba(255,61,127,.55)}
+.neon span{display:block;color:#effdff;text-shadow:0 0 4px #fff,0 0 12px var(--cyan),0 0 28px var(--cyan),0 0 60px rgba(62,230,255,.5)}
+.lead{font-size:clamp(18px,2.4vw,21px);color:#dcdfe6;margin:22px 0 28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.facts span{font-size:14px;font-weight:600;background:rgba(255,255,255,.06);border:1px solid #333847;border-radius:999px;padding:7px 14px;color:#e3e6ec}
+.page-hero{background:radial-gradient(100% 120% at 85% 0%,#2a2140 0%,var(--night) 70%);padding:56px 0 46px;border-bottom:1px solid var(--line)}
+.page-hero h1{font-size:clamp(58px,11vw,120px);color:#fff;text-shadow:0 0 18px rgba(255,182,39,.35)}
+.page-hero p{color:#d3d7df;font-size:19px;margin-top:14px}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:14px}
+.crumbs a{text-decoration:none;color:var(--amber)}
+
+/* blade sign */
+.blade{display:none}
+@media (min-width:1040px){
+ .blade{display:block;position:absolute;right:56px;top:-60px;width:300px}
+ .blade .arm{height:14px;background:linear-gradient(#3b404c,#22262e);border-radius:4px;margin-left:40px;box-shadow:0 4px 0 #0b0c10}
+ .blade .chains{display:flex;justify-content:space-between;padding:0 70px 0 110px;height:40px}
+ .blade .chains i{width:3px;background:repeating-linear-gradient(#6b7080 0 6px,transparent 6px 9px)}
+ .blade .board{transform-origin:50% -40px;background:linear-gradient(160deg,#20242d,#111318);border:6px solid #2e333d;border-radius:18px;padding:34px 24px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.55),inset 0 0 40px rgba(255,182,39,.08)}
+ .blade .board b{display:block;font:400 64px/.9 "Bebas Neue",Impact,sans-serif;letter-spacing:.06em;color:#1a1d24;text-shadow:0 0 2px var(--amber),0 0 14px var(--amber),0 0 40px rgba(255,182,39,.7)}
+ .blade .board small{display:block;margin-top:14px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#cfd3db}
+}
+
+/* trust strip */
+.trust{background:var(--night2);border-block:1px solid var(--line);padding:22px 0}
+.trust ul{list-style:none;display:grid;grid-template-columns:1fr;gap:12px}
+.trust li{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15.5px}
+.trust li svg{flex:none;width:30px;height:30px;color:var(--amber)}
+
+/* sign type cards */
+.types{display:grid;grid-template-columns:1fr;gap:14px}
+.type{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 20px;overflow:hidden;text-decoration:none;transition:transform .2s,border-color .2s}
+.type::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c,var(--amber));box-shadow:0 0 18px var(--c,var(--amber))}
+.type:hover{transform:translateY(-3px);border-color:#46506a}
+.type svg{width:46px;height:46px;color:var(--c,var(--amber))}
+.type h3{font-size:32px}
+.type p{color:#c3c8d2;font-size:15.5px}
+.type .more{margin-top:auto;font-weight:700;font-size:14px;color:var(--c,var(--amber))}
+.t1{--c:var(--amber)}.t2{--c:var(--pink)}.t3{--c:var(--cyan)}
+
+/* halo band */
+.halo{background:#07080b;text-align:center;padding:84px 0;border-block:1px solid #1d2029}
+.halo .letters{font:400 clamp(70px,17vw,190px)/.9 "Bebas Neue",Impact,sans-serif;letter-spacing:.08em;color:#14161c;text-shadow:0 0 2px #ffd9a0,0 0 18px var(--amber),0 0 50px rgba(255,182,39,.75),0 0 110px rgba(255,138,61,.45)}
+.halo p{margin:22px auto 0;color:#c9ced8}
+.halo .ctas{justify-content:center;margin-top:26px}
+
+/* sectors */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{font-weight:600;font-size:15px;padding:10px 16px;border-radius:10px;background:var(--panel);border:1px solid var(--line)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:1fr;gap:16px;counter-reset:s}
+.step{background:var(--cream);color:var(--dark);border-radius:16px;padding:24px 22px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font:400 46px/1 "Bebas Neue",Impact,sans-serif;color:#cfc4ae;margin-bottom:6px}
+.step h3{font-size:34px;margin-bottom:8px}
+.step p{font-size:15.5px;color:#3d3f46}
+
+/* quick quote band */
+.qq{background:linear-gradient(120deg,var(--amber),var(--amber2));color:#1b1404}
+.qq .wrap{display:grid;gap:22px}
+.qq h2{font-size:clamp(48px,9vw,88px)}
+.qq p{font-size:18px}
+
+/* cards, details */
+.grid2{display:grid;grid-template-columns:1fr;gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;text-decoration:none;display:block}
+.card small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);font-weight:700;margin-bottom:8px}
+.card strong{font-size:24px;font-weight:700}
+.card p{color:#cfd3db}
+.card ul{margin:10px 0 0 18px;color:#cfd3db}
+.card li{margin:4px 0}
+
+/* signs page */
+.sign{display:grid;grid-template-columns:1fr;gap:22px;padding:46px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.sign .ico{width:84px;height:84px;border-radius:20px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--c,var(--amber));box-shadow:0 0 30px rgba(0,0,0,.4)}
+.sign .ico svg{width:50px;height:50px}
+.sign h2{font-size:clamp(44px,7vw,64px);margin-bottom:10px}
+.sign h2 small{display:block;font:700 13px/1.4 "Outfit",sans-serif;letter-spacing:.18em;color:var(--c,var(--amber));margin-bottom:8px}
+.sign p{color:#d0d4dc;margin-bottom:12px}
+.subs{display:grid;grid-template-columns:1fr;gap:12px;margin-top:16px}
+.subs div{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c,var(--amber));border-radius:12px;padding:16px 18px}
+.subs b{display:block;font-size:17px;margin-bottom:4px}
+.subs span{color:#bfc5cf;font-size:15px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{text-decoration:none;font-size:14px;font-weight:600;padding:8px 13px;border-radius:999px;border:1px solid #3a4050;color:#e3e6ec}
+.jump a:hover{border-color:var(--amber);color:var(--amber)}
+
+/* faq */
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:700;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font:400 30px/1 "Bebas Neue",sans-serif;color:var(--amber)}
+.faq details[open] summary::after{content:"\2013"}
+.faq .ans{padding:0 20px 20px;color:#cfd3db}
+.faq .ans p+p{margin-top:10px}
+table.times{width:100%;border-collapse:collapse;margin-top:6px;font-size:15.5px}
+.times td{padding:9px 0;border-bottom:1px solid var(--line)}
+.times td:last-child{text-align:right;color:var(--amber);font-weight:700;white-space:nowrap;padding-left:12px}
+
+/* quote form */
+.qform{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px 20px}
+.progress{display:flex;gap:8px;margin-bottom:22px}
+.progress i{flex:1;height:5px;border-radius:9px;background:#2f3543}
+.progress i.on{background:var(--amber);box-shadow:0 0 12px rgba(255,182,39,.6)}
+.qstep h2{font-size:40px;margin-bottom:6px}
+.qstep>p{color:var(--mut);margin-bottom:18px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;opacity:0;inset:0}
+.pick span{display:block;padding:14px 14px;border-radius:12px;border:1.5px solid #3a4050;font-weight:600;font-size:15px;background:#191c24;transition:.15s}
+.pick input:checked+span{border-color:var(--amber);background:#2a2412;color:#ffe2a6;box-shadow:0 0 0 3px rgba(255,182,39,.18)}
+.pick input:focus-visible+span{outline:3px solid var(--amber);outline-offset:2px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-weight:600;font-size:15px}
+.field input,.field textarea,.field select{font:inherit;color:var(--ink);background:#12151b;border:1.5px solid #3a4050;border-radius:12px;padding:13px 14px;width:100%}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--amber)}
+.row2{display:grid;grid-template-columns:1fr;gap:0 16px}
+.qnav{display:flex;justify-content:space-between;gap:12px;margin-top:10px;flex-wrap:wrap}
+.err{color:#ff9db8;font-weight:600;font-size:15px;min-height:1.2em;margin-top:6px}
+.done{text-align:center;padding:20px 0}
+.done h2{font-size:52px;color:#fff;text-shadow:0 0 14px rgba(62,230,255,.5)}
+.done p{margin:12px auto}
+.hint{font-size:14px;color:var(--mut)}
+
+footer{border-top:1px solid var(--line);padding:46px 0 34px;color:var(--mut);font-size:15px;background:#0b0c10}
+.fgrid{display:grid;grid-template-columns:1fr;gap:26px;margin-bottom:28px}
+footer h4{color:#fff;font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--amber)}
+footer ul{list-style:none;display:grid;gap:6px}
+.legal{border-top:1px solid #1f2330;padding-top:18px;font-size:13.5px}
+
+@media (min-width:640px){
+ .trust ul{grid-template-columns:repeat(2,1fr)}
+ .row2{grid-template-columns:1fr 1fr}
+ .subs{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:760px){
+ .types{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .grid2{grid-template-columns:1fr 1fr}
+ .fgrid{grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+ .sign{grid-template-columns:110px 1fr}
+ .qform{padding:34px}
+ .hero{padding:92px 0 100px}
+}
+@media (min-width:1000px){
+ .nav{display:flex}
+ .menu{display:none}
+ .types{grid-template-columns:repeat(3,1fr)}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .trust ul{grid-template-columns:repeat(3,1fr)}
+ .qq .wrap{grid-template-columns:1.2fr 1fr;align-items:center}
+}
+@media (prefers-reduced-motion:no-preference){
+ .neon{animation:flick 6s infinite}
+ @keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.75}94%{opacity:1}96%{opacity:.85}}
+ .blade .board{animation:sway 7s ease-in-out infinite}
+ @keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+ .halo .letters{animation:glow 5s ease-in-out infinite}
+ @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.18)}}
+}
+
+/* v2: photos + motion */
+.hero.photo{min-height:min(92vh,900px);display:flex;align-items:center;padding:80px 0;background:#07080b}
+.hero-photo{position:absolute;inset:0;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;opacity:.24}
+@media (min-width:900px){.hero-photo{left:34%}.hero-photo img{opacity:.75}.hero-photo::after{background:linear-gradient(90deg,var(--night) 0%,rgba(7,8,11,.55) 35%,rgba(7,8,11,.1) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,11,.96) 0%,rgba(7,8,11,.78) 45%,rgba(7,8,11,.25) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}
+.hero.photo .wrap{position:relative;z-index:1;width:100%}
+.neon .ch{display:inline-block}
+.neon .l1,.neon .l1 .ch{color:#fff7fb;text-shadow:0 0 4px #fff,0 0 12px var(--pink),0 0 28px var(--pink),0 0 60px rgba(255,61,127,.55)}
+.shiny{background:linear-gradient(110deg,var(--amber) 35%,#fff6d8 50%,var(--amber) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:34px;max-width:720px}
+.stat{background:rgba(255,255,255,.05);border:1px solid #333847;border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font:400 42px/1 "Bebas Neue",Impact,sans-serif;color:#fff;letter-spacing:.02em}
+.stat>span{font-size:13.5px;color:#cfd3db}
+.spot{position:relative;isolation:isolate}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,182,39,.16),transparent 60%);z-index:-1}
+.spot:hover::after{opacity:1}
+.type .thumb{margin:-22px -20px 6px;aspect-ratio:16/10;overflow:hidden;background:#0b0c10}
+.type .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.type:hover .thumb img{transform:scale(1.06)}
+.type .row{display:flex;align-items:center;gap:12px}
+.type .row svg{width:34px;height:34px;flex:none}
+.hscroll{overflow:hidden;padding:70px 0;background:#0a0b0f;border-block:1px solid #1d2029}
+.hscroll .sec-h{margin-bottom:26px}
+.htrack{display:flex;gap:18px;padding-left:max(16px,calc((100vw - 1180px)/2 + 16px));padding-right:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.htrack::-webkit-scrollbar{display:none}
+.hcard{flex:none;width:min(78vw,440px);scroll-snap-align:start;position:relative;border-radius:18px;overflow:hidden;background:#111;aspect-ratio:4/5;text-decoration:none}
+.hcard img{width:100%;height:100%;object-fit:cover}
+.hcard figcaption,.hcard span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
+.hcard small{display:block;color:var(--amber);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+@media (min-width:901px){.htrack{overflow:visible}}
+.marquee{overflow:hidden;padding:14px 0;background:#08090c;border-block:1px solid #1d2029}
+.marquee .mt{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.marquee img{height:120px;width:auto;border-radius:10px;object-fit:cover}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sign .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.sign .pics a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:1;background:#0b0c10}
+.sign .pics img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.sign .pics a:hover img{transform:scale(1.07)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:600 14px "Outfit",sans-serif;color:#e3e6ec;background:transparent;border:1px solid #3a4050;border-radius:999px;padding:9px 15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1b1404}
+.ggrid{columns:2 160px;column-gap:12px}
+.gitem{break-inside:avoid;margin-bottom:12px;display:block;border-radius:14px;overflow:hidden;position:relative;background:#0b0c10;transform-style:preserve-3d;perspective:800px}
+.gitem img{width:100%;height:auto;display:block}
+.gitem figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font-size:13.5px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:opacity .3s}
+.gitem:hover figcaption,.gitem:focus-visible figcaption{opacity:1}
+@media (min-width:760px){.ggrid{columns:3 220px}}
+@media (min-width:1100px){.ggrid{columns:4 240px}.stats{grid-template-columns:repeat(4,1fr)}}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh;color:#fff}
+dialog#lb::backdrop{background:rgba(4,5,8,.92)}
+dialog#lb img{max-width:100%;max-height:82vh;display:block;margin:auto;border-radius:12px}
+dialog#lb figcaption{text-align:center;padding:12px;font-weight:600}
+.lb-b{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:24px;cursor:pointer}
+.lb-p{left:max(10px,env(safe-area-inset-left,0px))}.lb-n{right:max(10px,env(safe-area-inset-right,0px))}
+.lb-x{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:22px;cursor:pointer}
+.sendto{display:flex;gap:12px;align-items:center;background:#12151b;border:1px dashed #4a5060;border-radius:14px;padding:14px 16px;margin:6px 0 16px}
+.sendto svg{width:28px;height:28px;color:var(--amber);flex:none}
+.sendto b{color:#fff}
+@media (prefers-reduced-motion:no-preference){.shiny{animation:shine 4s linear infinite}@keyframes shine{to{background-position:-150% 0}}}
+@media (prefers-reduced-motion:reduce){.marquee .mt{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="note">Preview of the new Action Signs website, built by <a href="https://frontdoorweb.co.uk">Front Door Web</a>. Not live yet.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="index.html"><b>ACTION SIGNS</b><small>Sign makers · South Harrow</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="gallery.html" aria-current="page">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav>
+  <div class="hright">
+   <a class="hcall" href="tel:+442084266600" aria-label="Call 020 8426 6600"><span class="short">Call</span><span class="full">020 8426 6600</span></a>
+   <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Mobile"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="gallery.html" aria-current="page">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav></details>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <div class="page-hero"><div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Our work</div><h1>Our work</h1><p>A selection from over 500 projects. Filter by type, and tap any photo to see it full size.</p></div></div>
+ <section><div class="wrap"><div class="filters" role="group" aria-label="Filter photos"><button type="button" data-f="all" aria-pressed="true">All work</button><button type="button" data-f="lit" aria-pressed="false">Illuminated</button><button type="button" data-f="shop" aria-pressed="false">Shop signs</button><button type="button" data-f="office" aria-pressed="false">Office & reception</button><button type="button" data-f="vehicle" aria-pressed="false">Vehicles</button><button type="button" data-f="metal" aria-pressed="false">Metal</button><button type="button" data-f="glass" aria-pressed="false">Glass & acrylic</button><button type="button" data-f="door" aria-pressed="false">Door signs</button><button type="button" data-f="building" aria-pressed="false">Building signs</button><button type="button" data-f="frost" aria-pressed="false">Frosted film</button><button type="button" data-f="banner" aria-pressed="false">Banners</button></div><div class="ggrid"><a class="gitem tilt" href="img/halo-on.webp" data-c="lit" data-lb><img class="" src="img/halo-on.webp" alt="Halo-lit 3D letters" width="830" height="552" loading="lazy" decoding="async"><figcaption>Halo-lit 3D letters</figcaption></a><a class="gitem tilt" href="img/halo-blue.webp" data-c="lit" data-lb><img class="" src="img/halo-blue.webp" alt="Blue LED halo lettering" width="830" height="552" loading="lazy" decoding="async"><figcaption>Blue LED halo lettering</figcaption></a><a class="gitem tilt" href="img/neon-pink.webp" data-c="lit" data-lb><img class="" src="img/neon-pink.webp" alt="Illuminated reception logo" width="2000" height="1500" loading="lazy" decoding="async"><figcaption>Illuminated reception logo</figcaption></a><a class="gitem tilt" href="img/neon-studio.webp" data-c="lit" data-lb><img class="" src="img/neon-studio.webp" alt="Custom LED neon" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Custom LED neon</figcaption></a><a class="gitem tilt" href="img/neon-window.webp" data-c="lit" data-lb><img class="" src="img/neon-window.webp" alt="Neon script in a shop window" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Neon script in a shop window</figcaption></a><a class="gitem tilt" href="img/lit-fascia-night.webp" data-c="lit" data-lb><img class="" src="img/lit-fascia-night.webp" alt="Illuminated fascia at night" width="1200" height="800" loading="lazy" decoding="async"><figcaption>Illuminated fascia at night</figcaption></a><a class="gitem tilt" href="img/lightbox-logo.webp" data-c="lit" data-lb><img class="" src="img/lightbox-logo.webp" alt="Illuminated logo sign" width="900" height="1200" loading="lazy" decoding="async"><figcaption>Illuminated logo sign</figcaption></a><a class="gitem tilt" href="img/lit-letters-ft.webp" data-c="lit" data-lb><img class="" src="img/lit-letters-ft.webp" alt="Built-up illuminated letters" width="1200" height="800" loading="lazy" decoding="async"><figcaption>Built-up illuminated letters</figcaption></a><a class="gitem tilt" href="img/shopfront-milkshake.webp" data-c="shop" data-lb><img class="" src="img/shopfront-milkshake.webp" alt="Shopfront fascia and window graphics" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Shopfront fascia and window graphics</figcaption></a><a class="gitem tilt" href="img/fascia-lit-orange.webp" data-c="shop" data-lb><img class="" src="img/fascia-lit-orange.webp" alt="Illuminated shop fascia" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Illuminated shop fascia</figcaption></a><a class="gitem tilt" href="img/fascia-askew.webp" data-c="shop" data-lb><img class="" src="img/fascia-askew.webp" alt="Shop fascia with built-up letters" width="1200" height="659" loading="lazy" decoding="async"><figcaption>Shop fascia with built-up letters</figcaption></a><a class="gitem tilt" href="img/shopfront-sick.webp" data-c="shop" data-lb><img class="" src="img/shopfront-sick.webp" alt="Entrance fascia" width="1200" height="1048" loading="lazy" decoding="async"><figcaption>Entrance fascia</figcaption></a><a class="gitem tilt" href="img/window-graphics.webp" data-c="shop" data-lb><img class="" src="img/window-graphics.webp" alt="Shop window graphics" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Shop window graphics</figcaption></a><a class="gitem tilt" href="img/window-promo.webp" data-c="shop" data-lb><img class="" src="img/window-promo.webp" alt="Window promotion graphics" width="1200" height="800" loading="lazy" decoding="async"><figcaption>Window promotion graphics</figcaption></a><a class="gitem tilt" href="img/reception-sparta.webp" data-c="office" data-lb><img class="" src="img/reception-sparta.webp" alt="Reception sign with 3D letters" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Reception sign with 3D letters</figcaption></a><a class="gitem tilt" href="img/reception-kcg.webp" data-c="office" data-lb><img class="" src="img/reception-kcg.webp" alt="Acrylic reception sign" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Acrylic reception sign</figcaption></a><a class="gitem tilt" href="img/reception-3d.webp" data-c="office" data-lb><img class="" src="img/reception-3d.webp" alt="Built-up reception lettering" width="900" height="1200" loading="lazy" decoding="async"><figcaption>Built-up reception lettering</figcaption></a><a class="gitem tilt" href="img/reception-glass.webp" data-c="office" data-lb><img class="" src="img/reception-glass.webp" alt="Glass-look reception panel" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Glass-look reception panel</figcaption></a><a class="gitem tilt" href="img/reception-zenith.webp" data-c="office" data-lb><img class="" src="img/reception-zenith.webp" alt="3D logo on glass wall" width="1200" height="675" loading="lazy" decoding="async"><figcaption>3D logo on glass wall</figcaption></a><a class="gitem tilt" href="img/letters-3d.webp" data-c="office" data-lb><img class="" src="img/letters-3d.webp" alt="Flat-cut 3D letters" width="745" height="494" loading="lazy" decoding="async"><figcaption>Flat-cut 3D letters</figcaption></a><a class="gitem tilt" href="img/reception-frost.webp" data-c="office" data-lb><img class="" src="img/reception-frost.webp" alt="Frosted acrylic panel" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Frosted acrylic panel</figcaption></a><a class="gitem tilt" href="img/reception-panel.webp" data-c="office" data-lb><img class="" src="img/reception-panel.webp" alt="Reception panel on feature wall" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Reception panel on feature wall</figcaption></a><a class="gitem tilt" href="img/van-wrap.webp" data-c="vehicle" data-lb><img class="" src="img/van-wrap.webp" alt="Van graphics" width="1200" height="675" loading="lazy" decoding="async"><figcaption>Van graphics</figcaption></a><a class="gitem tilt" href="img/van-fleet.webp" data-c="vehicle" data-lb><img class="" src="img/van-fleet.webp" alt="Fleet livery" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Fleet livery</figcaption></a><a class="gitem tilt" href="img/truck-graphics.webp" data-c="vehicle" data-lb><img class="" src="img/truck-graphics.webp" alt="Plant and haulage graphics" width="1200" height="675" loading="lazy" decoding="async"><figcaption>Plant and haulage graphics</figcaption></a><a class="gitem tilt" href="img/car-wrap.webp" data-c="vehicle" data-lb><img class="" src="img/car-wrap.webp" alt="Car wrap" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Car wrap</figcaption></a><a class="gitem tilt" href="img/metal-letters.webp" data-c="metal" data-lb><img class="" src="img/metal-letters.webp" alt="Brushed metal letters" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Brushed metal letters</figcaption></a><a class="gitem tilt" href="img/metal-plaque.webp" data-c="metal" data-lb><img class="" src="img/metal-plaque.webp" alt="Brushed steel plaque" width="1144" height="1020" loading="lazy" decoding="async"><figcaption>Brushed steel plaque</figcaption></a><a class="gitem tilt" href="img/metal-wayfinding.webp" data-c="metal" data-lb><img class="" src="img/metal-wayfinding.webp" alt="Engraved wayfinding plaques" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Engraved wayfinding plaques</figcaption></a><a class="gitem tilt" href="img/metal-crest.webp" data-c="metal" data-lb><img class="" src="img/metal-crest.webp" alt="Etched metal crest" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Etched metal crest</figcaption></a><a class="gitem tilt" href="img/metal-numbers.webp" data-c="metal" data-lb><img class="" src="img/metal-numbers.webp" alt="Stainless door numbers" width="656" height="489" loading="lazy" decoding="async"><figcaption>Stainless door numbers</figcaption></a><a class="gitem tilt" href="img/acrylic-orange.webp" data-c="glass" data-lb><img class="" src="img/acrylic-orange.webp" alt="Coloured acrylic plaque" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Coloured acrylic plaque</figcaption></a><a class="gitem tilt" href="img/glass-dental.webp" data-c="glass" data-lb><img class="" src="img/glass-dental.webp" alt="Glass-look plaque" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Glass-look plaque</figcaption></a><a class="gitem tilt" href="img/acrylic-print.webp" data-c="glass" data-lb><img class="" src="img/acrylic-print.webp" alt="Printed acrylic sign" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Printed acrylic sign</figcaption></a><a class="gitem tilt" href="img/acrylic-panel.webp" data-c="glass" data-lb><img class="" src="img/acrylic-panel.webp" alt="Acrylic panel with stand-offs" width="656" height="489" loading="lazy" decoding="async"><figcaption>Acrylic panel with stand-offs</figcaption></a><a class="gitem tilt" href="img/glass-logo.webp" data-c="glass" data-lb><img class="" src="img/glass-logo.webp" alt="Glass panel with logo" width="1200" height="675" loading="lazy" decoding="async"><figcaption>Glass panel with logo</figcaption></a><a class="gitem tilt" href="img/door-numbers.webp" data-c="door" data-lb><img class="" src="img/door-numbers.webp" alt="Door numbers and name plate" width="800" height="1200" loading="lazy" decoding="async"><figcaption>Door numbers and name plate</figcaption></a><a class="gitem tilt" href="img/door-plaque.webp" data-c="door" data-lb><img class="" src="img/door-plaque.webp" alt="Entrance plaque" width="896" height="1200" loading="lazy" decoding="async"><figcaption>Entrance plaque</figcaption></a><a class="gitem tilt" href="img/door-ttkw.webp" data-c="door" data-lb><img class="" src="img/door-ttkw.webp" alt="External door plaque" width="1200" height="675" loading="lazy" decoding="async"><figcaption>External door plaque</figcaption></a><a class="gitem tilt" href="img/door-121.webp" data-c="door" data-lb><img class="" src="img/door-121.webp" alt="Built-up door numbers" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Built-up door numbers</figcaption></a><a class="gitem tilt" href="img/school-building.webp" data-c="building" data-lb><img class="" src="img/school-building.webp" alt="Building lettering" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Building lettering</figcaption></a><a class="gitem tilt" href="img/school-tower.webp" data-c="building" data-lb><img class="" src="img/school-tower.webp" alt="Crest and lettering on a tower" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Crest and lettering on a tower</figcaption></a><a class="gitem tilt" href="img/building-rmg.webp" data-c="building" data-lb><img class="" src="img/building-rmg.webp" alt="Building fascia" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Building fascia</figcaption></a><a class="gitem tilt" href="img/building-brick.webp" data-c="building" data-lb><img class="" src="img/building-brick.webp" alt="Lettering on brickwork" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Lettering on brickwork</figcaption></a><a class="gitem tilt" href="img/building-alk.webp" data-c="building" data-lb><img class="" src="img/building-alk.webp" alt="Exterior building sign" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Exterior building sign</figcaption></a><a class="gitem tilt" href="img/building-ocado.webp" data-c="building" data-lb><img class="" src="img/building-ocado.webp" alt="Industrial unit sign" width="1144" height="1020" loading="lazy" decoding="async"><figcaption>Industrial unit sign</figcaption></a><a class="gitem tilt" href="img/building-aurora.webp" data-c="building" data-lb><img class="" src="img/building-aurora.webp" alt="Unit signage" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Unit signage</figcaption></a><a class="gitem tilt" href="img/frost-city.webp" data-c="frost" data-lb><img class="" src="img/frost-city.webp" alt="Frosted manifestation with skyline" width="1200" height="896" loading="lazy" decoding="async"><figcaption>Frosted manifestation with skyline</figcaption></a><a class="gitem tilt" href="img/frost-logo.webp" data-c="frost" data-lb><img class="" src="img/frost-logo.webp" alt="Frosted logo film" width="1200" height="922" loading="lazy" decoding="async"><figcaption>Frosted logo film</figcaption></a><a class="gitem tilt" href="img/frost-office.webp" data-c="frost" data-lb><img class="" src="img/frost-office.webp" alt="Frosted window film" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Frosted window film</figcaption></a><a class="gitem tilt" href="img/frost-window.webp" data-c="frost" data-lb><img class="" src="img/frost-window.webp" alt="Frosted office windows" width="1000" height="1000" loading="lazy" decoding="async"><figcaption>Frosted office windows</figcaption></a><a class="gitem tilt" href="img/banner-site.webp" data-c="banner" data-lb><img class="" src="img/banner-site.webp" alt="Site security banner" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Site security banner</figcaption></a><a class="gitem tilt" href="img/banner-scaffold.webp" data-c="banner" data-lb><img class="" src="img/banner-scaffold.webp" alt="Scaffold wrap" width="1200" height="719" loading="lazy" decoding="async"><figcaption>Scaffold wrap</figcaption></a></div></div></section>
+<section class="qq">
+ <div class="wrap">
+  <div><h2>Quick Quote</h2><p>Tell us what you need and where it's going. You'll get a professional, accurate quote within 2–4 business hours.</p></div>
+  <div class="ctas"><a class="btn dark" href="quote.html">Start your Quick Quote</a><a class="btn dark" href="tel:+442084266600">Call 020 8426 6600</a></div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a class="brand" href="index.html"><b>ACTION SIGNS</b><small>Sign makers · South Harrow</small></a>
+    <p style="margin-top:14px">Every type of sign, designed, made and installed by our team in north-west London since 1989.</p></div>
+   <div><h4>Signs</h4><ul><li><a href="signs.html#shop-signs">Shop signs</a></li><li><a href="signs.html#neon-light-signs">Neon light signs</a></li><li><a href="signs.html#office-signs">Office signs</a></li><li><a href="signs.html#van-signs">Van signs & plant</a></li><li><a href="signs.html#metal-signs">Metal signs</a></li><li><a href="signs.html#glass-signs">Glass signs</a></li><li><a href="signs.html">All signs</a></li></ul></div>
+   <div><h4>Company</h4><ul><li><a href="services.html">Design, install, maintain</a></li><li><a href="faq.html">FAQ</a></li><li><a href="quote.html">Quick Quote</a></li><li><a href="contact.html">Visit the showroom</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="tel:+442084266600">020 8426 6600</a></li><li><a href="mailto:hello@actionsigns.co.uk">hello@actionsigns.co.uk</a></li><li>398 Northolt Road<br>South Harrow, Middlesex HA2&nbsp;8EX</li></ul></div>
+  </div>
+  <div class="legal">© Action Signs &amp; Graphics Limited. Company number 07283715. Website by Front Door Web.</div>
+ </div>
+</footer>
+<dialog id="lb" aria-label="Photo viewer"><button class="lb-x" type="button" aria-label="Close">✕</button><button class="lb-b lb-p" type="button" aria-label="Previous photo">‹</button><button class="lb-b lb-n" type="button" aria-label="Next photo">›</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous"></script>
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(pointer:fine)').matches;
+ // SpotlightCard: a soft light follows the pointer
+ document.querySelectorAll('.spot').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+ // Lightbox for galleries
+ var dlg=document.getElementById('lb');
+ if(dlg){var items=[].slice.call(document.querySelectorAll('[data-lb]')),cur=0,im=dlg.querySelector('img'),cap=dlg.querySelector('figcaption');
+  function vis(){return items.filter(function(a){return !a.closest('[hidden]')&&a.offsetParent!==null;});}
+  function open(i){var v=vis();cur=(i+v.length)%v.length;var a=v[cur];im.src=a.getAttribute('href');im.alt=a.querySelector('img').alt;cap.textContent=a.querySelector('img').alt;if(!dlg.open)dlg.showModal();}
+  items.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open(vis().indexOf(a));});});
+  dlg.querySelector('.lb-x').addEventListener('click',function(){dlg.close();});
+  dlg.querySelector('.lb-p').addEventListener('click',function(){open(cur-1);});
+  dlg.querySelector('.lb-n').addEventListener('click',function(){open(cur+1);});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);});
+ }
+ // Gallery filters
+ document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+  var c=b.getAttribute('data-f');document.querySelectorAll('.gitem').forEach(function(g){g.hidden=!(c==='all'||g.getAttribute('data-c')===c);});
+  if(window.ScrollTrigger)ScrollTrigger.refresh();});});
+ if(!window.gsap||reduce) return;
+ gsap.registerPlugin(ScrollTrigger);
+ // Lenis smooth scrolling, driven by GSAP's ticker so ScrollTrigger stays in sync
+ if(window.Lenis){var lenis=new Lenis({lerp:0.1,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000);});gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-90});}});});}
+ // SplitText: letters rise into place
+ document.querySelectorAll('[data-split]').forEach(function(el){
+  var lines=[].slice.call(el.childNodes);el.setAttribute('aria-label',[].map.call(el.childNodes,function(n){return n.textContent.trim();}).join(' '));
+  lines.forEach(function(n){var host=n.nodeType===3?null:n,txt=n.textContent;var frag=document.createDocumentFragment();
+   txt.split('').forEach(function(ch){var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=ch===' '?' ':ch;frag.appendChild(s);});
+   if(host){host.textContent='';host.appendChild(frag);}else{var w=document.createElement('span');w.appendChild(frag);el.replaceChild(w,n);}});
+  gsap.from(el.querySelectorAll('.ch'),{yPercent:110,opacity:0,rotate:6,duration:.9,ease:'power4.out',stagger:.035,delay:.15});
+ });
+ // Reveal on scroll
+ gsap.utils.toArray('[data-reveal]').forEach(function(el){
+  var kids=el.hasAttribute('data-stagger')?el.children:[el];
+  if(el.closest('.hero')){gsap.from(kids,{y:36,opacity:0,duration:.9,ease:'power3.out',stagger:.08,delay:.55});return;}
+  gsap.from(kids,{y:46,opacity:0,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:el,start:'top 88%'}});
+ });
+ // Hero photo parallax
+ var hp=document.querySelector('.hero-photo img');
+ if(hp)gsap.to(hp,{yPercent:14,scale:1.08,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ // CountUp
+ document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.getAttribute('data-count'),from=+(el.getAttribute('data-from')||0),o={v:from};
+  var hero=!!el.closest('.hero');el.textContent=from;gsap.to(o,{v:to,duration:2,delay:hero?.8:0,ease:'power2.out',scrollTrigger:hero?null:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=Math.round(o.v);}});});
+ // Horizontal scroll gallery (pinned) on wide screens
+ var track=document.querySelector('.htrack');
+ if(track&&innerWidth>900){var sec=track.closest('.hscroll');
+  gsap.to(track,{x:function(){return -(track.scrollWidth-innerWidth+64);},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+(track.scrollWidth-innerWidth);},pin:true,scrub:1,invalidateOnRefresh:true}});}
+ if(!fine) return;
+ // Magnet buttons
+ document.querySelectorAll('.btn.main,.hcall').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+  b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.25);yt((e.clientY-r.top-r.height/2)*.35);});
+  b.addEventListener('pointerleave',function(){xt(0);yt(0);});});
+ // TiltedCard
+ document.querySelectorAll('.tilt').forEach(function(c){var rx=gsap.quickTo(c,'rotationX',{duration:.5}),ry=gsap.quickTo(c,'rotationY',{duration:.5});
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*10);});
+  c.addEventListener('pointerleave',function(){rx(0);ry(0);});});
+})();
+</script>
+</body>
+</html>

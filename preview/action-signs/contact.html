@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fMCjDM896zxFbBwlIt2QDKJjUF8H2YEkX5l948XnJG4=' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Contact and showroom | Action Signs, South Harrow</title>
@@ -231,6 +231,68 @@ footer ul{list-style:none;display:grid;gap:6px}
  .halo .letters{animation:glow 5s ease-in-out infinite}
  @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.18)}}
 }
+
+/* v2: photos + motion */
+.hero.photo{min-height:min(92vh,900px);display:flex;align-items:center;padding:80px 0;background:#07080b}
+.hero-photo{position:absolute;inset:0;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;opacity:.24}
+@media (min-width:900px){.hero-photo{left:34%}.hero-photo img{opacity:.75}.hero-photo::after{background:linear-gradient(90deg,var(--night) 0%,rgba(7,8,11,.55) 35%,rgba(7,8,11,.1) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,11,.96) 0%,rgba(7,8,11,.78) 45%,rgba(7,8,11,.25) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}
+.hero.photo .wrap{position:relative;z-index:1;width:100%}
+.neon .ch{display:inline-block}
+.neon .l1,.neon .l1 .ch{color:#fff7fb;text-shadow:0 0 4px #fff,0 0 12px var(--pink),0 0 28px var(--pink),0 0 60px rgba(255,61,127,.55)}
+.shiny{background:linear-gradient(110deg,var(--amber) 35%,#fff6d8 50%,var(--amber) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:34px;max-width:720px}
+.stat{background:rgba(255,255,255,.05);border:1px solid #333847;border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font:400 42px/1 "Bebas Neue",Impact,sans-serif;color:#fff;letter-spacing:.02em}
+.stat>span{font-size:13.5px;color:#cfd3db}
+.spot{position:relative;isolation:isolate}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,182,39,.16),transparent 60%);z-index:-1}
+.spot:hover::after{opacity:1}
+.type .thumb{margin:-22px -20px 6px;aspect-ratio:16/10;overflow:hidden;background:#0b0c10}
+.type .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.type:hover .thumb img{transform:scale(1.06)}
+.type .row{display:flex;align-items:center;gap:12px}
+.type .row svg{width:34px;height:34px;flex:none}
+.hscroll{overflow:hidden;padding:70px 0;background:#0a0b0f;border-block:1px solid #1d2029}
+.hscroll .sec-h{margin-bottom:26px}
+.htrack{display:flex;gap:18px;padding-left:max(16px,calc((100vw - 1180px)/2 + 16px));padding-right:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.htrack::-webkit-scrollbar{display:none}
+.hcard{flex:none;width:min(78vw,440px);scroll-snap-align:start;position:relative;border-radius:18px;overflow:hidden;background:#111;aspect-ratio:4/5;text-decoration:none}
+.hcard img{width:100%;height:100%;object-fit:cover}
+.hcard figcaption,.hcard span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
+.hcard small{display:block;color:var(--amber);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+@media (min-width:901px){.htrack{overflow:visible}}
+.marquee{overflow:hidden;padding:14px 0;background:#08090c;border-block:1px solid #1d2029}
+.marquee .mt{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.marquee img{height:120px;width:auto;border-radius:10px;object-fit:cover}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sign .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.sign .pics a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:1;background:#0b0c10}
+.sign .pics img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.sign .pics a:hover img{transform:scale(1.07)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:600 14px "Outfit",sans-serif;color:#e3e6ec;background:transparent;border:1px solid #3a4050;border-radius:999px;padding:9px 15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1b1404}
+.ggrid{columns:2 160px;column-gap:12px}
+.gitem{break-inside:avoid;margin-bottom:12px;display:block;border-radius:14px;overflow:hidden;position:relative;background:#0b0c10;transform-style:preserve-3d;perspective:800px}
+.gitem img{width:100%;height:auto;display:block}
+.gitem figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font-size:13.5px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:opacity .3s}
+.gitem:hover figcaption,.gitem:focus-visible figcaption{opacity:1}
+@media (min-width:760px){.ggrid{columns:3 220px}}
+@media (min-width:1100px){.ggrid{columns:4 240px}.stats{grid-template-columns:repeat(4,1fr)}}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh;color:#fff}
+dialog#lb::backdrop{background:rgba(4,5,8,.92)}
+dialog#lb img{max-width:100%;max-height:82vh;display:block;margin:auto;border-radius:12px}
+dialog#lb figcaption{text-align:center;padding:12px;font-weight:600}
+.lb-b{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:24px;cursor:pointer}
+.lb-p{left:max(10px,env(safe-area-inset-left,0px))}.lb-n{right:max(10px,env(safe-area-inset-right,0px))}
+.lb-x{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:22px;cursor:pointer}
+.sendto{display:flex;gap:12px;align-items:center;background:#12151b;border:1px dashed #4a5060;border-radius:14px;padding:14px 16px;margin:6px 0 16px}
+.sendto svg{width:28px;height:28px;color:var(--amber);flex:none}
+.sendto b{color:#fff}
+@media (prefers-reduced-motion:no-preference){.shiny{animation:shine 4s linear infinite}@keyframes shine{to{background-position:-150% 0}}}
+@media (prefers-reduced-motion:reduce){.marquee .mt{animation:none}}
 </style>
 </head>
 <body>
@@ -239,10 +301,10 @@ footer ul{list-style:none;display:grid;gap:6px}
 <header>
  <div class="wrap bar">
   <a class="brand" href="index.html"><b>ACTION SIGNS</b><small>Sign makers · South Harrow</small></a>
-  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a href="quote.html">Quick Quote</a></nav>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="gallery.html">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a href="quote.html">Quick Quote</a></nav>
   <div class="hright">
    <a class="hcall" href="tel:+442084266600" aria-label="Call 020 8426 6600"><span class="short">Call</span><span class="full">020 8426 6600</span></a>
-   <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Mobile"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a href="quote.html">Quick Quote</a></nav></details>
+   <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Mobile"><a href="index.html">Home</a><a href="signs.html">Signs</a><a href="gallery.html">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a href="quote.html">Quick Quote</a></nav></details>
   </div>
  </div>
 </header>
@@ -275,5 +337,72 @@ footer ul{list-style:none;display:grid;gap:6px}
   <div class="legal">© Action Signs &amp; Graphics Limited. Company number 07283715. Website by Front Door Web.</div>
  </div>
 </footer>
+<dialog id="lb" aria-label="Photo viewer"><button class="lb-x" type="button" aria-label="Close">✕</button><button class="lb-b lb-p" type="button" aria-label="Previous photo">‹</button><button class="lb-b lb-n" type="button" aria-label="Next photo">›</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous"></script>
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(pointer:fine)').matches;
+ // SpotlightCard: a soft light follows the pointer
+ document.querySelectorAll('.spot').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+ // Lightbox for galleries
+ var dlg=document.getElementById('lb');
+ if(dlg){var items=[].slice.call(document.querySelectorAll('[data-lb]')),cur=0,im=dlg.querySelector('img'),cap=dlg.querySelector('figcaption');
+  function vis(){return items.filter(function(a){return !a.closest('[hidden]')&&a.offsetParent!==null;});}
+  function open(i){var v=vis();cur=(i+v.length)%v.length;var a=v[cur];im.src=a.getAttribute('href');im.alt=a.querySelector('img').alt;cap.textContent=a.querySelector('img').alt;if(!dlg.open)dlg.showModal();}
+  items.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open(vis().indexOf(a));});});
+  dlg.querySelector('.lb-x').addEventListener('click',function(){dlg.close();});
+  dlg.querySelector('.lb-p').addEventListener('click',function(){open(cur-1);});
+  dlg.querySelector('.lb-n').addEventListener('click',function(){open(cur+1);});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);});
+ }
+ // Gallery filters
+ document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+  var c=b.getAttribute('data-f');document.querySelectorAll('.gitem').forEach(function(g){g.hidden=!(c==='all'||g.getAttribute('data-c')===c);});
+  if(window.ScrollTrigger)ScrollTrigger.refresh();});});
+ if(!window.gsap||reduce) return;
+ gsap.registerPlugin(ScrollTrigger);
+ // Lenis smooth scrolling, driven by GSAP's ticker so ScrollTrigger stays in sync
+ if(window.Lenis){var lenis=new Lenis({lerp:0.1,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000);});gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-90});}});});}
+ // SplitText: letters rise into place
+ document.querySelectorAll('[data-split]').forEach(function(el){
+  var lines=[].slice.call(el.childNodes);el.setAttribute('aria-label',[].map.call(el.childNodes,function(n){return n.textContent.trim();}).join(' '));
+  lines.forEach(function(n){var host=n.nodeType===3?null:n,txt=n.textContent;var frag=document.createDocumentFragment();
+   txt.split('').forEach(function(ch){var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=ch===' '?' ':ch;frag.appendChild(s);});
+   if(host){host.textContent='';host.appendChild(frag);}else{var w=document.createElement('span');w.appendChild(frag);el.replaceChild(w,n);}});
+  gsap.from(el.querySelectorAll('.ch'),{yPercent:110,opacity:0,rotate:6,duration:.9,ease:'power4.out',stagger:.035,delay:.15});
+ });
+ // Reveal on scroll
+ gsap.utils.toArray('[data-reveal]').forEach(function(el){
+  var kids=el.hasAttribute('data-stagger')?el.children:[el];
+  if(el.closest('.hero')){gsap.from(kids,{y:36,opacity:0,duration:.9,ease:'power3.out',stagger:.08,delay:.55});return;}
+  gsap.from(kids,{y:46,opacity:0,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:el,start:'top 88%'}});
+ });
+ // Hero photo parallax
+ var hp=document.querySelector('.hero-photo img');
+ if(hp)gsap.to(hp,{yPercent:14,scale:1.08,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ // CountUp
+ document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.getAttribute('data-count'),from=+(el.getAttribute('data-from')||0),o={v:from};
+  var hero=!!el.closest('.hero');el.textContent=from;gsap.to(o,{v:to,duration:2,delay:hero?.8:0,ease:'power2.out',scrollTrigger:hero?null:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=Math.round(o.v);}});});
+ // Horizontal scroll gallery (pinned) on wide screens
+ var track=document.querySelector('.htrack');
+ if(track&&innerWidth>900){var sec=track.closest('.hscroll');
+  gsap.to(track,{x:function(){return -(track.scrollWidth-innerWidth+64);},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+(track.scrollWidth-innerWidth);},pin:true,scrub:1,invalidateOnRefresh:true}});}
+ if(!fine) return;
+ // Magnet buttons
+ document.querySelectorAll('.btn.main,.hcall').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+  b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.25);yt((e.clientY-r.top-r.height/2)*.35);});
+  b.addEventListener('pointerleave',function(){xt(0);yt(0);});});
+ // TiltedCard
+ document.querySelectorAll('.tilt').forEach(function(c){var rx=gsap.quickTo(c,'rotationX',{duration:.5}),ry=gsap.quickTo(c,'rotationY',{duration:.5});
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*10);});
+  c.addEventListener('pointerleave',function(){rx(0);ry(0);});});
+})();
+</script>
 </body>
 </html>

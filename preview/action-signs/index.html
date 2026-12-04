@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-fMCjDM896zxFbBwlIt2QDKJjUF8H2YEkX5l948XnJG4=' https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Action Signs | Sign makers in South Harrow, London</title>
@@ -231,6 +231,68 @@ footer ul{list-style:none;display:grid;gap:6px}
  .halo .letters{animation:glow 5s ease-in-out infinite}
  @keyframes glow{0%,100%{filter:brightness(1)}50%{filter:brightness(1.18)}}
 }
+
+/* v2: photos + motion */
+.hero.photo{min-height:min(92vh,900px);display:flex;align-items:center;padding:80px 0;background:#07080b}
+.hero-photo{position:absolute;inset:0;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:60% 45%;opacity:.24}
+@media (min-width:900px){.hero-photo{left:34%}.hero-photo img{opacity:.75}.hero-photo::after{background:linear-gradient(90deg,var(--night) 0%,rgba(7,8,11,.55) 35%,rgba(7,8,11,.1) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,11,.96) 0%,rgba(7,8,11,.78) 45%,rgba(7,8,11,.25) 100%),linear-gradient(0deg,var(--night) 0%,transparent 30%)}
+.hero.photo .wrap{position:relative;z-index:1;width:100%}
+.neon .ch{display:inline-block}
+.neon .l1,.neon .l1 .ch{color:#fff7fb;text-shadow:0 0 4px #fff,0 0 12px var(--pink),0 0 28px var(--pink),0 0 60px rgba(255,61,127,.55)}
+.shiny{background:linear-gradient(110deg,var(--amber) 35%,#fff6d8 50%,var(--amber) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:34px;max-width:720px}
+.stat{background:rgba(255,255,255,.05);border:1px solid #333847;border-radius:14px;padding:14px 16px;backdrop-filter:blur(6px)}
+.stat b{display:block;font:400 42px/1 "Bebas Neue",Impact,sans-serif;color:#fff;letter-spacing:.02em}
+.stat>span{font-size:13.5px;color:#cfd3db}
+.spot{position:relative;isolation:isolate}
+.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,182,39,.16),transparent 60%);z-index:-1}
+.spot:hover::after{opacity:1}
+.type .thumb{margin:-22px -20px 6px;aspect-ratio:16/10;overflow:hidden;background:#0b0c10}
+.type .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.type:hover .thumb img{transform:scale(1.06)}
+.type .row{display:flex;align-items:center;gap:12px}
+.type .row svg{width:34px;height:34px;flex:none}
+.hscroll{overflow:hidden;padding:70px 0;background:#0a0b0f;border-block:1px solid #1d2029}
+.hscroll .sec-h{margin-bottom:26px}
+.htrack{display:flex;gap:18px;padding-left:max(16px,calc((100vw - 1180px)/2 + 16px));padding-right:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.htrack::-webkit-scrollbar{display:none}
+.hcard{flex:none;width:min(78vw,440px);scroll-snap-align:start;position:relative;border-radius:18px;overflow:hidden;background:#111;aspect-ratio:4/5;text-decoration:none}
+.hcard img{width:100%;height:100%;object-fit:cover}
+.hcard figcaption,.hcard span{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
+.hcard small{display:block;color:var(--amber);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+@media (min-width:901px){.htrack{overflow:visible}}
+.marquee{overflow:hidden;padding:14px 0;background:#08090c;border-block:1px solid #1d2029}
+.marquee .mt{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.marquee img{height:120px;width:auto;border-radius:10px;object-fit:cover}
+@keyframes mq{to{transform:translateX(-50%)}}
+.sign .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+.sign .pics a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:1;background:#0b0c10}
+.sign .pics img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.sign .pics a:hover img{transform:scale(1.07)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:600 14px "Outfit",sans-serif;color:#e3e6ec;background:transparent;border:1px solid #3a4050;border-radius:999px;padding:9px 15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#1b1404}
+.ggrid{columns:2 160px;column-gap:12px}
+.gitem{break-inside:avoid;margin-bottom:12px;display:block;border-radius:14px;overflow:hidden;position:relative;background:#0b0c10;transform-style:preserve-3d;perspective:800px}
+.gitem img{width:100%;height:auto;display:block}
+.gitem figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font-size:13.5px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:opacity .3s}
+.gitem:hover figcaption,.gitem:focus-visible figcaption{opacity:1}
+@media (min-width:760px){.ggrid{columns:3 220px}}
+@media (min-width:1100px){.ggrid{columns:4 240px}.stats{grid-template-columns:repeat(4,1fr)}}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);max-height:92vh;color:#fff}
+dialog#lb::backdrop{background:rgba(4,5,8,.92)}
+dialog#lb img{max-width:100%;max-height:82vh;display:block;margin:auto;border-radius:12px}
+dialog#lb figcaption{text-align:center;padding:12px;font-weight:600}
+.lb-b{position:fixed;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:24px;cursor:pointer}
+.lb-p{left:max(10px,env(safe-area-inset-left,0px))}.lb-n{right:max(10px,env(safe-area-inset-right,0px))}
+.lb-x{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid #444;background:rgba(20,22,28,.8);color:#fff;font-size:22px;cursor:pointer}
+.sendto{display:flex;gap:12px;align-items:center;background:#12151b;border:1px dashed #4a5060;border-radius:14px;padding:14px 16px;margin:6px 0 16px}
+.sendto svg{width:28px;height:28px;color:var(--amber);flex:none}
+.sendto b{color:#fff}
+@media (prefers-reduced-motion:no-preference){.shiny{animation:shine 4s linear infinite}@keyframes shine{to{background-position:-150% 0}}}
+@media (prefers-reduced-motion:reduce){.marquee .mt{animation:none}}
 </style>
 </head>
 <body>
@@ -239,30 +301,41 @@ footer ul{list-style:none;display:grid;gap:6px}
 <header>
  <div class="wrap bar">
   <a class="brand" href="index.html"><b>ACTION SIGNS</b><small>Sign makers · South Harrow</small></a>
-  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="signs.html">Signs</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav>
+  <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="signs.html">Signs</a><a href="gallery.html">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav>
   <div class="hright">
    <a class="hcall" href="tel:+442084266600" aria-label="Call 020 8426 6600"><span class="short">Call</span><span class="full">020 8426 6600</span></a>
-   <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Mobile"><a href="index.html" aria-current="page">Home</a><a href="signs.html">Signs</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav></details>
+   <details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Mobile"><a href="index.html" aria-current="page">Home</a><a href="signs.html">Signs</a><a href="gallery.html">Our work</a><a href="services.html">Services</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="quote.html">Quick Quote</a></nav></details>
   </div>
  </div>
 </header>
 <main id="main">
- <section class="hero">
+ <section class="hero photo">
+  <div class="hero-photo"><img class="" src="img/neon-pink.webp" alt="Illuminated reception logo" width="2000" height="1500" fetchpriority="high"></div>
   <div class="wrap">
-   <div class="blade" aria-hidden="true"><div class="arm"></div><div class="chains"><i></i><i></i></div><div class="board"><b>ACTION<br>SIGNS</b><small>Halo-lit letters</small></div></div>
-   <span class="kick">London sign makers since 1989</span>
-   <h1 class="neon">Every type<span>of sign.</span></h1>
-   <p class="lead">Shop fascias, neon and LED signs, office and reception signs, van graphics, metal plaques and 3D letters. Designed, made and installed by our team from our South Harrow showroom.</p>
-   <div class="ctas"><a class="btn main" href="quote.html">Get a Quick Quote</a><a class="btn ghost" href="signs.html">Browse sign types</a></div>
-   <div class="facts"><span>Quote within 2–4 business hours</span><span>Over 500 projects completed</span><span>Showroom since 1993</span></div>
+   <span class="kick shiny">London sign makers since 1989</span>
+   <h1 class="neon" data-split><span class="l1">Every type</span><span>of sign.</span></h1>
+   <p class="lead" data-reveal>Shop fascias, neon and LED signs, office and reception signs, van graphics, metal plaques and 3D letters. Designed, made and installed by our team from our South Harrow showroom.</p>
+   <div class="ctas" data-reveal><a class="btn main" href="quote.html">Get a Quick Quote</a><a class="btn ghost" href="gallery.html">See our work</a></div>
+   <div class="stats" data-reveal data-stagger>
+    <div class="stat"><b><span data-count="1989" data-from="1950">1989</span></b><span>Making signs since</span></div>
+    <div class="stat"><b><span data-count="500">500</span>+</b><span>Projects in our gallery</span></div>
+    <div class="stat"><b>2–4h</b><span>Quick Quote reply</span></div>
+    <div class="stat"><b><span data-count="12">12</span> mo</b><span>Guarantee on installations</span></div>
+   </div>
   </div>
  </section>
- <div class="trust"><div class="wrap"><ul><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></svg>Quotes within 2–4 business hours</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg>Free site visits and surveys</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40l4-12 22-22 8 8-22 22z"/><path d="M28 12l8 8"/></svg>Free design proofs before you commit</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path d="M17 24l5 5 9-10"/></svg>12-month guarantee on permanent installations</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30a16 16 0 0 1 32 0M4 30h40v6H4zM22 14V8h4v6"/></svg>IPAF-qualified installation team</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 30A14 14 0 0 1 18 12a14 14 0 1 0 16 18z"/></svg>Out-of-hours installation available</li></ul></div></div>
+ <div class="marquee" aria-hidden="true"><div class="mt"><img class="" src="img/shopfront-milkshake.webp" alt="Shopfront fascia and window graphics" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/halo-on.webp" alt="Halo-lit 3D letters" width="830" height="552" loading="lazy" decoding="async"><img class="" src="img/reception-kcg.webp" alt="Acrylic reception sign" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/van-wrap.webp" alt="Van graphics" width="1200" height="675" loading="lazy" decoding="async"><img class="" src="img/building-brick.webp" alt="Lettering on brickwork" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/acrylic-print.webp" alt="Printed acrylic sign" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/door-plaque.webp" alt="Entrance plaque" width="896" height="1200" loading="lazy" decoding="async"><img class="" src="img/fascia-askew.webp" alt="Shop fascia with built-up letters" width="1200" height="659" loading="lazy" decoding="async"><img class="" src="img/letters-3d.webp" alt="Flat-cut 3D letters" width="745" height="494" loading="lazy" decoding="async"><img class="" src="img/truck-graphics.webp" alt="Plant and haulage graphics" width="1200" height="675" loading="lazy" decoding="async"><img class="" src="img/glass-dental.webp" alt="Glass-look plaque" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/school-building.webp" alt="Building lettering" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/lightbox-logo.webp" alt="Illuminated logo sign" width="900" height="1200" loading="lazy" decoding="async"><img class="" src="img/frost-office.webp" alt="Frosted window film" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/shopfront-milkshake.webp" alt="Shopfront fascia and window graphics" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/halo-on.webp" alt="Halo-lit 3D letters" width="830" height="552" loading="lazy" decoding="async"><img class="" src="img/reception-kcg.webp" alt="Acrylic reception sign" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/van-wrap.webp" alt="Van graphics" width="1200" height="675" loading="lazy" decoding="async"><img class="" src="img/building-brick.webp" alt="Lettering on brickwork" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/acrylic-print.webp" alt="Printed acrylic sign" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/door-plaque.webp" alt="Entrance plaque" width="896" height="1200" loading="lazy" decoding="async"><img class="" src="img/fascia-askew.webp" alt="Shop fascia with built-up letters" width="1200" height="659" loading="lazy" decoding="async"><img class="" src="img/letters-3d.webp" alt="Flat-cut 3D letters" width="745" height="494" loading="lazy" decoding="async"><img class="" src="img/truck-graphics.webp" alt="Plant and haulage graphics" width="1200" height="675" loading="lazy" decoding="async"><img class="" src="img/glass-dental.webp" alt="Glass-look plaque" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/school-building.webp" alt="Building lettering" width="1200" height="900" loading="lazy" decoding="async"><img class="" src="img/lightbox-logo.webp" alt="Illuminated logo sign" width="900" height="1200" loading="lazy" decoding="async"><img class="" src="img/frost-office.webp" alt="Frosted window film" width="1200" height="900" loading="lazy" decoding="async"></div></div>
+ <div class="trust"><div class="wrap"><ul data-reveal data-stagger><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></svg>Quotes within 2–4 business hours</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44s14-12 14-24a14 14 0 0 0-28 0c0 12 14 24 14 24z"/><circle cx="24" cy="20" r="5"/></svg>Free site visits and surveys</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40l4-12 22-22 8 8-22 22z"/><path d="M28 12l8 8"/></svg>Free design proofs before you commit</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path d="M17 24l5 5 9-10"/></svg>12-month guarantee on permanent installations</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30a16 16 0 0 1 32 0M4 30h40v6H4zM22 14V8h4v6"/></svg>IPAF-qualified installation team</li><li><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M34 30A14 14 0 0 1 18 12a14 14 0 1 0 16 18z"/></svg>Out-of-hours installation available</li></ul></div></div>
  <section>
   <div class="wrap">
-   <div class="sec-h"><span class="kick">What we make</span><h2>Signs by type</h2><p>Big signs and small signs of every type, for buildings, offices, shops, cars and vans: from the smallest engraved plaque to 100 ft banners installed seven storeys high.</p></div>
-   <div class="types"><a class="type t1" href="signs.html#shop-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h36v22H6zM4 10h40v10H4zM20 30h8v12h-8zM10 26h7v7h-7zM31 26h7v7h-7z"/><path d="M9 15h30"/></svg><h3>Shop signs</h3><p>Shop fascias, window graphics, projection and pavement signs.</p><span class="more">See shop signs →</span></a><a class="type t2" href="signs.html#neon-light-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="6"/><path d="M11 30c0-8 4-12 7-12s4 4 4 8-1 8 3 8 5-6 5-11 2-6 4-6 3 3 3 6"/></svg><h3>Neon light signs</h3><p>LED-lit signs, exposed neon tubes, halo letters and lightboxes.</p><span class="more">See neon light signs →</span></a><a class="type t3" href="signs.html#office-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36M10 40V28h28v12M14 22h20M17 14h14"/><circle cx="24" cy="9" r="2"/></svg><h3>Office signs</h3><p>Reception signs, small plaques, window frosting and more.</p><span class="more">See office signs →</span></a><a class="type t2" href="signs.html#van-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34V14h24v20M28 20h9l7 8v6H28"/><circle cx="13" cy="36" r="4"/><circle cx="35" cy="36" r="4"/><path d="M8 20h14M8 25h10"/></svg><h3>Van signs & plant</h3><p>Vinyl graphics, wraps and magnetic signs for every make of van.</p><span class="more">See van signs & plant →</span></a><a class="type t1" href="signs.html#metal-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="3"/><circle cx="11" cy="17" r="1.6"/><circle cx="37" cy="17" r="1.6"/><circle cx="11" cy="31" r="1.6"/><circle cx="37" cy="31" r="1.6"/><path d="M16 22h16M18 27h12"/></svg><h3>Metal signs</h3><p>Etched and engraved plaques and 3D metal letters.</p><span class="more">See metal signs →</span></a><a class="type t3" href="signs.html#glass-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="2"/><path d="M14 18l8-8M14 26l14-14M26 36l8-8"/></svg><h3>Glass signs</h3><p>Glass, and glass-look acrylic or perspex signs.</p><span class="more">See glass signs →</span></a><a class="type t1" href="signs.html#door-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 44V6h24v38M8 44h32"/><rect x="18" y="12" width="12" height="5" rx="1"/><circle cx="31" cy="27" r="1.8"/></svg><h3>Door signs</h3><p>Door plaques, door logos, internal signs and full door wraps.</p><span class="more">See door signs →</span></a><a class="type t3" href="signs.html#vinyl-banners"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h40M4 12v4M44 12v4"/><rect x="7" y="16" width="34" height="16" rx="2"/><path d="M12 24h24M7 32l-3 8M41 32l3 8"/></svg><h3>Vinyl banners</h3><p>Internal and external banners, temporary or permanent.</p><span class="more">See vinyl banners →</span></a><a class="type t2" href="signs.html#building-signs"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44V14l16-8 16 8v30M4 44h40"/><rect x="14" y="18" width="20" height="6" rx="1"/><path d="M14 30h6v6h-6zM28 30h6v6h-6z"/></svg><h3>Building signs</h3><p>Interior and exterior signs that suit your building.</p><span class="more">See building signs →</span></a></div>
+   <div class="sec-h" data-reveal><span class="kick">What we make</span><h2>Signs by type</h2><p>Big signs and small signs of every type, for buildings, offices, shops, cars and vans: from the smallest engraved plaque to 100 ft banners installed seven storeys high.</p></div>
+   <div class="types" data-reveal data-stagger><a class="type spot t1" href="signs.html#shop-signs"><div class="thumb"><img class="" src="img/shopfront-milkshake.webp" alt="Shopfront fascia and window graphics" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20h36v22H6zM4 10h40v10H4zM20 30h8v12h-8zM10 26h7v7h-7zM31 26h7v7h-7z"/><path d="M9 15h30"/></svg><h3>Shop signs</h3></div><p>Shop fascias, window graphics, projection and pavement signs.</p><span class="more">See shop signs →</span></a><a class="type spot t2" href="signs.html#neon-light-signs"><div class="thumb"><img class="" src="img/neon-window.webp" alt="Neon script in a shop window" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="40" height="30" rx="6"/><path d="M11 30c0-8 4-12 7-12s4 4 4 8-1 8 3 8 5-6 5-11 2-6 4-6 3 3 3 6"/></svg><h3>Neon light signs</h3></div><p>LED-lit signs, exposed neon tubes, halo letters and lightboxes.</p><span class="more">See neon light signs →</span></a><a class="type spot t3" href="signs.html#office-signs"><div class="thumb"><img class="" src="img/reception-sparta.webp" alt="Reception sign with 3D letters" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 40h36M10 40V28h28v12M14 22h20M17 14h14"/><circle cx="24" cy="9" r="2"/></svg><h3>Office signs</h3></div><p>Reception signs, small plaques, window frosting and more.</p><span class="more">See office signs →</span></a><a class="type spot t2" href="signs.html#van-signs"><div class="thumb"><img class="" src="img/van-wrap.webp" alt="Van graphics" width="1200" height="675" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34V14h24v20M28 20h9l7 8v6H28"/><circle cx="13" cy="36" r="4"/><circle cx="35" cy="36" r="4"/><path d="M8 20h14M8 25h10"/></svg><h3>Van signs & plant</h3></div><p>Vinyl graphics, wraps and magnetic signs for every make of van.</p><span class="more">See van signs & plant →</span></a><a class="type spot t1" href="signs.html#metal-signs"><div class="thumb"><img class="" src="img/metal-letters.webp" alt="Brushed metal letters" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="3"/><circle cx="11" cy="17" r="1.6"/><circle cx="37" cy="17" r="1.6"/><circle cx="11" cy="31" r="1.6"/><circle cx="37" cy="31" r="1.6"/><path d="M16 22h16M18 27h12"/></svg><h3>Metal signs</h3></div><p>Etched and engraved plaques and 3D metal letters.</p><span class="more">See metal signs →</span></a><a class="type spot t3" href="signs.html#glass-signs"><div class="thumb"><img class="" src="img/acrylic-orange.webp" alt="Coloured acrylic plaque" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="2"/><path d="M14 18l8-8M14 26l14-14M26 36l8-8"/></svg><h3>Glass signs</h3></div><p>Glass, and glass-look acrylic or perspex signs.</p><span class="more">See glass signs →</span></a><a class="type spot t1" href="signs.html#door-signs"><div class="thumb"><img class="" src="img/door-numbers.webp" alt="Door numbers and name plate" width="800" height="1200" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 44V6h24v38M8 44h32"/><rect x="18" y="12" width="12" height="5" rx="1"/><circle cx="31" cy="27" r="1.8"/></svg><h3>Door signs</h3></div><p>Door plaques, door logos, internal signs and full door wraps.</p><span class="more">See door signs →</span></a><a class="type spot t3" href="signs.html#vinyl-banners"><div class="thumb"><img class="" src="img/banner-scaffold.webp" alt="Scaffold wrap" width="1200" height="719" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h40M4 12v4M44 12v4"/><rect x="7" y="16" width="34" height="16" rx="2"/><path d="M12 24h24M7 32l-3 8M41 32l3 8"/></svg><h3>Vinyl banners</h3></div><p>Internal and external banners, temporary or permanent.</p><span class="more">See vinyl banners →</span></a><a class="type spot t2" href="signs.html#building-signs"><div class="thumb"><img class="" src="img/school-building.webp" alt="Building lettering" width="1200" height="900" loading="lazy" decoding="async"></div><div class="row"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44V14l16-8 16 8v30M4 44h40"/><rect x="14" y="18" width="20" height="6" rx="1"/><path d="M14 30h6v6h-6zM28 30h6v6h-6z"/></svg><h3>Building signs</h3></div><p>Interior and exterior signs that suit your building.</p><span class="more">See building signs →</span></a></div>
   </div>
+ </section>
+ <section class="hscroll">
+  <div class="wrap"><div class="sec-h" data-reveal><span class="kick">Recent work</span><h2>Signs we've made</h2><p>A few of the 500+ projects in our gallery. Tap any photo to see it bigger.</p></div></div>
+  <div class="htrack"><a class="hcard" href="img/halo-blue.webp" data-lb><img class="" src="img/halo-blue.webp" alt="Blue LED halo lettering" width="830" height="552" loading="lazy" decoding="async"><span><small>Illuminated</small>Blue LED halo lettering</span></a><a class="hcard" href="img/fascia-lit-orange.webp" data-lb><img class="" src="img/fascia-lit-orange.webp" alt="Illuminated shop fascia" width="1200" height="900" loading="lazy" decoding="async"><span><small>Shop signs</small>Illuminated shop fascia</span></a><a class="hcard" href="img/reception-sparta.webp" data-lb><img class="" src="img/reception-sparta.webp" alt="Reception sign with 3D letters" width="1200" height="900" loading="lazy" decoding="async"><span><small>Office & reception</small>Reception sign with 3D letters</span></a><a class="hcard" href="img/van-fleet.webp" data-lb><img class="" src="img/van-fleet.webp" alt="Fleet livery" width="1200" height="900" loading="lazy" decoding="async"><span><small>Vehicles</small>Fleet livery</span></a><a class="hcard" href="img/school-tower.webp" data-lb><img class="" src="img/school-tower.webp" alt="Crest and lettering on a tower" width="1200" height="900" loading="lazy" decoding="async"><span><small>Building signs</small>Crest and lettering on a tower</span></a><a class="hcard" href="img/neon-studio.webp" data-lb><img class="" src="img/neon-studio.webp" alt="Custom LED neon" width="1200" height="900" loading="lazy" decoding="async"><span><small>Illuminated</small>Custom LED neon</span></a><a class="hcard" href="img/metal-crest.webp" data-lb><img class="" src="img/metal-crest.webp" alt="Etched metal crest" width="1200" height="900" loading="lazy" decoding="async"><span><small>Metal</small>Etched metal crest</span></a><a class="hcard" href="img/frost-logo.webp" data-lb><img class="" src="img/frost-logo.webp" alt="Frosted logo film" width="1200" height="922" loading="lazy" decoding="async"><span><small>Frosted film</small>Frosted logo film</span></a><a class="hcard" href="img/lit-fascia-night.webp" data-lb><img class="" src="img/lit-fascia-night.webp" alt="Illuminated fascia at night" width="1200" height="800" loading="lazy" decoding="async"><span><small>Illuminated</small>Illuminated fascia at night</span></a><a class="hcard" href="img/reception-zenith.webp" data-lb><img class="" src="img/reception-zenith.webp" alt="3D logo on glass wall" width="1200" height="675" loading="lazy" decoding="async"><span><small>Office & reception</small>3D logo on glass wall</span></a></div>
+  <div class="wrap" style="margin-top:26px"><a class="btn ghost" href="gallery.html">See the full gallery</a></div>
  </section>
  <section class="halo">
   <div class="wrap">
@@ -273,14 +346,14 @@ footer ul{list-style:none;display:grid;gap:6px}
  </section>
  <section>
   <div class="wrap">
-   <div class="sec-h"><span class="kick">Who we work with</span><h2>Signs for your sector</h2><p>From small local businesses to large blue-chip companies. Most of our work is repeat business and referrals.</p></div>
-   <div class="chips"><span>Corporate</span><span>Entertainment &amp; media</span><span>Construction</span><span>Restaurant &amp; bar</span><span>Schools</span><span>Hotel &amp; leisure</span><span>Transport</span><span>Sports &amp; stadiums</span><span>Retail</span><span>Plant &amp; haulage</span></div>
+   <div class="sec-h" data-reveal><span class="kick">Who we work with</span><h2>Signs for your sector</h2><p>From small local businesses to large blue-chip companies. Most of our work is repeat business and referrals.</p></div>
+   <div class="chips" data-reveal data-stagger><span>Corporate</span><span>Entertainment &amp; media</span><span>Construction</span><span>Restaurant &amp; bar</span><span>Schools</span><span>Hotel &amp; leisure</span><span>Transport</span><span>Sports &amp; stadiums</span><span>Retail</span><span>Plant &amp; haulage</span></div>
   </div>
  </section>
  <section style="padding-top:20px">
   <div class="wrap">
-   <div class="sec-h"><span class="kick">How it works</span><h2>From idea to installed</h2><p>We stand by our work and expect it all to be long-lasting and of the highest quality.</p></div>
-   <div class="steps">
+   <div class="sec-h" data-reveal><span class="kick">How it works</span><h2>From idea to installed</h2><p>We stand by our work and expect it all to be long-lasting and of the highest quality.</p></div>
+   <div class="steps" data-reveal data-stagger>
     <div class="step"><h3>Design</h3><p>Send your artwork, or our designers develop your ideas. Free scale drawings in colour so you're confident before you commit.</p></div>
     <div class="step"><h3>Make</h3><p>Made by our team in north-west London, in the right materials for your building, budget and brand.</p></div>
     <div class="step"><h3>Install</h3><p>Our IPAF-qualified team fits it safely and with minimal disruption, and removes and recycles your old signs.</p></div>
@@ -299,7 +372,7 @@ footer ul{list-style:none;display:grid;gap:6px}
   <div class="wrap">
    <div class="sec-h"><span class="kick">Come and see us</span><h2>Visit the showroom</h2><p>See examples of our work and talk through materials and specifications face to face. Please call or email to arrange a meeting.</p></div>
    <div class="grid2">
-    <div class="card"><small>Find us</small><strong>398 Northolt Road</strong><p>South Harrow, Middlesex HA2&nbsp;8EX. Just off the A312, and an easy walk from South Harrow tube station.</p></div>
+    <div class="card"><small>Find us</small><strong>398 Northolt Road</strong><p>South Harrow, Middlesex HA2&nbsp;8EX. Just off the A312, and easy to reach by tube from South Harrow station.</p></div>
     <div class="card"><small>Talk to us</small><p><a href="tel:+442084266600"><strong>020 8426 6600</strong></a></p><p><a href="mailto:hello@actionsigns.co.uk">hello@actionsigns.co.uk</a></p></div>
    </div>
   </div>
@@ -317,5 +390,72 @@ footer ul{list-style:none;display:grid;gap:6px}
   <div class="legal">© Action Signs &amp; Graphics Limited. Company number 07283715. Website by Front Door Web.</div>
  </div>
 </footer>
+<dialog id="lb" aria-label="Photo viewer"><button class="lb-x" type="button" aria-label="Close">✕</button><button class="lb-b lb-p" type="button" aria-label="Previous photo">‹</button><button class="lb-b lb-n" type="button" aria-label="Next photo">›</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous"></script>
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(pointer:fine)').matches;
+ // SpotlightCard: a soft light follows the pointer
+ document.querySelectorAll('.spot').forEach(function(el){el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+ // Lightbox for galleries
+ var dlg=document.getElementById('lb');
+ if(dlg){var items=[].slice.call(document.querySelectorAll('[data-lb]')),cur=0,im=dlg.querySelector('img'),cap=dlg.querySelector('figcaption');
+  function vis(){return items.filter(function(a){return !a.closest('[hidden]')&&a.offsetParent!==null;});}
+  function open(i){var v=vis();cur=(i+v.length)%v.length;var a=v[cur];im.src=a.getAttribute('href');im.alt=a.querySelector('img').alt;cap.textContent=a.querySelector('img').alt;if(!dlg.open)dlg.showModal();}
+  items.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open(vis().indexOf(a));});});
+  dlg.querySelector('.lb-x').addEventListener('click',function(){dlg.close();});
+  dlg.querySelector('.lb-p').addEventListener('click',function(){open(cur-1);});
+  dlg.querySelector('.lb-n').addEventListener('click',function(){open(cur+1);});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+  dlg.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1);});
+ }
+ // Gallery filters
+ document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+  var c=b.getAttribute('data-f');document.querySelectorAll('.gitem').forEach(function(g){g.hidden=!(c==='all'||g.getAttribute('data-c')===c);});
+  if(window.ScrollTrigger)ScrollTrigger.refresh();});});
+ if(!window.gsap||reduce) return;
+ gsap.registerPlugin(ScrollTrigger);
+ // Lenis smooth scrolling, driven by GSAP's ticker so ScrollTrigger stays in sync
+ if(window.Lenis){var lenis=new Lenis({lerp:0.1,smoothWheel:true});lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000);});gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-90});}});});}
+ // SplitText: letters rise into place
+ document.querySelectorAll('[data-split]').forEach(function(el){
+  var lines=[].slice.call(el.childNodes);el.setAttribute('aria-label',[].map.call(el.childNodes,function(n){return n.textContent.trim();}).join(' '));
+  lines.forEach(function(n){var host=n.nodeType===3?null:n,txt=n.textContent;var frag=document.createDocumentFragment();
+   txt.split('').forEach(function(ch){var s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.textContent=ch===' '?' ':ch;frag.appendChild(s);});
+   if(host){host.textContent='';host.appendChild(frag);}else{var w=document.createElement('span');w.appendChild(frag);el.replaceChild(w,n);}});
+  gsap.from(el.querySelectorAll('.ch'),{yPercent:110,opacity:0,rotate:6,duration:.9,ease:'power4.out',stagger:.035,delay:.15});
+ });
+ // Reveal on scroll
+ gsap.utils.toArray('[data-reveal]').forEach(function(el){
+  var kids=el.hasAttribute('data-stagger')?el.children:[el];
+  if(el.closest('.hero')){gsap.from(kids,{y:36,opacity:0,duration:.9,ease:'power3.out',stagger:.08,delay:.55});return;}
+  gsap.from(kids,{y:46,opacity:0,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:el,start:'top 88%'}});
+ });
+ // Hero photo parallax
+ var hp=document.querySelector('.hero-photo img');
+ if(hp)gsap.to(hp,{yPercent:14,scale:1.08,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ // CountUp
+ document.querySelectorAll('[data-count]').forEach(function(el){var to=+el.getAttribute('data-count'),from=+(el.getAttribute('data-from')||0),o={v:from};
+  var hero=!!el.closest('.hero');el.textContent=from;gsap.to(o,{v:to,duration:2,delay:hero?.8:0,ease:'power2.out',scrollTrigger:hero?null:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=Math.round(o.v);}});});
+ // Horizontal scroll gallery (pinned) on wide screens
+ var track=document.querySelector('.htrack');
+ if(track&&innerWidth>900){var sec=track.closest('.hscroll');
+  gsap.to(track,{x:function(){return -(track.scrollWidth-innerWidth+64);},ease:'none',scrollTrigger:{trigger:sec,start:'top top',end:function(){return '+='+(track.scrollWidth-innerWidth);},pin:true,scrub:1,invalidateOnRefresh:true}});}
+ if(!fine) return;
+ // Magnet buttons
+ document.querySelectorAll('.btn.main,.hcall').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+  b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.25);yt((e.clientY-r.top-r.height/2)*.35);});
+  b.addEventListener('pointerleave',function(){xt(0);yt(0);});});
+ // TiltedCard
+ document.querySelectorAll('.tilt').forEach(function(c){var rx=gsap.quickTo(c,'rotationX',{duration:.5}),ry=gsap.quickTo(c,'rotationY',{duration:.5});
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();ry(((e.clientX-r.left)/r.width-.5)*10);rx(-((e.clientY-r.top)/r.height-.5)*10);});
+  c.addEventListener('pointerleave',function(){rx(0);ry(0);});});
+})();
+</script>
 </body>
 </html>
