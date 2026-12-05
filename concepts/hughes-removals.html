@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hughes Removals – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#142a4c;--navy2:#1d3864;--brick:#b8352a;--brick-d:#962a21;--cream:#f7f3ea;--card:#fff;--ink:#16223a;--mut:#4f5a6b;--line:#e3dccd;--gold:#e7b54a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 "Public Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;line-height:1.05}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--navy);color:#e6ecf5;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+.top{background:var(--brick);color:#fff;font-size:14px;font-weight:700}
+.top .wrap{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+.top a{text-decoration:none;white-space:nowrap}
+.top a:hover{text-decoration:underline}
+header{background:var(--card);border-bottom:3px solid var(--navy)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
+.stamp{width:48px;height:48px;border-radius:50%;border:3px double var(--brick);display:grid;place-items:center;text-align:center;font:800 9px/1.05 "Public Sans",sans-serif;color:var(--brick);letter-spacing:.06em;flex:none}
+.stamp b{display:block;font:700 15px/1 "Zilla Slab",serif}
+.brand strong{display:block;font:700 25px/1 "Zilla Slab",serif;color:var(--navy);white-space:nowrap}
+.brand small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-top:4px;white-space:nowrap}
+nav{display:none;gap:24px;font-weight:700;font-size:15px}
+nav a{text-decoration:none;color:var(--navy)}
+nav a:hover{color:var(--brick)}
+.quote{display:none;text-decoration:none;font-weight:800;font-size:15px;background:var(--navy);color:#fff;padding:11px 16px;border-radius:6px}
+.quote:hover{background:var(--navy2)}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--card) 0,var(--cream) 100%)}
+.hero .wrap{display:grid;gap:36px;padding-top:40px;padding-bottom:52px}
+.kick{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);margin-bottom:12px}
+.hero h1{font-size:clamp(40px,10.5vw,76px);color:var(--navy)}
+.hero h1 span{color:var(--brick)}
+.lead{font-size:18.5px;color:var(--mut);max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:6px;text-decoration:none;font-weight:800;font-size:16.5px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.r{background:var(--brick);color:#fff}
+.btn.r:hover{background:var(--brick-d)}
+.btn.n{background:var(--navy);color:#fff}
+.btn.n:hover{background:var(--navy2)}
+.tick{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-weight:700;font-size:15px;color:var(--navy)}
+.tick li{display:flex;align-items:center;gap:8px}
+.tick li::before{content:"";width:16px;height:9px;border-left:3px solid var(--brick);border-bottom:3px solid var(--brick);transform:rotate(-45deg) translateY(-3px)}
+/* van */
+.road{position:relative;padding:20px 0 34px}
+.road::after{content:"";position:absolute;left:0;right:0;bottom:16px;height:4px;background:repeating-linear-gradient(90deg,var(--navy) 0 26px,transparent 26px 44px);opacity:.25}
+.van{display:flex;align-items:flex-end;max-width:460px;margin:0 auto;position:relative}
+.box{flex:1;height:180px;background:var(--card);border:3px solid var(--navy);border-radius:10px 4px 4px 10px;position:relative;display:flex;flex-direction:column;justify-content:center;padding:0 18px;box-shadow:0 24px 40px -26px rgba(20,42,76,.55)}
+.box::before{content:"";position:absolute;left:0;right:0;bottom:22px;height:10px;background:var(--brick)}
+.box b{font:700 clamp(30px,8vw,44px)/1 "Zilla Slab",serif;color:var(--navy)}
+.box span{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin-top:6px}
+.box i{position:absolute;right:14px;top:14px;font:800 10px/1 "Public Sans",sans-serif;letter-spacing:.12em;color:var(--mut);font-style:normal}
+.cab{width:96px;height:124px;background:var(--navy);border-radius:4px 34px 8px 4px;margin-left:4px;position:relative}
+.cab::before{content:"";position:absolute;top:16px;right:12px;width:44px;height:38px;border-radius:2px 22px 2px 2px;background:#b8cbe6}
+.cab::after{content:"";position:absolute;right:-6px;bottom:18px;width:12px;height:10px;border-radius:3px;background:var(--gold)}
+.wheel{position:absolute;bottom:-22px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#d5d9e0 0 28%,#1b2333 30% 100%);border:3px solid var(--cream)}
+.w1{left:40px}.w2{left:calc(100% - 210px)}.w3{right:24px}
+/* trust */
+.trust{background:var(--navy);color:#fff}
+.trust ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.trust li{padding:20px 12px;border-right:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+.trust li:nth-child(2n){border-right:0}
+.trust b{display:block;font:700 26px/1.05 "Zilla Slab",serif;color:var(--gold)}
+.trust span{display:block;font-size:14px;color:#c7d3e6;margin-top:6px;line-height:1.4}
+/* sections */
+section{padding:64px 0}
+.eye{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--brick);margin-bottom:10px}
+h2{font-size:clamp(32px,7vw,52px);color:var(--navy);max-width:18ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+.svc{display:grid;gap:14px;margin-top:32px}
+.sv{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:6px;padding:22px 20px}
+.sv:nth-child(2n){border-top-color:var(--brick)}
+.sv h3{font-size:26px;color:var(--navy);margin-bottom:6px}
+.sv p{color:var(--mut);font-size:16px}
+/* storage steps */
+.store{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{list-style:none;display:grid;gap:14px;margin-top:32px;counter-reset:st}
+.steps li{counter-increment:st;display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:start}
+.steps li::before{content:counter(st);width:54px;height:54px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font:700 26px "Zilla Slab",serif}
+.steps h3{font-size:22px;color:var(--navy)}
+.steps p{font-size:16px;color:var(--mut)}
+.also{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.also span{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+/* bar */
+.bar2{background:var(--brick);color:#fff}
+.bar2 .wrap{display:grid;gap:12px;padding-top:34px;padding-bottom:34px}
+.bar2 h2{color:#fff;font-size:clamp(28px,6vw,40px);max-width:none}
+.bar2 p{color:#ffe2dc;max-width:70ch}
+/* reviews */
+.rv{display:grid;gap:14px;margin-top:32px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:24px 22px;position:relative}
+.q::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:4px;background:var(--brick)}
+.q p{font-size:16.5px}
+.q cite{display:block;font-style:normal;font-weight:800;color:var(--navy);margin-top:12px}
+/* areas */
+.ar{display:grid;gap:28px}
+.places{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.places li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:10px}
+.places li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--brick);flex:none}
+.base{background:var(--navy);color:#fff;border-radius:8px;padding:24px 22px}
+.base h3{font-size:26px;margin-bottom:8px}
+.base p{color:#c7d3e6}
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .eye{color:var(--gold)}
+.contact .intro{color:#c7d3e6}
+.cg{display:grid;gap:12px;margin-top:30px}
+.ci{display:block;text-decoration:none;background:var(--navy2);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:18px 20px}
+a.ci:hover{border-color:var(--gold)}
+.ci small{display:block;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.ci strong{display:block;font:700 28px/1.1 "Zilla Slab",serif;overflow-wrap:anywhere}
+.ci p{color:#dfe6f1}
+.ci.hot{background:var(--brick);border-color:var(--brick)}
+.ci.hot small{color:#ffe2dc}
+.fine{font-size:14px;color:#aebbd0;margin-top:22px;max-width:80ch}
+footer{background:#0d1d36;color:#aebbd0;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand{min-width:0}.brand>span:last-child{min-width:0}.brand b,.brand strong,.brand small{white-space:normal}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .quote{display:inline-flex}
+ .trust ul{grid-template-columns:repeat(4,1fr)}
+ .trust li{border-bottom:0}
+ .trust li:nth-child(2n){border-right:1px solid rgba(255,255,255,.12)}
+ .trust li:last-child{border-right:0}
+ .svc{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr;column-gap:30px;row-gap:22px}
+ .rv{grid-template-columns:1fr 1fr}
+ .places{grid-template-columns:repeat(3,1fr)}
+ .cg{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{grid-template-columns:1.1fr 1fr;align-items:center;padding-top:72px;padding-bottom:84px;gap:52px}
+ section{padding:92px 0}
+ .svc{grid-template-columns:repeat(3,1fr)}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .steps li{grid-template-columns:1fr}
+ .rv{grid-template-columns:repeat(3,1fr)}
+ .ar{grid-template-columns:1.4fr 1fr;gap:52px;align-items:start}
+ .bar2 .wrap{grid-template-columns:1fr 1.4fr;align-items:center;gap:40px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Hughes Removals, made by Abdul R. This isn't your live website.</div>
+<div class="top"><div class="wrap"><a href="tel:+44800435449">Freephone 0800 435 449</a><a href="tel:+441904471471">Telephone 01904 471 471</a></div></div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Hughes Removals, home"><span class="stamp" aria-hidden="true">EST.<b>1948</b></span><span><strong>Hughes Removals</strong><small>Removals &amp; storage · York</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#storage">Storage</a><a href="#areas">Areas</a><a href="#reviews">Reviews</a></nav>
+  <a class="quote" href="#contact">Get a quote</a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <p class="kick">Established in 1948 · Family run</p>
+    <h1>Making your move <span>smooth</span></h1>
+    <p class="lead">Professional removals and storage across York, Yorkshire and Humberside. Courteous, uniformed, well trained and above all experienced staff carry out every job, so your move runs smoothly.</p>
+    <div class="btns">
+     <a class="btn r" href="tel:+44800435449"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Freephone 0800 435 449</a>
+     <a class="btn n" href="mailto:enquiries@hughesremovals.co.uk">Email for a quote</a>
+    </div>
+    <ul class="tick"><li>BAR members</li><li>Home &amp; office</li><li>Storage specialists</li></ul>
+   </div>
+   <div class="road" role="img" aria-label="Illustration of a Hughes Removals van">
+    <div class="van">
+     <div class="box"><i>EST. 1948</i><b>HUGHES</b><span>Removals &amp; storage</span></div>
+     <div class="cab"></div>
+     <span class="wheel w1"></span><span class="wheel w2"></span><span class="wheel w3"></span>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <div class="trust">
+  <div class="wrap">
+   <ul>
+    <li><b>Est. 1948</b><span>Family run removals &amp; storage</span></li>
+    <li><b>BAR</b><span>Members of the British Association of Removers</span></li>
+    <li><b>Large vehicles</b><span>A fleet to suit any size of removal</span></li>
+    <li><b>Local</b><span>A local firm, serving local people</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Our services</p>
+   <h2>Quality, value and customer care</h2>
+   <p class="intro">We know moving home or office is a major event, and often a stressful one. We aim to reduce that stress with a friendly, professional and efficient service, tailored to your needs.</p>
+   <div class="svc">
+    <div class="sv"><h3>Household removals</h3><p>An efficient, hassle-free house move from dedicated staff who look to the smallest detail, so everything runs as smoothly as possible.</p></div>
+    <div class="sv"><h3>Business removals</h3><p>Office moves planned with you to minimise downtime, with an experienced team, secure equipment and crate hire. No job too big or small.</p></div>
+    <div class="sv"><h3>Storage</h3><p>Whether you are between homes, downsizing, decorating or clearing clutter. Self storage, archive storage and student storage too.</p></div>
+    <div class="sv"><h3>Packing service</h3><p>Leave your packing to the professionals. Ran out of time? Our urgent packing service needs at least 24 hours' notice.</p></div>
+    <div class="sv"><h3>Piano removals</h3><p>Safe removal of any piano, from a small upright to a grand: piano wheels for smaller pianos and a slipper for grands.</p></div>
+    <div class="sv"><h3>House clearance</h3><p>From a single item to a full house, garage, office, hotel or outbuilding. Saleable goods are bought, unsaleable goods go to charity and rubbish is disposed of.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="store" id="storage">
+  <div class="wrap">
+   <p class="eye">How our storage works</p>
+   <h2>Packed, sealed and left untouched</h2>
+   <p class="intro">For a few days, weeks or indefinitely. Our method of storage reduces handling, and so minimises any risk of damage to your belongings.</p>
+   <ol class="steps">
+    <li><div><h3>We collect</h3><p>We collect from your home, packing small items into boxes and wrapping larger ones to keep them clean and undamaged.</p></div></li>
+    <li><div><h3>We load &amp; seal</h3><p>Everything is loaded into our purpose built, wooden storage containers, inventoried and sealed.</p></div></li>
+    <li><div><h3>We store</h3><p>At the store the containers are unloaded and stacked carefully in the warehouse.</p></div></li>
+    <li><div><h3>You decide</h3><p>Your things stay there, untouched, awaiting your further instruction.</p></div></li>
+   </ol>
+   <div class="also" aria-label="Storage types"><span>Household storage</span><span>Self storage</span><span>Archive storage</span><span>Student storage</span></div>
+  </div>
+ </section>
+
+ <div class="bar2">
+  <div class="wrap">
+   <h2>Members of the British Association of Removers</h2>
+   <p>BAR is the largest established and recognised trade association for removal companies. Members must meet strict standards and are regularly inspected, so facilities, equipment, staff training and procedures stay at the highest level.</p>
+  </div>
+ </div>
+
+ <section id="reviews">
+  <div class="wrap">
+   <p class="eye">Testimonials</p>
+   <h2>What our customers say</h2>
+   <div class="rv">
+    <div class="q"><p>“Thank you very much for a fantastic removal service today. I was very apprehensive about the whole thing but it all went without a problem. The handled all our furniture with great care. I think that when a good job is done credit should be given. Thanks again for an excellent service.”</p><cite>Lisa &amp; Tony Hartley</cite></div>
+    <div class="q"><p>“We would like to express our grateful thanks to the 3 guys who moved us. They were very polite, courteous and efficient. Above all very understanding due to the hold up. Your company came very highly recommended and I can see why. So again, thank you very much to you all.”</p><cite>Jane &amp; Geoff</cite></div>
+    <div class="q"><p>“I have to mention that we have been delighted with Hughes Removals from the way the estimate, loading and storage was conducted to the fact that the lads have come down here twice now and found us in our remote locations […] Thank you very much.”</p><cite>Gill Plowes</cite></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="store" id="areas">
+  <div class="wrap ar">
+   <div>
+    <p class="eye">Areas we cover</p>
+    <h2>York, Yorkshire &amp; Humberside</h2>
+    <p class="intro">We operate from our base in Shipton by Beningbrough, moving homes and offices across the region, including:</p>
+    <ul class="places">
+     <li>York</li><li>Selby</li><li>Harrogate</li><li>Leeds</li><li>Beverley</li><li>Malton</li><li>Driffield</li><li>Pocklington</li><li>Wetherby</li><li>Ripon</li><li>Easingwold</li><li>Shipton</li>
+    </ul>
+   </div>
+   <div class="base">
+    <h3>Still a local firm</h3>
+    <p>Established in 1948, we remain fully committed to good old fashioned high standards, serving local people at the best possible prices.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="eye">Get a quote</p>
+   <h2>Talk to us about your move</h2>
+   <p class="intro">Call to talk about your home or office removal, ask about storage, or get a quote.</p>
+   <div class="cg">
+    <a class="ci hot" href="tel:+44800435449"><small>Freephone</small><strong>0800 435 449</strong></a>
+    <a class="ci" href="tel:+441904471471"><small>Telephone</small><strong>01904 471 471</strong></a>
+    <a class="ci" href="mailto:enquiries@hughesremovals.co.uk"><small>Email</small><strong style="font-size:21px">enquiries@<wbr>hughesremovals.co.uk</strong></a>
+    <div class="ci" style="grid-column:1/-1"><small>Address</small><p>Hughes Removals Ltd, Stonelea, Station Road, Shipton, York, YO30&nbsp;1BS</p></div>
+   </div>
+   <p class="fine">We adhere to the British Association of Removers Alternative Dispute Resolution Scheme, independently operated by The Furniture &amp; Home Improvement Ombudsman.</p>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Hughes Removals.</div></footer>
+</body>
+</html>

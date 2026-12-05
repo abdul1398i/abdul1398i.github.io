@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Arley Moss Equestrian – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--leather:#3a2417;--leather2:#4d3122;--brass:#b8893b;--brass-l:#e3c27f;--hunter:#24412f;--parch:#f6f0e4;--parch2:#ece2cf;--paper:#fffcf5;--ink:#2a1b11;--mut:#5f5246;--line:#e0d3bb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--parch);color:var(--ink);font:400 17.5px/1.65 "Jost",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--parch2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--leather);color:var(--parch)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:11px}
+.shoe{width:38px;height:38px;flex:none;border:5px solid var(--brass);border-bottom-color:transparent;border-radius:50% 50% 40% 40%;position:relative}
+.brand b{display:block;font:700 21px/1 "Bodoni Moda",serif;white-space:nowrap}
+.brand small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-l);margin-top:4px;white-space:nowrap}
+nav{display:none;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:#e6dac6}
+nav a:hover{color:var(--brass-l)}
+.hcall{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;border:1.5px solid var(--brass);color:var(--brass-l);padding:9px 14px;border-radius:2px;white-space:nowrap}
+.hcall:hover{background:var(--brass);color:var(--leather)}
+.hcall .lg{display:none}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--leather) 0,var(--leather2) 100%);color:var(--parch);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:
+radial-gradient(120% 100% at 30% 100%,var(--hunter) 60%,transparent 61%),
+radial-gradient(120% 100% at 85% 100%,#1c3425 55%,transparent 56%)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:34px;padding-top:44px;padding-bottom:110px}
+.kick{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-l);margin-bottom:16px}
+.hero h1{font-size:clamp(40px,10.5vw,80px)}
+.hero h1 em{font-weight:500;color:var(--brass-l)}
+.hero .lead{color:#e6dac6;font-size:18.5px;max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:2px;text-decoration:none;font-weight:600;font-size:16px;letter-spacing:.02em}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.b{background:var(--brass);color:var(--leather)}
+.btn.b:hover{background:var(--brass-l)}
+.btn.o{border:1.5px solid rgba(246,240,228,.6);color:var(--parch)}
+.btn.o:hover{background:rgba(246,240,228,.1)}
+/* rosette */
+.ros{justify-self:center;position:relative;width:230px;height:300px}
+.ros .disc{position:absolute;left:15px;top:0;width:200px;height:200px;border-radius:50%;background:repeating-conic-gradient(from 0deg,var(--brass) 0 6deg,#d8ad5e 6deg 12deg);display:grid;place-items:center;box-shadow:0 24px 40px -20px rgba(0,0,0,.6)}
+.ros .in{width:130px;height:130px;border-radius:50%;background:var(--hunter);border:4px solid var(--parch);display:grid;place-items:center;text-align:center;color:var(--parch);padding:10px}
+.ros .in b{display:block;font:700 30px/1 "Bodoni Moda",serif}
+.ros .in span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px;color:var(--brass-l)}
+.ros .tail{position:absolute;top:170px;width:46px;height:120px;background:var(--hunter);clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+.ros .t1{left:68px;transform:rotate(8deg)}
+.ros .t2{left:116px;transform:rotate(-8deg);background:#1c3425}
+/* ribbon */
+.rib{background:var(--paper);border-bottom:1px solid var(--line)}
+.rib ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.rib li{padding:20px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rib li:nth-child(2n){border-right:0}
+.rib b{display:block;font:700 30px/1 "Bodoni Moda",serif;color:var(--hunter)}
+.rib span{display:block;font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+/* sections */
+section{padding:66px 0}
+.eye{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#8a6424;margin-bottom:10px;font-weight:500}
+h2{font-size:clamp(32px,7vw,54px);max-width:18ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+.two{display:grid;gap:16px;margin-top:32px}
+.pan{background:var(--paper);border:1px solid var(--line);padding:26px 22px;position:relative}
+.pan::before{content:"";position:absolute;inset:6px;border:1px solid var(--line);pointer-events:none}
+.pan h3{font-size:27px;margin-bottom:10px}
+.pan p{color:var(--mut);font-size:16.5px}
+.spec{list-style:none;margin-top:12px}
+.spec li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dotted #cdbd9f;font-size:16px}
+.spec li:last-child{border-bottom:0}
+.spec li::before{content:"";flex:none;width:7px;height:7px;transform:rotate(45deg);background:var(--brass);margin-top:9px}
+.pan.dk{background:var(--hunter);color:var(--parch);border-color:var(--hunter)}
+.pan.dk::before{border-color:rgba(227,194,127,.35)}
+.pan.dk p{color:#d6dccf}
+.pan.dk .spec li{border-color:rgba(227,194,127,.3)}
+/* livery */
+.liv{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lg2{display:grid;gap:14px;margin-top:32px}
+.lv{border-top:3px solid var(--leather);padding-top:16px}
+.lv h3{font-size:24px;margin-bottom:6px}
+.lv p{color:var(--mut);font-size:16px}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.types span{border:1px solid var(--line);background:var(--parch);padding:7px 14px;font-size:15px;font-weight:500}
+/* train */
+.tr{display:grid;gap:26px}
+.quote{background:var(--leather);color:var(--parch);padding:28px 24px}
+.quote h3{font-size:30px;color:var(--brass-l)}
+.quote p{color:#e6dac6;margin-top:10px;font-size:16.5px}
+.extras{display:grid;gap:12px}
+.ex{background:var(--paper);border:1px solid var(--line);padding:18px 20px}
+.ex h3{font-size:21px}
+.ex p{color:var(--mut);font-size:16px}
+/* location */
+.loc{background:var(--hunter);color:var(--parch)}
+.loc h2{color:var(--parch)}
+.loc .eye{color:var(--brass-l)}
+.loc .intro{color:#d6dccf}
+.dist{list-style:none;display:grid;gap:1px;margin-top:28px;background:rgba(227,194,127,.3);border:1px solid rgba(227,194,127,.3)}
+.dist li{display:flex;justify-content:space-between;gap:14px;background:var(--hunter);padding:13px 16px;font-size:16px}
+.dist b{font:700 18px "Bodoni Moda",serif;color:var(--brass-l);white-space:nowrap}
+.sat{margin-top:18px;font-size:15px;color:#d6dccf;max-width:70ch}
+/* contact */
+.cg{display:grid;gap:28px}
+.cl{display:grid;gap:12px}
+.ci{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);padding:18px 20px}
+a.ci:hover{border-color:var(--brass)}
+.ci small{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#8a6424;margin-bottom:4px;font-weight:500}
+.ci strong{display:block;font:700 27px/1.15 "Bodoni Moda",serif;overflow-wrap:anywhere}
+.ci p{color:var(--mut)}
+.ci.dk{background:var(--leather);border-color:var(--leather);color:var(--parch)}
+.ci.dk small{color:var(--brass-l)}
+.ci.dk p{color:#e6dac6}
+footer{background:var(--leather);color:#cdbda5;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand{min-width:0}.brand>span:last-child{min-width:0}.brand b,.brand strong,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .rib ul{grid-template-columns:repeat(4,1fr)}
+ .rib li{border-bottom:0}
+ .rib li:nth-child(2n){border-right:1px solid var(--line)}
+ .rib li:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .lg2{grid-template-columns:1fr 1fr;column-gap:30px;row-gap:24px}
+ .extras{grid-template-columns:1fr 1fr}
+ .dist{grid-template-columns:1fr 1fr}
+ .cl{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{grid-template-columns:1.4fr 1fr;align-items:center;padding-top:76px;padding-bottom:130px;gap:50px}
+ section{padding:94px 0}
+ .lg2{grid-template-columns:repeat(4,1fr)}
+ .tr{grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+ .cg{grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Arley Moss Equestrian, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Arley Moss Equestrian, home"><span class="shoe" aria-hidden="true"></span><span><b>Arley Moss</b><small>Equestrian · Cheshire</small></span></a>
+  <nav aria-label="Main"><a href="#facilities">Facilities</a><a href="#livery">Livery</a><a href="#training">Training</a><a href="#location">Location</a><a href="#contact">Contact</a></nav>
+  <a class="hcall" href="tel:+447544080048"><span class="lg">07544 080048</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <p class="kick">Livery on the Arley Hall Estate</p>
+    <h1>A unique equestrian facility, <em>for competition and leisure riders</em></h1>
+    <p class="lead">Full and DIY livery within the grounds of Cheshire’s Arley Hall Estate, with an all-weather gallop, floodlit arenas and a 5 mile off-road estate ride. Riders and owners of all abilities are welcome, with 24 hour security for your horse.</p>
+    <div class="btns">
+     <a class="btn b" href="tel:+447544080048"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call Richard: 07544 080048</a>
+     <a class="btn o" href="mailto:richard@arleymossequestrian.co.uk">Join the waiting list</a>
+    </div>
+   </div>
+   <div class="ros" aria-hidden="true">
+    <span class="tail t1"></span><span class="tail t2"></span>
+    <div class="disc"><div class="in"><div><b>6</b><span>Furlong all-weather gallop</span></div></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="rib">
+  <div class="wrap">
+   <ul>
+    <li><b>6 furlong</b><span>All-weather circular gallop</span></li>
+    <li><b>5 miles</b><span>Off-road estate ride on private parkland</span></li>
+    <li><b>50 × 50m</b><span>All weather show jumping arena</span></li>
+    <li><b>Floodlit</b><span>Indoor arena and 3 outdoor arenas</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="facilities">
+  <div class="wrap">
+   <p class="eye">Facilities</p>
+   <h2>Everything you need for you and your horse</h2>
+   <p class="intro">Unlike other large yards, Arley Moss holds a very limited number of competitions on site, so the facilities are there when you want them.</p>
+   <div class="two">
+    <div class="pan dk">
+     <h3>For competition riders</h3>
+     <p>From getting your eventer, hunter or point to point horse fully fit, to schooling over a full set of BSJA jumps.</p>
+     <ul class="spec">
+      <li>6 furlong all-weather circular gallop</li>
+      <li>3 × 40m × 20m outdoor all weather arenas, floodlit</li>
+      <li>Floodlit indoor arena for bad weather days</li>
+      <li>50m × 50m all weather show jumping arena with permanent showjumps</li>
+      <li>Cross country schooling fences with all weather take off and landing</li>
+      <li>Horse walker, 2 exercise pens and a dedicated lunging area</li>
+     </ul>
+    </div>
+    <div class="pan">
+     <h3>For leisure riders</h3>
+     <p>A family friendly yard, with several carefully thought out off-road rides across the stunning Arley Hall estate. No busy roads or fast traffic, suitable for experienced and novice riders alike.</p>
+     <ul class="spec">
+      <li>Exclusive 5 mile off-road estate ride, with optional routes</li>
+      <li>12' × 12' and 15' × 15' stables with automatic drinkers</li>
+      <li>Our own dust free, home-grown hay and haylage</li>
+      <li>On site rug laundry, self service or assisted</li>
+      <li>Parking facilities</li>
+     </ul>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="liv" id="livery">
+  <div class="wrap">
+   <p class="eye">Livery services</p>
+   <h2>Something to suit every rider and every budget</h2>
+   <p class="intro">We are primarily a DIY livery yard, with bespoke, flexible services to help care for your horse. Our yard has a great family atmosphere and is a haven for horses and horse lovers. If you can't find what you're looking for, just ask: if we don't already offer it, we can probably arrange it.</p>
+   <div class="lg2">
+    <div class="lv"><h3>DIY livery</h3><p>Stables from small pony stables to extra large 15ft × 15ft, with rubber matting, automatic drinkers, same gender grazing groups and unlimited use of all facilities. A morning feeding service is free of charge.</p></div>
+    <div class="lv"><h3>Part livery</h3><p>Flexible services 365 days a year, booked as you need them: mucking out, turnout and bring in, feeding, lunging, exercising, show preparation, plaiting and clipping.</p></div>
+    <div class="lv"><h3>Full livery</h3><p>Bespoke and tailored to you: a complete daily care package with a deep shavings bed on rubber flooring, a choice of haylage, hay and hard feeds, light grooming and handling for vets and farriers.</p></div>
+    <div class="lv"><h3>Grass livery</h3><p>Total care with 24/7 turnout on the tranquil parkland of Arley Hall, for youngstock, retired horses, injured horses and brood mares with or without foals at foot.</p></div>
+   </div>
+   <div class="types" aria-label="All livery types">
+    <span>DIY</span><span>Part</span><span>DIY with services</span><span>Full</span><span>All year round grass</span><span>Retirement</span><span>Rehabilitation</span><span>Youngstock</span><span>Brood mare</span><span>Holiday</span>
+   </div>
+  </div>
+ </section>
+
+ <section id="training">
+  <div class="wrap tr">
+   <div>
+    <p class="eye">On-site training</p>
+    <h2>Lessons and coaching for all ages and abilities</h2>
+    <p class="intro">Our resident trainers, Di Hogg and Toby Blake, are backed by a team of visiting trainers. Our training clinics are open to both on and off yard riders.</p>
+   </div>
+   <div>
+    <div class="quote">
+     <h3>Grand Prix dressage rider Di Hogg</h3>
+     <p>Remembered for her partnership with the roan horse Barollo, whom she trained herself from Novice to Grand Prix, earning a place on the Olympic Long list. With a background in hunting, show jumping and eventing, Di also specialises in helping eventers with their dressage.</p>
+    </div>
+    <div class="extras" style="margin-top:14px">
+     <div class="ex"><h3>Broodmares &amp; foaling</h3><p>Turnout for in foal mares, foaling facilities and specialist foaling boxes equipped with CCTV.</p></div>
+     <div class="ex"><h3>Youngstock a speciality</h3><p>Summer and winter grazing for mares with foals at foot, and all year turnout for weaned yearlings.</p></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="loc" id="location">
+  <div class="wrap">
+   <p class="eye">Location</p>
+   <h2>It couldn't be better</h2>
+   <p class="intro">Within the privately owned Arley Estate in Great Budworth, with easy access to the M6 and M56: the perfect base for competition riders, and within easy reach of both Manchester and Liverpool.</p>
+   <ul class="dist">
+    <li>Junction 19, M6 <b>5 mins</b></li>
+    <li>Arley Hall Horse Trials <b>5 mins</b></li>
+    <li>Junction 10, M56 <b>10 mins</b></li>
+    <li>Bold Heath Equestrian Centre <b>25 mins</b></li>
+    <li>Somerford <b>40 mins</b></li>
+    <li>Southview <b>40 mins</b></li>
+   </ul>
+   <p class="sat">Please note: entering our postcode into a sat nav will take you to Arley Hall. From Arley Hall, take Arley Mossend Lane.</p>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap cg">
+   <div>
+    <p class="eye">Contact</p>
+    <h2>Come and see for yourself</h2>
+    <p class="intro">Call Richard to discuss your requirements, arrange a show round or join our waiting list for stables. Yard visits are welcomed.</p>
+   </div>
+   <div class="cl">
+    <a class="ci dk" href="tel:+447544080048"><small>Richard · livery &amp; stables</small><strong>07544 080048</strong></a>
+    <a class="ci" href="tel:+447769700768"><small>Grass livery, brood mares &amp; foaling</small><strong>07769 700 768</strong></a>
+    <a class="ci" href="mailto:richard@arleymossequestrian.co.uk" style="grid-column:1/-1"><small>Email</small><strong style="font-size:22px">richard@<wbr>arleymossequestrian.co.uk</strong></a>
+    <div class="ci" style="grid-column:1/-1"><small>Find us</small><p>Arley Moss Equestrian, Aston by Budworth, Northwich, Cheshire</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Arley Moss Equestrian.</div></footer>
+</body>
+</html>

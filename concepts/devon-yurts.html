@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Devon Yurts – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#161d36;--night2:#212a4a;--dusk:#2f3a63;--meadow:#4f7a3e;--meadow-d:#3c5f2f;--grass:#e6eedc;--canvas:#f8f3e8;--canvas2:#efe6d3;--fire:#f2a541;--fire-d:#c97d14;--ink:#1d2333;--mut:#555c6b;--line:#e3dac6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--ink);font:400 17.5px/1.65 "Figtree",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--fire);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--canvas2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--night);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px}
+.yt{width:42px;height:34px;flex:none;position:relative}
+.yt::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:var(--canvas);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.yt::after{content:"";position:absolute;left:3px;right:3px;top:16px;bottom:0;background:var(--canvas);border-radius:0 0 3px 3px;box-shadow:inset 13px 0 0 -1px var(--canvas),inset -13px 0 0 -1px var(--canvas)}
+.yt i{position:absolute;left:16px;width:10px;bottom:0;height:11px;background:var(--fire);border-radius:5px 5px 0 0;z-index:1}
+.brand b{display:block;font:400 21px/1 "Young Serif",serif;white-space:nowrap}
+.brand small{display:block;font-size:12px;color:#b9c1dc;margin-top:4px;white-space:nowrap}
+nav{display:none;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:#c9d0e6}
+nav a:hover{color:var(--fire)}
+.hcall{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;background:var(--fire);color:var(--night);padding:10px 14px;border-radius:999px;white-space:nowrap}
+.hcall:hover{background:#ffbf63}
+.hcall .lg{display:none}
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:
+radial-gradient(1.5px 1.5px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 22% 40%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 34% 12%,#fff 98%,transparent),radial-gradient(1px 1px at 46% 30%,#dfe6ff 98%,transparent),radial-gradient(2px 2px at 58% 16%,#fff 98%,transparent),radial-gradient(1px 1px at 66% 44%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 74% 22%,#fff 98%,transparent),radial-gradient(1px 1px at 84% 10%,#dfe6ff 98%,transparent),radial-gradient(1.5px 1.5px at 92% 34%,#fff 98%,transparent),radial-gradient(1px 1px at 6% 52%,#fff 98%,transparent),radial-gradient(1px 1px at 40% 54%,#fff 98%,transparent),radial-gradient(1px 1px at 88% 56%,#fff 98%,transparent),
+radial-gradient(120% 70% at 50% 0,var(--dusk),var(--night) 70%)}
+.hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:0;text-align:center}
+.kick{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--fire);margin-bottom:16px}
+.hero h1{font-size:clamp(40px,10.5vw,78px);max-width:14ch;margin:0 auto}
+.hero h1 em{font-style:normal;color:var(--fire)}
+.hero .lead{color:#cdd3e8;font-size:18.5px;max-width:54ch;margin:18px auto 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16.5px}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.f{background:var(--fire);color:var(--night)}
+.btn.f:hover{background:#ffbf63}
+.btn.g{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn.g:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.camp{position:relative;height:190px;margin-top:40px}
+.moon{position:absolute;right:12%;top:0;width:46px;height:46px;border-radius:50%;box-shadow:-10px 6px 0 0 #f6eccf}
+.hill{position:absolute;left:-10%;right:-10%;bottom:0;height:90px;background:var(--meadow-d);border-radius:50% 50% 0 0/100% 100% 0 0}
+.yurt{position:absolute;bottom:58px}
+.yurt .rf{width:100%;height:30px;background:#e9dfc8;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.yurt .wl{height:42px;background:#f3ead6;border-radius:0 0 4px 4px;position:relative}
+.yurt .dr{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:18px;height:26px;border-radius:9px 9px 0 0;background:var(--fire);box-shadow:0 0 22px 6px rgba(242,165,65,.55)}
+.y1{left:8%;width:28%;max-width:130px}
+.y2{left:40%;width:22%;max-width:100px;bottom:68px}
+.y2 .wl{height:34px}.y2 .rf{height:24px}
+.y3{left:68%;width:26%;max-width:120px}
+.fire{position:absolute;left:36%;bottom:52px;width:14px;height:18px;border-radius:50% 50% 40% 40%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 80%,#fff1c9,var(--fire) 50%,#d1531c);box-shadow:0 0 26px 10px rgba(242,165,65,.35)}
+/* facts */
+.facts{background:var(--meadow-d);color:#fff}
+.facts ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.facts li{padding:18px 12px;border-right:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}
+.facts li:nth-child(2n){border-right:0}
+.facts b{display:block;font:400 24px/1.1 "Young Serif",serif}
+.facts span{display:block;font-size:14px;color:#d7e6cf;margin-top:4px;line-height:1.4}
+/* sections */
+section{padding:66px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--meadow-d);margin-bottom:10px}
+h2{font-size:clamp(32px,7vw,52px);max-width:18ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+.stays{display:grid;gap:16px;margin-top:34px}
+.st{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px 22px;display:flex;flex-direction:column;gap:10px}
+.st .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.st h3{font-size:27px}
+.sl{flex:none;font-weight:700;font-size:13px;background:var(--grass);color:var(--meadow-d);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.st p{color:var(--mut);font-size:16px}
+.st ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.st li{font-size:13.5px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.st.hut{background:var(--night);border-color:var(--night);color:#fff}
+.st.hut p{color:#c9d0e6}
+.st.hut li{border-color:rgba(255,255,255,.25)}
+.st.hut .sl{background:var(--fire);color:var(--night)}
+/* facilities */
+.fac{background:var(--grass)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.fi{background:#fff;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.fi svg{width:28px;height:28px;color:var(--meadow)}
+.fi b{font-size:16px;line-height:1.3}
+.fi span{font-size:14.5px;color:var(--mut);line-height:1.45}
+/* meadow */
+.md{display:grid;gap:28px}
+.wild{list-style:none;display:grid;gap:10px}
+.wild li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.wild li::before{content:"";flex:none;width:12px;height:12px;margin-top:7px;border-radius:50% 0;background:var(--meadow)}
+.regen{background:var(--night);color:#fff;border-radius:24px;padding:26px 22px}
+.regen h3{font-size:26px;margin-bottom:10px}
+.regen p{color:#c9d0e6;font-size:16.5px}
+.regen ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+.regen li{font-size:16px;color:#e4e8f5;padding-left:16px;border-left:3px solid var(--fire)}
+.regen li b{color:#fff}
+/* reviews */
+.rv{display:grid;gap:16px;margin-top:32px}
+.q{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px 22px}
+.q p{font-size:17px}
+.q cite{display:block;font-style:normal;font-weight:700;color:var(--meadow-d);margin-top:12px}
+/* book */
+.book{background:var(--canvas2)}
+.bg{display:grid;gap:16px;margin-top:30px}
+.bx{background:#fff;border-radius:22px;padding:22px 20px}
+.bx h3{font-size:22px;margin-bottom:8px}
+.bx p{color:var(--mut);font-size:16px}
+.bx p+p{margin-top:8px}
+.vouch{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.vouch span{font-size:13.5px;font-weight:700;background:var(--grass);color:var(--meadow-d);padding:4px 10px;border-radius:999px}
+/* contact */
+.contact{background:var(--night);color:#fff}
+.contact h2{color:#fff}
+.contact .eye{color:var(--fire)}
+.contact .intro{color:#c9d0e6}
+.cg{display:grid;gap:12px;margin-top:30px}
+.ci{display:block;text-decoration:none;background:var(--night2);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 20px}
+a.ci:hover{border-color:var(--fire)}
+.ci small{display:block;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--fire);margin-bottom:4px}
+.ci strong{display:block;font:400 26px/1.15 "Young Serif",serif;overflow-wrap:anywhere}
+.ci p{color:#e4e8f5}
+footer{background:#0f1428;color:#aeb6d0;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand{min-width:0}.brand>span:last-child{min-width:0}.brand b,.brand strong,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .camp{height:240px}
+ .facts ul{grid-template-columns:repeat(4,1fr)}
+ .facts li{border-bottom:0}
+ .facts li:nth-child(2n){border-right:1px solid rgba(255,255,255,.15)}
+ .facts li:last-child{border-right:0}
+ .stays{grid-template-columns:1fr 1fr}
+ .st.hut{grid-column:1/-1}
+ .fg{grid-template-columns:repeat(3,1fr)}
+ .rv{grid-template-columns:1fr 1fr}
+ .bg{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{padding-top:76px}
+ section{padding:92px 0}
+ .stays{grid-template-columns:repeat(3,1fr)}
+ .st.hut{grid-column:span 2}
+ .fg{grid-template-columns:repeat(4,1fr)}
+ .md{grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+ .rv{grid-template-columns:repeat(3,1fr)}
+ .bg{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Devon Yurts, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Devon Yurts, Hemsford Yurt Camp, home"><span class="yt" aria-hidden="true"><i></i></span><span><b>Devon Yurts</b><small>Hemsford Yurt Camp · Totnes</small></span></a>
+  <nav aria-label="Main"><a href="#stays">Yurts &amp; hut</a><a href="#facilities">Facilities</a><a href="#meadow">The meadow</a><a href="#book">How to book</a></nav>
+  <a class="hcall" href="tel:+441803762774"><span class="lg">01803 762774</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <span class="kick">Glamping in style · since 2012</span>
+   <h1>Glamping with soul, <em>under Devon skies</em></h1>
+   <p class="lead">Traditional Mongolian yurts and a characterful shepherd’s hut in a three-acre meadow beside the River Hems, tucked away in the quiet folds of the Devon countryside, just minutes from Totnes.</p>
+   <div class="btns">
+    <a class="btn f" href="tel:+441803762774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Check availability</a>
+    <a class="btn g" href="#stays">See the yurts</a>
+   </div>
+   <div class="camp" role="img" aria-label="Illustration of yurts glowing in a meadow under a starry sky">
+    <span class="moon"></span>
+    <span class="hill"></span>
+    <div class="yurt y1"><div class="rf"></div><div class="wl"><span class="dr"></span></div></div>
+    <span class="fire"></span>
+    <div class="yurt y2"><div class="rf"></div><div class="wl"><span class="dr"></span></div></div>
+    <div class="yurt y3"><div class="rf"></div><div class="wl"><span class="dr"></span></div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="facts">
+  <div class="wrap">
+   <ul>
+    <li><b>4 yurts + a hut</b><span>Authentic Mongolian yurts and a handcrafted shepherd’s hut</span></li>
+    <li><b>3 acres</b><span>Of meadow beside the River Hems</span></li>
+    <li><b>Wood-burners</b><span>In the larger yurts and the hut</span></li>
+    <li><b>Dark skies</b><span>Perfect for star gazing</span></li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="stays">
+  <div class="wrap">
+   <p class="eye">Where you'll sleep</p>
+   <h2>Four yurts and a shepherd’s hut</h2>
+   <p class="intro">Full-size beds, soft bedding and, in the larger yurts, the warm glow of a wood-burning stove. Outside, small campfires are welcome, and we can usually provide kiln-dried logs for cosy evenings under the stars.</p>
+   <div class="stays">
+    <div class="st"><div class="top"><h3>Hems yurt</h3><span class="sl">Sleeps 6</span></div><p>A 6 metre yurt imported from Mongolia, with a green painted door and crown wheel, and views across the lake field towards the River Hems.</p><ul><li>King, double &amp; 2 singles</li><li>Log burning stove</li><li>Logs included</li></ul></div>
+    <div class="st"><div class="top"><h3>Dart yurt</h3><span class="sl">Sleeps 4</span></div><p>A 5 metre, hand painted Mongolian yurt with an orange door and rafters, and two decorated dragon posts supporting the crown wheel.</p><ul><li>Double &amp; 2 singles</li><li>Little log burner</li><li>Fire pit</li></ul></div>
+    <div class="st"><div class="top"><h3>Tamar yurt</h3><span class="sl">Sleeps 4</span></div><p>Highly decorated outer covers and no dragon posts, so slightly more head room, plus two windows with fly screens.</p><ul><li>Double &amp; 2 single day beds</li><li>Wood burning stove</li><li>Fire pit</li></ul></div>
+    <div class="st"><div class="top"><h3>Plym yurt</h3><span class="sl">Sleeps 2</span></div><p>Ornate decoration and hand carved roof rafters: cosy for a romantic short break. Our budget yurt, without a stove, available from the Easter holidays until 30 September.</p><ul><li>5ft double bed</li><li>Own little garden</li><li>Fire pit</li></ul></div>
+    <div class="st hut"><div class="top"><h3>The Shepherd’s Hut</h3><span class="sl">Up to 3 + 1</span></div><p>Affectionately known as “Jonathon”, our handcrafted hut is available throughout the year, including the winter months. It sleeps three adults, plus an adventurous fourth in the top bunk, with a wood-burning stove, Wi-Fi, electricity and views of the lake from the stable door.</p><ul><li>18ft by 8ft</li><li>Double bed &amp; two bunks</li><li>Own seating area &amp; fire pit</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="fac" id="facilities">
+  <div class="wrap">
+   <p class="eye">Facilities</p>
+   <h2>Close to nature, with comfort never far away</h2>
+   <div class="fg">
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4v4M8 4l4 4M12 12v8M8 16v4M16 16v4M5 12h14"/></svg><b>Hot showers</b><span>Two shared bathrooms with flushing toilets</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12M3 21h18M9 21v-6h6v6"/></svg><b>Stable Kitchen</b><span>Indoor kitchen and dining space in a converted stable block</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M5 12l2 8h10l2-8M8 8c0-2 1-3 2-4M12 8c0-2 1-3 2-4M16 8c0-2 1-3 2-4"/></svg><b>Field Kitchen</b><span>Covered outdoor cooking and dining in the meadow</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2"/></svg><b>Solar lighting</b><span>With optional mains electricity</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/></svg><b>Superfast WiFi</b><span>Keeps you connected, if you want to be</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 6v1M9 13v2"/></svg><b>Fridge Room</b><span>A fridge for each yurt and hut, kettle, microwave and sockets, for a small charge</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></svg><b>Private parking</b><span>On our concrete yard, for easy loading</span></div>
+    <div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7c3 3.6 6 7 6 10.3a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.3z"/></svg><b>Mains water</b><span>Fresh drinking water throughout your stay</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="meadow">
+  <div class="wrap md">
+   <div>
+    <p class="eye">The meadow</p>
+    <h2>A small hamlet that feels like a world of its own</h2>
+    <p class="intro">Hemsford is peaceful, green and wonderfully unhurried, and the camp is alive with wildlife. Perfect for families, couples, groups and anyone seeking a peaceful retreat, with exclusive bookings for quiet celebrations or honeymoon stays. To protect the wildlife, we are unable to accept dogs.</p>
+    <ul class="wild" style="margin-top:22px">
+     <li>Dragonflies skimming the lake</li>
+     <li>Owls at dusk and deer in the hedgerows</li>
+     <li>Frogs and newts splashing in the water</li>
+     <li>Lovely dark skies for star gazing, weather permitting</li>
+    </ul>
+   </div>
+   <div class="regen">
+    <h3>Leaving it better than we found it</h3>
+    <p>Regenerative tourism guides many of the choices we make at Hemsford.</p>
+    <ul>
+     <li><b>Caring for the land:</b> fields, hedgerows and habitats managed to encourage biodiversity.</li>
+     <li><b>Supporting local people:</b> working with nearby producers, makers and small businesses.</li>
+     <li><b>Reducing our footprint:</b> low-impact facilities and responsible waste and energy practices.</li>
+     <li><b>Slow, mindful stays</b> that help you reconnect with nature.</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="fac" id="reviews">
+  <div class="wrap">
+   <p class="eye">From our guests</p>
+   <h2>Kind words from the guest book</h2>
+   <div class="rv">
+    <div class="q"><p>“This being my first experience I was very apprehensive to say the least especially as I hadn’t “camped” before […] But I had no need to worry as from the start with your very warm welcome I felt immediately at ease. The yurt is very comfy and the temperature at night was amazing. The bed was comfy and it was just lovely all round.”</p><cite>Maria and Matt</cite></div>
+    <div class="q"><p>“I just wanted to send you an email to thank you you for a really lovely stay in the Shepherd’s hut. It was very cosy and perfect for a little break away!. Me and Sam both enjoyed it very much and the facility’s were great and spotless too! We even visited the horses one evening. They were beautiful!”</p><cite>Stacey</cite></div>
+    <div class="q"><p>“Just back from a lovely and peaceful mini break staying in the Shepherds Hut. Accommodation was roomier than I had imagined. Excellent facilities which were spotlessly clean! Liz was very friendly and very helpful with any questions we had. […]”</p><cite>Shaun</cite></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="book" id="book">
+  <div class="wrap">
+   <p class="eye">How to book</p>
+   <h2>Book direct, the traditional way</h2>
+   <p class="intro">Call or email and we'll check availability, then send you a booking form and payment details. Discounts are available for direct bookings and for booking more than one yurt.</p>
+   <div class="bg">
+    <div class="bx"><h3>Booking &amp; payment</h3><p>Pay by bank transfer or card, or book online through our availability calendar.</p><p>Please ask about our discounts for NHS staff. Returning guests are offered a discount on the shepherd’s hut.</p></div>
+    <div class="bx"><h3>Gift vouchers</h3><p>Booking with a voucher? Get in touch to discuss your dates and voucher details.</p><div class="vouch"><span>Virgin Experience Days</span><span>Red Letter Days</span><span>Buy a Gift</span><span>Wonderdays</span></div></div>
+    <div class="bx"><h3>Arriving</h3><p>Please plan to arrive between 4 and 5pm, when a member of staff will be waiting at the camp. We cannot accept arrivals after 8pm.</p><p>Nearest station: Totnes. The x64 bus stops at the Pig and Whistle, ¾ of a mile away.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="eye">Contact</p>
+   <h2>Ask about availability</h2>
+   <p class="intro">Alan and Liz Jeffery, Hemsford Holidays Ltd. Please telephone for more details and to enquire about availability.</p>
+   <div class="cg">
+    <a class="ci" href="tel:+441803762774"><small>Office (with answerphone)</small><strong>01803 762774</strong></a>
+    <a class="ci" href="tel:+447779800703"><small>Mobile, Liz Jeffery</small><strong>07779 800703</strong></a>
+    <a class="ci" href="mailto:enquiries@devon-yurts.co.uk"><small>Email</small><strong style="font-size:21px">enquiries@<wbr>devon-yurts.co.uk</strong></a>
+    <div class="ci" style="grid-column:1/-1"><small>The camp</small><p>Hemsford Yurt Camp, Hemsford, Littlehempston, Totnes, Devon TQ9&nbsp;6ND. Please don't use TQ9 6NE in your sat nav: it brings you to the farmhouse, three fields away from the camp's own entrance.</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Devon Yurts.</div></footer>
+</body>
+</html>
