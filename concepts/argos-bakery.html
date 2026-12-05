@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Argo's Bakery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#12304a;--sea2:#1b4364;--glass:#86bdb5;--glass-l:#dcefeb;--oat:#f7f0e3;--crust:#d79a3c;--crust-d:#a8701d;--red:#b3402c;--red-d:#8f2f1f;--ink:#172534;--mut:#4d5866;--line:#e6dac4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--oat);color:var(--ink);font:400 17.5px/1.65 "Karla",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--crust);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--glass-l);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--sea);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.loaf{width:42px;height:28px;flex:none;border-radius:20px 20px 6px 6px;background:var(--crust);position:relative;box-shadow:inset 0 -6px 0 var(--crust-d)}
+.loaf::before,.loaf::after{content:"";position:absolute;top:7px;width:3px;height:10px;border-radius:2px;background:var(--oat);transform:rotate(25deg)}
+.loaf::before{left:13px}.loaf::after{left:25px}
+.brand b{display:block;font:400 21px/1 "Alfa Slab One",serif}
+.brand small{display:block;font-size:12px;color:#b6cad8;margin-top:4px;letter-spacing:.06em}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:#d2dfe8}
+nav a:hover{color:var(--crust)}
+.hcall{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-size:15px;background:var(--crust);color:var(--sea);padding:10px 15px;border-radius:6px;white-space:nowrap}
+.hcall:hover{background:#ebb35a}
+.hcall .lg{display:none}
+/* hero */
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-top:40px;padding-bottom:150px}
+.stamp{display:inline-flex;align-items:center;gap:8px;border:2px dashed var(--glass);color:var(--glass);border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,10vw,84px);max-width:13ch}
+.hero h1 span{color:var(--crust)}
+.lead{color:#cbd9e4;font-size:19px;max-width:54ch;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 22px;border-radius:6px;text-decoration:none;font-weight:700;font-size:16.5px}
+.btn.c{background:var(--crust);color:var(--sea)}
+.btn.c:hover{background:#ebb35a}
+.btn.o{border:2px solid rgba(255,255,255,.45);color:#fff}
+.btn.o:hover{border-color:#fff}
+.waves{position:absolute;left:0;right:0;bottom:0;height:130px}
+.waves i{position:absolute;left:-5%;right:-5%;display:block}
+.w1{bottom:58px;height:40px;background:radial-gradient(28px 20px at 28px 0,transparent 98%,var(--sea2)) 0 0/56px 40px repeat-x}
+.w2{bottom:22px;height:40px;background:radial-gradient(34px 22px at 34px 0,transparent 98%,#2b6681) 0 0/68px 40px repeat-x}
+.w3{bottom:0;height:30px;background:var(--glass)}
+.w3::before{content:"";position:absolute;left:0;right:0;top:-18px;height:20px;background:radial-gradient(24px 18px at 24px 0,transparent 98%,var(--glass)) 0 0/48px 20px repeat-x}
+/* strip */
+.strip{background:var(--glass)}
+.strip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.strip li{padding:18px 12px;border-right:1px solid rgba(18,48,74,.18);border-bottom:1px solid rgba(18,48,74,.18);font-size:14.5px;line-height:1.4;color:var(--sea)}
+.strip li:nth-child(2n){border-right:0}
+.strip b{display:block;font:400 22px/1.1 "Alfa Slab One",serif;margin-bottom:4px}
+/* sections */
+section{padding:68px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+h2{font-size:clamp(30px,7vw,52px);max-width:18ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+/* shops */
+.shops{display:grid;gap:14px;margin-top:34px}
+.shop{background:#fff;border:2px solid var(--sea);border-radius:10px;overflow:hidden}
+.awn{height:26px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,#fff 22px 44px);position:relative}
+.awn::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:radial-gradient(11px 8px at 11px 0,var(--red) 98%,transparent) 0 0/44px 8px repeat-x}
+.shop .in{padding:24px 20px 22px}
+.shop h3{font-size:25px}
+.shop .tag{display:inline-block;font-size:13px;font-weight:700;background:var(--glass-l);color:var(--sea);padding:3px 10px;border-radius:999px;margin:8px 0 10px}
+.shop address{font-style:normal;color:var(--mut);font-size:16px}
+.also{margin-top:24px;background:var(--sea);color:#fff;border-radius:10px;padding:22px 20px}
+.also p{color:#cbd9e4}
+.also b{color:var(--crust)}
+/* bakery */
+.bake{background:#fff}
+.bg{display:grid;gap:30px}
+.racks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rk{background:var(--oat);border-radius:10px;padding:18px 16px;border-bottom:5px solid var(--crust)}
+.rk b{display:block;font:400 20px "Alfa Slab One",serif}
+.rk span{font-size:14.5px;color:var(--mut)}
+.secret{margin-top:16px;font-style:italic;color:var(--red-d)}
+/* takeaway */
+.tw{display:grid;gap:14px;margin-top:32px}
+.tc{border:1px solid var(--line);background:#fff;border-radius:10px;padding:22px 20px}
+.tc h3{font-size:22px;margin-bottom:10px}
+.tc ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.tc li{font-size:14.5px;background:var(--oat);border-radius:6px;padding:4px 10px}
+.tc p{color:var(--mut);font-size:16px}
+.award{margin-top:16px;display:flex;gap:12px;align-items:center;font-weight:700;color:var(--sea)}
+.award::before{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle,var(--crust) 45%,var(--crust-d) 47% 55%,var(--crust) 57%)}
+/* fudge */
+.fudge{background:var(--red);color:#fff}
+.fudge h2{color:#fff}
+.fudge .eye{color:#ffd9a0}
+.fudge .intro{color:#f6dcd5}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.fb{aspect-ratio:1;max-height:170px;border-radius:12px;display:flex;align-items:flex-end;padding:14px;font:400 19px/1.1 "Alfa Slab One",serif;color:var(--sea);position:relative;overflow:hidden}
+.fb::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px) 0 0/33.3% 100%,linear-gradient(0deg,rgba(255,255,255,.14) 1px,transparent 1px) 0 0/100% 33.3%}
+.fb span{position:relative}
+.f1{background:#f2e1b6}.f2{background:#7a4a2a;color:#fff}.f3{background:#c99a64}.f4{background:#e8b24e}
+.sweets{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.sweets span{border:1.5px solid rgba(255,255,255,.5);border-radius:999px;padding:4px 12px;font-size:14.5px}
+.mail{margin-top:24px;background:#fff;color:var(--ink);border-radius:10px;padding:18px 20px}
+/* history */
+.hg{display:grid;gap:30px}
+.tl{list-style:none;position:relative;margin-left:6px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:3px;background:repeating-linear-gradient(180deg,var(--sea) 0 10px,transparent 10px 16px)}
+.tl li{position:relative;padding:0 0 24px 40px}
+.tl li::before{content:"";position:absolute;left:0;top:5px;width:17px;height:17px;border-radius:50%;background:var(--crust);border:3px solid var(--oat)}
+.tl b{display:block;font:400 24px/1 "Alfa Slab One",serif;color:var(--sea)}
+.tl p{color:var(--mut);margin-top:6px;font-size:16.5px}
+.prizes{background:var(--sea);color:#fff;border-radius:12px;padding:26px 22px}
+.prizes h3{font-size:24px;margin-bottom:14px;color:var(--crust)}
+.prizes ul{list-style:none;display:grid;gap:10px}
+.prizes li{padding-left:16px;border-left:3px solid var(--glass);color:#dde7ee}
+/* stockists */
+.stock{background:var(--glass-l)}
+.isl{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.isl span{background:#fff;border:1px solid #bcd9d4;border-radius:999px;padding:5px 13px;font-size:15px;font-weight:500}
+.far{margin-top:22px;color:var(--sea);font-weight:500}
+/* contact */
+.contact{background:var(--sea);color:#fff}
+.contact h2{color:#fff}
+.contact .eye{color:var(--crust)}
+.contact .intro{color:#cbd9e4}
+.cg{display:grid;gap:12px;margin-top:30px}
+.ci{display:block;text-decoration:none;background:var(--sea2);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:18px 20px}
+a.ci:hover{border-color:var(--crust)}
+.ci small{display:block;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--glass);margin-bottom:4px}
+.ci strong{display:block;font:400 25px/1.15 "Alfa Slab One",serif;overflow-wrap:anywhere}
+.ci p{color:#dde7ee}
+footer{background:#0b1f31;color:#9fb3c3;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand>span:last-child{min-width:0}.brand b,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .strip ul{grid-template-columns:repeat(4,1fr)}
+ .strip li{border-bottom:0}
+ .strip li:nth-child(2n){border-right:1px solid rgba(18,48,74,.18)}
+ .strip li:last-child{border-right:0}
+ .shops{grid-template-columns:repeat(3,1fr)}
+ .tw{grid-template-columns:1fr 1fr}
+ .fg{grid-template-columns:repeat(4,1fr)}
+ .cg{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{padding-top:76px;padding-bottom:170px}
+ section{padding:92px 0}
+ .bg{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+ .tw{grid-template-columns:repeat(3,1fr)}
+ .hg{grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Argo's Bakery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Argo's Bakery, home"><span class="loaf" aria-hidden="true"></span><span><b>Argo's Bakery</b><small>Stromness · Orkney</small></span></a>
+  <nav aria-label="Main"><a href="#shops">Our shops</a><a href="#bakery">Bakery</a><a href="#takeaway">Takeaway</a><a href="#fudge">Orkney Fudge</a><a href="#history">History</a></nav>
+  <a class="hcall" href="tel:+441856850245"><span class="lg">01856 850245</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <span class="stamp">Family bakers in Orkney</span>
+   <h1>Baked the traditional way, <span>early every morning</span></h1>
+   <p class="lead">Some of the finest bread, cakes and biscuits found in the Islands, made daily by our bakers using only the finest ingredients, and Orkney Fudge to the traditional recipe adored by many.</p>
+   <div class="btns">
+    <a class="btn c" href="#shops">Find our shops</a>
+    <a class="btn o" href="#fudge">Order fudge by post</a>
+   </div>
+  </div>
+  <div class="waves" aria-hidden="true"><i class="w1"></i><i class="w2"></i><i class="w3"></i></div>
+ </div>
+
+ <div class="strip">
+  <div class="wrap">
+   <ul>
+    <li><b>4 generations</b>Of the Argo family in the business</li>
+    <li><b>3 shops</b>In Stromness and Kirkwall</li>
+    <li><b>Secret recipes</b>Passed from generation to generation</li>
+    <li><b>Mail order</b>Fudge, sweets and biscuits sent anywhere</li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="shops">
+  <div class="wrap">
+   <p class="eye">Our shops</p>
+   <h2>Call in for something good</h2>
+   <p class="intro">Stromness is the second largest town in the Orkney Islands, off the north coast of Scotland. You'll find us here, and in the heart of Kirkwall.</p>
+   <div class="shops">
+    <div class="shop"><div class="awn"></div><div class="in"><h3>Victoria Street</h3><span class="tag">Two minutes from the ferry terminal</span><address>50 Victoria Street, Stromness, Orkney KW16&nbsp;3BS</address></div></div>
+    <div class="shop"><div class="awn"></div><div class="in"><h3>Albert Street</h3><span class="tag">Two minutes from St Magnus Cathedral</span><address>44 Albert Street, Kirkwall KW15&nbsp;1HQ</address></div></div>
+    <div class="shop"><div class="awn"></div><div class="in"><h3>Cairston Road</h3><span class="tag">On the outskirts of Stromness</span><address>Cairston Road, Stromness, Orkney KW16&nbsp;3JW</address></div></div>
+   </div>
+   <div class="also"><p>In our shops you'll find more than bakery products: <b>hot or cold food from our takeaway</b> and a comprehensive range of groceries, showing the best food Orkney has to offer, from Orkney whisky and ales to locally produced farmhouse cheeses.</p></div>
+  </div>
+ </section>
+
+ <section class="bake" id="bakery">
+  <div class="wrap bg">
+   <div>
+    <p class="eye">The bakery</p>
+    <h2>Recipes handed down, baked fresh on the premises</h2>
+    <p class="intro">Our recipes have been passed from generation to generation. Everything is baked freshly on the premises early every morning, so we recommend an early visit: many of our products sell out quickly.</p>
+    <p class="secret">Our recipes are secret, and we regret that we can't send any out.</p>
+   </div>
+   <div class="racks">
+    <div class="rk"><b>Bread</b><span>Loaves baked daily</span></div>
+    <div class="rk"><b>Rolls</b><span>Including our White Roll</span></div>
+    <div class="rk"><b>Biscuits</b><span>Also sent by post</span></div>
+    <div class="rk"><b>Cakes</b><span>And fancies</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="takeaway">
+  <div class="wrap">
+   <p class="eye">Pastries &amp; takeaway</p>
+   <h2>Everything for an Orkney lunchtime, under one roof</h2>
+   <p class="intro">Pastries are made daily and served hot or cold, with Orkney meat used where available. Sandwiches and rolls are made on request with hot or cold fillings.</p>
+   <div class="tw">
+    <div class="tc"><h3>Hot food</h3><ul><li>Soup</li><li>Bacon rolls</li><li>Burgers</li><li>Baked tatties</li><li>Paninis</li><li>Crusty baps</li><li>Pizzas</li><li>Lasagne</li><li>Macaroni</li></ul><p style="margin-top:10px;font-size:14.5px">Chips at Cairston Road only.</p></div>
+    <div class="tc"><h3>Salad bowls</h3><ul><li>Orkney crab</li><li>Orkney roast beef</li><li>Orkney cheese</li><li>Salmon</li><li>Prawn</li><li>Chicken</li></ul></div>
+    <div class="tc"><h3>Pastries</h3><ul><li>Sausage rolls</li><li>Mince pasties</li><li>Chicken slices</li><li>Meat pies</li><li>Steak pies</li></ul><div class="award">Orkney Quality Food and Drink Best Takeaway Award, 2006</div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="fudge" id="fudge">
+  <div class="wrap">
+   <p class="eye">Orkney Fudge &amp; sweeties</p>
+   <h2>Orkney Fudge, made to the traditional recipe</h2>
+   <p class="intro">We make Orkney Fudge using the same recipe that produced Robertson's Fudge for many years, in four flavours for fudge lovers the world over.</p>
+   <div class="fg">
+    <div class="fb f1"><span>Vanilla</span></div>
+    <div class="fb f2"><span>Chocolate</span></div>
+    <div class="fb f3"><span>Hazelnut</span></div>
+    <div class="fb f4"><span>Stem Ginger</span></div>
+   </div>
+   <div class="sweets">
+    <span>Orkney Peedie Tatties</span><span>Traditional Tablet</span><span>Edinburgh Rock</span><span>Cinnamon Rock</span><span>Rhubarb Rock</span><span>Strawberry Rock</span><span>Clove Rock</span><span>Violet Rock</span><span>Rhubarb and Custard</span><span>Market Candy</span><span>Soft Mints</span><span>Soor Plooms</span>
+   </div>
+   <div class="mail"><b>Sent to any address.</b> Fudge, sweets and biscuits can be bought and posted wherever you wish. Just let us know what you'd like by phone or email.</div>
+  </div>
+ </section>
+
+ <section id="history">
+  <div class="wrap hg">
+   <div>
+    <p class="eye">Our history</p>
+    <h2>One of Orkney's longest established family businesses</h2>
+    <p class="intro">Stromness once had a few working bakeries; Argo's is the one that remains, still very much a family run business.</p>
+    <ol class="tl" style="margin-top:28px">
+     <li><b>1950s</b><p>Ian and Mabel Argo buy the business from Ian's father, George.</p></li>
+     <li><b>1988</b><p>Ian becomes President of the Scottish Association of Master Bakers, the only person from Orkney to hold the position.</p></li>
+     <li><b>1996</b><p>Ian and Mabel's son George takes over from his father as Managing Director.</p></li>
+     <li><b>2001</b><p>On George's retirement, his sister Grace becomes Managing Director, running the business with her husband Jimmy.</p></li>
+     <li><b>Fourth generation</b><p>Their son and daughter work in the business, continuing the tradition in Stromness and Kirkwall.</p></li>
+    </ol>
+   </div>
+   <div class="prizes">
+    <h3>Recognition</h3>
+    <ul>
+     <li>Scottish Baker of the Year 2014</li>
+     <li>Innovation Award 2014</li>
+     <li>Regional Gold Award for our Bran Quarter</li>
+     <li>National Bronze Award for our Bran Quarter</li>
+     <li>Regional Bronze Award for our White Roll</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="stock">
+  <div class="wrap">
+   <p class="eye">Stockists</p>
+   <h2>Found in shops across the islands</h2>
+   <p class="intro">Our baking reaches stores from the Mainland to the North and South Isles.</p>
+   <div class="isl">
+    <span>Kirkwall</span><span>Stromness</span><span>Finstown</span><span>Deerness</span><span>Dounby</span><span>Harray</span><span>Quoyloo</span><span>Evie</span><span>Birsay</span><span>St Margaret's Hope</span><span>Burray</span><span>Flotta</span><span>Longhope</span><span>Shapinsay</span><span>Rousay</span><span>Eday</span><span>Sanday</span><span>Stronsay</span><span>Westray</span><span>Papa Westray</span>
+   </div>
+   <p class="far">Further afield: Lerwick in Shetland, Elgin, Malton, Parkgate in Cheshire and Covent Garden, London.</p>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="eye">Contact</p>
+   <h2>Write, call or email</h2>
+   <p class="intro">For orders by post, stockist enquiries or anything else, we'd be glad to hear from you.</p>
+   <div class="cg">
+    <a class="ci" href="tel:+441856850245"><small>Telephone</small><strong>01856 850245</strong><p>From abroad: +44 1856 850245</p></a>
+    <a class="ci" href="mailto:sales@argosbakery.co.uk"><small>Email</small><strong style="font-size:21px">sales@<wbr>argosbakery.co.uk</strong></a>
+    <div class="ci"><small>Write to us</small><p>Argos Bakery, Cairston Road, Stromness, Orkney KW16&nbsp;3JW</p></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Argo's Bakery.</div></footer>
+</body>
+</html>

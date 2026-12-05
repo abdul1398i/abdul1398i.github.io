@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Armadillo Locksmiths – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,700;0,800;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#1e2124;--char2:#2a2e33;--iron:#3a3f45;--brass:#c39a45;--brass-d:#7f5c18;--brass-l:#f1e2bd;--stone:#efe7d6;--stone2:#e3d7bf;--cream:#faf7f0;--ink:#1e2124;--mut:#545a60;--line:#dccfb5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Public Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"Bitter",Georgia,serif;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--stone2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--char);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.kh{width:24px;height:34px;flex:none;position:relative}
+.kh::before{content:"";position:absolute;left:3px;top:0;width:18px;height:18px;border-radius:50%;background:var(--brass)}
+.kh::after{content:"";position:absolute;left:7px;top:12px;width:10px;height:22px;background:var(--brass);clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}
+.brand b{display:block;font:800 20px/1 "Bitter",serif}
+.brand small{display:block;font-size:12px;color:#b9bec4;margin-top:4px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:#d3d7db}
+nav a:hover{color:var(--brass)}
+.hcall{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-size:15px;background:var(--brass);color:var(--char);padding:10px 15px;border-radius:4px;white-space:nowrap}
+.hcall:hover{background:#d8b261}
+.hcall .lg{display:none}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--char) 0 62%,var(--char2) 62%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;padding-top:44px;padding-bottom:56px}
+.mla{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(195,154,69,.6);padding:7px 12px;border-radius:4px;font-size:13px;font-weight:600;color:var(--brass-l);margin-bottom:18px}
+.mla::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 3px rgba(195,154,69,.25)}
+.hero h1{font-size:clamp(36px,9.5vw,76px);max-width:14ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--brass)}
+.lead{color:#c9ced3;font-size:18.5px;max-width:54ch;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 22px;border-radius:4px;text-decoration:none;font-weight:700;font-size:16.5px}
+.btn.b{background:var(--brass);color:var(--char)}
+.btn.b:hover{background:#d8b261}
+.btn.o{border:2px solid rgba(255,255,255,.4);color:#fff}
+.btn.o:hover{border-color:#fff}
+.key{position:relative;width:min(100%,380px);height:150px;margin:0 auto}
+.key .bow{position:absolute;left:0;top:15px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,var(--char) 0 26%,var(--brass) 27% 100%);box-shadow:inset -8px -8px 0 var(--brass-d)}
+.key .bow::after{content:"";position:absolute;inset:18px;border-radius:50%;border:3px dashed rgba(30,33,36,.35)}
+.key .sh{position:absolute;left:110px;right:0;top:62px;height:26px;background:linear-gradient(180deg,var(--brass-l),var(--brass) 45%,var(--brass-d));border-radius:0 4px 4px 0}
+.key .bit{position:absolute;right:8px;top:86px;width:90px;height:48px;background:var(--brass);clip-path:polygon(0 0,100% 0,100% 100%,78% 100%,78% 55%,56% 55%,56% 100%,34% 100%,34% 40%,12% 40%,12% 100%,0 100%);box-shadow:inset 0 -6px 0 var(--brass-d)}
+/* emergency band */
+.em{background:var(--brass);color:var(--char)}
+.em .wrap{display:grid;gap:10px;padding-top:20px;padding-bottom:20px}
+.em b{font:800 22px/1.15 "Bitter",serif}
+.em p{font-size:16px}
+.em a{font-weight:700}
+/* sections */
+section{padding:68px 0}
+.eye{font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-d);margin-bottom:12px}
+h2{font-size:clamp(30px,7vw,52px);max-width:18ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+.sg{display:grid;gap:14px;margin-top:34px}
+.s{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 22px;display:flex;flex-direction:column;gap:10px}
+.s .no{font:500 italic 15px "Bitter",serif;color:var(--brass-d)}
+.s h3{font-size:24px}
+.s p{color:var(--mut);font-size:16px}
+.s ul{list-style:none;display:grid;gap:6px;font-size:15.5px}
+.s li{padding-left:18px;position:relative}
+.s li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--brass);transform:rotate(45deg)}
+.makers{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.makers span{font-weight:700;font-size:13.5px;border:1px solid var(--line);border-radius:4px;padding:3px 9px;background:var(--stone)}
+/* antique */
+.ant{background:var(--stone)}
+.ag{display:grid;gap:30px}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end}
+.ok{position:relative;height:150px}
+.ok i{position:absolute;left:50%;transform:translateX(-50%);display:block}
+.ok .r{top:0;width:46px;height:46px;border-radius:50%;border:8px solid var(--iron)}
+.ok .s2{top:40px;width:9px;bottom:0;background:var(--iron)}
+.ok .t{bottom:4px;left:calc(50% + 4px);transform:none;width:22px;height:26px;background:var(--iron);clip-path:polygon(0 0,100% 0,100% 30%,60% 30%,60% 60%,100% 60%,100% 100%,0 100%)}
+.ok.b2 .r{border-color:var(--brass-d);width:36px;height:36px;border-width:6px}.ok.b2 .s2,.ok.b2 .t{background:var(--brass-d)}.ok.b2{height:110px}.ok.b2 .s2{top:30px}
+.ok.b3 .r{width:26px;height:26px;border-width:5px}.ok.b3{height:72px}.ok.b3 .s2{top:22px;width:6px}.ok.b3 .t{width:14px;height:16px}
+.ag ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.ag li{background:var(--cream);border-left:4px solid var(--brass);padding:12px 16px;font-size:16px}
+/* about */
+.ab{display:grid;gap:28px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f{border:1px solid var(--line);border-radius:6px;padding:16px;background:#fff}
+.f b{display:block;font:800 26px/1 "Bitter",serif;color:var(--char)}
+.f span{display:block;font-size:14px;color:var(--mut);margin-top:6px;line-height:1.4}
+.who{margin-top:18px;color:var(--mut)}
+.who b{color:var(--ink)}
+/* area */
+.area{background:var(--char);color:#fff}
+.area h2{color:#fff}
+.area .eye{color:var(--brass)}
+.area .intro{color:#c9ced3}
+.arg{display:grid;gap:30px;align-items:center}
+.radar{position:relative;width:min(100%,320px);aspect-ratio:1;margin:0 auto;border-radius:50%;background:radial-gradient(circle,var(--brass) 0 5%,transparent 5.5%),repeating-radial-gradient(circle,transparent 0 15%,rgba(195,154,69,.35) 15.3% 15.8%);border:2px solid var(--brass)}
+.radar span{position:absolute;left:50%;top:50%;transform:translate(-50%,18px);font:700 13px "Public Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l);white-space:nowrap}
+.radar b{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);font-weight:600;font-size:14px;color:#c9ced3;white-space:nowrap}
+/* reviews */
+.rg{display:grid;gap:14px;margin-top:32px}
+.q{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 22px;position:relative}
+.q::before{content:"“";position:absolute;right:18px;top:4px;font:800 64px/1 "Bitter",serif;color:var(--stone2)}
+.q p{font-size:16.5px;position:relative}
+.q cite{display:block;font-style:normal;font-weight:700;color:var(--brass-d);margin-top:12px}
+/* contact */
+.contact{background:var(--stone)}
+.cg{display:grid;gap:12px;margin-top:30px}
+.ci{display:block;text-decoration:none;background:#fff;border:2px solid var(--char);border-radius:6px;padding:18px 20px}
+a.ci:hover{background:var(--brass-l)}
+.ci small{display:block;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-d);margin-bottom:4px}
+.ci strong{display:block;font:800 27px/1.1 "Bitter",serif;overflow-wrap:anywhere}
+.ci.k{background:var(--char);color:#fff}
+.ci.k small{color:var(--brass)}
+a.ci.k:hover{background:var(--iron)}
+.ci p{color:var(--mut)}
+footer{background:var(--char);color:#a8aeb4;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand>span:last-child{min-width:0}.brand b,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .em .wrap{grid-template-columns:auto 1fr;align-items:center;gap:24px}
+ .sg{grid-template-columns:1fr 1fr}
+ .facts{grid-template-columns:repeat(4,1fr)}
+ .rg{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{grid-template-columns:1.3fr 1fr;align-items:center;gap:56px;padding-top:80px;padding-bottom:84px}
+ section{padding:92px 0}
+ .sg{grid-template-columns:repeat(3,1fr)}
+ .ag{grid-template-columns:1fr 1.2fr;gap:60px;align-items:center}
+ .arg{grid-template-columns:1.3fr 1fr;gap:60px}
+ .rg{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Armadillo Locksmiths, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Armadillo Locksmiths, home"><span class="kh" aria-hidden="true"></span><span><b>Armadillo Locksmiths</b><small>Master locksmith · Cirencester</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#antique">Antique locks</a><a href="#about">About</a><a href="#area">Area</a><a href="#contact">Contact</a></nav>
+  <a class="hcall" href="tel:+447766331812"><span class="lg">07766 331812</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <span class="mla">Master Locksmiths Association Approved Company, No. 003498</span>
+    <h1>Your independent locksmith <em>in Cirencester</em></h1>
+    <p class="lead">I'm Chris Tiffney, a fully qualified, CRB checked master locksmith offering a mobile service around Cirencester. From emergency door opening and security surveys to new locks, bars and grilles, and the careful restoration of antique locks.</p>
+    <div class="btns">
+     <a class="btn b" href="tel:+447766331812">Call 07766 331812</a>
+     <a class="btn o" href="mailto:chris@armadillolocksmiths.co.uk">Ask for a free estimate</a>
+    </div>
+   </div>
+   <div class="key" role="img" aria-label="Illustration of a brass key"><span class="bow"></span><span class="sh"></span><span class="bit"></span></div>
+  </div>
+ </div>
+
+ <div class="em">
+  <div class="wrap">
+   <b>Locked out?</b>
+   <p>I aim, when possible, to be available for emergency calls between 8am and 8pm, 7 days a week. Call the mobile on <a href="tel:+447766331812">07766 331812</a>.</p>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Services</p>
+   <h2>Every kind of lock, fitted to a high standard</h2>
+   <p class="intro">Mortice, nightlatch, euro cylinder, multi-point and digital code locks, for timber, UPVC and metal doors and windows, including patio doors and garages.</p>
+   <div class="sg">
+    <div class="s"><span class="no">01</span><h3>Emergency door opening</h3><p>Keys shut inside, a faulty lock, theft or lost keys: a distressing situation. Using the latest techniques I'll quickly gain access with the minimum of fuss, using non-destructive methods in the vast majority of cases.</p><ul><li>Jammed locks opened</li><li>Broken key extraction</li><li>Padlock opening</li></ul></div>
+    <div class="s"><span class="no">02</span><h3>Lock replacement &amp; installation</h3><p>Replacement, additional or upgraded locks for doors and windows. I carry mortice deadlocks, sashlocks, nightlatches, digital code locks, rimlocks and euro cylinders, and every 5 lever mortice deadlock I carry is BS3621 rated.</p><div class="makers"><span>Union</span><span>Yale</span><span>Kaba</span><span>Iseo</span><span>Lockey</span></div></div>
+    <div class="s"><span class="no">03</span><h3>Security surveys</h3><p>Many home insurance policies require 5 lever mortice locks to BS3621 on external doors, and many homeowners are unknowingly in breach. For a small, refundable charge I'll check your locks and advise on other measures worth considering.</p></div>
+    <div class="s"><span class="no">04</span><h3>Keyed alike &amp; master keyed</h3><p>Tailor-made lock suites with multiple locks keyed alike, so fewer keys need controlling.</p><ul><li>Master keyed systems</li><li>Restricted key profiles that can't be duplicated by others</li><li>New keys for existing locks</li><li>Bolts, security bolts and padlocks</li></ul></div>
+    <div class="s"><span class="no">05</span><h3>Bars, grilles &amp; gates</h3><p>I supply and fit bars, grilles and retractable security gates to doors and windows on all types of buildings, private and commercial.</p></div>
+    <div class="s"><span class="no">06</span><h3>Listed &amp; historic buildings</h3><p>I always respect the look of the house, often fitting keyhole escutcheons and ironmongery to match existing door furniture, and designing bespoke security for antique metal-framed stone mullion windows.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="ant" id="antique">
+  <div class="wrap ag">
+   <div class="keys" role="img" aria-label="Three antique keys of different sizes"><div class="ok"><i class="r"></i><i class="s2"></i><i class="t"></i></div><div class="ok b2"><i class="r"></i><i class="s2"></i><i class="t"></i></div><div class="ok b3"><i class="r"></i><i class="s2"></i><i class="t"></i></div></div>
+   <div>
+    <p class="eye">Antique lock services</p>
+    <h2>New life for historic locks</h2>
+    <p class="intro">I regularly pick open, refurbish and cut keys for antique door and cabinet locks, bringing back a historic feature on a period door, or letting an antique cabinet or box work again.</p>
+    <ul>
+     <li>Keys hand cut in my workshop, from large ‘church’ keys to tiny cabinet keys</li>
+     <li>Thousands of genuine antique key blanks, dating back to the 1800s, to match each lock</li>
+     <li>New springs, refurbished mechanisms, and brass re-painted and polished</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="wrap ab">
+   <div>
+    <p class="eye">About</p>
+    <h2>Local, independent and neat as a pin</h2>
+    <p class="intro">I live and work in Cirencester and am proud of the reputation I've built since 2008 for prompt, efficient and professional service. I pride myself on being neat and tidy, and leave the work area spotless.</p>
+    <p class="who">My work and reasonable charges have the support of <b>local letting and estate agents, security companies, hotels and housing societies</b>, as well as many private and business customers. Armadillo Locksmiths Limited is also proud to be the preferred supplier of locksmith services to CIA Fire and Security.</p>
+   </div>
+   <div class="facts">
+    <div class="f"><b>2008</b><span>Serving Cirencester since</span></div>
+    <div class="f"><b>MLA</b><span>Approved Company No. 003498</span></div>
+    <div class="f"><b>CRB</b><span>Checked, fully qualified master locksmith</span></div>
+    <div class="f"><b>BS3621</b><span>Rated 5 lever mortice deadlocks</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="area" id="area">
+  <div class="wrap arg">
+   <div>
+    <p class="eye">Areas covered</p>
+    <h2>About an hour's drive around Cirencester</h2>
+    <p class="intro">I'm a mobile locksmith, so I come to you. As a Cirencester-based locksmith I can attend most calls in the area very quickly. Visits to my workshop are strictly by prior appointment only.</p>
+   </div>
+   <div class="radar" role="img" aria-label="Rings showing roughly one hour's drive around Cirencester"><span>Cirencester</span><b>Approx. 1 hour radius</b></div>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <p class="eye">Testimonials</p>
+   <h2>What customers say</h2>
+   <div class="rg">
+    <div class="q"><p>“Armadillo Locksmiths were there in our hour of need with exceptionally quick service and response, as well as excellent customer communication. The products supplied are top quality and in general we are delighted with their service.”</p><cite>Nick Steele, The Bell At Sapperton</cite></div>
+    <div class="q"><p>“After 2 ½ years of restoration almost the ONLY supplier where things did not go wrong was Chris at Armadillo Locksmiths Ltd, completely trustworthy and a joy to work with.”</p><cite>A. McG</cite></div>
+    <div class="q"><p>“We are very pleased with the work you have completed and thank you for your courtesy and for finishing the work within a – long – day. A very tidy and professional job, many thanks.”</p><cite>JS</cite></div>
+    <div class="q"><p>“Many Thanks to Armadillo for their prompt assessment of our lock problem and provision of excellent new locks at a very reasonable price. I would highly recommend their services.”</p><cite>AT</cite></div>
+    <div class="q"><p>“Thank you for your prompt help when we were unable to open our front door. Everything is now working better than ever.”</p><cite>LD</cite></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <p class="eye">Contact</p>
+   <h2>Get a free estimate</h2>
+   <p class="intro">Call the office or mobile, or email with details of your locks and I'll get back to you. Office hours are Monday to Friday, 9am to 6pm.</p>
+   <div class="cg">
+    <a class="ci k" href="tel:+447766331812"><small>Mobile</small><strong>07766 331812</strong></a>
+    <a class="ci" href="tel:+441285650211"><small>Office</small><strong>01285 650211</strong></a>
+    <a class="ci" href="mailto:chris@armadillolocksmiths.co.uk"><small>Email</small><strong style="font-size:20px">chris@<wbr>armadillolocksmiths.co.uk</strong></a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Armadillo Locksmiths.</div></footer>
+</body>
+</html>

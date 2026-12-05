@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Abacus Hair – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--black:#141414;--black2:#1f1f1f;--gold:#c9a96e;--gold-d:#7d602c;--gold-l:#efe3c9;--ivory:#f9f6ef;--ivory2:#efe9dc;--river:#2f4b47;--ink:#171717;--mut:#585550;--line:#e2dacb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 17px/1.7 "Mulish",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Italiana",Georgia,serif;font-weight:400;line-height:1.05}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--gold-l);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--black);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:400 27px/1 "Italiana",serif;letter-spacing:.24em;text-transform:uppercase}
+.brand small{display:block;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+nav{display:none;gap:26px;font-size:13.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+nav a{text-decoration:none;color:#cfcac0}
+nav a:hover{color:var(--gold)}
+.hcall{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.06em;border:1px solid var(--gold);color:var(--gold);padding:10px 15px;white-space:nowrap}
+.hcall:hover{background:var(--gold);color:var(--black)}
+.hcall .lg{display:none}
+/* hero */
+.hero{background:var(--black);color:#fff;overflow:hidden}
+.hero .wrap{padding-top:40px;padding-bottom:56px}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero h1{font-size:clamp(46px,12.5vw,118px);max-width:12ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hg{display:grid;gap:26px;margin-top:22px}
+.lead{color:#c9c4ba;font-size:18px;max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 24px;text-decoration:none;font-weight:700;font-size:14.5px;letter-spacing:.12em;text-transform:uppercase}
+.btn.g{background:var(--gold);color:var(--black)}
+.btn.g:hover{background:var(--gold-l)}
+.btn.o{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn.o:hover{border-color:#fff}
+.abacus{margin-top:40px;border:1px solid rgba(201,169,110,.45);padding:18px 0;display:grid;gap:14px}
+.rod{height:22px;background:linear-gradient(transparent 10px,rgba(201,169,110,.5) 10px 12px,transparent 12px)}
+.rod span{display:block;height:22px;border-radius:11px}
+.rod:nth-child(1) span{width:58%;margin-left:6%;background:radial-gradient(circle at 50% 50%,var(--gold) 9px,transparent 10px) 0 0/26px 22px repeat-x}
+.rod:nth-child(2) span{width:40%;margin-left:38%;background:radial-gradient(circle,#efe3c9 9px,transparent 10px) 0 0/26px 22px repeat-x}
+.rod:nth-child(3) span{width:70%;margin-left:22%;background:radial-gradient(circle,var(--gold-d) 9px,transparent 10px) 0 0/26px 22px repeat-x}
+.rod:nth-child(4) span{width:30%;margin-left:8%;background:radial-gradient(circle,#efe3c9 9px,transparent 10px) 0 0/26px 22px repeat-x}
+/* strip */
+.strip{background:var(--ivory2)}
+.strip ul{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.strip li{padding:18px 12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;line-height:1.45;color:var(--mut)}
+.strip li:nth-child(2n){border-right:0}
+.strip b{display:block;font:400 30px/1 "Italiana",serif;color:var(--ink);margin-bottom:6px}
+/* sections */
+section{padding:70px 0}
+.eye{font-size:12.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d);margin-bottom:12px}
+h2{font-size:clamp(36px,8.5vw,64px);max-width:16ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+/* salon */
+.sal{display:grid;gap:32px}
+.stair{position:relative;height:280px;background:var(--river);overflow:hidden}
+.stair i{position:absolute;left:50%;width:150px;height:14px;background:var(--gold);transform-origin:0 50%;border-radius:2px}
+.stair i:nth-child(1){top:20px;transform:rotate(0deg)}
+.stair i:nth-child(2){top:52px;transform:rotate(28deg)}
+.stair i:nth-child(3){top:84px;transform:rotate(56deg)}
+.stair i:nth-child(4){top:116px;transform:rotate(84deg)}
+.stair i:nth-child(5){top:148px;transform:rotate(112deg)}
+.stair i:nth-child(6){top:180px;transform:rotate(140deg)}
+.stair i:nth-child(7){top:212px;transform:rotate(168deg)}
+.stair b{position:absolute;left:50%;top:10px;bottom:10px;width:10px;margin-left:-5px;background:var(--ivory)}
+.stair span{position:absolute;left:16px;bottom:14px;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-l)}
+.perks{list-style:none;display:grid;gap:10px;margin-top:22px}
+.perks li{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}
+.perks li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+/* services */
+.svc{background:var(--black);color:#fff}
+.svc h2{color:#fff}
+.svc .eye{color:var(--gold)}
+.svc .intro{color:#c9c4ba}
+.sg{display:grid;gap:1px;margin-top:34px;background:rgba(201,169,110,.35);border:1px solid rgba(201,169,110,.35)}
+.s{background:var(--black);padding:26px 22px}
+.s h3{font-size:30px;color:var(--gold-l);margin-bottom:8px}
+.s p{color:#c9c4ba;font-size:16px}
+.s p+p{margin-top:8px}
+.brands{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;font:400 24px "Italiana",serif;color:var(--gold)}
+/* awards */
+.aw{display:grid;gap:30px}
+.tl{list-style:none;border-left:1px solid var(--gold);margin-left:6px}
+.tl li{position:relative;padding:0 0 24px 28px}
+.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--ivory);border:2px solid var(--gold)}
+.tl b{display:block;font:400 34px/1 "Italiana",serif}
+.tl p{color:var(--mut);margin-top:6px;font-size:16px}
+.trophy{background:var(--gold-l);padding:30px 24px;text-align:center}
+.trophy .cup{width:90px;height:110px;margin:0 auto 18px;position:relative}
+.trophy .cup::before{content:"";position:absolute;left:10px;right:10px;top:0;height:62px;background:var(--gold);border-radius:4px 4px 45px 45px}
+.trophy .cup::after{content:"";position:absolute;left:28px;right:28px;bottom:0;height:48px;background:linear-gradient(var(--gold-d),var(--gold-d)) 50% 0/12px 30px no-repeat,linear-gradient(var(--gold-d),var(--gold-d)) 50% 100%/100% 14px no-repeat}
+.trophy h3{font-size:32px}
+.trophy p{color:var(--mut);margin-top:8px}
+/* team */
+.team{background:var(--ivory2)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.tm{background:var(--ivory);padding:18px 16px;text-align:center}
+.tm i{display:block;width:44px;height:44px;margin:0 auto 10px;border-radius:50%;border:1px solid var(--gold);background:radial-gradient(circle,var(--gold) 0 30%,transparent 32%)}
+.tm b{display:block;font:400 26px/1 "Italiana",serif}
+.tm span{display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d);margin-top:6px}
+/* reviews */
+.rg{display:grid;gap:14px;margin-top:32px}
+.q{border-top:1px solid var(--ink);padding-top:18px}
+.q p{font:400 25px/1.3 "Italiana",serif}
+.q cite{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d);margin-top:12px}
+/* visit */
+.visit{background:var(--river);color:#fff}
+.visit h2{color:#fff}
+.visit .eye{color:var(--gold-l)}
+.visit .intro{color:#d3dcda}
+.vg{display:grid;gap:14px;margin-top:32px}
+.v{border:1px solid rgba(255,255,255,.2);padding:20px;display:block;text-decoration:none}
+a.v:hover{border-color:var(--gold)}
+.v small{display:block;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-l);margin-bottom:6px}
+.v strong{display:block;font:400 30px/1.1 "Italiana",serif;overflow-wrap:anywhere}
+.v p{color:#e1e7e6}
+.v table{width:100%;border-collapse:collapse;font-size:15px}
+.v th{text-align:left;font-weight:400;color:#cbd6d4;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.v td{text-align:right;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.pol{margin-top:20px;color:#d3dcda;font-size:15px}
+footer{background:var(--black);color:#a39e94;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand b,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .strip ul{grid-template-columns:repeat(4,1fr)}
+ .strip li{border-bottom:0}
+ .strip li:nth-child(2n){border-right:1px solid var(--line)}
+ .strip li:last-child{border-right:0}
+ .sg{grid-template-columns:1fr 1fr}
+ .tg{grid-template-columns:repeat(4,1fr)}
+ .rg{grid-template-columns:1fr 1fr}
+ .vg{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{padding-top:76px;padding-bottom:80px}
+ .hg{grid-template-columns:1.3fr 1fr;align-items:end;gap:48px}
+ .btns{justify-content:flex-end}
+ section{padding:96px 0}
+ .sal{grid-template-columns:1fr 1.2fr;gap:60px;align-items:center}
+ .stair{height:360px}
+ .sg{grid-template-columns:repeat(3,1fr)}
+ .aw{grid-template-columns:1.3fr 1fr;gap:60px;align-items:start}
+ .tg{grid-template-columns:repeat(7,1fr)}
+ .rg{grid-template-columns:repeat(3,1fr)}
+ .vg{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Abacus Hair, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Abacus Hair, home"><b>Abacus</b><small>Hair · Bewdley</small></a>
+  <nav aria-label="Main"><a href="#salon">Salon</a><a href="#services">Services</a><a href="#awards">Awards</a><a href="#team">Team</a><a href="#visit">Visit</a></nav>
+  <a class="hcall" href="tel:+441299402401"><span class="lg">01299 402401</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <p class="kick">Hair salon · Bewdley, Worcestershire</p>
+   <h1>Creators of <em>award winning</em> hair</h1>
+   <div class="hg">
+    <p class="lead">An exceptional service for every client, through a dynamic blend of style, fashion and traditional values of service and care. Your appointment always starts with an in-depth consultation.</p>
+    <div class="btns">
+     <a class="btn g" href="tel:+441299402401">Call 01299 402401</a>
+     <a class="btn o" href="mailto:info@abacushair.co.uk?subject=Appointment%20Request">Request an appointment</a>
+    </div>
+   </div>
+   <div class="abacus" aria-hidden="true"><div class="rod"><span></span></div><div class="rod"><span></span></div><div class="rod"><span></span></div><div class="rod"><span></span></div></div>
+  </div>
+ </div>
+
+ <div class="strip">
+  <div class="wrap">
+   <ul>
+    <li><b>2010</b>L'Oréal Professionnel Colour Trophy winners</li>
+    <li><b>2015</b>Colour Trophy winners again, from 1,000 UK hairdressers</li>
+    <li><b>Colour Lounge</b>Up our bespoke spiral staircase</li>
+    <li><b>Gift vouchers</b>Available from the salon</li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="salon">
+  <div class="wrap sal">
+   <div class="stair" role="img" aria-label="Illustration of a spiral staircase in gold"><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span>To the Colour Lounge</span></div>
+   <div>
+    <p class="eye">The salon</p>
+    <h2>At the top of the High Street, a stroll from the river</h2>
+    <p class="intro">The peaceful riverside setting and beautiful unspoilt buildings make the Georgian town of Bewdley a piece of living history. Renovated in 2010, Abacus has a bespoke spiral staircase leading up to our contemporary yet comfortable Colour Lounge, with seven sections. Relaxed and luxurious, yet unpretentious.</p>
+    <ul class="perks">
+     <li>Complimentary drinks during your appointment</li>
+     <li>Free Wi-Fi</li>
+     <li>The latest news, style, beauty and hair trends to browse</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section class="svc" id="services">
+  <div class="wrap">
+   <p class="eye">Services</p>
+   <h2>Exceptional cut and colour</h2>
+   <p class="intro">Our award winning team of colourists and stylists are trained in house, supported by ongoing education in the latest trends and techniques, and happy to share their tips for styling and caring for your hair at home.</p>
+   <div class="sg">
+    <div class="s"><h3>Colour</h3><p>Your hair colour is an important statement. Our expert colourists will help you find the right shade for you, starting with an in-depth consultation.</p></div>
+    <div class="s"><h3>Cut &amp; style</h3><p>An award winning team offering a warm welcome and friendly atmosphere, so you can unwind in the hands of our professionals.</p></div>
+    <div class="s"><h3>Wedding hair</h3><p>From a simple look to the more complicated, with advice on getting your hair into the best condition, colour and style for the day.</p><p>Our stylists can travel to your venue to create hair and make-up for you, your wedding party and even the mother of the bride, with make-up by Allison and Chloe.</p></div>
+    <div class="s"><h3>Davines</h3><p>One of the leading luxury sustainable hair care brands. Whether you need to fight frizz, add texture or bind curls, our extensive Davines collection has something for you.</p></div>
+    <div class="s"><h3>Customer care</h3><p>We are committed to outstanding hairdressing, and to making every client who walks through the door feel special, understood and totally cared for.</p></div>
+    <div class="s"><h3>Gift vouchers</h3><p>Treat someone to an appointment at Abacus. Gift vouchers are available from the salon.</p></div>
+   </div>
+   <div class="brands"><span>L'Oréal Professionnel</span><span>Kérastase</span><span>Shu Uemura</span><span>ghd</span><span>Moroccanoil</span></div>
+  </div>
+ </section>
+
+ <section id="awards">
+  <div class="wrap aw">
+   <div>
+    <p class="eye">Awards</p>
+    <h2>Recognised by the industry</h2>
+    <ol class="tl" style="margin-top:30px">
+     <li><b>2010</b><p>Winners of the L'Oréal Professionnel Colour Trophy, the longest running event in the hairdressing calendar, at a ceremony in London.</p></li>
+     <li><b>2011</b><p>The Fellowship for British Hairdressing Fashion Focus Image of the Year, announced at The Dorchester, London.</p></li>
+     <li><b>2012</b><p>Finalist, British Hairdressing Business Awards, Customer Care category.</p></li>
+     <li><b>2015</b><p>L'Oréal Professionnel Colour Trophy winners for a second time, beating 1,000 other hairdressers across the UK.</p></li>
+     <li><b>2016</b><p>Featured in the August issue of Elle magazine.</p></li>
+    </ol>
+   </div>
+   <div class="trophy"><div class="cup" aria-hidden="true"></div><h3>L'Oréal Professionnel Colour Trophy</h3><p>Two-time winners, in 2010 and 2015.</p></div>
+  </div>
+ </section>
+
+ <section class="team" id="team">
+  <div class="wrap">
+   <p class="eye">The team</p>
+   <h2>Meet your stylists</h2>
+   <div class="tg">
+    <div class="tm"><i></i><b>Nick</b><span>Director</span></div>
+    <div class="tm"><i></i><b>Allison</b><span>Director</span></div>
+    <div class="tm"><i></i><b>Adrian</b><span>Senior Stylist</span></div>
+    <div class="tm"><i></i><b>Angie</b><span>Senior Stylist</span></div>
+    <div class="tm"><i></i><b>Georgia</b><span>Stylist</span></div>
+    <div class="tm"><i></i><b>Charlotte</b><span>Stylist</span></div>
+    <div class="tm"><i></i><b>Kim</b><span>Graduate Stylist</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <p class="eye">Why clients love us</p>
+   <h2>In their words</h2>
+   <div class="rg">
+    <div class="q"><p>“I am thrilled that I have at last found a hairdresser that understands what I want and how to achieve it. Thanks Abacus.”</p><cite>Abacus client</cite></div>
+    <div class="q"><p>“Wonderfully warm atmosphere, everyone is so friendly and approachable. I loved being able to relax on the sofa with a magazine and a hot chocolate whilst my colour developed.”</p><cite>Abacus client</cite></div>
+    <div class="q"><p>“Amazing team of people, nothing is too much trouble – love what they do with my hair, can’t fault a thing.”</p><cite>Abacus client</cite></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="visit" id="visit">
+  <div class="wrap">
+   <p class="eye">Visit us</p>
+   <h2>Book your appointment</h2>
+   <p class="intro">Call the salon, request an appointment by email, or book online.</p>
+   <div class="vg">
+    <a class="v" href="tel:+441299402401"><small>Telephone</small><strong>01299 402401</strong></a>
+    <a class="v" href="mailto:info@abacushair.co.uk"><small>Email</small><strong style="font-size:25px">info@<wbr>abacushair.co.uk</strong></a>
+    <div class="v"><small>Address</small><p>1-2 High Street, Bewdley, Worcestershire DY12&nbsp;2DH</p></div>
+    <div class="v" style="grid-column:1/-1"><small>Opening hours</small>
+     <table><tbody>
+      <tr><th scope="row">Monday</th><td>Closed</td></tr>
+      <tr><th scope="row">Tuesday</th><td>9am – 5pm</td></tr>
+      <tr><th scope="row">Wednesday</th><td>11am – 8pm</td></tr>
+      <tr><th scope="row">Thursday &amp; Friday</th><td>9am – 6pm</td></tr>
+      <tr><th scope="row">Saturday</th><td>9am – 4.30pm</td></tr>
+      <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+     </tbody></table>
+    </div>
+   </div>
+   <p class="pol">Can't make your appointment? Please let us know: we need 24 hours' notice for cancellations or changes, otherwise a 50% charge may apply.</p>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Abacus Hair.</div></footer>
+</body>
+</html>

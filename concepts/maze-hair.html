@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Maze Hair – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#163c3c;--teal2:#1f5050;--teal3:#2b6a68;--blush:#f3d9d1;--blush2:#fbeee9;--cream:#fbf8f3;--copper:#9a4a26;--copper-l:#e3a07d;--ink:#132626;--mut:#4f5f5e;--line:#e4dcd2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Syne",system-ui,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--blush2);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.mk{width:34px;height:34px;flex:none;border:3px solid var(--teal);position:relative}
+.mk::before{content:"";position:absolute;inset:5px;border:3px solid var(--copper);border-right-color:transparent}
+.mk::after{content:"";position:absolute;left:-3px;top:10px;width:3px;height:8px;background:var(--cream)}
+.brand b{display:block;font:800 21px/1 "Syne",sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--copper)}
+.hcall{display:inline-flex;align-items:center;text-decoration:none;font-weight:700;font-size:15px;background:var(--teal);color:#fff;padding:10px 16px;border-radius:0;white-space:nowrap}
+.hcall:hover{background:var(--copper)}
+.hcall .lg{display:none}
+/* hero */
+.hero{background:var(--teal);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;padding-top:44px;padding-bottom:52px}
+.kick{font:700 12.5px "Syne",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--copper-l);margin-bottom:16px}
+.hero h1{font-size:clamp(42px,11vw,92px);font-weight:800}
+.hero h1 span{display:block;color:var(--blush)}
+.lead{color:#cfe0de;font-size:18.5px;max-width:52ch;margin-top:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 20px;text-decoration:none;font-weight:700;font-size:16px;line-height:1.25}
+.btn small{font-weight:500;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.btn.p{background:var(--blush);color:var(--teal)}
+.btn.p:hover{background:#fff}
+.btn.o{border:2px solid rgba(255,255,255,.5);color:#fff}
+.btn.o:hover{border-color:#fff}
+.maze{position:relative;width:min(100%,360px);aspect-ratio:1;margin:0 auto}
+.maze i{position:absolute;border:3px solid rgba(243,217,209,.85)}
+.maze i::after{content:"";position:absolute;background:var(--teal)}
+.m1{inset:0}.m1::after{left:18%;top:-3px;width:16%;height:3px}
+.m2{inset:11%;border-color:rgba(227,160,125,.9)}.m2::after{right:-3px;top:40%;width:3px;height:18%}
+.m3{inset:22%}.m3::after{left:30%;bottom:-3px;width:20%;height:3px}
+.m4{inset:33%;border-color:rgba(227,160,125,.9)}.m4::after{left:-3px;top:28%;width:3px;height:26%}
+.m5{inset:44%;background:var(--copper-l);border:0}
+/* strip */
+.strip{background:var(--blush)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.strip li{min-width:0;overflow-wrap:anywhere}
+.strip li{padding:18px 12px;border-right:1px solid rgba(22,60,60,.15);border-bottom:1px solid rgba(22,60,60,.15);font-size:14px;line-height:1.4;color:var(--teal)}
+.strip li:nth-child(2n){border-right:0}
+.strip b{display:block;font:800 24px/1.1 "Syne",sans-serif;margin-bottom:4px}
+/* sections */
+section{padding:66px 0}
+.eye{font:700 12.5px "Syne",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:12px}
+h2{font-size:clamp(32px,7.5vw,56px);max-width:17ch}
+.intro{color:var(--mut);max-width:62ch;margin-top:14px}
+.sg{display:grid;gap:14px;margin-top:34px}
+.s{background:#fff;border:1px solid var(--line);padding:24px 22px;position:relative}
+.s::before{content:"";position:absolute;left:0;top:0;width:44px;height:4px;background:var(--copper)}
+.s h3{font-size:24px;margin-bottom:8px}
+.s p{color:var(--mut);font-size:16px}
+.s ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.s li{font-size:13.5px;font-weight:500;background:var(--blush2);color:var(--teal);padding:4px 10px}
+.s .fine{font-size:14px;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+/* extensions */
+.ext{background:var(--blush2)}
+.eg{display:grid;gap:28px}
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.methods span{background:#fff;border:1px solid var(--line);padding:10px 12px;font-weight:500;font-size:15px}
+.steps{list-style:none;display:grid;gap:12px;counter-reset:st}
+.steps li{background:#fff;padding:18px 18px 18px 64px;position:relative;border:1px solid var(--line)}
+.steps li::before{counter-increment:st;content:"0" counter(st);position:absolute;left:18px;top:16px;font:800 22px "Syne",sans-serif;color:var(--copper)}
+.steps b{display:block;font-family:"Syne",sans-serif;font-size:18px}
+.steps p{color:var(--mut);font-size:15.5px;margin-top:4px}
+/* support */
+.sup{background:var(--teal);color:#fff}
+.sup h2{color:#fff}
+.sup .eye{color:var(--copper-l)}
+.sup .intro{color:#cfe0de}
+.pg{display:grid;gap:14px;margin-top:32px}
+.pc{border:1px solid rgba(255,255,255,.18);padding:24px 22px;background:var(--teal2)}
+.pc h3{font-size:23px;margin-bottom:8px;color:var(--blush)}
+.pc p{color:#d7e5e3;font-size:16px}
+.pc ul{list-style:none;margin-top:12px;display:grid;gap:7px}
+.pc li{font-size:15.5px;color:#eef5f4;padding-left:18px;position:relative}
+.pc li::before{content:"";position:absolute;left:0;top:10px;width:9px;height:9px;border:2px solid var(--copper-l)}
+/* team */
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.tm{border-top:3px solid var(--teal);padding:12px 2px 0}
+.tm b{display:block;font:700 17px/1.2 "Syne",sans-serif}
+.tm span{font-size:14px;color:var(--mut)}
+.train{margin-top:28px;background:var(--blush);padding:22px 20px;color:var(--teal)}
+.train b{font-family:"Syne",sans-serif;font-size:19px;display:block;margin-bottom:6px}
+.train p{font-size:16px}
+/* reviews */
+.rv{background:var(--blush2)}
+.rg{display:grid;gap:14px;margin-top:30px}
+.q{background:#fff;padding:24px 22px;border-left:4px solid var(--teal3)}
+.q p{font-size:17px}
+.q cite{display:block;font:700 14px "Syne",sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--copper);margin-top:12px}
+.prod{margin-top:30px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.prod b{font-family:"Syne",sans-serif;margin-right:6px}
+.prod span{border:1.5px solid var(--teal);color:var(--teal);font-weight:700;font-size:14px;padding:5px 12px}
+/* salons */
+.cg{display:grid;gap:16px;margin-top:32px}
+.salon{background:#fff;border:1px solid var(--line)}
+.salon .top{background:var(--teal);color:#fff;padding:20px 22px}
+.salon .top h3{font-size:26px}
+.salon .top p{color:#cfe0de;font-size:14px;margin-top:4px}
+.salon .bd{padding:20px 22px;display:grid;gap:16px}
+.salon address{font-style:normal;color:var(--mut)}
+.salon a.tel{display:block;text-decoration:none;font:800 26px/1.1 "Syne",sans-serif;color:var(--teal)}
+.salon a.tel:hover{color:var(--copper)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:500;color:var(--mut);padding:6px 0;border-bottom:1px solid var(--line)}
+td{text-align:right;padding:6px 0;border-bottom:1px solid var(--line);font-weight:500}
+.mail{margin-top:18px;background:var(--blush);padding:18px 20px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;color:var(--teal)}
+.mail a{font:800 22px "Syne",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.mail a:hover{color:var(--copper)}
+footer{background:#0f2a2a;color:#a9c0bd;font-size:14px;text-align:center;padding:24px 0;line-height:1.5}
+.brand>span:last-child{min-width:0}.brand b,.brand small{white-space:normal}
+@media (min-width:600px){.hcall .lg{display:inline}.hcall .sm{display:none}}
+@media (min-width:700px){
+ .wrap{padding:0 28px}
+ .strip ul{grid-template-columns:repeat(4,1fr)}
+ .strip li{border-bottom:0}
+ .strip li:nth-child(2n){border-right:1px solid rgba(22,60,60,.15)}
+ .strip li:last-child{border-right:0}
+ .sg{grid-template-columns:1fr 1fr}
+ .methods{grid-template-columns:repeat(3,1fr)}
+ .pg{grid-template-columns:1fr 1fr}
+ .tg{grid-template-columns:repeat(3,1fr);gap:16px}
+ .rg{grid-template-columns:1fr 1fr}
+ .cg{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero .wrap{grid-template-columns:1.35fr 1fr;align-items:center;gap:56px;padding-top:80px;padding-bottom:84px}
+ section{padding:92px 0}
+ .sg{grid-template-columns:repeat(3,1fr)}
+ .eg{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+ .pg{grid-template-columns:repeat(3,1fr)}
+ .tg{grid-template-columns:repeat(5,1fr)}
+ .rg{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Maze Hair, made by Abdul R. This isn't your live website.</div>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Maze Hair, home"><span class="mk" aria-hidden="true"></span><span><b>Maze Hair</b><small>Thame &amp; Long Crendon</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#extensions">Extensions</a><a href="#support">Hair loss support</a><a href="#team">Team</a><a href="#salons">Salons</a></nav>
+  <a class="hcall" href="tel:+441844218215"><span class="lg">01844 218215</span><span class="sm">Call</span></a>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <p class="kick">Hair salons · Thame &amp; Long Crendon</p>
+    <h1>Wear your hair <span>with style</span></h1>
+    <p class="lead">Our friendly, experienced team are ready to welcome you into our light, contemporary salons to look after all of your hair needs. Every appointment begins with a personal consultation, so you get the look you want and the care your hair needs.</p>
+    <div class="btns">
+     <a class="btn p" href="tel:+441844218215"><small>Thame</small>01844 218215</a>
+     <a class="btn o" href="tel:+441844202280"><small>Long Crendon</small>01844 202280</a>
+    </div>
+   </div>
+   <div class="maze" role="img" aria-label="Abstract maze pattern in blush and copper lines"><i class="m1"></i><i class="m2"></i><i class="m3"></i><i class="m4"></i><i class="m5"></i></div>
+  </div>
+ </div>
+
+ <div class="strip">
+  <div class="wrap">
+   <ul>
+    <li><b>2012</b>Maze Hair Thame established</li>
+    <li><b>2020</b>Our Long Crendon salon opens its doors</li>
+    <li><b>milk_shake</b>Colour, care and styling products</li>
+    <li><b>Walk-ins</b>Welcome when available</li>
+   </ul>
+  </div>
+ </div>
+
+ <section id="services">
+  <div class="wrap">
+   <p class="eye">Services</p>
+   <h2>Cuts, colour and everything in between</h2>
+   <p class="intro">From cuts to colours to special occasion styles, we offer a full range of professional hairdressing tailored to you, finished with our milk_shake styling products.</p>
+   <div class="sg">
+    <div class="s"><h3>Cutting &amp; styling</h3><p>Our Cut &amp; Blow Dry includes a shampoo and conditioning treatment with a relaxing head massage, a precision cut using the latest techniques and a beautiful finish. Prefer something simpler? Our Wet Cut is the same professional cut with a rough dry.</p></div>
+    <div class="s"><h3>Colour</h3><p>Every colour appointment starts with a thorough consultation to help you choose the right service for your style and needs.</p><ul><li>Semi-permanent &amp; permanent</li><li>Root regrowth</li><li>Highlights</li><li>Ombre &amp; balayage</li></ul><p class="fine">New clients, or anyone who hasn't had colour with us in the last 6 months, need a skin test at least 48 hours before. Colour services are for over 16s only.</p></div>
+    <div class="s"><h3>Blow drys &amp; occasions</h3><p>A sleek blow dry or an elegant updo, finished with GHD straighteners, tongs and curve wands for that extra polished look. Wedding hair too.</p></div>
+    <div class="s"><h3>Gents &amp; children</h3><p>Gents' haircuts, and a warm welcome for younger clients: children's cuts are priced by age and include a rough dry, with a blow dry available on request.</p></div>
+    <div class="s"><h3>Treatments</h3><p>Hair conditioning and glossing treatments, perming, and bond-building OLAPLEX, on its own or added to any colour or bleaching service.</p><ul><li>milk_shake k-respect keratin smoothing</li><li>INSTA.LIGHT glaze</li></ul></div>
+    <div class="s"><h3>Wigs &amp; toppers</h3><p>Expert wig cutting, styling and fitting, with advice on hair toppers and integration systems, given with care and sensitivity.</p><ul><li>Part of the My New Hair network</li></ul></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="ext" id="extensions">
+  <div class="wrap eg">
+   <div>
+    <p class="eye">Hair extensions</p>
+    <h2>Length, volume or colour, without the commitment</h2>
+    <p class="intro">For a special occasion, a confidence boost, or recovering from hair loss or hormonal thinning, extensions give you the chance to feel like your best self again. All extensions we supply are 100% human hair, colour matched for a seamless blend.</p>
+    <div class="methods">
+     <span>Nano rings</span><span>Micro rings</span><span>Micro ring weft</span><span>Celebrity weft</span><span>Mini tubes</span><span>Invisible weave</span><span>Tapes</span><span>Tape weft</span><span>K-tips</span><span>Easy shrinks</span>
+    </div>
+   </div>
+   <ol class="steps">
+    <li><b>The consultation</b><p>Hannah talks through your ideas, your lifestyle and the length and thickness you'd like, then advises which method will be most comfortable, safe and damage free.</p></li>
+    <li><b>The fitting</b><p>Our extension specialist Hannah D is based at Long Crendon, trained by Belle Academy and ITEC/VTCT skills approved. Fittings take from 1 to 3 hours depending on the method.</p></li>
+    <li><b>The aftercare</b><p>Every new client goes home with an aftercare pack of recommended product samples and an advice sheet, with maintenance appointments every 8 to 12 weeks.</p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="sup" id="support">
+  <div class="wrap">
+   <p class="eye">Hair loss &amp; menopause support</p>
+   <h2>Compassionate, professional support</h2>
+   <p class="intro">We understand that hair loss can affect confidence and emotional wellbeing, so every appointment is tailored with care, sensitivity and professionalism. Our services are fully inclusive and welcoming to transgender clients.</p>
+   <div class="pg">
+    <div class="pc"><h3>My New Hair</h3><p>Salon Director Zoe has completed the internationally recognised My New Hair training programme, founded by Trevor Sorbie, for clients experiencing alopecia, cancer-related and medical hair loss.</p><ul><li>Wig cutting, styling and advice</li><li>Hair toppers for thinning hair</li><li>Styling solutions for female thinning</li></ul></div>
+    <div class="pc"><h3>Mesh Integration Systems</h3><p>Zoe and Mel are trained in custom-made mesh integration: the balance between extensions and a full wig. More permanent than a topper, it can be washed, styled and treated like natural hair, so you can swim, exercise and enjoy sport with confidence.</p></div>
+    <div class="pc"><h3>Maze and Menopause</h3><p>Expert advice on the hair changes perimenopause and menopause can bring. Maze has helped deliver menopause awareness evenings, first at our Thame salon and then at John Hampden School and Lord Williams's School.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="team">
+  <div class="wrap">
+   <p class="eye">Meet the team</p>
+   <h2>The people behind the chair</h2>
+   <div class="tg">
+    <div class="tm"><b>Mel Blanks</b><span>Salon Director</span></div>
+    <div class="tm"><b>Zoe McCormac</b><span>Salon Director</span></div>
+    <div class="tm"><b>Michelle Moore</b><span>Salon Manager</span></div>
+    <div class="tm"><b>Kirsty Simmonds</b><span>Executive Stylist</span></div>
+    <div class="tm"><b>Kelly Fennell</b><span>Executive Stylist</span></div>
+    <div class="tm"><b>Natalie Sharman</b><span>Executive Stylist</span></div>
+    <div class="tm"><b>Hannah Stockdale</b><span>Premier Stylist</span></div>
+    <div class="tm"><b>Hannah Day</b><span>Premier Stylist</span></div>
+    <div class="tm"><b>Jessie Russell</b><span>Premier Stylist</span></div>
+    <div class="tm"><b>Kyra Thompson</b><span>Apprentice</span></div>
+    <div class="tm"><b>Ruby Wilkins</b><span>Apprentice</span></div>
+    <div class="tm"><b>Jane Newsham</b><span>Salon Reception</span></div>
+    <div class="tm"><b>Charley Eadle</b><span>Salon Assistant</span></div>
+   </div>
+   <div class="train"><b>Training models welcome</b><p>Our apprentices take models for cut, colour and perm services, typically on Wednesday afternoons, always closely supervised by a senior stylist. Services are offered at a reduced rate, or sometimes free, depending on the treatment. Get in touch to join our model list.</p></div>
+  </div>
+ </section>
+
+ <section class="rv" id="reviews">
+  <div class="wrap">
+   <p class="eye">Testimonials</p>
+   <h2>What people say about us</h2>
+   <div class="rg">
+    <div class="q"><p>“I have been coming to Maze for years, I love the people, the service, the salon and my hair which is done by Kirsty. My whole family come here too.”</p><cite>Sally</cite></div>
+    <div class="q"><p>“Nice relaxed atmosphere, always anxious when trying somewhere new but will be back. I noticed how friendly the team were with each other, which you don’t always see in other salons.”</p><cite>Mandy</cite></div>
+    <div class="q"><p>“A wonderful salon with wonderful staff. Zoe has been my stylist since I can remember.”</p><cite>Sarah</cite></div>
+   </div>
+   <div class="prod"><b>Stockists of</b><span>milk_shake</span><span>OLAPLEX</span><span>Cloud nine</span><span>GHD</span></div>
+  </div>
+ </section>
+
+ <section id="salons">
+  <div class="wrap">
+   <p class="eye">Our salons</p>
+   <h2>Two salons, one welcoming team</h2>
+   <p class="intro">Walk-ins are welcome when available, but we recommend booking in advance to guarantee your preferred time and stylist.</p>
+   <div class="cg">
+    <div class="salon">
+     <div class="top"><h3>Thame</h3><p>Established 2012</p></div>
+     <div class="bd">
+      <address>11 Friday Court, Thame, Oxfordshire OX9&nbsp;3GA</address>
+      <a class="tel" href="tel:+441844218215">01844 218215</a>
+      <table><tbody>
+       <tr><th scope="row">Monday to Wednesday</th><td>9am – 6pm</td></tr>
+       <tr><th scope="row">Thursday</th><td>9am – 8pm</td></tr>
+       <tr><th scope="row">Friday</th><td>9am – 6pm</td></tr>
+       <tr><th scope="row">Saturday</th><td>8:30am – 4pm</td></tr>
+       <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody></table>
+     </div>
+    </div>
+    <div class="salon">
+     <div class="top"><h3>Long Crendon</h3><p>Established 2020</p></div>
+     <div class="bd">
+      <address>25 Bicester Road, Long Crendon, Buckinghamshire HP18&nbsp;9BP</address>
+      <a class="tel" href="tel:+441844202280">01844 202280</a>
+      <table><tbody>
+       <tr><th scope="row">Monday</th><td>Closed</td></tr>
+       <tr><th scope="row">Tuesday &amp; Wednesday</th><td>9am – 6pm</td></tr>
+       <tr><th scope="row">Thursday</th><td>9am – 8pm</td></tr>
+       <tr><th scope="row">Friday</th><td>9am – 5:30pm</td></tr>
+       <tr><th scope="row">Saturday</th><td>8:30am – 4pm</td></tr>
+       <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody></table>
+     </div>
+    </div>
+   </div>
+   <div class="mail"><span>Email both salons</span><a href="mailto:salon@mazehair.com">salon@mazehair.com</a></div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Maze Hair.</div></footer>
+</body>
+</html>
