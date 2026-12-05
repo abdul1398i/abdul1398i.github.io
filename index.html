@@ -38,6 +38,8 @@
   .label { font-family:var(--mono); font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
   .btn { display:inline-flex; align-items:center; gap:8px; background:var(--accent); color:var(--accent-ink); font-weight:600; text-decoration:none; padding:13px 22px; border-radius:10px; border:0; font:inherit; font-weight:600; cursor:pointer; }
   .btn.ghost { background:transparent; color:var(--ink); box-shadow:inset 0 0 0 2px var(--line); }
+  .plan-actions { display:flex; flex-wrap:wrap; gap:10px; }
+  .example-note { margin:10px 0 0; font-size:.9em; color:var(--muted); }
   .btn:hover { filter:brightness(1.06); }
 
   header .wrap { display:flex; justify-content:space-between; align-items:center; padding-block:18px; gap:16px; }
@@ -207,7 +209,7 @@
 
 <header><div class="wrap">
   <a class="brand" href="#top">Front Door <span>Web</span></a>
-  <nav><a href="#work">Websites</a><a href="#cinematic">3D sites</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order</a></nav>
+  <nav><a href="#work">Websites</a><a href="#cinematic">3D sites</a><a href="#examples">Examples</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order</a></nav>
 </div></header>
 
 <main id="top">
@@ -218,7 +220,7 @@
         <p class="label">Front Door Web · Liverpool</p>
         <h1>Your business online <em>in 48 hours.</em></h1>
         <p class="lead">Your website is your business's front door. I design every site from scratch around your business, make you a free mock-up of your homepage first, and you only pay once it's live and you're happy.</p>
-        <div class="facts"><span>Website from £149</span><span>Cinematic 3D sites $899</span><span>Free mock-up first</span><span>Pay when happy</span></div>
+        <div class="facts"><span>Website from $249</span><span>Cinematic 3D sites $899</span><span>Free mock-up first</span><span>Pay when happy</span></div>
         <div class="actions"><a class="btn" href="#order">Get your free mock-up</a><a class="btn ghost" href="#cinematic">See 3D websites</a></div>
       </div>
       <div class="door-scene" aria-hidden="true">
@@ -270,12 +272,22 @@
 
 <section id="cinematic-offer"><div class="wrap">
   <div class="prices">
+    <div class="plan">
+      <h3>Website</h3>
+      <div class="price">$249 <small>one-off</small></div>
+      <ul><li>Free homepage mock-up first</li><li>One-page site designed for your business</li><li>Live within 48 hours of getting your details</li><li>Your own web address, first year included</li><li>Contact form, map, hours, prices</li><li>Pay only once it's live and you're happy</li></ul>
+      <a class="btn" href="#order">Get your free mock-up</a>
+    </div>
     <div class="plan main">
       <span class="tag">New</span>
       <h3>Cinematic 3D website</h3>
       <div class="price">$899 <small>one-off</small></div>
       <ul><li>A 3D opening scene built around your business</li><li>Up to 5 scroll-animated sections</li><li>Works on phones, tablets and computers</li><li>Free preview of your 3D opening first</li><li>Live on your own address within 7 days of getting your details</li><li>Your own web address, first year included</li><li>Pay only once it's live and you're happy</li></ul>
-      <a class="btn" href="#order">Ask for a free 3D preview</a>
+      <div class="plan-actions" id="examples">
+        <a class="btn" href="#order">Ask for a free 3D preview</a>
+        <a class="btn ghost" href="concepts/map-developments.html" target="_blank" rel="noopener">See an example</a>
+      </div>
+      <p class="example-note">Example: a 3D preview made for a construction company. Yours is built around your own business.</p>
     </div>
     <div class="point">
       <h3>Who it's for</h3>
@@ -342,7 +354,7 @@
     <div class="plan main">
       <span class="tag">Most popular</span>
       <h3>Website</h3>
-      <div class="price">£149 <small>one-off</small></div>
+      <div class="price">$249 <small>one-off</small></div>
       <ul><li>Free homepage mock-up first</li><li>One-page site designed for your business</li><li>Live within 48 hours of getting your details</li><li>Your own web address, first year included</li><li>Contact form, map, hours, prices</li><li>Pay only once it's live and you're happy</li></ul>
     </div>
     <div class="plan">
@@ -404,7 +416,7 @@
       </fieldset>
       <fieldset><legend>Your site</legend>
         <label for="type">What do you need?<select id="type" name="need">
-        <option>Free homepage mock-up, then a website (£149)</option><option>Cinematic 3D website ($899)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
+        <option>Free homepage mock-up, then a website ($249)</option><option>Cinematic 3D website ($899)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
         </select></label>
         <div class="group" role="group" aria-labelledby="sections-label"><span id="sections-label" class="group-label">Sections you want</span>
           <div class="checks" id="sections">
