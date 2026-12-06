@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hazlewood Locksmiths – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14181f;--slate:#1f2630;--steel:#3a4554;--brass:#f2b632;--brass-d:#c98f12;--fog:#eef1f5;--ink:#161a20;--mut:#59616d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--fog);color:var(--ink);font:400 17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:"Archivo Black","Arial Black",sans-serif;font-weight:400;line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--brass);color:var(--night);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+header{background:var(--night);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.key{flex:none;width:28px;height:28px;border-radius:50%;background:var(--brass);position:relative}
+.key::after{content:"";position:absolute;left:11px;top:7px;width:6px;height:14px;background:var(--night);border-radius:3px 3px 1px 1px}
+.brand b{font:400 16px/1.1 "Archivo Black",sans-serif;text-transform:uppercase}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 20px;background:var(--brass);color:var(--night);border:2px solid var(--brass);border-radius:6px}
+.btn:hover{background:#fff;border-color:#fff}
+.btn.out{background:transparent;color:#fff;border-color:#fff}
+.btn.out:hover{background:#fff;color:var(--night)}
+.bar .btn{padding:7px 12px;font-size:14px;white-space:nowrap}
+.hero{background:var(--slate);color:#fff;padding:50px 0 56px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-60px;top:30px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(242,182,50,.14)}
+.hero .wrap{position:relative}
+.live{display:inline-flex;align-items:center;gap:8px;background:rgba(242,182,50,.16);color:var(--brass);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brass)}
+.hero h1{font-size:clamp(36px,10vw,76px);margin:16px 0}
+.hero h1 span{color:var(--brass)}
+.hero p{max-width:600px;font-size:18px;color:#cfd5de}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.badges span{border:1px solid var(--steel);color:#dfe4ea;font-size:14px;padding:6px 12px;border-radius:6px}
+section{padding:60px 0}
+.head{margin-bottom:26px;max-width:660px}
+.head small{display:block;color:var(--brass-d);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:clamp(28px,7vw,46px)}
+.head p{color:var(--mut);margin-top:10px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:#fff;border-radius:10px;padding:18px 16px;border-bottom:4px solid var(--brass)}
+.tile h3{font-size:17px;line-height:1.2;margin-bottom:6px}
+.tile p{color:var(--mut);font-size:15px}
+.about{background:#fff}
+.about .grid{display:grid;gap:26px}
+.about p+p{margin-top:12px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.areas span{background:var(--fog);font-size:14px;padding:5px 10px;border-radius:6px}
+.info{background:var(--night);color:#fff}
+.info .head small{color:var(--brass)}
+.info .head p{color:#b9c1cc}
+.cols{display:grid;gap:14px}
+.panel{background:var(--slate);border-radius:10px;padding:22px}
+.panel h3{font-size:18px;color:var(--brass);margin-bottom:10px}
+.panel a{font-weight:700}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--steel);font-size:16px}
+.hours li:last-child{border-bottom:0}
+footer{background:#0c0f13;color:#8f98a4;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .about .grid{grid-template-columns:1.3fr 1fr}
+ .cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:84px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Hazlewood Locksmiths, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="key" aria-hidden="true"></span><b>Hazlewood Locksmiths</b></a>
+ <nav aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Hours &amp; contact</a></nav>
+ <a class="btn" href="tel:07805362046">Call now</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+ <span class="live">Emergency calls 24 hours, 7 days</span>
+ <h1 id="h1">Locked out in <span>Ashby-de-la-Zouch?</span></h1>
+ <p>A professional and friendly mobile locksmith service for homes and businesses across Leicestershire, Derbyshire, Staffordshire and Nottinghamshire. Fast, efficient and family run.</p>
+ <div class="row">
+  <a class="btn" href="tel:07805362046">Call 07805 362046</a>
+  <a class="btn out" href="tel:01530564711">01530 564711</a>
+ </div>
+ <div class="badges"><span>Master Locksmiths Association approved</span><span>Satisfaction guaranteed</span><span>Always available</span></div>
+</div></section>
+
+<section id="services" aria-labelledby="svc-h"><div class="wrap">
+ <div class="head"><small>Services</small><h2 id="svc-h">What we can sort for you</h2>
+ <p>From a jammed door to an upgrade for your insurance, Tim comes to you.</p></div>
+ <div class="tiles">
+  <div class="tile"><h3>Gain entry</h3><p>Locked out of your home or business? Call any time.</p></div>
+  <div class="tile"><h3>Door lock repairs</h3><p>Broken or sticking locks repaired or replaced.</p></div>
+  <div class="tile"><h3>uPVC repair specialist</h3><p>uPVC door and lock problems sorted.</p></div>
+  <div class="tile"><h3>Insurance grade locks</h3><p>Insurance grade locks supplied and fitted.</p></div>
+  <div class="tile"><h3>Digital code locks</h3><p>Keyless digital code locks fitted.</p></div>
+  <div class="tile"><h3>Homes &amp; businesses</h3><p>A mobile service for both, across the East Midlands.</p></div>
+ </div>
+</div></section>
+
+<section class="about" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:12px"><small>About us</small><h2 id="about-h">Your local, family run locksmith</h2></div>
+  <p>Hazlewood Locksmiths is an Ashby-de-la-Zouch based, family run locksmith service, and a Master Locksmiths Association approved service.</p>
+  <p>Based in North West Leicestershire, close to the border of several neighbouring counties, we can easily cover Leicestershire, Derbyshire, Staffordshire and Nottinghamshire. We have years of experience resolving locksmith problems across the region, and many of our clients come back to us again.</p>
+ </div>
+ <div>
+  <h3 style="font-size:18px">Areas we cover include</h3>
+  <div class="areas"><span>Ashby-de-la-Zouch</span><span>Coalville</span><span>Swadlincote</span><span>Burton upon Trent</span><span>Castle Donington</span><span>Melbourne</span><span>Measham</span><span>Tamworth</span><span>Loughborough</span><span>Derby</span><span>Leicester</span><span>Nottingham</span><span>Kegworth</span><span>Repton</span><span>Ticknall</span><span>Breedon on the Hill</span><span>and many more</span></div>
+ </div>
+</div></section>
+
+<section class="info" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Hours &amp; contact</small><h2 id="contact-h">Call Tim any time</h2>
+ <p>Emergency calls are answered 24 hours a day, 7 days a week.</p></div>
+ <div class="cols">
+  <div class="panel"><h3>Opening hours</h3>
+   <ul class="hours"><li><span>Monday – Friday</span><span>7am – 10pm</span></li><li><span>Saturday</span><span>7am – 10pm</span></li><li><span>Sunday</span><span>7am – 10pm</span></li><li><span>Emergencies</span><span>24/7</span></li></ul>
+  </div>
+  <div class="panel"><h3>Phone</h3><p>Mobile: <a href="tel:07805362046">07805 362046</a><br>Landline: <a href="tel:01530564711">01530 564711</a></p></div>
+  <div class="panel"><h3>Email</h3><p><a href="mailto:tim@hazlewoodlocksmiths.com">tim@hazlewoodlocksmiths.com</a></p><p style="margin-top:10px;color:#b9c1cc">Based in Ashby-de-la-Zouch, North West Leicestershire.</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Hazlewood Locksmiths.</div></footer>
+</body>
+</html>

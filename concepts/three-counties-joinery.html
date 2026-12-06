@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Three Counties Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#56644f;--sage-d:#36412f;--oak:#9a6a3c;--oak-l:#d9bf98;--paper:#f6f2e9;--linen:#ebe4d4;--claret:#8f1d1d;--ink:#26231d;--mut:#65604f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--linen);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--oak-l)}
+header{background:var(--paper);border-bottom:1px solid var(--oak-l)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:700 23px/1 "Cormorant Garamond",serif;color:var(--sage-d)}
+.brand small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--oak);margin-top:4px}
+nav{display:none;gap:24px;font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:var(--sage-d)}
+nav a:hover{color:var(--claret)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:15px;padding:12px 22px;background:var(--claret);color:#fff;border:2px solid var(--claret)}
+.btn:hover{background:var(--sage-d);border-color:var(--sage-d)}
+.btn.line{background:transparent;color:var(--paper);border-color:var(--oak-l)}
+.btn.line:hover{background:var(--paper);color:var(--sage-d)}
+.bar .btn{padding:8px 12px;font-size:14px;white-space:nowrap}
+.hero{background:var(--sage-d);color:var(--paper);padding:52px 0 60px}
+.hero .grid{display:grid;gap:36px;align-items:center}
+.hero .kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--oak-l);font-weight:600}
+.hero h1{font-size:clamp(42px,11vw,80px);margin:12px 0 16px}
+.hero h1 i{color:var(--oak-l)}
+.hero p{max-width:560px;font-size:18px;color:#e4e0d2}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+/* sash window drawn in CSS */
+.sash{width:100%;max-width:260px;margin:0 auto;aspect-ratio:3/4.4;border:14px solid var(--paper);background:var(--paper);display:grid;grid-template-rows:1fr 1fr;gap:12px;box-shadow:0 0 0 4px var(--oak)}
+.pane{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
+.pane span{background:linear-gradient(160deg,#9fb3a6,#6f8576)}
+.pane.top{transform:translateY(-4px)}
+section{padding:62px 0}
+.head{margin-bottom:28px;max-width:660px}
+.head small{display:block;color:var(--claret);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+h2{font-size:clamp(34px,8vw,54px);color:var(--sage-d)}
+.head p{color:var(--mut);margin-top:10px}
+.list{display:grid;gap:0;border-top:1px solid var(--oak-l)}
+.item{display:grid;gap:6px;padding:22px 0;border-bottom:1px solid var(--oak-l)}
+.item h3{font-size:30px;color:var(--sage-d)}
+.item h3 span{font-size:16px;font-family:"Source Sans 3",sans-serif;color:var(--oak);font-weight:600;margin-right:10px}
+.item p{color:var(--mut)}
+.about{background:var(--linen)}
+.about .grid{display:grid;gap:26px}
+.about p+p{margin-top:12px}
+.facts{display:grid;gap:12px}
+.fact{background:var(--paper);border-left:4px solid var(--oak);padding:16px 18px}
+.fact b{display:block;font:700 22px/1.1 "Cormorant Garamond",serif;color:var(--sage-d)}
+.fact{color:var(--mut);font-size:16px}
+.contact .grid{display:grid;gap:14px}
+.box{border:1px solid var(--oak-l);background:#fff;padding:22px}
+.box h3{font-size:26px;color:var(--sage-d);margin-bottom:6px}
+.box a{font-weight:600;color:var(--claret)}
+footer{background:var(--sage-d);color:#cfd3c4;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:780px){
+ nav{display:flex}
+ .hero .grid{grid-template-columns:1.4fr 1fr}
+ .item{grid-template-columns:260px 1fr;align-items:baseline}
+ .about .grid{grid-template-columns:1.2fr 1fr}
+ .contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:86px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Three Counties Joinery, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>Three Counties Joinery</b><small>Handmade traditional joinery</small></a>
+ <nav aria-label="Main"><a href="#work">Our joinery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01242677940">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap grid">
+ <div>
+  <span class="kick">Cheltenham &amp; Gloucestershire</span>
+  <h1 id="h1">Sash windows and joinery for <i>period &amp; listed</i> homes</h1>
+  <p>Premium handmade joinery, from a single sash to multiple orders. Heritage and conservation work is one of our specialities, with complete reproduction and restoration joinery on listed properties.</p>
+  <div class="row">
+   <a class="btn" href="mailto:info@threecountiesjoinery.co.uk">Request a quote</a>
+   <a class="btn line" href="tel:01242677940">01242 677940</a>
+  </div>
+ </div>
+ <div class="sash" aria-hidden="true">
+  <div class="pane top"><span></span><span></span><span></span><span></span></div>
+  <div class="pane"><span></span><span></span><span></span><span></span></div>
+ </div>
+</div></section>
+
+<section id="work" aria-labelledby="work-h"><div class="wrap">
+ <div class="head"><small>What we make</small><h2 id="work-h">Made in our workshop</h2>
+ <p>Joinery in softwood or hardwood depending on specification, for architects, builders and private customers.</p></div>
+ <div class="list">
+  <div class="item"><h3><span>01</span>Windows</h3><p>Made from original windows or detailed plans, to meet current building regulations and satisfy listed building control. Sash windows, full boxes or just a sash, made by traditional methods, single or double glazed with draught exclusion beads. Casement windows, storm proof or flush frame, with Aquamac 63 draught exclusion.</p></div>
+  <div class="item"><h3><span>02</span>Doors &amp; gates</h3><p>Front doors in hard or softwood, reproductions of historic doors for period homes, and internal doors in any shape, size or style to match existing moulds and designs. Pedestrian and driveway gates made from fine hardwoods.</p></div>
+  <div class="item"><h3><span>03</span>Stairs</h3><p>Full design, construction and installation for all staircases, straight flights or winding, in softwood or oak. Staircase parts supplied too: email us your requirements.</p></div>
+  <div class="item"><h3><span>04</span>Kitchens</h3><p>Kitchens tailored for the individual look. Come and talk to us about what you want.</p></div>
+ </div>
+</div></section>
+
+<section class="about" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:14px"><small>About us</small><h2 id="about-h">Traditional methods, subtly modern</h2></div>
+  <p>Three Counties Joinery produces premium joinery products for architects, builders and private customers, from single items to multiple orders.</p>
+  <p>We offer a personal service from initial design to installation. Our sash windows are made by traditional methods while subtly hiding modern twists, so you feel the benefits of a modern window: thermal properties, noise reduction and no more rattling in the wind.</p>
+  <p>Due to ongoing company success we moved to larger premises at Homedown Business Park, letting us produce faster and to an even higher standard.</p>
+ </div>
+ <div class="facts">
+  <div class="fact"><b>Sustainable timber</b>All of our timber is sourced from sustainable forests.</div>
+  <div class="fact"><b>Douglas Fir &amp; idigbo</b>Most of our windows use them for their outstanding weathering properties, though any timber can be used.</div>
+  <div class="fact"><b>Factory finished</b>A full factory finished decoration service, with windows spray painted for a quality finish.</div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact</small><h2 id="contact-h">Get in touch</h2>
+ <p>Send us your drawings or tell us about the windows you have now, and we'll take it from there.</p></div>
+ <div class="grid">
+  <div class="box"><h3>Workshop</h3><p>Units 3-6<br>Homedown Business Park<br>Fiddington<br>Gloucestershire GL20 7BQ</p></div>
+  <div class="box"><h3>Telephone</h3><p><a href="tel:01242677940">01242 677940</a></p></div>
+  <div class="box"><h3>Email</h3><p><a href="mailto:info@threecountiesjoinery.co.uk">info@threecountiesjoinery.co.uk</a></p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Three Counties Joinery.</div></footer>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ellys Hair, Beauty &amp; Aesthetics – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4a2338;--plum-d:#2e1422;--rose:#c98a95;--blush:#f7e9e6;--shell:#fffaf8;--gold:#b8925a;--ink:#2b1d23;--mut:#6f5a62;--line:#ead6d2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--shell);color:var(--ink);font:400 17px/1.65 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.05}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--plum-d);color:var(--blush);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--shell);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:700 24px/1 "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--plum)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:500;font-size:15px;padding:13px 22px;border-radius:2px;background:var(--plum);color:var(--shell);border:1px solid var(--plum);letter-spacing:.03em}
+.btn:hover{background:var(--plum-d)}
+.btn.ghost{background:transparent;color:var(--plum)}
+.btn.ghost:hover{background:var(--blush)}
+.bar .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--blush),var(--shell));padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;border:1px solid var(--rose);right:-160px;top:-120px;opacity:.5}
+.hero::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--rose);right:-90px;bottom:-130px;opacity:.18}
+.hero .wrap{position:relative}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.hero h1{font-size:clamp(44px,12vw,92px);color:var(--plum);margin:14px 0 18px;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero p{max-width:560px;font-size:18px;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14px;color:var(--plum)}
+.facts span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:middle}
+section{padding:64px 0}
+.h2{font-size:clamp(34px,8vw,54px);color:var(--plum);margin:10px 0 14px}
+.lead{max-width:640px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:32px}
+.card{background:#fff;border:1px solid var(--line);padding:26px 22px;position:relative}
+.card::before{content:"";position:absolute;left:22px;top:0;width:36px;height:3px;background:var(--rose)}
+.card h3{font-size:28px;color:var(--plum);margin-bottom:8px}
+.card p{font-size:15px;color:var(--mut)}
+.card ul{list-style:none;margin-top:14px;font-size:15px}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed var(--line)}
+.card li b{font-weight:600;color:var(--plum);white-space:nowrap}
+.small{font-size:13px;color:var(--mut);margin-top:18px}
+.wed{background:var(--plum);color:var(--blush)}
+.wed .h2{color:#fff}
+.wed .lead{color:#e9d2d6}
+.wed .two{display:grid;gap:28px}
+.quote{font:italic 500 clamp(26px,6vw,38px)/1.2 "Cormorant Garamond",Georgia,serif;color:#fff;border-left:2px solid var(--gold);padding-left:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{border:1px solid rgba(255,255,255,.35);padding:7px 14px;font-size:14px}
+.wed .btn{background:var(--blush);color:var(--plum);border-color:var(--blush)}
+.about .two{display:grid;gap:28px}
+.time{border-left:1px solid var(--rose);padding-left:20px;list-style:none}
+.time li{position:relative;padding-bottom:20px}
+.time li::before{content:"";position:absolute;left:-26px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--shell);border:2px solid var(--rose)}
+.time b{display:block;font:700 22px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--plum)}
+.time span{font-size:15px;color:var(--mut)}
+.visit{background:var(--blush)}
+.visit .grid{margin-top:28px}
+.visit .card a{color:var(--plum);font-weight:600}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px dashed var(--line);font-size:15px}
+footer{background:var(--plum-d);color:#d8c2c8;font-size:14px;padding:28px 0;text-align:center}
+@media(min-width:820px){
+ nav{display:flex}
+ .wed .two,.about .two{grid-template-columns:1.1fr .9fr;align-items:start}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body id="top">
+<div class="note">Free homepage concept for Ellys Hair, Beauty & Aesthetics, made by Abdul R. This isn't your live website.</div>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>Ellys</b><small>Hair · Beauty · Aesthetics</small></a>
+ <nav aria-label="Main"><a href="#treatments">Treatments</a><a href="#weddings">Weddings</a><a href="#about">About Elly</a><a href="#visit">Visit</a></nav>
+ <a class="btn" href="tel:07795472989">Call Elly</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <div class="kicker">Caister Road · Great Yarmouth</div>
+ <h1>Hair, beauty &amp; aesthetics, <em>one to one</em></h1>
+ <p>Elly works on a one-to-one basis, so every appointment is private and has her full attention. Every new client starts with a complimentary consultation.</p>
+ <div class="row">
+  <a class="btn" href="tel:07795472989">Book on 07795 472989</a>
+  <a class="btn ghost" href="#treatments">See treatments &amp; prices</a>
+ </div>
+ <div class="facts"><span>Qualified in hairdressing in 2004</span><span>Free parking</span><span>Bridal hair &amp; make-up</span></div>
+</div></section>
+
+<section id="treatments"><div class="wrap">
+ <div class="kicker">Treatments</div>
+ <h2 class="h2">Something for every appointment</h2>
+ <p class="lead">From a cut and blow dry to skin needling, Elly matches each client with the right combination of services to help them look and feel their best.</p>
+ <div class="grid">
+  <div class="card"><h3>Hair</h3><p>Cutting, colouring, barbering, colour correction and hair up. Patch tests for new colours.</p>
+   <ul><li>Ladies cut &amp; blow dry <b>£30</b></li><li>Restyle <b>£35</b></li><li>Man's cut incl. beard trim <b>£15</b></li><li>Wash &amp; blow dry <b>£18</b></li><li>Hair up <b>from £25</b></li></ul></div>
+  <div class="card"><h3>Beauty</h3><p>Trained to level 4 beauty. Nails with The Gel Bottle &amp; Premier Gel, waxing, lashes and brows.</p>
+   <ul><li>Gel nails <b>£25</b></li><li>Manicure / pedicure <b>£35</b></li><li>Lash lift incl. tint <b>£40</b></li><li>Brow lamination <b>£40</b></li><li>Day / evening make-up <b>£35</b></li></ul></div>
+  <div class="card"><h3>Facials &amp; skin</h3><p>Advanced skin treatments, each explained fully at your free consultation.</p>
+   <ul><li>Dermaplaning <b>£40</b></li><li>Glycolic peel <b>£40</b></li><li>Mesotherapy <b>£40</b></li><li>Microneedling <b>from £60</b></li><li>Dermalux LED <b>£30</b></li></ul></div>
+  <div class="card"><h3>Aesthetics</h3><p>Elly began her aesthetics training in 2018 and keeps it up to date with regular courses. She uses temporary dermal fillers, including the Restylane, Revolax and Teosyal ranges.</p>
+   <ul><li>Dermal fillers</li><li>Skin boosters</li><li>Cryopen</li></ul></div>
+ </div>
+ <p class="small">Lash, brow and tint treatments need a patch test first. Colour prices are given at consultation.</p>
+</div></section>
+
+<section class="wed" id="weddings"><div class="wrap two">
+ <div>
+  <div class="kicker">Weddings</div>
+  <h2 class="h2">Calm, unhurried wedding mornings</h2>
+  <p class="lead">Elly has been part of hundreds of wedding day preparations, so she knows exactly what's needed to keep everyone on track. She travels to the location of your choice across Norfolk and Suffolk (a travel charge may apply depending on distance).</p>
+  <div class="chips"><span>Bride trial £50</span><span>Bride on the day £50</span><span>Bridal party £40pp</span><span>Hair &amp; make-up</span></div>
+  <div class="row"><a class="btn" href="mailto:elly@ellyharnett.co.uk?subject=Wedding%20enquiry">Ask about your date</a></div>
+ </div>
+ <p class="quote">"I always feel so honoured when I am asked to do your hair and make up for your wedding day."</p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap two">
+ <div>
+  <div class="kicker">About Elly</div>
+  <h2 class="h2">Trained in what she believes in</h2>
+  <p class="lead">Elly has worked in salons and as a mobile hairdresser, and regularly attends courses in cutting, colour and hair up. She only trains in treatments she believes in, and researches every new service to make sure it's right for her and for you.</p>
+ </div>
+ <ul class="time">
+  <li><b>2004</b><span>Qualified in hairdressing</span></li>
+  <li><b>Level 4 beauty</b><span>Nails, waxing, lashes, brows and make-up</span></li>
+  <li><b>2018</b><span>Started training in aesthetics</span></li>
+  <li><b>2023</b><span>Completed teacher training</span></li>
+ </ul>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <div class="kicker">Visit</div>
+ <h2 class="h2">Find the salon</h2>
+ <div class="grid">
+  <div class="card"><h3>Address</h3><p>72 Caister Road<br>Great Yarmouth<br>Norfolk NR30 4DP</p><p class="small">Parking is free.</p></div>
+  <div class="card hours"><h3>Opening hours</h3>
+   <div><span>Tuesday &amp; Wednesday</span><b>9am – 7pm</b></div>
+   <div><span>Friday &amp; Saturday</span><b>By appointment request</b></div>
+  </div>
+  <div class="card"><h3>Get in touch</h3><p><a href="tel:07795472989">07795 472989</a><br><a href="mailto:elly@ellyharnett.co.uk">elly@ellyharnett.co.uk</a></p><p class="small">A £50 non-refundable deposit secures a wedding date.</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Ellys Hair, Beauty & Aesthetics.</div></footer>
+</body>
+</html>

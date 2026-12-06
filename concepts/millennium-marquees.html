@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Millennium Marquees – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1f3b2d;--green-d:#132619;--grass:#5d7f4b;--canvas:#f8f5ec;--cream:#efe9d8;--star:#e8c46a;--ink:#1d261f;--mut:#56605a;--line:#ddd5c0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--star);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--cream);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--canvas);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.peak{flex:none;width:40px;height:28px;background:var(--green);clip-path:polygon(0 100%,0 55%,25% 20%,50% 0,75% 20%,100% 55%,100% 100%,62% 100%,50% 60%,38% 100%)}
+.brand b{font:400 22px/1 "DM Serif Display",serif;color:var(--green)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+nav{display:none;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:8px;background:var(--star);color:var(--green-d);border:2px solid var(--star)}
+.btn:hover{background:#f2d58f;border-color:#f2d58f}
+.btn.ghost{background:transparent;color:var(--canvas);border-color:rgba(248,245,236,.5)}
+.btn.ghost:hover{border-color:var(--canvas)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap;background:var(--green);border-color:var(--green);color:var(--canvas)}
+.hero{background:var(--green);color:var(--canvas);padding:56px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(232,196,106,.55) 1.2px,transparent 1.6px) 0 0/34px 34px;opacity:.5}
+.hero .wrap{position:relative}
+.hero .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--star)}
+.hero h1{font-size:clamp(40px,10.5vw,82px);margin:14px 0 16px;max-width:800px}
+.hero h1 em{color:var(--star)}
+.hero p{max-width:580px;font-size:18px;color:#dfe6dc}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.tents{display:flex;align-items:flex-end;margin-top:48px;height:110px}
+.tents i{flex:1;height:100%;background:var(--canvas);clip-path:polygon(0 100%,0 45%,50% 0,100% 45%,100% 100%)}
+.tents i:nth-child(even){height:78%;background:var(--cream)}
+.tents i:nth-child(n+5){display:none}
+section{padding:64px 0}
+.head{max-width:640px;margin-bottom:30px}
+.head h2{font-size:clamp(34px,8.5vw,52px);color:var(--green)}
+.head p{color:var(--mut);margin-top:10px}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px;border-top:5px solid var(--grass)}
+.card h3{font-size:27px;color:var(--green);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px}
+.kit{margin-top:24px;background:var(--cream);border-radius:14px;padding:22px}
+.kit h3{font-size:24px;color:var(--green);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;font-size:14px;padding:6px 12px}
+.about{background:var(--cream)}
+.about .cols{display:grid;gap:26px}
+.about p{color:var(--mut);margin-bottom:14px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo div{background:var(--green);color:var(--canvas);border-radius:14px;padding:20px 16px;text-align:center}
+.duo b{display:block;font:400 26px/1.1 "DM Serif Display",serif}
+.duo span{font-size:14px;color:#cbd6c6}
+.facts{grid-column:1/-1;background:#fff!important;color:var(--ink)!important;text-align:left!important}
+.facts b{color:var(--green);font-size:22px!important}
+.facts span{color:var(--mut)!important}
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--green)}
+.faq p{color:var(--mut);margin-top:8px;font-size:16px}
+.areas{background:var(--green-d);color:var(--canvas)}
+.areas h2{color:var(--canvas)}
+.areas .head p{color:#cbd6c6}
+.areas .chips span{background:transparent;border-color:rgba(248,245,236,.3);color:var(--canvas)}
+.contact .grid{gap:16px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 22px}
+.box h3{font-size:24px;color:var(--green);margin-bottom:8px}
+.box p{color:var(--mut);font-size:16px}
+.box a{color:var(--green);font-weight:700}
+footer{background:var(--green-d);color:#b9c6b3;font-size:14px;padding:26px 0;text-align:center;border-top:1px solid rgba(248,245,236,.12)}
+@media (min-width:760px){
+ nav{display:flex}
+ .tents i:nth-child(n+5){display:block}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .about .cols{grid-template-columns:1.1fr .9fr;align-items:start}
+ .faq{grid-template-columns:1fr 1fr;align-items:start}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Millennium Marquees, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="peak" aria-hidden="true"></span><span><b>Millennium Marquees</b><small>Marquee hire · Cheshire</small></span></a>
+  <nav aria-label="Main"><a href="#hire">For hire</a><a href="#about">About us</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+441606737670">Call us</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+ <div class="wrap">
+  <span class="eyebrow">Middlewich, South Cheshire</span>
+  <h1>Marquees for weddings, parties &amp; <em>events of every size</em></h1>
+  <p>Wedding, event and corporate marquee hire across Cheshire and the surrounding areas, from a small family party to a large public event. We'll design a layout for any site you choose.</p>
+  <div class="row"><a class="btn" href="tel:+441606737670">Talk to us: 01606 737 670</a><a class="btn ghost" href="#hire">See what we hire</a></div>
+  <div class="tents" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ </div>
+</section>
+
+<section id="hire">
+ <div class="wrap">
+  <div class="head"><h2>Marquees for hire</h2><p>All sizes of marquee are available, for any occasion.</p></div>
+  <div class="grid three">
+   <article class="card"><h3>Wedding marquees</h3><p>Black or ivory draping, star-lit draped ceilings, coloured carpets, outside decking and polished or chequered dance floors. We make the best use of the natural features of your chosen site.</p></article>
+   <article class="card"><h3>Party &amp; event marquees</h3><p>From small family functions upwards. We can fit a marquee into any size of site, and make it cosy in every season so your guests have a party to remember.</p></article>
+   <article class="card"><h3>Corporate events</h3><p>High-quality marquees in configurations for any size of corporate event, including hard-walled marquees with aluminium-framed windows and doors.</p></article>
+  </div>
+  <div class="kit">
+   <h3>Everything to dress it</h3>
+   <div class="chips">
+    <span>Furniture, tables &amp; chairs</span><span>Carpets</span><span>Staircases</span><span>Lighting &amp; props</span><span>Coloured inner draping with star lights</span><span>Chequered dance floor</span><span>Mirror or LED dance floors sourced</span><span>Verandas with decking</span><span>Heaters &amp; fans</span><span>Raised cassette flooring for flat or sloping sites</span><span>Solid glass sides</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>A family team</h2></div>
+   <p>Millennium Marquees is owned by sister and brother Rachel Williamson and Andrew Willis, and has been established in South Cheshire for over 15 years.</p>
+   <p>Most of our staff have been with us for over 10 years. That consistency means every build is efficient and right for your day.</p>
+  </div>
+  <div class="duo">
+   <div><b>15+ years</b><span>established in Cheshire</span></div>
+   <div><b>10+ years</b><span>with us, for most of our team</span></div>
+   <div class="facts"><b>Built for British weather</b><br><span>Marquees designed to withstand 60mph winds, raised carpeted floors to let rain drain away, and £5 million public liability insurance.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <div class="head"><h2>Good questions</h2></div>
+  <div class="faq">
+   <details><summary>Are marquees suitable in winter?</summary><p>Yes. Our marquees are built to British Standards, with raised wooden floors and heating, so they suit Christmas and New Year parties and winter weddings.</p></details>
+   <details><summary>Can a marquee go up on a hillside?</summary><p>Yes, we have special structures for sloping sites.</p></details>
+   <details><summary>Will it damage our garden?</summary><p>Grass is temporarily discoloured and flattened but recovers quickly. We take great care if anchor points are needed in flowerbeds.</p></details>
+   <details><summary>When is it put up and taken down?</summary><p>For a weekend event we try to build on the Wednesday or Thursday and dismantle on the Monday or Tuesday.</p></details>
+   <details><summary>Can it connect to our house?</summary><p>Yes, a marquee can serve as an extension to your home if the space is suitable.</p></details>
+   <details><summary>Can you recommend caterers?</summary><p>Yes, we can recommend a number of good caterers who we know can deliver for your day.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="areas">
+ <div class="wrap">
+  <div class="head"><h2>Where we work</h2><p>Cheshire and the surrounding areas of Staffordshire, Shropshire, Derbyshire, North Wales and Manchester.</p></div>
+  <div class="chips"><span>Congleton</span><span>Chester</span><span>Crewe</span><span>Macclesfield</span><span>Nantwich</span><span>Sandbach</span><span>Shrewsbury</span><span>Stafford</span><span>Telford</span><span>Warrington</span><span>Whitchurch</span><span>and more</span></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Get in touch</h2><p>Contact us any time for advice or to talk through your event.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Phone</h3><p>Office: <a href="tel:+441606737670">01606 737 670</a><br>Mobile: <a href="tel:+447711163123">07711 163 123</a></p></div>
+   <div class="box"><h3>Email</h3><p><a href="mailto:rachel@millenniummarquees.co.uk">rachel@millenniummarquees.co.uk</a></p></div>
+   <div class="box"><h3>Find us</h3><p>Briar Pool Farm, Cledford Lane<br>Middlewich, Cheshire<br>CW10 0JS</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Millennium Marquees.</div></footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Essex Security Gates – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--iron:#232527;--iron2:#33373b;--zinc:#8b9197;--plate:#e9eaeb;--white:#fafafa;--red:#c62828;--red-d:#7a1f1f;--ink:#1b1d1f;--mut:#5b6167}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--white);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:"Oswald","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;text-transform:uppercase}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--plate);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--iron);color:#fff;border-bottom:4px solid var(--red)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.bars{flex:none;display:flex;gap:3px;align-items:flex-end;height:28px}
+.bars i{display:block;width:4px;background:var(--red);border-radius:2px 2px 0 0}
+.bars i:nth-child(1),.bars i:nth-child(5){height:20px}.bars i:nth-child(2),.bars i:nth-child(4){height:24px}.bars i:nth-child(3){height:28px}
+.brand b{font:700 19px/1 "Oswald",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:#ff8a80}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:600 15px/1.2 "IBM Plex Sans",sans-serif;padding:13px 22px;background:var(--red);color:#fff;border:2px solid var(--red)}
+.btn:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn.out{background:transparent;border-color:#fff}
+.btn.out:hover{background:#fff;color:var(--iron)}
+.bar .btn{padding:7px 12px;font-size:14px;white-space:nowrap}
+.hero{background:var(--iron2);color:#fff;padding:52px 0 0;overflow:hidden}
+.hero .kick{font:500 14px/1 "Oswald",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#ff8a80}
+.hero h1{font-size:clamp(40px,11vw,86px);margin:14px 0 16px;letter-spacing:.01em}
+.hero p{max-width:620px;font-size:18px;color:#d4d7da}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+/* a CSS gate: two leaves of railings */
+.gate{margin-top:46px;display:grid;grid-template-columns:1fr 1fr;gap:10px;height:120px}
+.leaf{border-top:8px solid var(--zinc);border-bottom:8px solid var(--zinc);background:repeating-linear-gradient(90deg,var(--zinc) 0 6px,transparent 6px 26px)}
+.leaf:first-child{border-left:8px solid var(--zinc)}.leaf:last-child{border-right:8px solid var(--zinc)}
+.ground{height:14px;background:var(--iron)}
+section{padding:60px 0}
+.head{margin-bottom:26px;max-width:680px}
+.head small{display:block;color:var(--red);font:500 14px/1 "Oswald",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(30px,7.5vw,50px)}
+.head p{color:var(--mut);margin-top:10px}
+.svc{display:grid;gap:2px;background:var(--plate);border:2px solid var(--plate)}
+.s{background:#fff;padding:20px 18px}
+.s h3{font-size:21px;margin-bottom:6px}
+.s h3::before{content:"";display:inline-block;width:10px;height:10px;background:var(--red);margin-right:10px;vertical-align:middle}
+.s p{color:var(--mut);font-size:16px}
+.made{background:var(--iron);color:#fff}
+.made .head small{color:#ff8a80}
+.made .grid{display:grid;gap:26px}
+.made p{color:#d4d7da}
+.made p+p{margin-top:12px}
+.stat{border:2px solid var(--iron2);padding:22px}
+.stat b{display:block;font:700 clamp(46px,12vw,70px)/1 "Oswald",sans-serif;color:var(--red)}
+.stat span{color:#d4d7da}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.opts span{border:1px solid var(--zinc);padding:5px 10px;font-size:14px;color:#e6e8ea}
+.contact .grid{display:grid;gap:14px}
+.box{background:var(--plate);padding:22px;border-left:6px solid var(--red)}
+.box h3{font-size:20px;margin-bottom:8px}
+.box a{font-weight:600;color:var(--red-d)}
+.towns{margin-top:22px;color:var(--mut);font-size:15px}
+footer{background:var(--iron);color:#a3a8ad;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:780px){
+ nav{display:flex}
+ .svc{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .made .grid{grid-template-columns:1.4fr 1fr;align-items:start}
+ .contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gate{height:170px}
+ section{padding:86px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Essex Security Gates, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>Essex Security Gates</b></a>
+ <nav aria-label="Main"><a href="#services">Gates</a><a href="#made">Made in house</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01206616768">01206 616 768</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+ <span class="kick">Great Bentley, Colchester, Essex</span>
+ <h1 id="h1">Gates made to measure, built in house</h1>
+ <p>Bespoke security gates manufactured to our design, a design of your own, or to match an existing installation. Manual or electric, for commercial and residential premises.</p>
+ <div class="row">
+  <a class="btn" href="tel:01206616768">Call 01206 616 768</a>
+  <a class="btn out" href="mailto:info@essexsecuritygates.co.uk">Email us</a>
+ </div>
+ <div class="gate" aria-hidden="true"><div class="leaf"></div><div class="leaf"></div></div>
+</div>
+<div class="ground" aria-hidden="true"></div>
+</section>
+
+<section id="services" aria-labelledby="svc-h"><div class="wrap">
+ <div class="head"><small>What we offer</small><h2 id="svc-h">Gates, railings and automation</h2>
+ <p>Designed to provide security, good looks, or wherever possible a combination of both.</p></div>
+ <div class="svc">
+  <div class="s"><h3>Automatic security gates</h3><p>Electrically operated gates for homes and businesses.</p></div>
+  <div class="s"><h3>Wrought iron gates &amp; railings</h3><p>Iron gates and railings.</p></div>
+  <div class="s"><h3>Wooden gates</h3><p>Timber gates, or steel and timber combination.</p></div>
+  <div class="s"><h3>Steel gates</h3><p>Single or double leaf, hinged, sliding or cantilever.</p></div>
+  <div class="s"><h3>Industrial &amp; commercial</h3><p>Gates for commercial and industrial premises.</p></div>
+  <div class="s"><h3>Residential gates</h3><p>Garden, side and sliding gates.</p></div>
+  <div class="s"><h3>Manual &amp; automatic supply</h3><p>Manual and automatic gate supply.</p></div>
+  <div class="s"><h3>CAD gate design</h3><p>Your gate designed before it is made.</p></div>
+  <div class="s"><h3>Gate repair</h3><p>Automated gate repair, refurbishment, controls and safety.</p></div>
+ </div>
+</div></section>
+
+<section class="made" id="made" aria-labelledby="made-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:14px"><small>About us</small><h2 id="made-h">Come and see your gate being made</h2></div>
+  <p>Our gates are made to measure and manufactured in house. We encourage customers to come and view our products being made before committing to any order, so you can see the time, effort and quality that goes into them.</p>
+  <p>Gates are finished in a high quality, heat cured polyester powder coat in a wide range of colours. To extend their life, this can be preceded by hot dipped galvanising and a mordant solution / T-wash pre-etching process.</p>
+  <div class="opts"><span>Single or double leaf</span><span>Hinged</span><span>Sliding</span><span>Cantilever / trackless</span><span>Steel</span><span>Steel &amp; timber</span></div>
+ </div>
+ <div class="stat"><b>Nearly 60 years</b><span>of combined experience working in this and associated trades.</span></div>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact</small><h2 id="contact-h">Talk to us about your gate</h2>
+ <p>Call or email to arrange a quote or a visit to the workshop.</p></div>
+ <div class="grid">
+  <div class="box"><h3>Workshop</h3><p>Unit A11c, Plough Road Centre<br>Great Bentley<br>Colchester, Essex CO7 8LG</p></div>
+  <div class="box"><h3>Phone</h3><p><a href="tel:01206616768">01206 616 768</a></p></div>
+  <div class="box"><h3>Email</h3><p><a href="mailto:info@essexsecuritygates.co.uk">info@essexsecuritygates.co.uk</a></p></div>
+ </div>
+ <p class="towns">Covering Colchester, Brightlingsea, Bures, Clacton-on-Sea, Frinton-on-Sea, Halstead, Harwich, Kelvedon, Manningtree, Mersea, Mount Bures, Sudbury, Walton-on-the-Naze and Wivenhoe.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Essex Security Gates.</div></footer>
+</body>
+</html>

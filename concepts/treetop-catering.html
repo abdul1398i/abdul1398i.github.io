@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Treetop Catering – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--leaf:#2f6b2f;--leaf-d:#1b3f1c;--mustard:#f2b632;--ketchup:#d9432b;--char:#1e1e1c;--bun:#fff6e3;--ink:#1e1e1c;--mut:#5b574e;--line:#ecdcb8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bun);color:var(--ink);font:400 17px/1.6 "Rubik",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ketchup);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Bowlby One","Arial Black",Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--mustard);color:var(--char);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--char);color:var(--bun)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.tree{flex:none;width:30px;height:34px;position:relative}
+.tree::before{content:"";position:absolute;left:0;top:0;width:30px;height:24px;border-radius:50% 50% 45% 45%;background:var(--leaf);box-shadow:inset -5px -4px 0 var(--leaf-d)}
+.tree::after{content:"";position:absolute;left:12px;top:20px;width:6px;height:14px;background:var(--mustard);border-radius:2px}
+.brand b{font:400 20px/1 "Bowlby One",sans-serif}
+.brand small{display:block;font-size:12px;color:var(--mustard);margin-top:3px}
+nav{display:none;gap:22px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--mustard)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;border-radius:12px;background:var(--ketchup);color:#fff;border:3px solid var(--char);box-shadow:4px 4px 0 var(--char)}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--char)}
+.btn.y{background:var(--mustard);color:var(--char)}
+.bar .btn{padding:7px 12px;font-size:14px;white-space:nowrap;border-color:var(--mustard);box-shadow:none}
+.hero{background:var(--leaf);color:var(--bun);padding:52px 0 0;overflow:hidden;position:relative}
+.hero .tag{display:inline-block;background:var(--mustard);color:var(--char);font-weight:700;font-size:13px;padding:5px 12px;border-radius:8px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(40px,11vw,88px);margin:18px 0 16px;max-width:860px}
+.hero h1 span{color:var(--mustard)}
+.hero p{max-width:600px;font-size:18px;color:#e4efdc}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.awning{margin-top:46px;height:34px;background:repeating-linear-gradient(90deg,var(--ketchup) 0 40px,var(--bun) 40px 80px);-webkit-mask:radial-gradient(circle at 20px 34px,transparent 19px,#000 20px) 0 0/40px 34px;mask:radial-gradient(circle at 20px 34px,transparent 19px,#000 20px) 0 0/40px 34px}
+.strip{background:var(--char);color:var(--bun)}
+.strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:22px;padding-bottom:22px}
+.strip b{display:block;font:400 22px/1.1 "Bowlby One",sans-serif;color:var(--mustard)}
+.strip span{font-size:14px;color:#cfc8b6}
+section{padding:64px 0}
+.head{max-width:660px;margin-bottom:30px}
+.head h2{font-size:clamp(32px,8.5vw,54px)}
+.head p{color:var(--mut);margin-top:10px}
+.menu{display:grid;gap:16px}
+.unit{background:#fff;border:3px solid var(--char);border-radius:16px;padding:22px 20px;box-shadow:5px 5px 0 var(--mustard)}
+.unit h3{font-size:22px;margin-bottom:8px;color:var(--leaf-d)}
+.unit p{color:var(--mut);font-size:16px}
+.aside{margin-top:20px;font-size:15px;color:var(--mut)}
+.events{background:var(--mustard)}
+.events .head p{color:var(--char)}
+.ev{display:grid;gap:14px}
+.ev div{background:var(--bun);border-radius:16px;padding:20px;border:3px solid var(--char)}
+.ev h3{font-size:21px;margin-bottom:6px}
+.ev p{font-size:16px;color:var(--mut)}
+.about .cols{display:grid;gap:24px}
+.about p{color:var(--mut);margin-bottom:14px}
+.pledge{list-style:none;display:grid;gap:12px}
+.pledge li{background:#fff;border-left:6px solid var(--leaf);border-radius:10px;padding:14px 16px;font-size:16px;color:var(--mut)}
+.pledge b{color:var(--ink);display:block}
+.contact{background:var(--char);color:var(--bun)}
+.contact .head h2{color:var(--mustard)}
+.contact .head p{color:#cfc8b6}
+.contact .grid{display:grid;gap:14px}
+.box{background:#2b2b28;border-radius:16px;padding:22px 20px}
+.box h3{font-size:20px;color:var(--mustard);margin-bottom:8px}
+.box p{color:#e6dfcd;font-size:16px}
+.box a{color:#fff;font-weight:700}
+footer{background:#121211;color:#a8a191;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .strip .wrap{grid-template-columns:repeat(4,1fr)}
+ .menu{grid-template-columns:repeat(3,1fr)}
+ .ev{grid-template-columns:repeat(3,1fr)}
+ .about .cols{grid-template-columns:1fr 1fr;align-items:start}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Treetop Catering, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="tree" aria-hidden="true"></span><span><b>Treetop Catering</b><small>Mobile catering · Hucknall</small></span></a>
+  <nav aria-label="Main"><a href="#fleet">Fleet &amp; food</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+441159501986">Call</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+ <div class="wrap">
+  <span class="tag">Hucknall, Nottingham · working UK-wide</span>
+  <h1>You fill the venue. <span>We fill the fans.</span></h1>
+  <p>Mobile catering for festivals, sporting events, shows, weddings and parties. From a single beverage unit to a complete multi-unit fleet, Treetop Catering can cater for any event.</p>
+  <div class="row"><a class="btn y" href="mailto:enquiries@treetopcatering.co.uk">Send an enquiry</a><a class="btn" href="tel:+441159501986">0115 950 1986</a></div>
+ </div>
+ <div class="awning" aria-hidden="true"></div>
+</section>
+
+<div class="strip">
+ <div class="wrap">
+  <div><b>20+ years</b><span>in mobile catering</span></div>
+  <div><b>UK-wide</b><span>one evening to week-long festivals</span></div>
+  <div><b>British</b><span>local produce &amp; Fairtrade products</span></div>
+  <div><b>Every unit</b><span>serves hot &amp; cold drinks</span></div>
+ </div>
+</div>
+
+<section id="fleet">
+ <div class="wrap">
+  <div class="head"><h2>More than just burgers</h2><p>Purpose-built catering units with a choice for every taste.</p></div>
+  <div class="menu">
+   <div class="unit"><h3>Burger &amp; Fries</h3><p>Quarter and half-pound beef burgers, chicken fillets, giant hot dogs, Lincolnshire sausages, rolls and chips.</p></div>
+   <div class="unit"><h3>BBQ Gourmet</h3><p>Ostrich burgers and Aberdeen Angus rump steak, for a surprising and tasty twist on event food.</p></div>
+   <div class="unit"><h3>Fish &amp; Chips</h3><p>The classic, with all the favourites on the side: peas, gravy, curry sauce and more.</p></div>
+   <div class="unit"><h3>Jacket Potatoes</h3><p>Butter, cheese, beans, tuna mayo, coleslaw and pickle, plus classic rolls.</p></div>
+   <div class="unit"><h3>Noodle Bar</h3><p>Fairtrade noodles and stir-fry: satay pork, chicken and beef, with a vegetarian option and sauces from black bean to sweet and sour.</p></div>
+   <div class="unit"><h3>Pork Carvery</h3><p>Roast pork with stuffing and apple sauce, alongside burgers, hot dogs, rolls and fries.</p></div>
+   <div class="unit"><h3>Coffee &amp; Donuts</h3><p>Latte, cappuccino, espresso, mochaccino and americano, plus tea, hot chocolate and soft drinks.</p></div>
+  </div>
+  <p class="aside">Also available: Smoothies &amp; Milkshakes and Ice Cream units. Every unit serves hot and cold drinks, including tea, coffee and soft drinks.</p>
+ </div>
+</section>
+
+<section class="events" id="events">
+ <div class="wrap">
+  <div class="head"><h2>Where you'll find us</h2><p>We've worked with some of the largest festivals and events in the UK.</p></div>
+  <div class="ev">
+   <div><h3>Festivals &amp; concerts</h3><p>From small one-day concerts to the largest week-long festivals, including T in the Park and Download Festival.</p></div>
+   <div><h3>Sport &amp; shows</h3><p>Football, rugby, cricket, motorsports and more: Nottingham Forest, Derby County, Bradford Bulls, Superbikes, airshows and car shows.</p></div>
+   <div><h3>Corporate &amp; private</h3><p>Corporate parties, council festivities, Bonfire, fundraising events, store launches, weddings and private parties.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>About Treetop</h2></div>
+   <p>Treetop Catering has been delivering mobile catering for over two decades, supplying food and catering units across the United Kingdom for outdoor and indoor events.</p>
+   <p>Organising an outdoor event? We want the food and drink to be as finely tuned as the band's performance, and we want to be your long-term catering partner, so we have a real interest in helping your event succeed.</p>
+  </div>
+  <ul class="pledge">
+   <li><b>Food hygiene certified</b>All units regularly checked to comply with national gas and safety regulations.</li>
+   <li><b>Safety at every event</b>Fire extinguishers and blankets checked regularly, and a risk assessment for each event.</li>
+   <li><b>Lighter on the planet</b>Paper-based cups only, biodegradable products where we can, and cardboard recycled on site or off.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Let's talk about your event</h2><p>Get in touch to find out more or to arrange a meeting.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Call</h3><p>Phone: <a href="tel:+441159501986">0115 950 1986</a><br>Mobile: <a href="tel:+447969993737">07969 993737</a><br>Mobile: <a href="tel:+447768832452">07768 832452</a></p></div>
+   <div class="box"><h3>Email</h3><p><a href="mailto:enquiries@treetopcatering.co.uk">enquiries@treetopcatering.co.uk</a></p></div>
+   <div class="box"><h3>Find us</h3><p>4 Yorke Street, Hucknall<br>Nottingham, Nottinghamshire<br>NG15 7BT</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Treetop Catering.</div></footer>
+</body>
+</html>

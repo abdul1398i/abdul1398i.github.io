@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Black of Dunoon – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#1d1c1a;--coal2:#2b2926;--oat:#f2ebdd;--oat2:#e4d8c1;--loch:#2f5d73;--loch-d:#1f4153;--gold:#c9963f;--ink:#22201d;--mut:#6a6155}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--oat);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--gold);color:var(--coal);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--coal);color:var(--oat);border-bottom:3px solid var(--gold)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.mark{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:400 18px/1 "DM Serif Display",serif;color:var(--gold)}
+.brand b{font:400 21px/1 "DM Serif Display",serif}
+nav{display:none;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;background:var(--gold);color:var(--coal);border:2px solid var(--gold);border-radius:4px}
+.btn:hover{background:var(--oat);border-color:var(--oat)}
+.btn.ghost{background:transparent;color:var(--oat);border-color:var(--oat)}
+.btn.ghost:hover{background:var(--oat);color:var(--coal)}
+.bar .btn{padding:7px 12px;font-size:14px;white-space:nowrap}
+.hero{background:var(--coal2);color:var(--oat);padding:52px 0 0;position:relative;overflow:hidden}
+.hero .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:clamp(42px,12vw,92px);margin:12px 0 16px}
+.hero h1 i{color:var(--gold)}
+.hero p{max-width:580px;font-size:18px;color:#ddd3c2}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.waves{margin-top:48px;height:46px;background:
+ radial-gradient(circle at 50% 0,transparent 22px,var(--loch) 23px) 0 0/48px 46px repeat-x}
+.water{height:18px;background:var(--loch-d)}
+section{padding:60px 0}
+.head{margin-bottom:26px}
+.head small{display:block;color:var(--loch);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}
+h2{font-size:clamp(32px,7.5vw,52px)}
+.head p{color:var(--mut);max-width:620px;margin-top:10px}
+.cards{display:grid;gap:14px}
+.card{background:#fff;border:1px solid var(--oat2);border-top:5px solid var(--loch);padding:22px 20px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{color:var(--mut)}
+.story{background:var(--oat2)}
+.story .grid{display:grid;gap:24px}
+.story blockquote{font:italic 400 clamp(26px,6vw,38px)/1.2 "DM Serif Display",serif;color:var(--loch-d);border-left:4px solid var(--gold);padding-left:18px}
+.story p+p{margin-top:12px}
+.contact{background:var(--loch-d);color:var(--oat)}
+.contact .head small{color:var(--gold)}
+.contact .head p{color:#c9d6dc}
+.info{display:grid;gap:14px}
+.box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);padding:20px}
+.box h3{font-size:22px;color:var(--gold);margin-bottom:6px}
+.box a{font-weight:700}
+footer{background:var(--coal);color:#a99f90;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .story .grid{grid-template-columns:1fr 1fr;align-items:center}
+ .info{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:84px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Black of Dunoon, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="mark" aria-hidden="true">B</span><b>Black of Dunoon</b></a>
+ <nav aria-label="Main"><a href="#bake">What we bake</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01369702311">01369 702311</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+ <span class="kick">George Street, Dunoon</span>
+ <h1 id="h1">Bakers of <i>distinction</i></h1>
+ <p>Black of Dunoon Bakers Ltd supplies a wide range of bakery products to all businesses in Argyll and beyond, straight from the bakery on George Street.</p>
+ <div class="row">
+  <a class="btn" href="tel:01369702311">Call the bakery</a>
+  <a class="btn ghost" href="mailto:info@blackofdunoon.co.uk">Email an enquiry</a>
+ </div>
+</div>
+<div class="waves" aria-hidden="true"></div><div class="water" aria-hidden="true"></div>
+</section>
+
+<section id="bake" aria-labelledby="bake-h"><div class="wrap">
+ <div class="head"><small>What we do</small><h2 id="bake-h">Baked in Dunoon, supplying Argyll</h2>
+ <p>Whatever your business, talk to us about what you need from a local bakery.</p></div>
+ <div class="cards">
+  <div class="card"><h3>Bakery products</h3><p>A wide range of bakery products, baked in Dunoon.</p></div>
+  <div class="card"><h3>Supply for businesses</h3><p>We supply bakery products to all businesses.</p></div>
+  <div class="card"><h3>Argyll and beyond</h3><p>Serving businesses throughout Argyll and further afield.</p></div>
+ </div>
+</div></section>
+
+<section class="story" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <blockquote>Bakers of distinction, and suppliers to all businesses in Argyll and beyond.</blockquote>
+ <div>
+  <h2 id="about-h">A Dunoon bakery</h2>
+  <p style="margin-top:12px">Black of Dunoon Bakers Ltd is based at 113 George Street in Dunoon, Scotland. From here we bake and supply bakery products to businesses right across Argyll and beyond.</p>
+  <p>If you'd like to talk about a regular supply for your business, ask for Charles Black.</p>
+ </div>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Get in touch</small><h2 id="contact-h">Talk to the bakery</h2>
+ <p>Call or email for orders, supply enquiries and opening times.</p></div>
+ <div class="info">
+  <div class="box"><h3>Find us</h3><p>Black of Dunoon<br>113 George Street<br>Dunoon PA23 8SB<br>Scotland</p></div>
+  <div class="box"><h3>Phone</h3><p><a href="tel:01369702311">01369 702311</a><br>Fax: 01369 703778</p></div>
+  <div class="box"><h3>Email</h3><p><a href="mailto:info@blackofdunoon.co.uk">info@blackofdunoon.co.uk</a><br>Contact: Mr Charles Black</p></div>
+ </div>
+ <div class="row"><a class="btn" href="tel:01369702311">Call 01369 702311</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Black of Dunoon.</div></footer>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sophie Hanna Flowers – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4a2338;--plum-d:#2e1422;--blush:#f7e9e6;--rose:#d98c94;--sage:#8a9b7e;--sage-l:#e6ebe0;--paper:#fffaf7;--ink:#2b1d24;--mut:#6d5a63;--line:#ead7d3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--sage-l);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.bloom{flex:none;width:30px;height:30px;position:relative}
+.bloom i{position:absolute;left:10px;top:0;width:10px;height:15px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--rose);transform-origin:5px 15px}
+.bloom i:nth-child(2){transform:rotate(72deg)}.bloom i:nth-child(3){transform:rotate(144deg)}.bloom i:nth-child(4){transform:rotate(216deg)}.bloom i:nth-child(5){transform:rotate(288deg)}
+.bloom::after{content:"";position:absolute;left:11px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--plum)}
+.brand b{font:600 23px/1 "Cormorant Garamond",serif;color:var(--plum)}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--plum)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.04em;padding:13px 22px;border:1px solid var(--plum);background:var(--plum);color:var(--paper);border-radius:2px}
+.btn:hover{background:var(--plum-d)}
+.btn.ghost{background:transparent;color:var(--plum)}
+.btn.ghost:hover{background:var(--blush)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--blush);padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50% 0;opacity:.5}
+.hero::before{width:220px;height:220px;right:-70px;top:-60px;background:var(--rose);transform:rotate(20deg)}
+.hero::after{width:140px;height:140px;right:60px;bottom:-70px;background:var(--sage);transform:rotate(-15deg)}
+.hero .wrap{position:relative;z-index:1}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--plum)}
+.hero h1{font-size:clamp(42px,11vw,82px);color:var(--plum-d);margin:14px 0 16px;max-width:760px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+.hero p{max-width:560px;color:var(--mut);font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+section{padding:64px 0}
+.head{max-width:620px;margin-bottom:32px}
+.head h2{font-size:clamp(34px,8vw,50px);color:var(--plum)}
+.head p{color:var(--mut);margin-top:10px}
+.grid{display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--line);padding:26px 22px;position:relative}
+.card::before{content:"";display:block;width:34px;height:2px;background:var(--rose);margin-bottom:16px}
+.card h3{font-size:27px;color:var(--plum)}
+.card .sub{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin:4px 0 10px}
+.card p{color:var(--mut);font-size:16px}
+.extras{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.extras span{font-size:14px;background:var(--sage-l);color:var(--ink);padding:6px 12px;border-radius:999px}
+.about{background:var(--plum);color:var(--blush)}
+.about .head h2{color:#fff}
+.about .cols{display:grid;gap:28px}
+.about p{color:#f0dcdf;margin-bottom:14px}
+.quote{font:italic 500 clamp(26px,6vw,36px)/1.25 "Cormorant Garamond",serif;color:#fff;border-left:2px solid var(--rose);padding-left:18px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;background:rgba(255,255,255,.07);padding:16px 18px 16px 58px;position:relative;color:#f0dcdf;font-size:16px}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;font:600 26px/1 "Cormorant Garamond",serif;color:var(--rose)}
+.visit .grid{gap:16px}
+.box{border:1px solid var(--line);background:#fff;padding:24px 22px}
+.box h3{font-size:25px;color:var(--plum);margin-bottom:8px}
+.box p,.box li{color:var(--mut);font-size:16px}
+.box ul{list-style:none}
+.box a{color:var(--plum);font-weight:500}
+footer{background:var(--plum-d);color:#d9c3ca;font-size:14px;padding:28px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .about .cols{grid-template-columns:1.1fr .9fr;align-items:start}
+ .visit .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:88px 0}
+ .hero{padding:88px 0 96px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Sophie Hanna Flowers, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Sophie Hanna Flowers, home"><span class="bloom" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span><b>Sophie Hanna</b><small>Flowers · London</small></span></a>
+  <nav aria-label="Main"><a href="#flowers">Flowers</a><a href="#about">About Sophie</a><a href="#visit">Visit &amp; contact</a></nav>
+  <a class="btn" href="tel:+447973814886">Call Sophie</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <span class="kicker">Flower studio · London SW10</span>
+  <h1>Flowers for weddings, events &amp; <em>every occasion that matters</em></h1>
+  <p>Original props and magnificent flowers, chosen straight from the flower market. Sophie Hanna Flowers creates unique arrangements for weddings, funerals, events and corporate clients across London.</p>
+  <div class="row"><a class="btn" href="mailto:sophie@sophiehannaflowers.com">Email about your occasion</a><a class="btn ghost" href="#flowers">See what we do</a></div>
+ </div>
+</section>
+
+<section id="flowers">
+ <div class="wrap">
+  <div class="head"><h2>What we do</h2><p>Always the best from the market: the natural fragrances of the season's flowers, all selected by Sophie.</p></div>
+  <div class="grid three">
+   <article class="card"><h3>Weddings</h3><div class="sub">Your dream, our passion</div><p>Bouquets, buttonholes, bridesmaids' headpieces, table centres and large arrangements. We are happy to make up a sample of your chosen table centres before the day.</p></article>
+   <article class="card"><h3>Events</h3><div class="sub">Organised brilliance</div><p>Exciting and challenging. With vast experience and a store of props to draw upon, we create individual and memorable designs for parties and gala dinners.</p></article>
+   <article class="card"><h3>Corporate</h3><div class="sub">Outstanding service</div><p>Bespoke weekly services for companies and professionals who want the best in corporate hospitality, with attention to detail and reliability.</p></article>
+  </div>
+  <div class="extras" aria-label="Also available">
+   <span>Funeral flowers</span><span>House flowers, in your vases or ours</span><span>Prop hire</span><span>Linen and table styling</span><span>Small garden design &amp; upkeep</span><span>Valentine's Day &amp; Mother's Day</span>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>About Sophie</h2></div>
+   <p>Sophie began with a diploma course at Constance Spry, then spent years in Australia, where she left a legacy of innovative designs. She has run two shops, one in Australia and one in London.</p>
+   <p>Back in the UK she built a successful London shop, then chose to focus on events, contracts and weddings, free of the daily limits of running a shop. Sophie and her team share the same love for flowers and enjoy creating exceptional designs for every client.</p>
+   <p class="quote">"The first Lily of the Valley from Cornwall. The Daffodils from the Scilly Isles."</p>
+  </div>
+  <div>
+   <h3 style="font-size:28px;color:#fff;margin-bottom:14px">How a studio visit works</h3>
+   <ol class="steps">
+    <li>Book an appointment to visit the workshop and studio.</li>
+    <li>Take a guided tour of the markets to find flowers and colours for inspiration.</li>
+    <li>Play with props: mirror disc night lights, crystal or nickel candelabra, glass cylinders and more.</li>
+    <li>Talk through linen: tablecloth colours, and napkins tied with ribbon and finished with a flower.</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div class="head"><h2>Visit &amp; contact</h2><p>The studio is open to clients by appointment.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Find us</h3><p>Sophie Hanna Flowers Ltd<br>46 Redcliffe Road<br>London SW10 9NJ</p></div>
+   <div class="box"><h3>Ordering</h3><ul><li>Please ring orders through the day before, so the full range of flowers is available.</li><li>Valentine's Day and Mother's Day flowers with a day's notice.</li><li>Visa and Mastercard accepted.</li></ul></div>
+   <div class="box"><h3>Get in touch</h3><p>Phone: <a href="tel:+447973814886">07973 814886</a><br>Email: <a href="mailto:sophie@sophiehannaflowers.com">sophie@sophiehannaflowers.com</a></p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Sophie Hanna Flowers.</div></footer>
+</body>
+</html>

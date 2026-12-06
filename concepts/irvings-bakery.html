@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Irvings Homestyle Bakery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#1e4d3a;--pine-d:#12321f;--short:#e9c46a;--butter:#fbf3dc;--cream:#fffcf3;--berry:#9e2b3a;--ink:#24231d;--mut:#625e4f;--line:#e6dbbb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--berry);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Zilla Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.05}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--butter);color:var(--pine-d);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
+.tartan{height:12px;background:repeating-linear-gradient(90deg,var(--pine) 0 18px,var(--berry) 18px 22px,var(--pine) 22px 40px,var(--short) 40px 43px),var(--pine);opacity:.95}
+header{background:var(--cream)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.biscuit{flex:none;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle,var(--pine) 2px,transparent 2.5px) 0 0/11px 11px,var(--short);border:3px solid #d4a94a}
+.brand b{font:700 22px/1 "Zilla Slab",Georgia,serif;color:var(--pine-d)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--berry)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:12px 20px;border-radius:4px;background:var(--berry);color:#fff;border:2px solid var(--berry);box-shadow:3px 3px 0 var(--pine-d)}
+.btn:hover{background:var(--pine-d);border-color:var(--pine-d)}
+.btn.alt{background:var(--cream);color:var(--pine-d);border-color:var(--pine-d)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap;box-shadow:none}
+.hero{background:var(--pine);color:var(--butter);padding:54px 0 60px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;bottom:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(18,50,31,.5) 3px,transparent 3.5px) 0 0/26px 26px,var(--short);border:10px solid #d4a94a;opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.stamp{display:inline-block;border:2px solid var(--short);color:var(--short);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:4px}
+.hero h1{font-size:clamp(42px,11.5vw,86px);margin:16px 0 14px;max-width:760px}
+.hero h1 span{color:var(--short)}
+.hero p{max-width:540px;font-size:18px;color:#e6ecd9}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.hero .btn.alt{background:transparent;color:var(--butter);border-color:var(--butter);box-shadow:none}
+section{padding:62px 0}
+.kick{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--berry)}
+.h2{font-size:clamp(32px,8vw,52px);color:var(--pine-d);margin:8px 0 12px}
+.lead{max-width:650px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:30px}
+.card{background:#fff;border:2px solid var(--pine-d);border-radius:6px;padding:22px 20px;box-shadow:5px 5px 0 var(--short)}
+.card h3{font-size:27px;color:var(--pine-d);margin-bottom:6px}
+.card p{font-size:15px;color:var(--mut)}
+.card ul{list-style:none;margin-top:12px;font-size:15px}
+.card li{padding:6px 0;border-top:1px dashed var(--line)}
+.card li b{color:var(--pine-d)}
+.trade{background:var(--butter);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trade .two{display:grid;gap:22px}
+.box{background:var(--cream);border:2px dashed var(--pine);border-radius:6px;padding:22px 20px}
+.box h3{font-size:24px;color:var(--pine-d);margin-bottom:6px}
+.box p{font-size:15px;color:var(--mut)}
+.story{background:var(--pine-d);color:#dfe8d6}
+.story .h2{color:var(--butter)}
+.story .lead{color:#c9d6bf}
+.years{list-style:none;display:grid;gap:14px;margin-top:30px}
+.years li{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:baseline;border-top:1px solid rgba(255,255,255,.15);padding-top:14px}
+.years b{font:700 26px/1 "Zilla Slab",Georgia,serif;color:var(--short)}
+.visit .card a{color:var(--berry);font-weight:700}
+.small{font-size:13px;color:var(--mut);margin-top:10px}
+footer{background:var(--pine-d);color:#b7c6ad;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:820px){
+ nav{display:flex}
+ .hero::after{width:360px;height:360px;right:-40px;bottom:-90px}
+ .trade .two{grid-template-columns:1fr 1fr}
+ .years{grid-template-columns:repeat(2,1fr);column-gap:36px}
+ section{padding:84px 0}
+}
+</style>
+</head>
+<body id="top">
+<div class="note">Free homepage concept for Irvings Homestyle Bakery, made by Abdul R. This isn't your live website.</div>
+<div class="tartan" aria-hidden="true"></div>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="biscuit" aria-hidden="true"></span><span><b>Irvings</b><small>Homestyle Bakery · Castle Douglas</small></span></a>
+ <nav aria-label="Main"><a href="#bakes">Our baking</a><a href="#trade">Cakes &amp; trade</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01556504162">Call us</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <span class="stamp">Baking since 1988</span>
+ <h1>Farmhouse baking, <span>made from scratch</span></h1>
+ <p>Homestyle biscuits, tray bakes, loaves and sponges from our bakery in Castle Douglas, Scotland. Some of the recipes have been handed down through generations of Mrs Irving's family.</p>
+ <div class="row">
+  <a class="btn" href="#bakes">See what we bake</a>
+  <a class="btn alt" href="tel:01556504162">01556 504162</a>
+ </div>
+</div></section>
+
+<section id="bakes"><div class="wrap">
+ <div class="kick">Our baking</div>
+ <h2 class="h2">The look and texture of a farmhouse kitchen</h2>
+ <p class="lead">Everything is baked as anyone could at home, from scratch, using farmhouse-style recipes and simple, readily available ingredients. Specialist machines just let us make larger mixes.</p>
+ <div class="grid">
+  <div class="card"><h3>Biscuits</h3><p>Shortbreads, oatcakes and old favourites.</p>
+   <ul><li><b>Butter shortbread</b>: melts in your mouth</li><li><b>Empire biscuits</b>: jam, icing and a jube-jube</li><li><b>Granny biscuits</b>: oats and coconut, from Mrs Irving's granny's recipe</li><li><b>Perkins</b>: a traditional Scottish biscuit with a hint of ginger</li></ul></div>
+  <div class="card"><h3>Tray bakes &amp; slices</h3><p>Toffee made from scratch, layer by layer.</p>
+   <ul><li><b>Millionaire shortbread</b>: made the old-fashioned way</li><li><b>Fruit square</b>: known as Fly Cemetery to some</li><li><b>Peppermint slice</b>: a favourite</li><li><b>Flapjack</b>: oats, coconut and a hint of cinnamon</li></ul></div>
+  <div class="card"><h3>Loaves</h3><p>Ideal sliced and buttered with your cuppa.</p>
+   <ul><li><b>Galloway fruit loaf</b>: simmered vine fruits, moist and rich</li><li><b>Gingerbread</b>: with thick black treacle</li><li><b>Lemon loaf</b>: lemon juice spooned over while hot</li><li><b>Cherry</b> and <b>sultana</b> loaves</li></ul></div>
+  <div class="card"><h3>Sponges &amp; more</h3><p>Fairy cakes, iced buns and tarts.</p>
+   <ul><li><b>Victoria sponges</b>: plain, chocolate and coffee</li><li><b>Meringues</b>: slow cooked through the night</li><li><b>Apple, rhubarb &amp; caramel tarts</b></li><li><b>Mince pies</b>: with real brandy, made all year round</li></ul></div>
+ </div>
+</div></section>
+
+<section class="trade" id="trade"><div class="wrap">
+ <div class="kick">Cakes &amp; trade</div>
+ <h2 class="h2">For celebrations and for your counter</h2>
+ <div class="two" style="margin-top:26px">
+  <div class="box"><h3>Birthday &amp; celebration cakes</h3><p>Simple round or square cakes, topped with icing or covered in white fondant with the message of your choice. 7" or 9" rounds, and squares from 7" to 12". Please phone for more information.</p></div>
+  <div class="box"><h3>Hotels &amp; restaurants</h3><p>Our biscuits are also produced in twin packs for the hotel and restaurant trade. Give us a call and we'll do our best to help.</p></div>
+ </div>
+ <p class="small">Got a recipe you think we've missed? Send us your idea.</p>
+</div></section>
+
+<section class="story" id="story"><div class="wrap">
+ <div class="kick" style="color:var(--short)">Our story</div>
+ <h2 class="h2">From the farm shop kitchen</h2>
+ <p class="lead">Mrs Irving first baked biscuits in her kitchen at home to sell in the family farm shop. After a year of growing demand for her farmhouse-style biscuits, tray bakes and cakes, the decision was made to concentrate on baking.</p>
+ <ul class="years">
+  <li><b>1988</b><span>In November, Irvings Bakery is born. Mr and Mrs Irving start work on their own in a small unit in Castle Douglas.</span></li>
+  <li><b>1989</b><span>By March, the first employees join, and the bakery grows by supplying local shops and selling direct.</span></li>
+  <li><b>1991</b><span>In November, their son Keith joins the business.</span></li>
+  <li><b>1992</b><span>In April, a move just across the road to bigger premises, where the baking continues today.</span></li>
+ </ul>
+</div></section>
+
+<section class="visit" id="contact"><div class="wrap">
+ <div class="kick">Contact</div>
+ <h2 class="h2">Get in touch</h2>
+ <div class="grid">
+  <div class="card"><h3>The bakery</h3><p>Unit 1 Abercromby Industrial Park<br>Castle Douglas<br>DG7 1LH</p></div>
+  <div class="card"><h3>Phone</h3><p><a href="tel:01556504162">01556 504162</a></p><p class="small">Questions about any of our products? Just give us a call.</p></div>
+  <div class="card"><h3>Email</h3><p><a href="mailto:info@irvingsbakery.co.uk">info@irvingsbakery.co.uk</a></p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Irvings Homestyle Bakery.</div></footer>
+</body>
+</html>
