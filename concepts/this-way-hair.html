@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>This Way Hair – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141212;--paper:#f6f3ee;--stone:#e8e2d8;--ochre:#c8902e;--ochre-d:#8a5f16;--mut:#5d5750;--line:#d9d1c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;line-height:1.05}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#f1ece4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.arrow{flex:none;width:30px;height:16px;position:relative}
+.arrow::before{content:"";position:absolute;left:0;top:7px;width:24px;height:2px;background:var(--ink)}
+.arrow::after{content:"";position:absolute;right:2px;top:2px;width:10px;height:10px;border-top:2px solid var(--ink);border-right:2px solid var(--ink);transform:rotate(45deg)}
+.brand b{font:700 22px/1 "Bodoni Moda",serif;letter-spacing:.14em;text-transform:uppercase}
+nav{display:none;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none}
+nav a:hover{color:var(--ochre-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:13px 22px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--ochre);border-color:var(--ochre);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.bar .btn{padding:9px 14px;font-size:13px}
+/* hero */
+.hero{padding:48px 0 56px;position:relative}
+.kick{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--ochre-d);font-weight:600}
+.hero h1{font-size:clamp(46px,13vw,118px);letter-spacing:-.02em;margin:14px 0 6px}
+.hero h1 i{color:var(--ochre-d)}
+.hero .lead{max-width:560px;font-size:19px;color:var(--mut);margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.sign{margin-top:42px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.sign div{padding:14px 8px;border-left:1px solid var(--line);font-size:13px;line-height:1.35}
+.sign div:first-child{border-left:0;padding-left:0}
+.sign b{display:block;font:500 20px/1.1 "Bodoni Moda",serif;margin-bottom:4px}
+/* sections */
+section{padding:64px 0}
+.h2row{display:flex;align-items:baseline;gap:14px;margin-bottom:30px}
+.h2row span{font:italic 500 18px/1 "Bodoni Moda",serif;color:var(--ochre-d)}
+h2{font-size:clamp(34px,8vw,56px);letter-spacing:-.01em}
+.menu{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);padding:24px 22px}
+.card h3{font-size:26px;margin-bottom:12px}
+.card ul{list-style:none}
+.card li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.card li:last-child{border-bottom:0}
+.card li::before{content:"";flex:none;width:6px;height:6px;background:var(--ochre);transform:rotate(45deg)}
+.small{font-size:14px;color:var(--mut);margin-top:16px}
+/* wella band */
+.band{background:var(--ink);color:var(--paper)}
+.band .wrap{display:grid;gap:30px}
+.band h2{color:#fff}
+.band p{color:#cfc7ba;max-width:620px}
+.badge{border:1.5px solid var(--ochre);padding:26px 22px;align-self:start}
+.badge b{display:block;font:500 30px/1.1 "Bodoni Moda",serif;color:var(--ochre);margin-bottom:8px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.team div{border-top:1px solid #3b3633;padding-top:10px;font:500 22px/1.2 "Bodoni Moda",serif;color:#fff}
+/* visit */
+.visit{display:grid;gap:26px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:11px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right}
+tr.off td{color:var(--mut)}
+.contact p{margin-bottom:12px}
+.contact a{overflow-wrap:anywhere}
+.label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.big{font:500 26px/1.2 "Bodoni Moda",serif;text-decoration:none}
+.big:hover{color:var(--ochre-d)}
+/* final */
+.final{background:var(--stone);text-align:center}
+.final h2{margin-bottom:12px}
+.final p{color:var(--mut);max-width:520px;margin:0 auto}
+.final .cta{justify-content:center}
+footer{background:var(--ink);color:#bdb5a8;font-size:14px;padding:28px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .bar .btn{padding:10px 18px}
+ .hero{padding:80px 0 72px}
+ .menu{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .band .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .band .txt{grid-column:span 2}
+ .visit{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px}
+ .team{grid-template-columns:repeat(4,minmax(0,1fr))}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for This Way Hair, made by Abdul R. This isn't your live website.</div>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="arrow" aria-hidden="true"></span><b>This Way</b></a>
+ <nav aria-label="Main"><a href="#services">Services</a><a href="#salon">The salon</a><a href="#visit">Hours</a><a href="#visit">Contact</a></nav>
+ <a class="btn" href="tel:01743236045">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <p class="kick">Hair salon · 24 Wyle Cop · Shrewsbury</p>
+ <h1>Your Way,<br><i>Any Way.</i></h1>
+ <p class="lead">This Way sits in the heart of Shrewsbury, offering a wide range of services, treatments and Wella Professional products to tailor a style for each individual.</p>
+ <div class="cta">
+  <a class="btn" href="tel:01743236045">Book by phone</a>
+  <a class="btn ghost" href="mailto:shrewsbury@thiswayhair.co.uk">Email the salon</a>
+ </div>
+ <div class="sign">
+  <div><b>Cut</b>Styling &amp; finish</div>
+  <div><b>Colour</b>Wella Master Colour Experts</div>
+  <div><b>Care</b>Plex &amp; Ultimate treatments</div>
+ </div>
+</div></section>
+
+<section id="services" style="padding-top:0"><div class="wrap">
+ <div class="h2row"><h2>Services</h2><span>tailored to you</span></div>
+ <div class="menu">
+  <div class="card"><h3>Styling</h3><ul>
+   <li>Cut &amp; Finish</li><li>Gents Cut &amp; Finish</li><li>Childs Cut &amp; Finish</li><li>Blow Dry</li><li>Hair Up</li><li>Bridal Hair</li>
+  </ul></div>
+  <div class="card"><h3>Colour</h3><ul>
+   <li>Toner &amp; Creative Toner</li><li>Roots Re-Touch</li><li>All Over Colour</li><li>¼, ½ &amp; Full Head Foils</li><li>Creative Colour &amp; Balayage</li><li>Bleach Roots &amp; Full Head Bleach</li>
+  </ul></div>
+  <div class="card"><h3>Treatments</h3><ul>
+   <li>Wellaplex</li><li>BlondorPlex</li><li>Ultimate Repair</li><li>Ultimate Smooth</li><li>Colour Fresh Mask</li><li>Smooth Filler</li>
+  </ul></div>
+ </div>
+ <p class="small">Full price list available from the salon. Call 01743 236045 to ask about any service.</p>
+</div></section>
+
+<section class="band" id="salon"><div class="wrap">
+ <div class="txt">
+  <div class="h2row"><h2>The salon on the Wyle Cop</h2></div>
+  <p>Our team are trained to the highest level, with certified Wella Master Colour Experts in salon. We pride ourselves on our friendly salon, where each client and stylist work together to create your image.</p>
+  <div class="team"><div>Keri</div><div>Mattia</div><div>Tori</div><div>Hope</div></div>
+ </div>
+ <div class="badge"><b>Wella Professional</b>Products and colour from Wella, with Master Colour Experts on the team. Come join us on the Wyle Cop.</div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+ <div class="h2row"><h2>Our doors are open</h2></div>
+ <div class="visit">
+  <table aria-label="Opening hours">
+   <tr class="off"><td>Monday</td><td>Closed</td></tr>
+   <tr><td>Tuesday</td><td>9:00am – 5:00pm</td></tr>
+   <tr><td>Wednesday</td><td>9:00am – 6:00pm</td></tr>
+   <tr><td>Thursday</td><td>9:00am – 6:00pm</td></tr>
+   <tr><td>Friday</td><td>10:00am – 7:00pm</td></tr>
+   <tr><td>Saturday</td><td>9:00am – 4:00pm</td></tr>
+   <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+  </table>
+  <div class="contact">
+   <p><span class="label">Visit</span>This Way, 24 Wyle Cop, Shrewsbury, Shropshire SY1 1XB</p>
+   <p><span class="label">Call</span><a class="big" href="tel:01743236045">01743 236045</a></p>
+   <p><span class="label">Email</span><a class="big" href="mailto:shrewsbury@thiswayhair.co.uk">shrewsbury@thiswayhair.co.uk</a></p>
+   <p><span class="label">Follow</span>Instagram &amp; Facebook: @thiswayhair</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <h2>Come this way.</h2>
+ <p>Tell us what you have in mind and we'll find the right stylist and service for you.</p>
+ <div class="cta"><a class="btn" href="tel:01743236045">Call 01743 236045</a><a class="btn ghost" href="mailto:shrewsbury@thiswayhair.co.uk">Send an email</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of This Way Hair.</div></footer>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chelmer Marquees – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--canvas:#fdfcf8;--linen:#f3efe5;--sage:#53654f;--sage-d:#2f3d2d;--sage-l:#dfe6da;--gold:#b08a4a;--ink:#25302a;--mut:#5f6a62;--line:#e3ded2;--night:#1d2620}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--canvas);color:var(--ink);font:400 17px/1.7 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--sage-l);color:var(--sage-d);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--canvas)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.peak{width:40px;height:30px;flex:none;background:var(--sage);clip-path:polygon(0 100%,18% 30%,50% 0,82% 30%,100% 100%,62% 100%,50% 55%,38% 100%)}
+.brand b{display:block;font:600 24px/1 "Cormorant Garamond",serif;letter-spacing:.02em}
+.brand small{display:block;font-size:11px;color:var(--mut);margin-top:4px;letter-spacing:.2em;text-transform:uppercase}
+nav{display:none;gap:26px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--sage)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:500 15px/1 "Jost",sans-serif;letter-spacing:.06em;padding:15px 24px;border-radius:40px;background:var(--sage);color:#fff;border:1px solid var(--sage)}
+.btn:hover{background:var(--sage-d)}
+.btn.line{background:transparent;color:var(--sage-d);border-color:var(--sage)}
+.btn.line:hover{background:var(--sage-l)}
+.bar .btn{padding:11px 16px;font-size:14px;white-space:nowrap}
+/* hero: canvas tent */
+.hero{position:relative;text-align:center;padding:40px 0 0;background:linear-gradient(180deg,var(--canvas) 0,var(--linen) 100%)}
+.hero .eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.hero h1{font-size:clamp(40px,10vw,80px);margin:14px auto 18px;max-width:880px}
+.hero h1 em{font-weight:500;color:var(--sage)}
+.hero p{max-width:620px;margin:0 auto;color:var(--mut);font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}
+.tent{margin:48px auto 0;max-width:760px;height:180px;position:relative}
+.tent .roof{position:absolute;inset:0 0 60px 0;background:linear-gradient(180deg,#fff,#f1ede2);clip-path:polygon(0 100%,14% 45%,30% 8%,36% 0,42% 8%,50% 30%,58% 8%,64% 0,70% 8%,86% 45%,100% 100%);filter:drop-shadow(0 0 1px #cfc8b6)}
+.tent .walls{position:absolute;left:4%;right:4%;bottom:0;height:62px;background:repeating-linear-gradient(90deg,#fff 0 46px,#f4f0e6 46px 48px);border-top:3px solid var(--sage)}
+.tent .door{position:absolute;left:50%;bottom:0;width:70px;height:58px;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 100%,#ffe6a8,#f3c96a 60%,#d9a548);clip-path:polygon(0 100%,20% 0,80% 0,100% 100%)}
+.lawn{height:28px;background:var(--sage-l)}
+/* sections */
+section{padding:72px 0}
+.sh{text-align:center;max-width:680px;margin:0 auto 42px}
+.sh .eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.sh h2{font-size:clamp(32px,7vw,52px);margin:10px 0 12px}
+.sh p{color:var(--mut)}
+.events{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:20px}
+.ev{background:#fff;border:1px solid var(--line);padding:30px 24px;border-radius:200px 200px 6px 6px;text-align:center}
+.ev .ic{display:block;width:44px;height:30px;margin:0 auto 16px;background:var(--gold);clip-path:polygon(0 100%,25% 25%,50% 0,75% 25%,100% 100%)}
+.ev h3{font-size:28px;margin-bottom:8px}
+.ev p{color:var(--mut);font-size:16px}
+.types{background:var(--sage-d);color:#eef1ea}
+.types .sh p{color:#c6d0c2}
+.types .sh .eyebrow{color:#d8bd88}
+.tgrid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:2px;background:#46564a}
+.tg{background:var(--sage-d);padding:28px 22px}
+.tg h3{font-size:26px;margin-bottom:8px;color:#fff}
+.tg p{color:#c6d0c2;font-size:16px}
+.touches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none}
+.touches li{background:var(--linen);border-radius:6px;padding:18px 16px;font-size:15px;color:var(--mut)}
+.touches b{display:block;font:600 20px/1.2 "Cormorant Garamond",serif;color:var(--ink);margin-bottom:4px}
+.story{background:var(--linen)}
+.story .wrap{display:grid;gap:34px;align-items:center}
+.since{text-align:center;border:1px solid var(--gold);padding:34px 20px;border-radius:200px 200px 6px 6px;background:var(--canvas)}
+.since small{display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.since b{display:block;font:600 clamp(64px,16vw,104px)/1 "Cormorant Garamond",serif;color:var(--sage)}
+.since span{color:var(--mut);font-size:15px}
+.story h2{font-size:clamp(30px,6vw,44px);margin-bottom:16px}
+.story p{color:var(--mut);margin-bottom:14px}
+.areas{padding:56px 0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:40px;padding:8px 18px;font-size:15px;background:#fff}
+.contact{background:var(--night);color:#e8ece6}
+.contact .sh .eyebrow{color:#d8bd88}
+.contact .sh p{color:#b8c3b5}
+.cgrid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:16px;text-align:center}
+.cbox{border:1px solid #3b4a3f;border-radius:6px;padding:26px 20px}
+.cbox h3{font:500 12px/1 "Jost",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#d8bd88;margin-bottom:12px}
+.cbox a{text-decoration:none;font:600 28px/1.2 "Cormorant Garamond",serif;overflow-wrap:anywhere}
+.cbox a.sm{font:500 17px/1.4 "Jost",sans-serif}
+.cbox address{font-style:normal;color:#b8c3b5}
+.contact .cta .btn.line{color:#fff;border-color:#8ea18a}
+.contact .cta .btn.line:hover{background:#2c3a30}
+footer{background:var(--night);border-top:1px solid #33413a;color:#9aa69a;font-size:14px;text-align:center;padding:24px 0}
+@media (min-width:700px){
+ .events{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .touches{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:960px){
+ nav{display:flex}
+ .hero{padding-top:72px}
+ .tent{height:240px}
+ .story .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
+ section{padding:96px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Chelmer Marquees, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Chelmer Marquees home">
+   <span class="peak" aria-hidden="true"></span>
+   <span><b>Chelmer Marquees</b><small>Boreham &middot; Essex</small></span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#events">Events</a>
+   <a href="#marquees">Marquees</a>
+   <a href="#story">About us</a>
+   <a href="#contact">Get in touch</a>
+  </nav>
+  <a class="btn" href="tel:01245450033">Call us</a>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+   <span class="eyebrow">Family-run marquee hire &middot; since 1985</span>
+   <h1>Beautiful marquees for weddings, parties <em>&amp; corporate events</em></h1>
+   <p>Traditional pole and clear span marquees, tailored to your venue and styled with lighting, linings and furniture. From our base in Boreham, near Chelmsford, serving Essex, Suffolk, Hertfordshire, Cambridgeshire, Kent and London.</p>
+   <div class="cta">
+    <a class="btn" href="tel:01245450033">Call 01245 450033</a>
+    <a class="btn line" href="mailto:hire@chelmermarquees.co.uk">Ask for a free quotation</a>
+   </div>
+   <div class="tent" aria-hidden="true"><div class="roof"></div><div class="walls"></div><div class="door"></div></div>
+  </div>
+  <div class="lawn" aria-hidden="true"></div>
+ </section>
+
+ <section id="events">
+  <div class="wrap">
+   <div class="sh">
+    <span class="eyebrow">Your occasion</span>
+    <h2>A marquee for every kind of event</h2>
+    <p>Renowned for attention to detail and the quality of our marquees and equipment.</p>
+   </div>
+   <div class="events">
+    <div class="ev"><span class="ic" aria-hidden="true"></span><h3>Weddings</h3><p>From vintage-style traditional marquees in an English garden to luxurious clear span marquees, with a team that plans and manages the event with you.</p></div>
+    <div class="ev"><span class="ic" aria-hidden="true"></span><h3>Parties</h3><p>Create the perfect party venue in your own garden, with linings, lighting, furniture, luxury toilet trailers and generators.</p></div>
+    <div class="ev"><span class="ic" aria-hidden="true"></span><h3>Corporate</h3><p>Product launches, promotional events, hospitality marquees, extra retail space, exhibitions and trade shows.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="types" id="marquees">
+  <div class="wrap">
+   <div class="sh">
+    <span class="eyebrow">Our marquees</span>
+    <h2>Traditional, clear span &amp; specialist</h2>
+    <p>We manufacture our own traditional pole marquees, a style we specialise in.</p>
+   </div>
+   <div class="tgrid">
+    <div class="tg"><h3>Traditional pole marquees</h3><p>Made in our own workshop, ideal for a classic vintage-style wedding or garden party.</p></div>
+    <div class="tg"><h3>Clear span marquees</h3><p>Contemporary structures with beautifully styled linings, doors and windows for light and easy access.</p></div>
+    <div class="tg"><h3>Specialist marquees</h3><p>Long-term hire, storage marquees and other specialist applications.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="touches">
+  <div class="wrap">
+   <div class="sh">
+    <span class="eyebrow">Special touches</span>
+    <h2>Make it yours</h2>
+    <p>Tailor your marquee hire with a selection of finishing touches.</p>
+   </div>
+   <ul class="touches">
+    <li><b>Lighting</b>Chandeliers, pin spots, PAR cans and uplights</li>
+    <li><b>Effects</b>Starcloth linings, pea light canopies, LED colour change</li>
+    <li><b>Interiors</b>Linings, coloured trims, chair covers with sashes</li>
+    <li><b>Flooring</b>Traditional matting or a wide range of carpets</li>
+    <li><b>Tables</b>Round dining, long banqueting and occasional tables</li>
+    <li><b>Catering</b>Buffet and stainless steel food preparation tables</li>
+    <li><b>Facilities</b>Luxury toilet trailers and generators</li>
+    <li><b>Exterior</b>Entrance and garden lighting</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="story" id="story">
+  <div class="wrap">
+   <div class="since"><small>Established</small><b>1985</b><span>Family owned &amp; operated</span></div>
+   <div>
+    <h2>A family business, under one roof in Boreham</h2>
+    <p>Chelmer Marquees is a family owned and operated marquee hire business, established in 1985. Many customers return and recommend us to others, and in 1996 we moved to our current premises, bringing administration, manufacturing and storage under one roof.</p>
+    <p>As members of the Performance Textiles Association (formerly MUTA), we are committed to its code of practice and code of public safety.</p>
+    <p>Our service includes a free site survey to check your requirements and the location, followed by a discussion of the specification, a detailed quotation and layout drawings to help you plan.</p>
+   </div>
+  </div>
+ </section>
+
+ <section class="areas">
+  <div class="wrap">
+   <div class="sh" style="margin-bottom:26px">
+    <span class="eyebrow">Where we work</span>
+    <h2>Marquees, furniture, toilets &amp; generators supplied across</h2>
+   </div>
+   <ul class="chips">
+    <li>Essex</li><li>Suffolk</li><li>Hertfordshire</li><li>Cambridgeshire</li><li>Kent</li><li>London</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <div class="sh">
+    <span class="eyebrow">Get in touch</span>
+    <h2>Tell us about your event</h2>
+    <p>Call to discuss your marquee hire options and receive a free quotation.</p>
+   </div>
+   <div class="cgrid">
+    <div class="cbox"><h3>Telephone</h3><a href="tel:01245450033">01245 450033</a></div>
+    <div class="cbox"><h3>Email</h3><a class="sm" href="mailto:hire@chelmermarquees.co.uk">hire@chelmermarquees.co.uk</a></div>
+    <div class="cbox"><h3>Address</h3><address>Chelmer Marquees Ltd<br>Waltham Road, Boreham<br>Chelmsford, Essex CM3 3AY</address></div>
+   </div>
+   <div class="cta">
+    <a class="btn" href="tel:01245450033">Call for a free quotation</a>
+    <a class="btn line" href="mailto:hire@chelmermarquees.co.uk">Email your event date</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Chelmer Marquees.</div></footer>
+</body>
+</html>

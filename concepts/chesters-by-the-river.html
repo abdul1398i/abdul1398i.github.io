@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chesters by the River – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#2f3d3a;--slate-d:#1e2826;--moss:#5d7a5a;--river:#8fb3b0;--mist:#eef2ee;--stone:#d9ddd3;--sand:#f7f4ec;--fern:#a9c08f;--ink:#1d2523;--mut:#55625e;--line:#cfd6cc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font:400 17px/1.7 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--moss);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:600;line-height:1.05}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--mist);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{position:relative;z-index:2}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:600 26px/1 "Cormorant Garamond",serif}
+.brand small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--moss)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:4px;background:var(--slate);color:var(--sand);border:2px solid var(--slate)}
+.btn:hover{background:var(--moss);border-color:var(--moss)}
+.btn.line{background:transparent;color:var(--slate)}
+.btn.line:hover{background:var(--slate);color:var(--sand)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+/* hero */
+.hero{position:relative;padding:34px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(48px,14vw,120px);letter-spacing:-.01em;font-weight:500}
+.hero h1 i{color:var(--moss)}
+.hero .lead{font-size:19px;color:var(--mut);max-width:540px;margin-top:18px}
+.open{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-weight:700;font-size:15px}
+.open::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--moss);box-shadow:0 0 0 4px #dbe7d6}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.river{margin-top:48px;height:120px;position:relative;background:linear-gradient(180deg,var(--sand) 0,var(--sand) 30%,var(--river) 30%,#6f9894 100%)}
+.river::before,.river::after{content:"";position:absolute;left:0;right:0;height:16px;border-radius:50%;background:transparent;border-top:2px solid rgba(255,255,255,.55)}
+.river::before{top:52px;left:8%;right:40%}
+.river::after{top:80px;left:45%;right:6%}
+.hills{position:absolute;left:0;right:0;top:0;height:40px;background:linear-gradient(160deg,transparent 48%,var(--fern) 49%) left/50% 100% no-repeat,linear-gradient(200deg,transparent 48%,var(--moss) 49%) right/60% 100% no-repeat}
+/* facts strip */
+.strip{background:var(--slate);color:var(--sand)}
+.strip .wrap{display:grid;grid-template-columns:repeat(1,minmax(0,1fr))}
+.strip div div{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.strip b{display:block;font:600 26px/1.1 "Cormorant Garamond",serif;color:#fff}
+.strip span{font-size:14.5px;color:#c4d0cb}
+/* sections */
+section{padding:66px 0}
+.head{margin-bottom:26px}
+.head em{display:block;font:italic 500 20px/1 "Cormorant Garamond",serif;color:var(--moss);margin-bottom:8px}
+h2{font-size:clamp(36px,8vw,58px)}
+.duo{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:16px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:6px;padding:28px 22px;position:relative;overflow:hidden}
+.tile::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--mist)}
+.tile h3{font-size:32px;margin-bottom:8px;position:relative;z-index:1}
+.tile p{color:var(--mut);position:relative;z-index:1}
+/* story */
+.story{background:var(--mist)}
+.story .wrap{display:grid;gap:24px}
+.story p{font-size:18px;color:var(--mut);margin-bottom:14px}
+.pull{font:italic 500 clamp(28px,6vw,40px)/1.2 "Cormorant Garamond",serif;color:var(--slate);border-top:2px solid var(--moss);padding-top:18px}
+/* visit */
+.visit{display:grid;gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 22px}
+.card h3{font-size:28px;margin-bottom:12px}
+.card p{margin-bottom:8px}
+.card a{overflow-wrap:anywhere;font-weight:700;text-decoration:none;color:var(--slate)}
+.card a:hover{color:var(--moss)}
+.hrs{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:10px 0;font-size:16px}
+.small{font-size:14.5px;color:var(--mut)}
+/* final */
+.final{background:var(--slate-d);color:var(--sand);text-align:center}
+.final h2{color:#fff}
+.final p{color:#c4d0cb;max-width:520px;margin:12px auto 0}
+.final .row{justify-content:center}
+.final .btn{background:var(--sand);color:var(--slate-d);border-color:var(--sand)}
+.final .btn.line{background:transparent;color:var(--sand)}
+.final .btn:hover{background:var(--fern);border-color:var(--fern);color:var(--slate-d)}
+footer{background:var(--slate-d);color:#a9b7b2;font-size:14px;padding:0 0 30px;text-align:center}
+footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:24px}
+@media (min-width:760px){
+ nav{display:flex}
+ .hero{padding-top:64px}
+ .river{height:160px}
+ .strip .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .strip div div{border-bottom:0;border-left:1px solid rgba(255,255,255,.12);padding:26px 24px}
+ .strip div div:first-child{border-left:0;padding-left:0}
+ .duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+ .story .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px;align-items:center}
+ .visit{grid-template-columns:repeat(2,minmax(0,1fr))}
+ section{padding:90px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Chesters by the River, made by Abdul R. This isn't your live website.</div>
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>Chesters</b><small>by the River</small></a>
+ <nav aria-label="Main"><a href="#bakery">Bakery &amp; shop</a><a href="#river">The river</a><a href="#visit">Visit</a></nav>
+ <a class="btn" href="tel:01539434711">015394 34711</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+ <h1>By the river <i>at Skelwith Bridge.</i></h1>
+ <p class="lead">A bakery and shop next to the River Brathay at Skelwith Bridge, near Ambleside in the Lake District. A lovely place to visit all year round.</p>
+ <span class="open">Bakery &amp; shop open 9am – 4pm, 7 days a week</span>
+ <div class="row">
+  <a class="btn" href="#visit">Plan your visit</a>
+  <a class="btn line" href="tel:01539434711">Call 015394 34711</a>
+ </div>
+</div>
+<div class="river" aria-hidden="true"><div class="hills"></div></div>
+</section>
+
+<div class="strip"><div class="wrap"><div>
+ <div><b>7 days a week</b><span>Open 9am – 4pm, every day</span></div>
+ <div><b>Just turn up</b><span>We do not take bookings</span></div>
+ <div><b>Skelwith Bridge</b><span>Nr Ambleside, Cumbria LA22 9NJ</span></div>
+</div></div></div>
+
+<section id="bakery"><div class="wrap">
+ <div class="head"><em>What you'll find</em><h2>Bakery &amp; shop</h2></div>
+ <div class="duo">
+  <div class="tile"><h3>The bakery</h3><p>The bakery at Skelwith Bridge is open every day of the week from 9am until 4pm.</p></div>
+  <div class="tile"><h3>The shop</h3><p>Our shop by the River Brathay keeps the same hours, 9am – 4pm, seven days a week.</p></div>
+ </div>
+</div></section>
+
+<section class="story" id="river"><div class="wrap">
+ <div>
+  <div class="head"><em>Where we are</em><h2>Beside the Brathay</h2></div>
+  <p>Chesters sits right next to the River Brathay at Skelwith Bridge, a short way from Ambleside in the Lake District.</p>
+  <p>Whatever the season, it's a lovely place to visit, and there's no need to book: simply come along during opening hours.</p>
+ </div>
+ <p class="pull">“A lovely place to visit all year round.”</p>
+</div></section>
+
+<section id="visit"><div class="wrap">
+ <div class="head"><em>Plan your visit</em><h2>Opening &amp; contact</h2></div>
+ <div class="visit">
+  <div class="card">
+   <h3>Opening times</h3>
+   <div class="hrs"><span>Bakery</span><b>9am – 4pm</b></div>
+   <div class="hrs"><span>Shop</span><b>9am – 4pm</b></div>
+   <div class="hrs"><span>Days</span><b>7 days a week</b></div>
+   <p class="small" style="margin-top:14px">We do not take bookings.</p>
+  </div>
+  <div class="card">
+   <h3>Find &amp; contact us</h3>
+   <p>Chesters by the River<br>Skelwith Bridge, Nr Ambleside<br>Cumbria LA22 9NJ</p>
+   <p>Tel: <a href="tel:01539434711">015394 34711</a></p>
+   <p>Email: <a href="mailto:shop@chestersbytheriver.co.uk">shop@chestersbytheriver.co.uk</a></p>
+  </div>
+ </div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <h2>See you by the river</h2>
+ <p>Open 9am – 4pm, seven days a week at Skelwith Bridge. No booking needed.</p>
+ <div class="row"><a class="btn" href="tel:01539434711">Call 015394 34711</a><a class="btn line" href="mailto:shop@chestersbytheriver.co.uk">Email the shop</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Chesters by the River.</div></footer>
+</body>
+</html>

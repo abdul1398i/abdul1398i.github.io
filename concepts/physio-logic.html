@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Physio Logic – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10294a;--navy2:#1b3a63;--sky:#e8f2fb;--sky2:#d3e6f7;--aqua:#1f8a8a;--aqua-l:#d9f0ee;--lime:#c6e36b;--white:#fff;--bg:#f7fafc;--ink:#132339;--mut:#55667c;--line:#dde6ef}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.note{background:var(--navy);color:#cfdcec;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.logo{width:38px;height:38px;flex:none;border-radius:12px;background:var(--aqua);position:relative}
+.logo::before,.logo::after{content:"";position:absolute;background:#fff;border-radius:2px}
+.logo::before{left:17px;top:9px;width:4px;height:20px}
+.logo::after{left:9px;top:17px;width:20px;height:4px}
+.brand b{display:block;font-weight:800;font-size:20px;line-height:1;letter-spacing:-.02em}
+.brand b span{color:var(--aqua)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--aqua)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:999px;background:var(--aqua);color:#fff;border:2px solid var(--aqua)}
+.btn:hover{background:#176f6f;border-color:#176f6f}
+.btn.out{background:transparent;color:var(--navy);border-color:var(--sky2)}
+.btn.out:hover{border-color:var(--aqua)}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+/* hero */
+.hero{background:linear-gradient(135deg,var(--sky) 0,var(--white) 60%);padding:44px 0 56px}
+.hero .wrap{display:grid;gap:30px}
+.pill{display:inline-block;background:var(--aqua-l);color:#126767;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(36px,9vw,64px);margin:16px 0 18px;color:var(--navy)}
+.hero h1 i{font-family:"Newsreader",Georgia,serif;font-weight:400;color:var(--aqua);letter-spacing:0}
+.hero p{color:var(--mut);max-width:560px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px 20px;box-shadow:0 24px 48px -32px rgba(16,41,74,.35)}
+.panel h2{font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.reg{list-style:none;display:grid;gap:10px}
+.reg li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.reg li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--aqua-l) radial-gradient(circle,var(--aqua) 0 4px,transparent 5px)}
+.panel .addr{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+.panel .addr a{font-weight:700;color:var(--navy);text-decoration:none}
+/* sections */
+section{padding:64px 0}
+.sh{max-width:660px;margin-bottom:34px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua)}
+.sh h2{font-size:clamp(28px,6vw,44px);margin:8px 0 12px;color:var(--navy)}
+.sh p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:14px}
+.s{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px 22px}
+.s .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--navy2);background:var(--sky);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.s h3{font-size:21px;margin-bottom:8px;color:var(--navy)}
+.s p{color:var(--mut);font-size:16px}
+.s.feat{background:var(--navy);border-color:var(--navy);color:#fff}
+.s.feat h3{color:#fff}
+.s.feat p{color:#bccbe0}
+.s.feat .tag{background:var(--lime);color:var(--navy)}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin-top:18px}
+.more li{background:var(--aqua-l);border-radius:12px;padding:14px;font-size:15px;font-weight:600;color:#145757}
+.first{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:16px;counter-reset:f}
+.flow li{counter-increment:f;position:relative;padding:20px 20px 20px 70px;background:var(--bg);border-radius:16px}
+.flow li::before{content:counter(f);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--aqua);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.flow b{display:block;color:var(--navy);margin-bottom:4px}
+.flow span{color:var(--mut);font-size:16px}
+.team .wrap{display:grid;gap:30px}
+.since{background:var(--navy);color:#fff;border-radius:24px;padding:30px 24px}
+.since b{display:block;font-size:clamp(60px,16vw,96px);line-height:1;font-weight:800;color:var(--lime);letter-spacing:-.04em}
+.since span{display:block;margin-top:10px;color:#bccbe0}
+.team p{color:var(--mut);margin-bottom:14px}
+.people{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:12px;margin-top:20px}
+.person{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.person b{display:block;color:var(--navy);font-size:18px}
+.person small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.contact{background:var(--navy);color:#fff}
+.contact .sh h2{color:#fff}
+.contact .sh p{color:#bccbe0}
+.cgrid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:14px}
+.c{background:var(--navy2);border-radius:18px;padding:24px 22px}
+.c h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;font-weight:700}
+.c a{text-decoration:none;font-weight:700;font-size:22px;overflow-wrap:anywhere}
+.c a.sm{font-size:17px}
+.c address,.c p{font-style:normal;color:#bccbe0;font-size:16px}
+.contact .btn.out{color:#fff;border-color:#47648c}
+.areas{margin-top:26px;color:#9fb2cc;font-size:15px}
+footer{background:#0b1d35;color:#9fb2cc;font-size:14px;text-align:center;padding:24px 0}
+@media (min-width:680px){
+ .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .more{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:980px){
+ nav{display:flex}
+ .hero{padding:72px 0 84px}
+ .hero .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+ .svc{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .team .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);align-items:start}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Physio Logic, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top" aria-label="Physio Logic home">
+   <span class="logo" aria-hidden="true"></span>
+   <span><b>Physio <span>Logic</span></b><small>Westgate, Otley</small></span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#treatments">Treatments</a>
+   <a href="#first">First visit</a>
+   <a href="#team">Our team</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="tel:01943850723">Call reception</a>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero">
+  <div class="wrap">
+   <div>
+    <span class="pill">Multi-disciplinary healthcare clinic &middot; Otley, West Yorkshire</span>
+    <h1>Physiotherapy, osteopathy <i>&amp;</i> podiatry under one roof.</h1>
+    <p>Registered healthcare professionals at 26 Westgate, Otley, seeing patients from Leeds, Harrogate, Ilkley, Guiseley and across Wharfedale.</p>
+    <div class="cta">
+     <a class="btn" href="tel:01943850723">Book on 01943 850723</a>
+     <a class="btn out" href="mailto:enquiries@physio-logic.co.uk">Email an enquiry</a>
+    </div>
+   </div>
+   <div class="panel">
+    <h2>Our practitioners</h2>
+    <ul class="reg">
+     <li>Chartered Physiotherapists</li>
+     <li>Registered Osteopaths</li>
+     <li>Registered Chiropodists &amp; Podiatrists</li>
+     <li>Traditional Chinese Medicine</li>
+     <li>Power Plate &amp; Therapeutic Pilates</li>
+     <li>Diagnostic Ultrasound Scanning</li>
+    </ul>
+    <p class="addr">Reception: <a href="tel:01943850723">01943 850723</a></p>
+   </div>
+  </div>
+ </section>
+
+ <section id="treatments">
+  <div class="wrap">
+   <div class="sh">
+    <span class="k">Treatments</span>
+    <h2>What we offer</h2>
+    <p>Every treatment starts with a thorough assessment by a registered practitioner.</p>
+   </div>
+   <div class="svc">
+    <div class="s feat"><span class="tag">Chartered</span><h3>Physiotherapy</h3><p>Spinal and joint problems, sports injuries and rehabilitation after fractures, using hands-on techniques, electrotherapy and acupuncture for pain relief.</p></div>
+    <div class="s"><span class="tag">Westgate Osteopaths</span><h3>Osteopathy</h3><p>Gentle manual techniques on joints, muscles and ligaments, with a full case history and examination at your first visit.</p></div>
+    <div class="s"><span class="tag">Biomechanical Logic</span><h3>Podiatry &amp; biomechanics</h3><p>Gait analysis, footscan and 3D imaging, custom orthotics, and assessment and treatment of foot ailments.</p></div>
+    <div class="s"><span class="tag">The Avenue</span><h3>Ultrasound scanning</h3><p>Diagnostic ultrasound scanning at the clinic.</p></div>
+   </div>
+   <ul class="more">
+    <li>Traditional Chinese Medicine</li>
+    <li>Rehabilitation</li>
+    <li>Medical products</li>
+    <li>Healthcare for business</li>
+    <li>Professional development</li>
+    <li>Power Plate &amp; Pilates</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="first" id="first">
+  <div class="wrap">
+   <div class="sh">
+    <span class="k">Your first visit</span>
+    <h2>What to expect</h2>
+   </div>
+   <ol class="flow">
+    <li><b>Call reception</b><span>Ring 01943 850723 to make an appointment, or email with your contact number.</span></li>
+    <li><b>Full assessment</b><span>A detailed assessment and a clear, logical explanation of the problem and how to manage it.</span></li>
+    <li><b>Treatment plan</b><span>Physiotherapy consultations and follow-up sessions last 45 minutes.</span></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="team" id="team">
+  <div class="wrap">
+   <div class="since"><b>1994</b><span>Founded in March 1994 as Otley Physiotherapy &amp; Sports Injuries Clinic, becoming Physio Logic Ltd in 2002.</span></div>
+   <div>
+    <div class="sh" style="margin-bottom:18px">
+     <span class="k">Our story</span>
+     <h2>Wendy A Clegg and Associates</h2>
+    </div>
+    <p>Physio Logic is led by practice principal Wendy Clegg, a Chartered Physiotherapist and Clinical Biomechanical Specialist with an MSc in Clinical Biomechanics. Wendy has owned and run the practice since it opened, and her career includes senior posts at Wharfedale General Hospital and head physiotherapist roles with Harrogate and Otley rugby union clubs.</p>
+    <p>Every practitioner is fully qualified and registered with their professional body, and committed to ongoing professional development.</p>
+    <div class="people">
+     <div class="person"><b>Wendy Clegg</b><small>Practice Principal &middot; MSc (Clinical Biomechanics), MCSP, HCPC registered</small></div>
+     <div class="person"><b>Judy Cradock</b><small>Registered Osteopath &middot; BSc (Hons) Ost, General Osteopathic Council</small></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <div class="sh">
+    <span class="k" style="color:var(--lime)">Contact</span>
+    <h2>Book an appointment</h2>
+    <p>To make an appointment or for more information, please contact reception. Include your phone number with any email enquiry.</p>
+   </div>
+   <div class="cgrid">
+    <div class="c"><h3>Telephone</h3><a href="tel:01943850723">01943 850723</a></div>
+    <div class="c"><h3>Email</h3><a class="sm" href="mailto:enquiries@physio-logic.co.uk">enquiries@physio-logic.co.uk</a></div>
+    <div class="c"><h3>Clinic</h3><address>Physio Logic Ltd<br>26 Westgate, Otley<br>West Yorkshire LS21 3AS</address></div>
+   </div>
+   <div class="cta">
+    <a class="btn" href="tel:01943850723">Call reception</a>
+    <a class="btn out" href="mailto:enquiries@physio-logic.co.uk">Send an email</a>
+   </div>
+   <p class="areas">Serving Leeds, Harrogate, Ilkley, Otley, Chevin, Guiseley, Yeadon, Menston, Addingham, Ben Rhydding and Burley-in-Wharfedale.</p>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer, Liverpool. Not the official website of Physio Logic.</div></footer>
+</body>
+</html>
