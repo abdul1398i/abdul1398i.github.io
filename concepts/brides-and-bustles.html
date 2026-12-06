@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brides & Bustles – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#fbf7f0;--cream:#f3ebdf;--blush:#f1dcd6;--rouge:#9e2b36;--rouge-d:#7a1e28;--gold:#b89260;--ink:#2e2427;--mut:#6f6064;--line:#e8dccf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:300 17px/1.7 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--rouge);outline-offset:3px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:500;line-height:1.12}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--blush);color:var(--rouge-d);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:400}
+header{background:var(--ivory);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;min-width:0;text-align:left}
+.brand b{display:block;font:italic 500 24px/1 "Playfair Display",Georgia,serif;color:var(--rouge)}
+.brand small{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:400}
+nav a{text-decoration:none}
+nav a:hover{color:var(--rouge)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:500;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:14px 24px;background:var(--rouge);color:#fff;border:1px solid var(--rouge)}
+.btn:hover{background:var(--rouge-d)}
+.btn.soft{background:transparent;color:var(--rouge)}
+.btn.soft:hover{background:var(--rouge);color:#fff}
+.bar .btn{padding:9px 14px;font-size:12px;white-space:nowrap}
+.hero{text-align:center;padding:60px 0 70px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 120%,var(--blush) 0,transparent 60%),var(--ivory)}
+.arch{position:relative;margin:0 auto 30px;width:min(100%,300px);height:150px;border:1px solid var(--gold);border-bottom:0;border-radius:150px 150px 0 0}
+.arch::after{content:"";position:absolute;inset:12px 12px 0;border:1px solid var(--gold);border-bottom:0;border-radius:140px 140px 0 0;opacity:.6}
+.arch span{position:absolute;left:0;right:0;bottom:22px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(36px,9vw,64px);max-width:16ch;margin:0 auto}
+.hero h1 em{color:var(--rouge)}
+.hero p{max-width:34rem;margin:18px auto 28px;color:var(--mut);font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+section{padding:66px 0}
+.eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:500}
+h2{font-size:clamp(30px,6.5vw,44px);margin-bottom:14px}
+h2 em{color:var(--rouge)}
+.lead{color:var(--mut);max-width:38rem;margin-bottom:32px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+.grid{display:grid;gap:18px}
+.tile{background:#fff;border:1px solid var(--line);padding:28px 24px;text-align:center;position:relative}
+.tile::before{content:"";display:block;width:44px;height:44px;margin:0 auto 16px;border:1px solid var(--gold);border-radius:50%;background:radial-gradient(circle,var(--blush) 0 9px,transparent 10px)}
+.tile h3{font-size:24px;margin-bottom:8px}
+.tile p{color:var(--mut);font-size:16px}
+.designers{background:var(--cream)}
+.names{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font:italic 500 clamp(19px,4.5vw,24px)/1.4 "Playfair Display",Georgia,serif;color:var(--ink)}
+.names span+span::before{content:"·";color:var(--gold);margin-right:22px}
+.story .grid{align-items:center}
+.story p{margin-bottom:14px}
+.forty{background:var(--rouge);color:#fff;padding:36px 26px;text-align:center}
+.forty b{display:block;font:500 clamp(64px,18vw,104px)/1 "Playfair Display",Georgia,serif}
+.forty span{display:block;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin-top:8px;color:var(--blush)}
+.forty p{margin:22px 0 0;font-size:16px;color:#f7e6e3}
+.team{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.team span{border:1px solid var(--line);background:#fff;padding:5px 14px;font-size:15px}
+.outlet{background:var(--ink);color:var(--ivory)}
+.outlet .grid{align-items:center}
+.outlet h2 em{color:var(--blush)}
+.outlet p{color:#d9cfcb;margin-bottom:14px}
+.outlet .eyebrow{color:var(--gold)}
+.outlet ul{list-style:none}
+.outlet li{padding:12px 0;border-top:1px solid rgba(255,255,255,.14);font-size:16px}
+.outlet .btn{background:var(--blush);color:var(--rouge-d);border-color:var(--blush);margin-top:8px}
+.visit .grid{gap:18px}
+.card{background:#fff;border:1px solid var(--line);padding:26px}
+.card h3{font-size:22px;margin-bottom:12px}
+.card a{color:var(--rouge);font-weight:400}
+.big{font:500 26px/1.2 "Playfair Display",Georgia,serif;text-decoration:none;display:inline-block;margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}
+.closed{color:var(--mut)}
+footer{background:var(--cream);color:var(--mut);font-size:14px;text-align:center;padding:28px 0;border-top:1px solid var(--line)}
+@media(min-width:760px){
+ nav{display:flex}
+ .hero{padding:90px 0 100px}
+ .arch{height:170px;width:340px}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .story .grid{grid-template-columns:1.5fr 1fr;gap:44px}
+ .outlet .grid{grid-template-columns:1fr 1fr;gap:44px}
+ .visit .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:90px 0}
+}
+</style>
+</head>
+<body id="top">
+<div class="note">Free homepage concept for Brides & Bustles, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>Brides &amp; Bustles</b><small>Barton-le-Clay · Bedfordshire</small></a>
+ <nav aria-label="Main"><a href="#collections">Collections</a><a href="#story">Our story</a><a href="#outlet">Ivory Outlet</a><a href="#visit">Visit</a></nav>
+ <a class="btn" href="tel:01582883773">Book</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <div class="arch" aria-hidden="true"><span>The Olde Watermill</span></div>
+ <h1>Find your dress in our <em>very own watermill</em></h1>
+ <p>A mother-and-daughter wedding dress boutique in Barton-le-Clay, Bedfordshire, with three floors of gowns from international designers, for brides and their bridesmaids.</p>
+ <div class="cta"><a class="btn" href="tel:01582883773">Book an appointment</a><a class="btn soft" href="#collections">Explore the boutique</a></div>
+</div></section>
+
+<section id="collections"><div class="wrap center">
+ <p class="eyebrow">At the boutique</p>
+ <h2>Bridal, bridesmaids <em>&amp; more</em></h2>
+ <p class="lead">We've personally selected every gown we stock, so you can feel unique and totally yourself on your wedding day.</p>
+ <div class="grid three">
+  <div class="tile"><h3>Wedding dresses</h3><p>Modern gowns from some of the biggest names in bridal, with sample sizes from 10 to 30.</p></div>
+  <div class="tile"><h3>Bridesmaids</h3><p>Chic dresses for your best girls, including multiway styles, plus flower girl dresses from Sevva.</p></div>
+  <div class="tile"><h3>Bridal accessories</h3><p>Bridal accessories to add the finishing touches to your wedding day look.</p></div>
+ </div>
+</div></section>
+
+<section class="designers"><div class="wrap center">
+ <p class="eyebrow">On our rails</p>
+ <h2>Our designers</h2>
+ <p class="lead">Modern, international bridal designers, chosen because we know their gowns will flatter you.</p>
+ <div class="names">
+  <span>Sottero and Midgley</span><span>Stella York</span><span>Justin Alexander</span><span>Adore</span><span>Locket by Watters</span><span>White Studio London</span><span>Monica Loretti</span><span>White Rose Bridal</span><span>Richard Designs</span>
+ </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap grid">
+ <div>
+  <p class="eyebrow">Our story</p>
+  <h2>Family, laughter <em>&amp; wedding dresses</em></h2>
+  <p>Brides &amp; Bustles is owned and run by Claire and her mum, Christine. They started the business in a tiny little shop with about 40 dresses, and grew it into three floors of bridal bliss in their very own watermill.</p>
+  <p>Every appointment lasts two hours, longer than the norm, so you have plenty of time to relax. You and your guests have exclusive use of our spacious dressing rooms and the undivided attention of one of our team.</p>
+  <p>We also run our sister plus-size bridal boutique, Confetti &amp; Curves.</p>
+  <div class="team" aria-label="The team"><span>Claire</span><span>Christine</span><span>Lorraine</span><span>Lauren</span><span>Isabella</span></div>
+ </div>
+ <div class="forty">
+  <b>40</b>
+  <span>dresses where it began</span>
+  <p>From one tiny shop to three floors, catering to all brides and their bridesmaids.</p>
+ </div>
+</div></section>
+
+<section class="outlet" id="outlet"><div class="wrap grid">
+ <div>
+  <p class="eyebrow">Top floor</p>
+  <h2>Our Ivory <em>Outlet</em></h2>
+  <p>Designer wedding dresses at up to half price, from designers such as Stella York, Justin Alexander and Sottero &amp; Midgley.</p>
+  <p>Ideal if your big day is coming up soon, or you'd love a top designer look for a lot less.</p>
+  <a class="btn" href="tel:01582883773">Book an outlet appointment</a>
+ </div>
+ <ul>
+  <li>Every gown sold off the peg</li>
+  <li>Try it on and buy it in the same appointment</li>
+  <li>Take your dress home the same day</li>
+  <li>The rails change all the time, so don't wait too long</li>
+ </ul>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <p class="eyebrow">Visit us</p>
+ <h2>Come and say hello</h2>
+ <p class="lead">Appointments are always advisable, and essential on Saturdays. We recommend bringing up to two or three guests.</p>
+ <div class="grid">
+  <div class="card">
+   <h3>Book &amp; contact</h3>
+   <a class="big" href="tel:01582883773">01582 883773</a>
+   <p><a href="mailto:info@bridesandbustles.co.uk">info@bridesandbustles.co.uk</a></p>
+  </div>
+  <div class="card">
+   <h3>Find us</h3>
+   <p>The Olde Watermill Shopping Village<br>Barton Mill Lane, off Faldo Rd<br>Barton Le Clay, Bedfordshire<br>MK45 4RF</p>
+  </div>
+  <div class="card hours">
+   <h3>Opening hours</h3>
+   <div><span>Monday</span><span>9.30am – 5.30pm</span></div>
+   <div class="closed"><span>Tuesday</span><span>Closed</span></div>
+   <div><span>Wednesday</span><span>9.30am – 5.30pm</span></div>
+   <div><span>Thursday &amp; Friday</span><span>9.30am – 4.30pm</span></div>
+   <div><span>Saturday</span><span>9.00am – 6.00pm</span></div>
+   <div class="closed"><span>Sunday &amp; bank holidays</span><span>Closed</span></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Brides &amp; Bustles Limited · Barton-le-Clay, Bedfordshire<br>Concept by Abdul R., web designer. Not the official website of Brides & Bustles.</div></footer>
+</body>
+</html>

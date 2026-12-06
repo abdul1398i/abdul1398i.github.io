@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hallmark Windows – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0f3b4c;--deep:#0a2a37;--teal:#2c8c99;--glass:#cfe9ec;--sand:#f4efe6;--sun:#e8a33d;--ink:#14262e;--mut:#51646b;--line:#d9e3e4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:#fbfaf7;color:var(--ink);font:400 17px/1.65 "Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--deep);color:var(--glass);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.pane{flex:none;width:30px;height:30px;border:3px solid var(--sea);border-radius:3px;background:linear-gradient(var(--sea),var(--sea)) center/3px 100% no-repeat,linear-gradient(var(--sea),var(--sea)) center/100% 3px no-repeat,var(--glass)}
+.brand b{display:block;font:400 21px/1 "DM Serif Display",Georgia,serif;color:var(--sea)}
+.brand small{display:block;font-size:12px;color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
+nav{display:none;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;border-radius:999px;background:var(--sun);color:var(--deep);border:2px solid var(--sun)}
+.btn:hover{background:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn.ghost:hover{background:#fff;color:var(--sea)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--sea);color:#fff;position:relative;overflow:hidden;padding:56px 0 64px}
+.hero::before{content:"";position:absolute;right:-60px;top:30px;width:260px;height:320px;border:10px solid rgba(207,233,236,.18);border-radius:130px 130px 6px 6px;background:linear-gradient(rgba(207,233,236,.18),rgba(207,233,236,.18)) center/10px 100% no-repeat,linear-gradient(rgba(207,233,236,.18),rgba(207,233,236,.18)) 0 55%/100% 10px no-repeat}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22px;background:repeating-linear-gradient(90deg,var(--teal) 0 40px,#1d6c78 40px 80px);opacity:.55}
+.hero .wrap{position:relative}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sun);margin-bottom:14px}
+.hero h1{font-size:clamp(38px,9vw,66px);max-width:14ch}
+.hero p{font-size:18px;color:var(--glass);max-width:36rem;margin:18px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;gap:10px;margin-top:36px;max-width:40rem}
+.facts span{display:block;border-left:3px solid var(--sun);padding-left:12px;font-size:15px;color:#e5f2f3}
+section{padding:64px 0}
+.lab{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+h2{font-size:clamp(30px,6.5vw,44px);color:var(--sea);margin-bottom:14px}
+.lead{color:var(--mut);max-width:40rem;margin-bottom:30px}
+.grid{display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--teal)}
+.card h3{font-size:24px;color:var(--sea);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px}
+.card ul{margin:10px 0 0 18px;color:var(--mut);font-size:15px}
+.finish{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.finish span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--glass);color:var(--sea);font-weight:500}
+.about{background:var(--sand)}
+.about .grid{align-items:start}
+.about p{margin-bottom:14px}
+.promise{background:var(--sea);color:#fff;border-radius:16px;padding:26px}
+.promise h3{font-size:26px;margin-bottom:10px;color:#fff}
+.promise li{list-style:none;padding:10px 0;border-top:1px solid rgba(255,255,255,.15);color:var(--glass);font-size:16px}
+.promise li:first-child{border-top:0}
+.visit .grid{gap:18px}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.box h3{font-size:22px;color:var(--sea);margin-bottom:10px}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:16px}
+.hours div:last-child{border:0}
+.box a{font-weight:700;color:var(--teal)}
+.big{font:400 28px/1.2 "DM Serif Display",Georgia,serif;color:var(--sea);text-decoration:none;display:inline-block;margin:4px 0 10px}
+.band{background:var(--deep);color:#fff;text-align:center;padding:52px 0}
+.band h2{color:#fff}
+.band p{color:var(--glass);margin:0 auto 24px;max-width:34rem}
+.band .cta{justify-content:center}
+footer{background:#071d26;color:#9fb6bc;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:760px){
+ nav{display:flex}
+ .hero{padding:90px 0 100px}
+ .hero::before{right:6%;top:50px;width:300px;height:380px}
+ .facts{grid-template-columns:repeat(3,1fr)}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .about .grid,.visit .grid{grid-template-columns:1.3fr 1fr}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body id="top">
+<div class="note">Free homepage concept for Hallmark Windows, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="pane" aria-hidden="true"></span><span><b>Hallmark Windows</b><small>Bridport, Dorset</small></span></a>
+ <nav aria-label="Main"><a href="#services">What we fit</a><a href="#about">About us</a><a href="#visit">Showroom</a></nav>
+ <a class="btn" href="tel:01308427623">01308 427623</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <span class="kick">Family run · Factory &amp; showroom in Bridport</span>
+ <h1>Windows, doors &amp; conservatories from a Bridport family firm</h1>
+ <p>Hallmark Windows supplies and installs windows, doors and conservatories for homes and offices, plus fences, gates and decking for gardens, across Devon, Dorset and Somerset.</p>
+ <div class="cta"><a class="btn" href="tel:01308427623">Call 01308 427623</a><a class="btn ghost" href="#visit">Visit the showroom</a></div>
+ <div class="facts">
+  <span>PVCu, aluminium and wood</span>
+  <span>10 year insurance backed guarantee</span>
+  <span>A rated windows fitted as standard</span>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <p class="lab">What we fit</p>
+ <h2>For your home, office and garden</h2>
+ <p class="lead">Traditional and modern frames to match the style and character of your property, from suppliers we have built partnerships with over the years.</p>
+ <div class="grid three">
+  <div class="card"><h3>Windows</h3><p>A wide range of traditional and modern frames in PVCu, aluminium and wood. We fit A rated products as standard, and can fit down to C rated if you need.</p></div>
+  <div class="card"><h3>Doors</h3><p>Inward or outward opening, left or right hung, with leaded, stained or plain glazing. Composite doors, woodgrain PVC-u in black, blue, red or green, and low aluminium thresholds for wheelchair use.</p></div>
+  <div class="card"><h3>Conservatories</h3><p>Designed to enjoy all year round, in PVCu, aluminium or wood. Heavy duty sections as standard, and we can take care of any planning permission enquiries.</p></div>
+  <div class="card"><h3>Roofs &amp; canopies</h3><ul><li>Lightweight tiled roof systems</li><li>GRP flat roofing</li><li>Door, carport and patio canopies</li></ul></div>
+  <div class="card"><h3>Gardens &amp; building</h3><ul><li>Gates, fencing and Compo-Wood decking</li><li>Fascias, guttering and soffits</li><li>Our own builders for patios, extensions and loft conversions</li></ul></div>
+  <div class="card"><h3>Repairs</h3><p>Our experienced fitters can repair your existing PVC windows and doors, even if they weren't bought from Hallmark, often for a fraction of the cost of replacing them.</p></div>
+ </div>
+ <div class="finish" aria-label="Finishes"><span>White</span><span>White Woodgrain</span><span>Rosewood</span><span>Light Oak</span><span>Irish Oak</span></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+ <div>
+  <p class="lab">About us</p>
+  <h2>A local supplier you can trust</h2>
+  <p>Hallmark Windows is a family run business with our own factory and showroom in Bridport, Dorset.</p>
+  <p>We believe that when you're choosing who supplies your doors, windows and conservatory, picking a local firm you can trust is vital. Our aim is your complete satisfaction with every installation.</p>
+  <p>Come and see the range in person at our showroom on Gore Cross Business Park, or give us a call to talk through what you have in mind.</p>
+ </div>
+ <div class="promise">
+  <h3>Our guarantee to you</h3>
+  <ul>
+   <li>All fitted windows, doors and conservatories backed by our 10 year insurance backed guarantee</li>
+   <li>Work insured by Insured Window Guarantees</li>
+   <li>Any repairs carried out by an IWG approved repairer</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+ <p class="lab">Showroom &amp; office</p>
+ <h2>Come and see us in Bridport</h2>
+ <div class="grid">
+  <div class="box">
+   <h3>Get in touch</h3>
+   <a class="big" href="tel:01308427623">01308 427623</a>
+   <p><a href="mailto:info@hallmark-windows.co.uk">info@hallmark-windows.co.uk</a></p>
+   <p style="margin-top:14px">2a Corbin Way<br>Gore Cross Business Park<br>Bridport, Dorset DT6 3UX</p>
+  </div>
+  <div class="box hours">
+   <h3>Opening times</h3>
+   <div><span>Monday – Friday</span><span>7:30am – 5pm</span></div>
+   <div><span>Saturday</span><span>7:30am – midday</span></div>
+   <div><span>Other times</span><span>By arrangement</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Planning new windows or a conservatory?</h2>
+ <p>Talk to a family firm with its own factory and showroom in Bridport.</p>
+ <div class="cta"><a class="btn" href="tel:01308427623">Call 01308 427623</a><a class="btn ghost" href="mailto:info@hallmark-windows.co.uk">Email us</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Hallmark Windows (South West) Ltd · Bridport, Dorset<br>Concept by Abdul R., web designer. Not the official website of Hallmark Windows.</div></footer>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sugar 'n' Spice Cakes – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--spice:#a3402a;--spice-d:#6e2617;--icing:#fff8f1;--cream:#f7e6d4;--pink:#f2c3c0;--mint:#bfe0d0;--ink:#33211b;--mut:#6d564c;--line:#ecd6c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--icing);color:var(--ink);font:400 17px/1.65 "Lato",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--spice);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Yeseva One",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--cream);color:var(--spice-d);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--spice);color:var(--icing)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:14px 16px}
+.brand{text-decoration:none;font-family:"Yeseva One",Georgia,serif;font-size:25px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:700}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover{opacity:1;text-decoration:underline}
+.scallop{height:16px;background:radial-gradient(circle at 12px 0,var(--spice) 11px,transparent 12px) 0 0/24px 16px repeat-x}
+.hero{padding:48px 0 64px;text-align:center;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;z-index:0}
+.hero::before{width:180px;height:180px;background:var(--pink);top:30px;left:-90px;opacity:.6}
+.hero::after{width:140px;height:140px;background:var(--mint);bottom:10px;right:-60px;opacity:.6}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--spice)}
+.hero h1{font-size:clamp(38px,9.5vw,68px);color:var(--spice-d);margin:14px auto;max-width:16ch}
+.hero p{max-width:34em;margin:0 auto;color:var(--mut)}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:700;font-size:15px}
+.btn-a{background:var(--spice);color:var(--icing);box-shadow:0 4px 0 var(--spice-d)}
+.btn-b{background:var(--icing);color:var(--spice);border:2px solid var(--spice)}
+.tiers{display:flex;flex-direction:column;align-items:center;margin:36px auto 0}
+.tiers span{display:block;height:28px;border-radius:8px 8px 4px 4px;background:var(--cream);border:2px solid var(--spice);border-bottom-width:5px}
+.tiers span:nth-child(1){width:70px;background:var(--pink)}
+.tiers span:nth-child(2){width:120px;margin-top:-2px}
+.tiers span:nth-child(3){width:170px;margin-top:-2px;background:var(--mint)}
+.tiers i{display:block;width:210px;height:8px;background:var(--spice-d);border-radius:4px;margin-top:-1px}
+section{padding:60px 0}
+.head{text-align:center;margin-bottom:28px}
+h2{font-size:clamp(30px,7vw,44px);color:var(--spice-d);margin-top:8px}
+.menu{background:var(--cream)}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.item{background:var(--icing);border-radius:18px;padding:20px;border:2px dashed var(--line)}
+.item h3{font-size:22px;color:var(--spice)}
+.item p{color:var(--mut);font-size:15px;margin-top:4px}
+.small{text-align:center;color:var(--mut);margin-top:22px;font-size:15px}
+.story{display:grid;gap:26px}
+.story p+p{margin-top:14px}
+.time{list-style:none;border-left:3px solid var(--spice);padding-left:18px}
+.time li{position:relative;padding:0 0 18px}
+.time li::before{content:"";position:absolute;left:-26px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--icing);border:3px solid var(--spice)}
+.time b{display:block;font-family:"Yeseva One",Georgia,serif;font-weight:400;color:var(--spice);font-size:20px}
+.time span{color:var(--mut);font-size:15px}
+.badge{display:inline-block;margin-top:18px;background:var(--mint);color:#1f4a37;font-weight:700;border-radius:12px;padding:10px 14px;font-size:15px}
+.visit{background:var(--spice-d);color:var(--cream)}
+.visit h2{color:var(--icing)}
+.visit .tag{color:var(--pink)}
+.cols{display:grid;gap:16px}
+.panel{background:rgba(255,248,241,.08);border:1px solid rgba(255,248,241,.2);border-radius:18px;padding:22px 20px}
+.panel h3{font-size:23px;color:var(--pink);margin-bottom:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed rgba(255,248,241,.2);font-size:15px}
+.hours li:last-child{border-bottom:0}
+.panel a{display:block;text-decoration:none;padding:5px 0;font-weight:700;overflow-wrap:anywhere}
+.panel a:hover{color:var(--pink)}
+footer{background:#4a170d;color:#e3c6b6;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1.2fr 1fr;align-items:start}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.hero{padding:72px 0 84px}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Sugar 'n' Spice Cakes, made by Abdul R. This isn't your live website.</div>
+<header><div class="bar wrap">
+<a class="brand" href="#top">Sugar 'n' Spice Cakes</a>
+<nav aria-label="Main"><a href="#cakes">Cakes</a><a href="#story">Our story</a><a href="#order">Order</a></nav>
+</div></header>
+<div class="scallop" aria-hidden="true"></div>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="tag">Brough, East Yorkshire</span>
+<h1>Bespoke celebration cakes, baked fresh</h1>
+<p>Judy has over forty years' experience of baking and decorating cakes, from small intimate gatherings to lavish wedding celebrations. The taste of your cake matters as much as the look.</p>
+<div class="ctas"><a class="btn btn-a" href="tel:01482669277">Call 01482 669277</a><a class="btn btn-b" href="#cakes">See our cakes</a></div>
+<div class="tiers" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+</div></section>
+
+<section class="menu" id="cakes"><div class="wrap">
+<div class="head"><span class="tag">Our cakes</span><h2>A cake for every celebration</h2></div>
+<div class="grid">
+<div class="item"><h3>Wedding cakes</h3><p>Decorations hand crafted from sugar, including flowers and the brides and grooms.</p></div>
+<div class="item"><h3>Celebration &amp; bespoke</h3><p>Birthdays, christenings, drip cakes, sport-themed cakes and your own ideas.</p></div>
+<div class="item"><h3>Children's cakes</h3><p>Quality, bespoke children's cakes for any event or special occasion.</p></div>
+<div class="item"><h3>Cupcakes &amp; chocolate</h3><p>Cupcakes and chocolate treats alongside the celebration cakes.</p></div>
+<div class="item"><h3>Corporate cakes</h3><p>Cakes made for businesses and company events.</p></div>
+<div class="item"><h3>Gluten free</h3><p>A range of gluten free products.</p></div>
+</div>
+<p class="small">Every cake is priced individually by size, research and time, so give Judy a call to talk through your idea.</p>
+</div></section>
+
+<section id="story"><div class="wrap story">
+<div>
+<span class="tag">Our story</span>
+<h2>From Judy's kitchen</h2>
+<p>Sugar 'n' Spice Cakes began out of Judy's wish to provide good quality cakes at a price people could afford. Having baked and decorated cakes for over twenty years, she took the plunge and started her own business in her kitchen.</p>
+<p>Word of mouth soon filled the order book, leading to shops in Cottingham and Hull and a training centre. Judy now bakes from home, as busy as ever thanks to loyal returning customers and plenty of new ones.</p>
+<span class="badge">5 star food hygiene rating</span>
+</div>
+<ul class="time">
+<li><b>February 2008</b><span>Sugar 'n' Spice is born in Judy's kitchen</span></li>
+<li><b>September 2009</b><span>First shop opens in Cottingham</span></li>
+<li><b>2010</b><span>The Sugar 'n' Spice Training Centre opens next door</span></li>
+<li><b>February 2025</b><span>Judy moves the business home to continue the journey</span></li>
+</ul>
+</div></section>
+
+<section class="visit" id="order"><div class="wrap">
+<div class="head"><span class="tag">Order</span><h2>Talk to Judy about your cake</h2></div>
+<div class="cols">
+<div class="panel"><h3>Opening hours</h3>
+<ul class="hours">
+<li><span>Monday</span><span>Closed</span></li>
+<li><span>Tuesday – Friday</span><span>9am – 4pm</span></li>
+<li><span>Saturday</span><span>9am – 1pm</span></li>
+</ul></div>
+<div class="panel"><h3>Contact</h3>
+<p>Sugar 'n' Spice Cakes Ltd, Brough, East Yorkshire</p>
+<a href="tel:01482669277">01482 669277</a>
+<a href="mailto:info@sugarnspicecakes.co.uk">info@sugarnspicecakes.co.uk</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Sugar 'n' Spice Cakes.</div></footer>
+</body>
+</html>

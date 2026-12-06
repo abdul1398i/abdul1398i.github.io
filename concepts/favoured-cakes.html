@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Favoured Cakes – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#16120f;--noir-2:#231c17;--gold:#d4a84b;--gold-l:#efd9a4;--ivory:#fbf7ef;--emer:#1f5c4a;--ink:#1d1814;--mut:#6a6055;--line:#e8dfcd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 17px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--gold-l);color:var(--noir);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--noir);color:var(--ivory);border-bottom:1px solid rgba(212,168,75,.35)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:16px}
+.brand{text-decoration:none;font-family:"Bodoni Moda",Didot,Georgia,serif;font-size:24px;letter-spacing:.12em;text-transform:uppercase}
+.brand span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.8}
+nav a:hover{opacity:1;color:var(--gold)}
+.hero{background:var(--noir);color:var(--ivory);padding:56px 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(212,168,75,.06) 22px 23px)}
+.hero .wrap{position:relative}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(40px,10vw,76px);margin:16px 0;max-width:13ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+.hero p{max-width:34em;color:#d8cfc2}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.btn{display:inline-block;text-decoration:none;padding:14px 24px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.btn-gold{background:var(--gold);color:var(--noir)}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold)}
+.stand{margin-top:48px;display:flex;justify-content:center;align-items:flex-end;gap:0;height:120px}
+.stand div{background:linear-gradient(180deg,var(--ivory),#e9dfcc);border-top:4px solid var(--gold)}
+.stand .t1{width:60px;height:40px}
+.stand .t2{width:100px;height:70px}
+.stand .t3{width:140px;height:100px}
+.stand .t2,.stand .t3{margin-left:-1px}
+.base{height:10px;background:var(--gold)}
+section{padding:68px 0}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--emer);font-weight:700}
+h2{font-size:clamp(32px,7vw,50px);margin:8px 0 14px}
+.lead{color:var(--mut);max-width:38em}
+.grid{display:grid;gap:16px;margin-top:30px;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid var(--line);padding:24px 20px}
+.card h3{font-size:24px}
+.card .from{display:block;margin:6px 0 8px;font-weight:700;color:var(--emer);font-size:15px}
+.card p{color:var(--mut);font-size:15px}
+.fine{color:var(--mut);font-size:14px;margin-top:18px;max-width:46em}
+.story{background:var(--emer);color:#e6efe9}
+.story h2{color:#fff}
+.story .kicker{color:var(--gold-l)}
+.story-in{display:grid;gap:28px}
+.story p+p{margin-top:14px}
+.pull{font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-size:clamp(24px,5.5vw,34px);line-height:1.25;color:var(--gold-l);border-top:1px solid rgba(239,217,164,.4);border-bottom:1px solid rgba(239,217,164,.4);padding:20px 0}
+.pull small{display:block;font-family:"Manrope",sans-serif;font-style:normal;font-size:14px;color:#c4d6cc;margin-top:10px}
+.info{display:grid;gap:16px;margin-top:26px}
+.box{border:1px solid var(--line);background:#fff;padding:22px 20px}
+.box h3{font-size:22px;margin-bottom:10px}
+.box p{color:var(--mut);font-size:15px}
+.box p+p{margin-top:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours li:last-child{border-bottom:0}
+.box a{display:block;text-decoration:none;font-weight:700;padding:5px 0;overflow-wrap:anywhere}
+.box a:hover{color:var(--emer)}
+footer{background:var(--noir);color:#a89d8f;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:repeat(3,1fr)}.story-in{grid-template-columns:1.3fr 1fr;align-items:center}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.hero{padding-top:90px}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Favoured Cakes, made by Abdul R. This isn't your live website.</div>
+<header><div class="bar wrap">
+<a class="brand" href="#top">Favoured <span>Cakes</span></a>
+<nav aria-label="Main"><a href="#cakes">Cakes</a><a href="#story">Story</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Sidcup · Kent · London · Essex</span>
+<h1>Bespoke cakes with the <em>wow factor</em></h1>
+<p>Delicious, bespoke celebration cakes and luxury wedding cakes, handcrafted in Sidcup. Celebration cakes for Kent, London and Essex, and wedding cakes UK wide.</p>
+<div class="ctas"><a class="btn btn-gold" href="mailto:info@favouredcakes.co.uk">Enquire</a><a class="btn btn-ghost" href="tel:07932600470">07932 600 470</a></div>
+<div class="stand" aria-hidden="true"><div class="t3"></div><div class="t2"></div><div class="t1"></div></div>
+<div class="base" aria-hidden="true"></div>
+</div></section>
+
+<section id="cakes"><div class="wrap">
+<span class="kicker">Cakes &amp; prices</span>
+<h2>Made for your celebration</h2>
+<p class="lead">Every cake is handcrafted using only the finest ingredients, so it tastes as good as it looks. Prices below are starting prices.</p>
+<div class="grid">
+<div class="card"><h3>Wedding cakes</h3><span class="from">Delivered UK wide</span><p>Bespoke wedding cakes, from classic white weddings to vibrant traditional ceremonies.</p></div>
+<div class="card"><h3>African traditional weddings</h3><span class="from">A specialist passion</span><p>Cakes for Nigerian and African weddings that reflect heritage, elegance and grandeur.</p></div>
+<div class="card"><h3>Celebration cakes</h3><span class="from">Buttercream from £38</span><p>Birthdays, anniversaries, baby showers and milestones, in buttercream, ganache or fondant.</p></div>
+<div class="card"><h3>Number &amp; letter cakes</h3><span class="from">From £75</span><p>Single digits or letters from £75, doubles from £140.</p></div>
+<div class="card"><h3>Novelty &amp; carved cakes</h3><span class="from">From £120</span><p>3D, shaped and sculpted designs: characters, vehicles, handbags, animals and more.</p></div>
+<div class="card"><h3>Cupcakes &amp; cookies</h3><span class="from">Cupcakes from £36 a dozen</span><p>Buttercream swirl, decorated or novelty cupcakes, and 4″ cookies from £5 each.</p></div>
+</div>
+<p class="fine">Final prices depend on design, size and flavours. Corporate cakes also available. Please get in touch for a quote.</p>
+</div></section>
+
+<section class="story" id="story"><div class="wrap story-in">
+<div>
+<span class="kicker">The Favoured Cakes story</span>
+<h2>It began on maternity leave</h2>
+<p>Sewa's passion for baking began in 2009, in her kitchen while on maternity leave with her first child. At the time she had a career in marketing, but day in and day out she experimented with recipes and flavours to find the best tasting cake.</p>
+<p>Cupcakes for friends, family and church followed, then larger, more intricate cakes. Word spread, and by the end of 2011 demand had grown so much that Sewa left her corporate career to focus on her customers. Favoured Cakes was born.</p>
+</div>
+<p class="pull">“All I wanted to do was make cupcakes!”<small>Sewa Soremi, Favoured Cakes</small></p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<span class="kicker">Order &amp; contact</span>
+<h2>Let's talk about your cake</h2>
+<div class="info">
+<div class="box"><h3>Studio hours</h3>
+<ul class="hours">
+<li><span>Monday – Friday</span><span>10am – 6pm</span></li>
+<li><span>Saturday</span><span>10am – 2pm</span></li>
+</ul></div>
+<div class="box"><h3>Collection &amp; delivery</h3>
+<p>Collect from the home cake studio in Sidcup; the address is given when you order.</p>
+<p>Same-day courier delivery, charged by postcode. Some cupcakes can be posted across the UK.</p></div>
+<div class="box"><h3>Get in touch</h3>
+<a href="tel:07932600470">07932 600 470</a>
+<a href="mailto:info@favouredcakes.co.uk">info@favouredcakes.co.uk</a>
+<p>Instagram: @favouredcakes</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Favoured Cakes.</div></footer>
+</body>
+</html>

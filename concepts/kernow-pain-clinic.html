@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kernow Pain Clinic – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0f4c5c;--sea-d:#0a3440;--surf:#2a8c8c;--foam:#e4f1ef;--granite:#5b6670;--granite-l:#eceeef;--sand:#e9b949;--white:#fff;--bg:#f6f8f8;--ink:#14232a;--mut:#56646b;--line:#d8e0e2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sand);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#cfe0e3;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:11px;min-width:0}
+.mark{width:38px;height:38px;flex:none;border-radius:8px;background:var(--sea);position:relative;overflow:hidden}
+.mark::before{content:"";position:absolute;left:-6px;right:-6px;bottom:-14px;height:28px;border-radius:50%;background:var(--surf)}
+.mark::after{content:"";position:absolute;left:9px;top:8px;width:20px;height:6px;background:var(--sand);border-radius:2px;box-shadow:0 0 0 0 var(--sand)}
+.brand b{display:block;font-size:19px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--sea)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:6px;background:var(--sand);color:var(--ink);border:2px solid var(--sand)}
+.btn:hover{background:#f2cb6a;border-color:#f2cb6a}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn.out:hover{border-color:#fff}
+.bar .btn{padding:10px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--sea);color:#fff;padding:50px 0 90px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;left:-10%;right:-10%;border-radius:50% 50% 0 0}
+.hero::before{bottom:-40px;height:90px;background:var(--surf);opacity:.55}
+.hero::after{bottom:-60px;height:90px;background:var(--bg)}
+.hero .wrap{position:relative;z-index:1}
+.k1{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sand)}
+.hero h1{font-size:clamp(38px,9.5vw,70px);margin:14px 0 18px;max-width:800px}
+.hero h1 i{font-family:"Source Serif 4",Georgia,serif;font-weight:500;letter-spacing:0;color:var(--sand)}
+.hero p{font-size:18px;color:#d3e6e8;max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:38px;max-width:620px}
+.stats div{border-left:3px solid var(--sand);padding:4px 0 4px 14px}
+.stats b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.stats span{font-size:14px;color:#c0d9dc}
+section{padding:64px 0}
+.sh{max-width:660px;margin-bottom:32px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--surf)}
+.sh h2{font-size:clamp(30px,6.5vw,46px);margin:8px 0 12px;color:var(--sea-d)}
+.sh p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.s{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px 22px;display:flex;flex-direction:column;gap:8px}
+.s .lbl{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--granite)}
+.s h3{font-size:23px;color:var(--sea-d)}
+.s p{color:var(--mut);font-size:16px}
+.s.lead{background:var(--sea-d);border-color:var(--sea-d);color:#fff}
+.s.lead h3{color:#fff}
+.s.lead .lbl{color:var(--sand)}
+.s.lead p{color:#c7dde0}
+.conds{margin-top:22px;background:var(--foam);border-radius:10px;padding:20px 22px}
+.conds h3{font-size:16px;color:var(--sea-d);margin-bottom:10px}
+.conds ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.conds li{background:var(--white);border-radius:4px;padding:6px 12px;font-size:14px;color:var(--sea-d)}
+.story{background:var(--granite-l)}
+.story .grid{display:grid;gap:32px}
+.story p{color:var(--mut);margin-bottom:14px}
+.story blockquote{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:clamp(22px,5.5vw,30px);line-height:1.35;color:var(--sea-d);border-left:4px solid var(--sand);padding-left:18px;margin:6px 0 22px}
+.people{display:grid;gap:14px}
+.p{background:var(--white);border-radius:10px;padding:22px;border:1px solid var(--line)}
+.p .av{width:46px;height:46px;border-radius:50%;background:var(--sea);color:var(--sand);display:grid;place-items:center;font-weight:800;font-size:18px;margin-bottom:12px}
+.p h3{font-size:20px;color:var(--sea-d)}
+.p small{display:block;font-size:13px;color:var(--surf);font-weight:700;margin:2px 0 8px}
+.p p{font-size:15px;color:var(--mut);margin:0}
+.ways{list-style:none;display:grid;gap:12px;margin-top:8px}
+.ways li{padding-left:30px;position:relative;color:var(--ink)}
+.ways li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;border:3px solid var(--surf)}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px 22px}
+.card h3{font-size:19px;color:var(--sea-d);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font-size:28px;font-weight:800;color:var(--sea);text-decoration:none;letter-spacing:-.01em}
+.card a.mail{font-weight:700;color:var(--sea);overflow-wrap:anywhere}
+.price{font-size:40px;font-weight:800;color:var(--sea-d);line-height:1}
+.price span{font-size:16px;font-weight:500;color:var(--mut)}
+.card.call{background:var(--sea);border-color:var(--sea)}
+.card.call h3,.card.call a.big{color:#fff}
+.card.call p{color:#c7dde0}
+footer{background:var(--sea-d);color:#a9c4c8;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-size:18px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:84px 0 120px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.story .grid{grid-template-columns:1.3fr 1fr}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Kernow Pain Clinic, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Kernow Pain Clinic</b><small>Coinagehall Street, Helston</small></span></a>
+<nav aria-label="Main"><a href="#treatments">Treatments</a><a href="#story">Our story</a><a href="#visit">Appointments</a></nav>
+<a class="btn" href="tel:01326563022">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="k1">Osteopathy &amp; acupuncture · Helston, Cornwall</p>
+<h1>A patient-centred osteopathy clinic, <i>in Helston since 1990</i></h1>
+<p>Kernow Pain Clinic offers osteopathy and acupuncture from Coinagehall Street, with two registered osteopaths. We'll tell you straight away if we can't help, and try to find you the treatment that suits.</p>
+<div class="cta"><a class="btn" href="tel:01326563022">Call 01326 563022</a><a class="btn out" href="#treatments">Our treatments</a></div>
+<div class="stats">
+<div><b>1990</b><span>opened in Helston</span></div>
+<div><b>~22,000</b><span>patients registered</span></div>
+<div><b>2</b><span>registered osteopaths</span></div>
+</div>
+</div>
+</section>
+
+<section id="treatments">
+<div class="wrap">
+<div class="sh"><p class="k">Treatments</p><h2>What we offer</h2><p>A detailed case history and examination helps us decide whether our treatment will suit you, or whether a referral for further tests is needed.</p></div>
+<div class="svc">
+<div class="s lead"><span class="lbl">Osteopathy</span><h3>Hands-on treatment</h3><p>Soft tissue massage, articulation and manipulation, with a treatment style picked to suit each patient. Most patients need only 2–3 appointments; some come in for maintenance of chronic conditions.</p></div>
+<div class="s"><span class="lbl">Acupuncture</span><h3>Dry needling</h3><p>Duncan uses acupuncture techniques for pain relief, based on western orthodox principles rather than Chinese or Japanese methods.</p></div>
+<div class="s"><span class="lbl">Advice</span><h3>Lifestyle &amp; exercise</h3><p>Advice is a key part of what we do, on lifestyle, exercise and more. We can also contact your GP and employer on your behalf if we feel it helps.</p></div>
+<div class="s"><span class="lbl">Referrals</span><h3>Chiropractic &amp; chiropody</h3><p>We cross-refer with chiropractor John Tillyard in Hayle, and share our premises with the Helston Chiropody &amp; Podiatry Practice (01326 564671).</p></div>
+</div>
+<div class="conds">
+<h3>Conditions seen in the practice include</h3>
+<ul><li>Sciatica</li><li>Muscle strain</li><li>Vertebral disc injuries</li><li>Spondylosis</li><li>Headaches</li><li>Repetitive strain injuries</li><li>Sports injuries</li><li>Wear and tear</li><li>Musculo-skeletal pain in pregnancy</li></ul>
+</div>
+</div>
+</section>
+
+<section class="story" id="story">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Our story</p><h2>From one patient to around 22,000</h2></div>
+<blockquote>“We are here for you, not the other way round.”</blockquote>
+<p>Duncan Scobie opened Kernow Pain Clinic in the small market town of Helston in 1990. He started from scratch, with just one patient in his first week, and sat in the practice 40–50 hours a week whether patients came or not.</p>
+<p>Duncan grew up in West Cornwall, studied at the British School of Osteopathy in London, and came back to Cornwall as soon as he could. The practice has since grown to around 22,000 registered patients.</p>
+<ul class="ways">
+<li>If we can't help you, we'll tell you as soon as it's apparent.</li>
+<li>If you feel worse, we want to know, so we can help.</li>
+<li>We'll try to find you the most suitable treatment if ours isn't right for your condition.</li>
+</ul>
+</div>
+<div class="people">
+<div class="p"><span class="av" aria-hidden="true">DS</span><h3>Duncan Scobie</h3><small>DO · Registered osteopath, clinic principal</small><p>Trained in acupuncture alongside his osteopathy. Grew up surfing and playing rugby for Penzance &amp; Newlyn Pirates.</p></div>
+<div class="p"><span class="av" aria-hidden="true">BH</span><h3>Bethany Hain</h3><small>Osteopath</small><p>Grew up in Cornwall and went to school in Mullion. Studied osteopathy at Oxford Brookes, then practised in Glasgow before coming home.</p></div>
+</div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">Appointments</p><h2>Booking &amp; finding us</h2><p>Open Monday to Friday, with several 7.30am starts and late evenings each week to fit around busy lives.</p></div>
+<div class="grid">
+<div class="card call"><h3>Book by phone</h3><a class="big" href="tel:01326563022">01326 563022</a><p>Always ring to make, change or cancel an appointment. Reception is staffed by Helen, 9am–12.30pm, Monday to Friday.</p></div>
+<div class="card"><h3>Osteopathic treatment</h3><p class="price">£50 <span>/ 45-minute appointment</span></p><p style="margin-top:10px">Pay by cash, card or BACS. Please give 24 hours' notice to cancel, or a charge may apply.</p></div>
+<div class="card"><h3>Find us</h3><p>The Kernow Pain Clinic<br>10 Coinagehall Street<br>Helston, Cornwall TR13 8EB</p><p><a class="mail" href="mailto:enquiries@kernowpainclinic.co.uk">enquiries@kernowpainclinic.co.uk</a></p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Kernow Pain Clinic</b>10 Coinagehall Street, Helston TR13 8EB.<br>Concept by Abdul R., web designer. Not the official website of Kernow Pain Clinic.</div></footer>
+</body>
+</html>

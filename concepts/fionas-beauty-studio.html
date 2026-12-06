@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fiona's Beauty Studio – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#6f8a76;--sage-d:#3d5243;--mist:#e7eee8;--sand:#f6f1ea;--clay:#c98f6b;--ink:#25302a;--mut:#5d6b62;--line:#d5dfd7;--white:#fdfcf9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font:400 17px/1.65 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Marcellus",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.12}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--sage-d);color:var(--mist);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:16px}
+.brand{text-decoration:none;font-family:"Marcellus",Georgia,serif;font-size:24px;color:var(--sage-d)}
+.brand small{display:block;font-family:"Nunito Sans",sans-serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--clay)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600;color:var(--mut)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--sage-d)}
+.hero{position:relative;overflow:hidden;padding:56px 0 64px;background:var(--mist)}
+.hero::before{content:"";position:absolute;top:-80px;right:-90px;width:300px;height:300px;border-radius:60% 40% 55% 45%;background:#cfdcd2}
+.hero::after{content:"";position:absolute;bottom:-70px;left:-60px;width:200px;height:200px;border-radius:45% 55% 40% 60%;background:#f0dccd}
+.hero .wrap{position:relative;z-index:1}
+.pill{display:inline-block;background:var(--white);color:var(--sage-d);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;letter-spacing:.06em}
+.hero h1{font-size:clamp(38px,9.5vw,66px);color:var(--sage-d);margin:18px 0 14px;max-width:15ch}
+.hero p{max-width:32em;color:var(--mut)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px}
+.btn-main{background:var(--sage-d);color:var(--white)}
+.btn-soft{background:var(--white);color:var(--sage-d);border:1px solid var(--line)}
+section{padding:64px 0}
+.label{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);font-weight:700}
+h2{font-size:clamp(30px,7vw,44px);color:var(--sage-d);margin:8px 0 14px}
+.intro{color:var(--mut);max-width:36em}
+.list{list-style:none;margin-top:26px;display:grid;gap:12px;grid-template-columns:1fr}
+.list li{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-family:"Marcellus",Georgia,serif;font-size:21px;color:var(--sage-d)}
+.list li::before{content:"";flex:0 0 12px;height:12px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 5px var(--mist)}
+.guinot{background:var(--sage-d);color:var(--mist)}
+.guinot h2{color:var(--white)}
+.guinot .label{color:#f0c7a8}
+.guinot p{max-width:38em}
+.guinot p+p{margin-top:14px}
+.leaf{display:inline-block;width:44px;height:44px;border-radius:0 50% 0 50%;background:var(--sage);margin-bottom:18px}
+.visit .cards{display:grid;gap:16px;margin-top:24px}
+.box{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 20px}
+.box h3{font-size:24px;color:var(--sage-d);margin-bottom:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--mist);font-size:15px}
+.hours li:last-child{border-bottom:0}
+.late{color:var(--clay);font-weight:700}
+.off{color:#98a39c}
+.box a{display:block;text-decoration:none;padding:5px 0;font-weight:600;color:var(--sage-d);overflow-wrap:anywhere}
+.box a:hover{color:var(--clay)}
+address{font-style:normal;margin-bottom:10px}
+footer{background:#2c3b31;color:#bccbc0;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:700px){.list{grid-template-columns:repeat(2,1fr)}.visit .cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.list{grid-template-columns:repeat(3,1fr)}.hero{padding:90px 0 100px}.hero::before{width:460px;height:460px}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Fiona's Beauty Studio, made by Abdul R. This isn't your live website.</div>
+<header><div class="bar wrap">
+<a class="brand" href="#top">Fiona's <small>Beauty Studio</small></a>
+<nav aria-label="Main"><a href="#treatments">Treatments</a><a href="#guinot">Guinot</a><a href="#visit">Visit</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="pill">Furtherwick Road · Canvey Island</span>
+<h1>Beauty treatments on Canvey Island</h1>
+<p>Facials, eye treatments, hair removal, body treatments, semi-permanent make-up and pamper packages, with late opening on Wednesdays and Thursdays.</p>
+<div class="ctas"><a class="btn btn-main" href="tel:01268681884">Call 01268 681884</a><a class="btn btn-soft" href="#treatments">View treatments</a></div>
+</div></section>
+
+<section id="treatments"><div class="wrap">
+<span class="label">Treatments</span>
+<h2>What we offer</h2>
+<p class="intro">Our highly trained therapists aim not simply to meet your needs, but to exceed them.</p>
+<ul class="list">
+<li>Facial treatments</li>
+<li>Eye treatments</li>
+<li>Hand &amp; foot treatments</li>
+<li>Hair removal</li>
+<li>Body treatments</li>
+<li>Semi-permanent make-up</li>
+<li>Pamper packages</li>
+<li>Gift vouchers</li>
+</ul>
+</div></section>
+
+<section class="guinot" id="guinot"><div class="wrap">
+<span class="leaf" aria-hidden="true"></span>
+<span class="label">About the studio</span>
+<h2>A Guinot salon</h2>
+<p>Fiona's Beauty Studio uses Guinot, a range found in top salons, day spas and cruise liners around the world, and used only by Guinot-trained therapists.</p>
+<p>You'll find us at 78 Furtherwick Road, Canvey Island.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<span class="label">Visit</span>
+<h2>Opening hours &amp; contact</h2>
+<div class="cards">
+<div class="box"><h3>Opening hours</h3>
+<ul class="hours">
+<li class="off"><span>Monday</span><span>Closed</span></li>
+<li><span>Tuesday</span><span>9am – 5pm</span></li>
+<li><span>Wednesday</span><span class="late">9am – 9pm</span></li>
+<li><span>Thursday</span><span class="late">9am – 9pm</span></li>
+<li><span>Friday</span><span>9am – 5pm</span></li>
+<li><span>Saturday</span><span>9am – 5pm</span></li>
+<li class="off"><span>Sunday</span><span>Closed</span></li>
+</ul></div>
+<div class="box"><h3>Find us</h3>
+<address>78 Furtherwick Road<br>Canvey Island<br>Essex SS8 7AJ</address>
+<a href="tel:01268681884">01268 681884</a>
+<a href="mailto:contact@fionasbeautystudio.co.uk">contact@fionasbeautystudio.co.uk</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Fiona's Beauty Studio.</div></footer>
+</body>
+</html>

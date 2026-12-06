@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cooks Carriages – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#4a1420;--wine2:#6b1f2e;--gold:#c9a24a;--gold-l:#ecd9a6;--cream:#faf5ea;--paper:#fffdf7;--ink:#2a1a1c;--mut:#6d5a55;--line:#e6dcc6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Josefin Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:#1d0a0f;color:var(--gold-l);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--wine);color:var(--cream);border-bottom:3px double var(--gold)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.wheel{width:40px;height:40px;flex:none;border-radius:50%;border:3px solid var(--gold);background:repeating-conic-gradient(var(--gold) 0 6deg,transparent 6deg 45deg);position:relative}
+.wheel::after{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--gold)}
+.brand b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;line-height:1;letter-spacing:.02em}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-l);margin-top:4px}
+nav{display:none;gap:26px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--gold-l)}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:15px 24px;background:var(--gold);color:var(--wine);border:2px solid var(--gold)}
+.btn:hover{background:var(--gold-l);border-color:var(--gold-l)}
+.btn.out{background:transparent;color:var(--cream);border-color:var(--gold)}
+.btn.out:hover{background:rgba(201,162,74,.15)}
+.bar .btn{padding:10px 14px;font-size:12px;white-space:nowrap}
+.hero{background:radial-gradient(circle at 85% 10%,rgba(201,162,74,.22),transparent 45%),linear-gradient(160deg,var(--wine2),var(--wine) 70%);color:var(--cream);padding:52px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-90px;width:260px;height:260px;border-radius:50%;border:10px solid rgba(201,162,74,.25);background:repeating-conic-gradient(rgba(201,162,74,.25) 0 3deg,transparent 3deg 30deg)}
+.hero .wrap{position:relative;z-index:1}
+.kick{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(40px,10vw,76px);margin:14px 0 18px;max-width:760px}
+.hero h1 i{color:var(--gold);font-weight:500}
+.hero p{max-width:580px;font-size:18px;color:#f1e6dd}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(201,162,74,.35);margin-top:40px;max-width:640px;border:1px solid rgba(201,162,74,.35)}
+.facts div{background:var(--wine);padding:16px 14px}
+.facts b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;color:var(--gold);line-height:1}
+.facts span{font-size:13px;color:#e9dccf}
+section{padding:64px 0}
+.sh{max-width:660px;margin-bottom:34px}
+.sh .k{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--wine2);font-weight:700}
+.sh h2{font-size:clamp(32px,7vw,50px);margin:8px 0 12px;color:var(--wine)}
+.sh p{color:var(--mut)}
+.orn{display:block;width:90px;height:10px;margin:10px 0 0;background:radial-gradient(circle,var(--gold) 0 4px,transparent 5px) center/18px 10px repeat-x}
+.svc{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.s{background:var(--paper);border:1px solid var(--line);padding:26px 22px;position:relative}
+.s::before{content:"";position:absolute;inset:6px;border:1px solid var(--gold-l);pointer-events:none}
+.s h3{font-size:27px;color:var(--wine);margin-bottom:8px}
+.s p{color:var(--mut);font-size:16px}
+.fleet{background:var(--wine);color:var(--cream)}
+.fleet .sh h2{color:var(--cream)}
+.fleet .sh .k{color:var(--gold)}
+.fleet .sh p{color:#e9dccf}
+.list{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid rgba(201,162,74,.4)}
+.list li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(201,162,74,.4)}
+.list b{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:600}
+.list li>span:last-child{font-size:13px;color:var(--gold);letter-spacing:.08em;text-align:right;flex:none}
+.list small{display:block;font-size:14px;color:#e2d3c6;margin-top:2px}
+.about .grid{display:grid;gap:30px}
+.about p{color:var(--mut);margin-bottom:14px}
+.quote{background:var(--paper);border-left:4px solid var(--gold);padding:24px 22px}
+.quote ul{list-style:none;display:grid;gap:12px}
+.quote li{padding-left:24px;position:relative;font-size:16px}
+.quote li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.book{background:var(--gold-l)}
+.book .grid{display:grid;gap:24px}
+.card{background:var(--paper);padding:26px 22px;border:1px solid var(--line)}
+.card h3{font-size:26px;color:var(--wine);margin-bottom:10px}
+.card p{color:var(--mut);margin-bottom:10px}
+.card a.big{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:32px;font-weight:700;color:var(--wine);text-decoration:none}
+.card a.mail{font-weight:600;color:var(--wine2);overflow-wrap:anywhere}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;padding-left:48px;position:relative;color:var(--ink)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--wine);color:var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;font-weight:700}
+footer{background:#1d0a0f;color:#c9b8a8;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:var(--gold-l);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.svc{grid-template-columns:repeat(3,minmax(0,1fr))}
+.list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.about .grid,.book .grid{grid-template-columns:1.2fr 1fr;align-items:start}
+.hero{padding:86px 0 96px}
+.hero::after{width:420px;height:420px;right:-120px;bottom:-140px}
+}
+.t{min-width:0;flex:1 1 auto}.t small{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Cooks Carriages, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="wheel" aria-hidden="true"></span><span><b>Cooks Carriages</b><small>Hockley · Essex</small></span></a>
+<nav aria-label="Main"><a href="#occasions">Occasions</a><a href="#carriages">Carriages</a><a href="#about">About</a><a href="#book">Book</a></nav>
+<a class="btn" href="tel:01702230203">Call Nick</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="kick">Horse-drawn carriage hire · Hockley, Essex</p>
+<h1>Arrive the way they did in the <i>Victorian age</i></h1>
+<p>Horse-drawn carriages for weddings, Asian weddings, proms, funerals and corporate days out, across Essex, London and the South East. Mainly Victorian originals, all with hoods that go up in an instant if the weather turns.</p>
+<div class="cta"><a class="btn" href="tel:01702230203">Call 01702 230203</a><a class="btn out" href="#carriages">See the carriages</a></div>
+<div class="facts">
+<div><b>1888</b><span>Hansom Cab</span></div>
+<div><b>1903</b><span>Lawton Landau</span></div>
+<div><b>12</b><span>seats on the Park Drag</span></div>
+<div><b>5–7</b><span>minutes to the mile</span></div>
+</div>
+</div>
+</section>
+
+<section id="occasions">
+<div class="wrap">
+<div class="sh"><p class="k">What we do</p><h2>A carriage for every occasion</h2><span class="orn" aria-hidden="true"></span></div>
+<div class="svc">
+<div class="s"><h3>Weddings</h3><p>We arrive at the pick-up address an hour before leaving, so there's time for photos as the bride steps in. We wait through the ceremony, then take the bride and groom on to their reception.</p></div>
+<div class="s"><h3>Proms</h3><p>The Wagonette Break seats eight, and the fee can be split eight ways, which makes it a very reasonable way to arrive.</p></div>
+<div class="s"><h3>Funerals</h3><p>Nine black hearses and two white, six of them originals, drawn by a pair or a team of four or six horses. Used by many funeral directors in Essex, London and the South East.</p></div>
+<div class="s"><h3>Corporate days out</h3><p>The Park Drag seats twelve, the way the Victorian upper class travelled.</p></div>
+<div class="s"><h3>Birthdays &amp; anniversaries</h3><p>The same carriages, horses and coachmen, for any celebration worth arriving in style for.</p></div>
+<div class="s"><h3>Film &amp; television</h3><p>Our staff, horses and carriages have appeared in EastEnders, The Only Way is Essex, Capital 24 and more.</p></div>
+</div>
+</div>
+</section>
+
+<section class="fleet" id="carriages">
+<div class="wrap">
+<div class="sh"><p class="k">The collection</p><h2>Carriages for hire</h2><p>All kept in perfect condition. Choose black or grey horses with any carriage.</p></div>
+<ul class="list">
+<li><span class="t"><b>Lawton Landau</b><small>Black and ivory</small></span><span>1903</span></li>
+<li><span class="t"><b>Thrupp &amp; Mapperley Landau</b><small>Burgundy</small></span><span>1896</span></li>
+<li><span class="t"><b>Hooper Landau</b><small>Blue and black</small></span><span>1895</span></li>
+<li><span class="t"><b>Sovereign Marston Coach</b><small>Closed, with glass windows</small></span><span>1889</span></li>
+<li><span class="t"><b>Hansom Cab</b><small>One of the last working horse-drawn taxis in London</small></span><span>1888</span></li>
+<li><span class="t"><b>Cinderella Coach</b><small>Closed, with glass windows</small></span><span>Coach</span></li>
+<li><span class="t"><b>Gold Coach</b><small>As far as we know, the only one of its kind in the country</small></span><span>Coach</span></li>
+<li><span class="t"><b>Park Drag</b><small>Seats 12</small></span><span>Groups</span></li>
+<li><span class="t"><b>Wagonette Break</b><small>Seats 8</small></span><span>Proms</span></li>
+<li><span class="t"><b>Victoria Carriage</b><small>Can be pulled by a single horse</small></span><span>Carriage</span></li>
+<li><span class="t"><b>White Glass Landau</b><small>Plus white and ivory landaus</small></span><span>Landau</span></li>
+<li><span class="t"><b>Pink Coach</b><small>With Gelderlanders</small></span><span>Coach</span></li>
+</ul>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">About us</p><h2>Carriage horses, not carthorses</h2><span class="orn" aria-hidden="true"></span></div>
+<p>Cooks Carriages is run by Nick Cook from Sheepcotes Farm in Hockley, with the largest range of quality horses and carriages for hire in Essex.</p>
+<p>Our coachmen are fully qualified and have worked with royalty, having worked for the Royal Mews. Our horses are stunning black Friesian stallions and quality Gelderlanders, many of them bred at home.</p>
+<p>Our standards are high and hard to beat, and our staff, horses and carriages are always traditionally turned out.</p>
+</div>
+<div class="quote">
+<ul>
+<li>Mainly Victorian original carriages</li>
+<li>Double hoods that close fully in wet and windy weather</li>
+<li>Pulled by a pair or a team of four</li>
+<li>Black or grey horses with any carriage</li>
+<li>Covering anywhere in the South East of England</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="book" id="book">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Booking</p><h2>How to book</h2></div>
+<ol class="steps">
+<li>Choose your carriage, and black or grey horses.</li>
+<li>Ring Nick to check the date. Bookings are first come, first served.</li>
+<li>Nick will give you the price and deposit over the phone and send the booking form.</li>
+</ol>
+</div>
+<div class="card">
+<h3>Talk to Nick</h3>
+<p>Prices and deposits are given by phone.</p>
+<a class="big" href="tel:01702230203">01702 230203</a>
+<p style="margin-top:10px"><a class="mail" href="mailto:nick@cookscarriages.co.uk">nick@cookscarriages.co.uk</a></p>
+<p>We try to reply to all enquiry emails within 24 hours. If we haven't, please give us a call.</p>
+<p><strong>Sheepcotes Farm, Lower Road,<br>Hockley, Essex SS5 6AN</strong></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Cooks Carriages</b>Horse-drawn carriage hire, Hockley, Essex.<br>Concept by Abdul R., web designer. Not the official website of Cooks Carriages.</div></footer>
+</body>
+</html>

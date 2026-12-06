@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CJC Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,700;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--walnut:#3b2618;--bark:#59391f;--oak:#c08a4f;--shav:#ecd9bb;--paper:#faf5ec;--forest:#2f4a3a;--ink:#2a1d14;--mut:#6d5a4a;--line:#e2d3bb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+h1,h2,h3{font-family:"Zilla Slab",Rockwell,Georgia,serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--shav);color:var(--walnut);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--walnut);color:var(--shav)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.mono{flex:none;width:40px;height:40px;border:2px solid var(--oak);display:grid;place-items:center;font:700 15px/1 "Zilla Slab",serif;color:var(--oak);letter-spacing:.04em}
+.brand b{display:block;font:700 20px/1 "Zilla Slab",serif;color:#fff}
+.brand small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--oak)}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--oak)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;background:var(--oak);color:var(--walnut);border:2px solid var(--oak);border-radius:3px}
+.btn:hover{background:var(--shav);border-color:var(--shav)}
+.btn.line{background:transparent;color:var(--shav);border-color:var(--shav)}
+.btn.line:hover{background:var(--shav);color:var(--walnut)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--bark);color:#fff;padding:60px 0 70px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(ellipse at 110% 50%,transparent 0 22px,rgba(236,217,187,.07) 22px 24px);pointer-events:none}
+.hero .wrap{position:relative}
+.since{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--shav)}
+.since::before{content:"";width:28px;height:2px;background:var(--oak)}
+.hero h1{font-size:clamp(38px,9.5vw,70px);margin:16px 0 18px;max-width:15ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--oak)}
+.hero p{font-size:18px;color:var(--shav);max-width:36rem;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.ruler{margin-top:44px;height:16px;max-width:520px;background:repeating-linear-gradient(90deg,var(--oak) 0 2px,transparent 2px 13px),var(--walnut);border-top:3px solid var(--oak);opacity:.8}
+section{padding:66px 0}
+.tag{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bark);margin-bottom:8px}
+h2{font-size:clamp(30px,6.5vw,46px);color:var(--walnut);margin-bottom:14px}
+.lead{color:var(--mut);max-width:40rem;margin-bottom:32px}
+.grid{display:grid;gap:18px}
+.svc{background:#fff;border:1px solid var(--line);padding:24px 22px 22px;border-top:6px solid var(--oak)}
+.svc:nth-child(2){border-top-color:var(--forest)}
+.svc:nth-child(3){border-top-color:var(--bark)}
+.svc:nth-child(4){border-top-color:var(--walnut)}
+.svc h3{font-size:24px;color:var(--walnut);margin-bottom:8px}
+.svc p{color:var(--mut);font-size:16px}
+.list{background:var(--walnut);color:var(--shav)}
+.list h2{color:#fff}
+.list .lead{color:var(--shav)}
+.chips{display:grid;gap:10px}
+.chips li{list-style:none;padding:12px 16px;border:1px solid rgba(236,217,187,.25);border-left:4px solid var(--oak);font-size:16px}
+.about .grid{align-items:start}
+.about p{margin-bottom:14px}
+.quote{font:italic 500 clamp(22px,5vw,30px)/1.3 "Zilla Slab",serif;color:var(--bark);border-left:4px solid var(--oak);padding-left:18px;margin-bottom:22px}
+.panel{background:var(--forest);color:#e7efe9;padding:26px}
+.panel h3{font-size:24px;color:#fff;margin-bottom:12px}
+.panel li{list-style:none;padding:10px 0;border-top:1px solid rgba(255,255,255,.15);font-size:16px}
+.panel li:first-child{border-top:0}
+.contact{background:var(--shav)}
+.box{background:var(--paper);border:1px solid var(--line);padding:24px}
+.box h3{font-size:22px;color:var(--walnut);margin-bottom:10px}
+.big{font:700 28px/1.2 "Zilla Slab",serif;color:var(--walnut);text-decoration:none;display:inline-block;margin-bottom:6px}
+.box a{color:var(--bark);font-weight:700}
+.box p+p{margin-top:8px}
+footer{background:#24170e;color:#bfa98c;font-size:14px;text-align:center;padding:26px 0}
+@media(min-width:760px){
+ nav{display:flex}
+ .hero{padding:96px 0 100px}
+ .grid.four{grid-template-columns:repeat(2,1fr)}
+ .chips{grid-template-columns:repeat(3,1fr)}
+ .about .grid{grid-template-columns:1.4fr 1fr;gap:40px}
+ .contact .grid{grid-template-columns:repeat(2,1fr)}
+ section{padding:90px 0}
+}
+@media(min-width:1000px){.grid.four{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body id="top">
+<div class="note">Free homepage concept for CJC Joinery, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><span class="mono" aria-hidden="true">CJC</span><span><b>CJC Joinery</b><small>Wivelsfield Green</small></span></a>
+ <nav aria-label="Main"><a href="#work">Our work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01273891991">Call us</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <span class="since">Mid Sussex joinery for over 60 years</span>
+ <h1>Bespoke joinery, <em>made for you</em></h1>
+ <p>From staircases, windows and doors to handmade kitchens and timber framed buildings, CJC Joinery turns your ideas into reality from our workshop at Park Farm, Wivelsfield Green.</p>
+ <div class="cta"><a class="btn" href="tel:01273891991">Call 01273 891991</a><a class="btn line" href="mailto:info@cjcjoinery.com">Arrange a consultation</a></div>
+ <div class="ruler" aria-hidden="true"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <p class="tag">What we do</p>
+ <h2>Woodwork for homes and businesses</h2>
+ <p class="lead">Bespoke joinery for interior and exterior furniture, produced to a high quality finish, in a vast range of suitable woods.</p>
+ <div class="grid four">
+  <div class="svc"><h3>Bespoke joinery</h3><p>Unique items created or reproduced to meet your needs, from staircases to windows and doors, including casement and sliding sash windows.</p></div>
+  <div class="svc"><h3>Cabinet making</h3><p>A bookcase for that alcove, a vanity unit for your ensuite, or a handmade kitchen that brings in a family room and dining area.</p></div>
+  <div class="svc"><h3>Pattern &amp; moulds</h3><p>Patternmaking for the rotational moulds industry, with prototype models in wood, metal or resin.</p></div>
+  <div class="svc"><h3>Specialist projects</h3><p>We can manage, source or manufacture for any industry, including medical components and aluminium faced ply floorboards for aviation.</p></div>
+ </div>
+</div></section>
+
+<section class="list"><div class="wrap">
+ <p class="tag" style="color:var(--oak)">From the workshop</p>
+ <h2>What we make</h2>
+ <p class="lead">Our past projects range from restoring and reproducing woodwork in stately homes to bespoke furniture for private customers.</p>
+ <ul class="chips">
+  <li>Conservatories and orangeries</li>
+  <li>Staircases</li>
+  <li>Windows and doors</li>
+  <li>Timber framed porches and garages</li>
+  <li>Handmade kitchens and bedrooms</li>
+  <li>Bespoke cabinet making</li>
+  <li>Patternmaking and prototype models</li>
+  <li>Iron and aluminium castings</li>
+  <li>Internal fittings for yachts</li>
+ </ul>
+</div></section>
+
+<section class="about" id="about"><div class="wrap grid">
+ <div>
+  <p class="tag">About CJC</p>
+  <h2>A wealth of experience</h2>
+  <p class="quote">"Bringing you a wealth of experience and craftsmanship from all aspects of the woodworking industry."</p>
+  <p>CJC Joinery has been an established joinery company in Mid Sussex for over 60 years, and it's that experience that lets us bring your personal visions to life.</p>
+  <p>Our craftsmen have over 100 years of experience between them. The business has thrived thanks to returning customers and recommendations.</p>
+ </div>
+ <div class="panel">
+  <h3>Past projects include</h3>
+  <ul>
+   <li>Restoring and reproducing woodwork within stately homes</li>
+   <li>Bespoke furniture for private customers</li>
+   <li>Producing and erecting timber framed buildings</li>
+   <li>Specialist wood products for aviation and medical companies</li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <p class="tag">Contact</p>
+ <h2>Talk to Garry about your project</h2>
+ <p class="lead">Get in touch to arrange a consultation. Everyone at CJC Joinery looks forward to hearing from you.</p>
+ <div class="grid">
+  <div class="box">
+   <h3>Phone &amp; email</h3>
+   <a class="big" href="tel:01273891991">01273 891991</a>
+   <p>Mobile: <a href="tel:07771986994">07771 986994</a></p>
+   <p>Email: <a href="mailto:info@cjcjoinery.com">info@cjcjoinery.com</a></p>
+  </div>
+  <div class="box">
+   <h3>The workshop</h3>
+   <p>CJC Joinery<br>Unit 11-14 Park Farm<br>Hundred Acre Lane<br>Wivelsfield Green<br>West Sussex RH17 7RN</p>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">CJC Joinery · Wivelsfield Green, Mid Sussex<br>Concept by Abdul R., web designer. Not the official website of CJC Joinery.</div></footer>
+</body>
+</html>

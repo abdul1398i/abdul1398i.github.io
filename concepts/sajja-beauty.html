@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sajja Beauty – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4a1838;--plum-d:#2e0d22;--rose:#c9798f;--blush:#f8ecef;--gold:#c8a25a;--ink:#2b1823;--mut:#6f5663;--line:#ead3da;--white:#fffafb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 17px/1.65 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--blush);color:var(--plum-d);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--plum-d);color:var(--blush)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:14px 16px}
+.brand{text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:700;letter-spacing:.04em}
+.brand span{color:var(--gold);font-style:italic;font-weight:500}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--gold)}
+.hero{position:relative;background:radial-gradient(circle at 85% 20%,#6d2752 0,transparent 45%),linear-gradient(160deg,var(--plum) 0%,var(--plum-d) 100%);color:var(--white);overflow:hidden;padding:64px 0 72px}
+.hero::before{content:"";position:absolute;width:340px;height:340px;right:-120px;bottom:-140px;border:1px solid rgba(200,162,90,.45);border-radius:50%}
+.hero::after{content:"";position:absolute;width:220px;height:220px;right:-40px;bottom:-60px;border:1px solid rgba(200,162,90,.3);border-radius:50%}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.hero h1{font-size:clamp(40px,10vw,72px);max-width:14ch}
+.hero h1 em{color:var(--rose);font-weight:500}
+.hero p{max-width:34em;margin:18px 0 28px;color:#f1dde4}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;letter-spacing:.03em}
+.btn-gold{background:var(--gold);color:var(--plum-d)}
+.btn-line{border:1px solid rgba(255,255,255,.55);color:var(--white)}
+section{padding:64px 0}
+.kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);font-weight:600}
+h2{font-size:clamp(32px,7vw,48px);color:var(--plum);margin:6px 0 14px}
+.lead{color:var(--mut);max-width:38em}
+.grid{display:grid;gap:14px;margin-top:28px;grid-template-columns:1fr}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px 20px;position:relative}
+.card::before{content:"";display:block;width:34px;height:3px;background:var(--gold);margin-bottom:14px;border-radius:2px}
+.card h3{font-size:25px;color:var(--plum)}
+.card p{color:var(--mut);font-size:15px;margin-top:6px}
+.services{background:var(--blush)}
+.about-box{display:grid;gap:28px}
+.quote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(26px,6vw,36px);line-height:1.2;color:var(--plum);border-left:3px solid var(--gold);padding-left:18px}
+.about-box p+p{margin-top:14px}
+.sig{margin-top:18px;font-weight:600;color:var(--plum)}
+.sig small{display:block;font-weight:400;color:var(--mut)}
+.visit{background:var(--plum-d);color:var(--blush)}
+.visit h2{color:var(--white)}
+.visit .kicker{color:var(--gold)}
+.cols{display:grid;gap:22px;margin-top:24px}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px 20px}
+.panel h3{font-size:26px;color:var(--gold);margin-bottom:10px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:15px}
+.hours li:last-child{border-bottom:0}
+.closed{opacity:.6}
+.contact a{display:block;text-decoration:none;padding:6px 0;overflow-wrap:anywhere}
+.contact a:hover{color:var(--gold)}
+footer{background:#1d0815;color:#c9b3bd;font-size:14px;padding:26px 0;text-align:center}
+@media(min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:repeat(2,1fr)}.about-box{grid-template-columns:1fr 1.3fr;align-items:start}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.hero{padding:96px 0 110px}.hero::before{width:520px;height:520px}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Sajja Beauty, made by Abdul R. This isn't your live website.</div>
+<header><div class="bar wrap">
+<a class="brand" href="#top">Sajja <span>Beauty</span></a>
+<nav aria-label="Main"><a href="#treatments">Treatments</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Oadby, Leicestershire · Women only</span>
+<h1>Your space to <em>switch off</em> and be pampered</h1>
+<p>A beauty salon in Oadby catering exclusively for women: bridal hair and make-up, henna, laser hair removal, facials, massages, waxing and threading.</p>
+<div class="ctas"><a class="btn btn-gold" href="tel:07966421515">Call 07966 421 515</a><a class="btn btn-line" href="#treatments">See treatments</a></div>
+</div></section>
+
+<section class="services" id="treatments"><div class="wrap">
+<span class="kicker">Treatments</span>
+<h2>Something for every occasion</h2>
+<p class="lead">From everyday treatments to your big day. Booking ahead is recommended, and last-minute appointments are available.</p>
+<div class="grid">
+<div class="card"><h3>Bridal hair &amp; make-up</h3><p>Full Asian bridal hair and make-up through to party make-up for all occasions.</p></div>
+<div class="card"><h3>Henna</h3><p>Henna artists trained by Ash Kumar.</p></div>
+<div class="card"><h3>Laser hair removal</h3><p>Permanent hair reduction in the Oadby salon.</p></div>
+<div class="card"><h3>Facials &amp; skin</h3><p>Dermalux LED facials and AlumierMD skincare.</p></div>
+<div class="card"><h3>Waxing &amp; threading</h3><p>Traditional waxing and threading, alongside eye treatments.</p></div>
+<div class="card"><h3>Massages, hands &amp; feet</h3><p>Indulgent massages plus hand and feet treatments.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap about-box">
+<div>
+<span class="kicker">Our story</span>
+<h2>Started from home in 1999</h2>
+<p class="quote">“The Sajja Beauty experience is all about you.”</p>
+</div>
+<div>
+<p>Sajja Beauty is owned by Sukhjeet Bahra, a fully qualified beauty therapist and hair and make-up artist. Sukhjeet started her career in 1999 working from home, building up a loyal client base, and has grown the business into a salon in the leafy suburbs of Oadby.</p>
+<p>Her make-up training includes names such as Dil Matharu and Aamir Naveed, and the salon uses high-quality products across every service, from hair and beauty to laser and massage.</p>
+<p class="sig">Sukhjeet Bahra <small>VTCT, IIHHT · Managing director</small></p>
+</div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+<span class="kicker">Visit</span>
+<h2>Find us in Oadby</h2>
+<div class="cols">
+<div class="panel"><h3>Opening times</h3>
+<ul class="hours">
+<li><span>Monday</span><span>10:00am – 6:00pm</span></li>
+<li class="closed"><span>Tuesday</span><span>Closed</span></li>
+<li><span>Wednesday</span><span>8:30am – 6:00pm</span></li>
+<li><span>Thursday</span><span>10:00am – 8:00pm</span></li>
+<li><span>Friday</span><span>8:30am – 6:00pm</span></li>
+<li><span>Saturday</span><span>9:00am – 5:00pm</span></li>
+<li class="closed"><span>Sunday</span><span>Closed</span></li>
+</ul></div>
+<div class="panel contact"><h3>Get in touch</h3>
+<p>Sajja Beauty, Oadby, Leicester LE2 5TU</p>
+<a href="tel:07966421515">Mobile: 07966 421 515</a>
+<a href="tel:01162165197">Salon: 0116 2165 197</a>
+<a href="mailto:info@sajjabeauty.com">info@sajjabeauty.com</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Sajja Beauty.</div></footer>
+</body>
+</html>

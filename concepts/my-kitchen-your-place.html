@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My Kitchen Your Place – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#c4572f;--terra-d:#9c4022;--olive:#5e6b3a;--olive-d:#3c4524;--sand:#f4ead9;--sand2:#ead9bd;--lemon:#f1c84b;--white:#fffaf2;--ink:#2d241c;--mut:#6f6253;--line:#e2d2b6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font:400 17px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:var(--olive-d);color:#e9ecd9;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font-family:"Fraunces",Georgia,serif;font-size:22px;line-height:1;font-weight:700}
+.brand b i{color:var(--terra);font-weight:400}
+.brand small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-top:5px}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--terra)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 24px;border-radius:999px;background:var(--terra);color:#fff;border:2px solid var(--terra)}
+.btn:hover{background:var(--terra-d);border-color:var(--terra-d)}
+.btn.out{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.out:hover{background:var(--ink);color:var(--sand)}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+.hero{padding:44px 0 60px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;position:relative;z-index:1}
+.tag{display:inline-block;background:var(--olive);color:#f2f4e6;font-size:13px;font-weight:500;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(40px,10.5vw,80px);margin:18px 0 18px}
+.hero h1 i{font-weight:400;color:var(--terra)}
+.hero p{color:var(--mut);font-size:18px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.plate{position:relative;width:100%;max-width:340px;aspect-ratio:1;margin:0 auto}
+.plate .p{position:absolute;inset:0;border-radius:50%;background:var(--white);box-shadow:0 30px 60px -30px rgba(90,50,20,.45),inset 0 0 0 14px var(--sand2)}
+.plate .t1{position:absolute;width:34%;height:34%;left:22%;top:24%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e3735a,#b33b22)}
+.plate .t2{position:absolute;width:26%;height:26%;right:20%;top:30%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fbf6ec,#e6dccb)}
+.plate .t3{position:absolute;width:22%;height:22%;left:40%;bottom:18%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8a9a52,#4f5a2c)}
+.plate .leaf{position:absolute;width:16%;height:8%;border-radius:0 100% 0 100%;background:var(--olive);transform:rotate(-30deg)}
+.plate .l1{left:58%;top:58%}.plate .l2{left:18%;top:60%;transform:rotate(25deg)}
+.plate .lemon{position:absolute;width:22%;height:22%;right:-2%;bottom:6%;border-radius:50%;background:repeating-conic-gradient(var(--lemon) 0 40deg,#fff3c2 40deg 45deg);border:5px solid #f6dc77}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-260px;top:-200px;border-radius:50%;background:var(--sand2)}
+section{padding:64px 0}
+.sh{max-width:640px;margin-bottom:32px}
+.sh .k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.sh h2{font-size:clamp(32px,7.5vw,52px);margin:8px 0 12px}
+.sh h2 i{font-weight:400;color:var(--olive)}
+.sh p{color:var(--mut)}
+.menus{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.m{background:var(--white);border-radius:24px;padding:26px 22px;border:1px solid var(--line)}
+.m .n{font-family:"Fraunces",Georgia,serif;font-style:italic;color:var(--terra);font-size:18px}
+.m h3{font-size:28px;margin:4px 0 10px}
+.m p{color:var(--mut);font-size:16px;margin-bottom:12px}
+.m ul{list-style:none;display:grid;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+.m li{font-size:15px;padding-left:20px;position:relative}
+.m li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--olive)}
+.m.hot{background:var(--terra);border-color:var(--terra);color:#fff}
+.m.hot .n{color:var(--lemon)}
+.m.hot p{color:#fbe3d8}
+.m.hot ul{border-color:rgba(255,255,255,.35)}
+.m.hot li::before{background:var(--lemon)}
+.extras{background:var(--olive-d);color:#eef0e2}
+.extras .sh h2{color:#fff}
+.extras .sh .k{color:var(--lemon)}
+.extras .sh p{color:#cfd5b9}
+.ex{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.e{border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:22px}
+.e h3{font-size:24px;color:var(--lemon);margin-bottom:6px}
+.e p{color:#dfe3cc;font-size:16px}
+.bar2{display:grid;gap:30px}
+.bar2 ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.bar2 li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.ethos{background:var(--sand2)}
+.ethos blockquote{font-family:"Fraunces",Georgia,serif;font-size:clamp(26px,6vw,40px);line-height:1.25;max-width:860px}
+.ethos blockquote i{color:var(--terra)}
+.ethos p{color:var(--mut);max-width:640px;margin-top:20px}
+.contact .box{background:var(--white);border-radius:28px;padding:30px 22px;border:1px solid var(--line);display:grid;gap:24px}
+.contact h3{font-size:22px;margin-bottom:6px}
+.contact a.mail{font-family:"Fraunces",Georgia,serif;font-size:clamp(22px,6vw,34px);font-weight:700;color:var(--terra);text-decoration:none;overflow-wrap:anywhere}
+.contact p{color:var(--mut)}
+footer{background:var(--ink);color:#cbbfae;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Fraunces",Georgia,serif;font-size:20px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:76px 0 88px}
+.hero .wrap{grid-template-columns:1.25fr 1fr;align-items:center}
+.menus{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ex{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bar2{grid-template-columns:1fr 1.2fr;align-items:center}
+.contact .box{grid-template-columns:1.3fr 1fr;padding:44px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for My Kitchen Your Place, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><b>My Kitchen <i>Your Place</i></b><small>Catering &amp; events · Lavenham</small></a>
+<nav aria-label="Main"><a href="#menus">Menus</a><a href="#extras">Extras</a><a href="#bar">The bar</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="mailto:hello@mykitchenyourplace.co.uk">Enquire</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="tag">Lavenham, Suffolk</span>
+<h1>Mediterranean-inspired food, <i>served at your place</i></h1>
+<p>Catering for weddings, events and private chef dinners, plus a food truck and a mobile bar. Sharing feasts, fresh pasta and canapés made with Suffolk produce.</p>
+<div class="cta"><a class="btn" href="mailto:hello@mykitchenyourplace.co.uk">Plan your menu</a><a class="btn out" href="#menus">See the menus</a></div>
+</div>
+<div class="plate" aria-hidden="true"><span class="p"></span><span class="t1"></span><span class="t2"></span><span class="t3"></span><span class="leaf l1"></span><span class="leaf l2"></span><span class="lemon"></span></div>
+</div>
+</section>
+
+<section id="menus">
+<div class="wrap">
+<div class="sh"><p class="k">Menus</p><h2>Four ways <i>to feed your guests</i></h2><p>A few favourites from each menu. Our menus keep evolving, inspired by travel and the food we've eaten along the way.</p></div>
+<div class="menus">
+<div class="m hot">
+<span class="n">to the middle of the table</span><h3>Feasts</h3>
+<p>Sharing dishes served to the middle of the table. It's social, it's visual, and a great way to show off the produce.</p>
+<ul><li>Signature porchetta of free-range Blythburgh pork, salsa verde</li><li>Wood-fired Red Pol ribeye, chimichurri</li><li>Wood-fired leg of lamb, smoked garlic &amp; rosemary</li></ul>
+</div>
+<div class="m">
+<span class="n">for the drinks reception</span><h3>Canapés</h3>
+<p>Meat, fish and vegetarian canapés for the drinks reception.</p>
+<ul><li>Lavenham Red Pol short rib croquette, smoked habanero mayo</li><li>Orford lobster &amp; crayfish roll, mini brioche</li><li>Wild mushroom &amp; truffle arancini</li></ul>
+</div>
+<div class="m">
+<span class="n">a passion for fresh pasta</span><h3>Small plates &amp; pasta</h3>
+<p>Small plates to share, and pasta made by hand.</p>
+<ul><li>Handmade crab ravioli, lemon, garlic, chilli butter, samphire</li><li>Blythburgh pork &amp; fennel ragu casarecce</li><li>Burrata &amp; heritage tomatoes</li></ul>
+</div>
+<div class="m">
+<span class="n">street food at your event</span><h3>Food truck</h3>
+<p>All meat on the food truck menu is highest welfare, from small, local, independent farms. Vegan tacos, and every burger can be made plant-based.</p>
+<ul><li>Tacos &amp; tostadas, from lamb barbacoa to smoked tofu</li><li>Hand-pressed smashed burgers with grass-fed Red Pol beef</li><li>Brunch menus, from street food to a traditional breakfast</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="extras" id="extras">
+<div class="wrap">
+<div class="sh"><p class="k">The perfect accompaniments</p><h2>Something extra for the guests</h2><p>Stations that work well for a drinks reception or alongside small plates.</p></div>
+<div class="ex">
+<div class="e"><h3>Jamón carving station</h3><p>Authentic Spanish ham carved in front of your guests from a styled station. Add aged Manchego or pan con tomate.</p></div>
+<div class="e"><h3>Oyster bar</h3><p>A live oyster-shucking station, with oysters served on ice.</p></div>
+<div class="e"><h3>Grazing tables</h3><p>Cobble Lane cured meats, local artisan cheeses, grapes, figs, olives and homemade grissini.</p></div>
+</div>
+</div>
+</section>
+
+<section id="bar">
+<div class="wrap bar2">
+<div class="sh" style="margin-bottom:0"><p class="k">Our Bar, Your Place</p><h2>A mobile bar <i>to match the food</i></h2><p>Bar packages for weddings, corporate events and garden parties of any size, with an event manager working with you from enquiry to event.</p></div>
+<ul>
+<li>Signature cocktails for cocktail hour</li><li>Day drinks packages</li><li>Full evening bar</li><li>Wine pairings &amp; tastings</li><li>Tequila &amp; mezcal menus</li><li>Bloody Mary stations for brunch</li><li>Personalised or branded bar decorations</li><li>Clear, easy pricing &amp; packages</li>
+</ul>
+</div>
+</section>
+
+<section class="ethos">
+<div class="wrap">
+<blockquote>“To us, food has always been the centre of any celebration or get-together, and our philosophy is that great food, thoughtful service &amp; <i>attention to detail</i> are the key to any successful event.”</blockquote>
+<p>That's the idea behind My Kitchen Your Place: Mediterranean cooking built on Suffolk produce, from Red Pol beef and Blythburgh pork to Orford seafood and homegrown asparagus.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="box">
+<div>
+<p class="k" style="font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);font-weight:700">Get in touch</p>
+<h2 style="font-size:clamp(30px,7vw,46px);margin:8px 0 16px">Tell us about your day</h2>
+<a class="mail" href="mailto:hello@mykitchenyourplace.co.uk">hello@mykitchenyourplace.co.uk</a>
+<p style="margin-top:12px">Weddings, events and private chef services. Email us with your date, venue and guest numbers.</p>
+</div>
+<div>
+<h3>Where we are</h3>
+<p>Lavenham, Suffolk</p>
+<h3 style="margin-top:18px">Follow along</h3>
+<p>Instagram: @mykitchenyourplace</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>My Kitchen Your Place</b>Catering &amp; events, Lavenham, Suffolk.<br>Concept by Abdul R., web designer. Not the official website of My Kitchen Your Place.</div></footer>
+</body>
+</html>
