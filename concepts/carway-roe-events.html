@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Carway-Roe Events – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sam:#2c4a3a;--sam-d:#1b2f25;--tom:#cf5434;--tom-d:#b0432a;--cream:#f8f4ec;--oat:#ece4d3;--sky:#dfe7e2;--ink:#1f2620;--mut:#5b645d;--line:#ddd4c2;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--tom);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--tom);color:#fff;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.bar>*{min-width:0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand>*{min-width:0}
+.mark{flex:none;width:36px;height:36px;border-radius:50%;border:3px solid var(--sam);position:relative}
+.mark::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--tom)}
+.brand b{display:block;font:600 20px/1.1 "Fraunces",Georgia,serif;color:var(--sam-d)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:none;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--tom)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:14px 22px;border-radius:999px;background:var(--tom);color:#fff;border:2px solid var(--tom)}
+.btn:hover{background:var(--tom-d);border-color:var(--tom-d)}
+.btn.out{background:transparent;color:var(--sam-d);border-color:var(--sam)}
+.btn.out:hover{background:var(--sam);color:#fff}
+.bar .btn{padding:9px 16px;font-size:14px;white-space:nowrap;background:var(--sam);border-color:var(--sam)}
+.hero{background:var(--sky);position:relative;overflow:hidden;padding:56px 0 0}
+.hero .wrap{position:relative;z-index:1}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tom-d)}
+.hero h1{font-size:clamp(38px,10vw,72px);color:var(--sam-d);margin:14px 0 18px;max-width:820px}
+.hero h1 em{font-style:italic;color:var(--tom)}
+.hero p{color:#3d4a42;font-size:18px;max-width:600px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.row>*{min-width:0}
+.sun{position:absolute;right:-60px;top:24px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#f1c9a8 0%,#f1c9a8 55%,rgba(241,201,168,0) 70%);opacity:.7}
+.fields{margin-top:52px;height:120px;background:repeating-linear-gradient(176deg,var(--sam) 0 14px,#3d6250 14px 28px,#6f8a58 28px 40px,#c8b36a 40px 52px);clip-path:polygon(0 38%,100% 8%,100% 100%,0 100%)}
+.facts{background:var(--sam-d);color:#fff}
+.facts ul{list-style:none;display:grid;gap:0;padding:8px 16px 20px}
+.facts li{min-width:0;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.facts li:last-child{border-bottom:0}
+.facts b{display:block;font:600 20px/1.2 "Fraunces",Georgia,serif;color:#f6d7c6}
+.facts span{font-size:15px;color:#c9d6cd}
+section{padding:70px 0}
+.sh{max-width:660px;margin-bottom:32px}
+.sh .k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--tom-d);font-weight:700}
+.sh h2{font-size:clamp(30px,7.5vw,50px);color:var(--sam-d);margin:8px 0 12px}
+.sh p{color:var(--mut)}
+.menu{display:grid;gap:0;border-top:2px solid var(--sam-d)}
+.menu>*{min-width:0}
+.dish{padding:22px 0;border-bottom:1px dashed var(--line);display:grid;gap:6px}
+.dish>*{min-width:0}
+.dish h3{font-size:24px;color:var(--sam-d);display:flex;gap:12px;align-items:baseline}
+.dish h3>*{min-width:0}
+.dish h3 i{font:700 13px/1 "Karla",sans-serif;font-style:normal;color:var(--tom);letter-spacing:.1em;flex:none}
+.dish p{color:var(--mut);font-size:16px;max-width:620px}
+.about{background:var(--oat)}
+.split{display:grid;gap:34px}
+.split>*{min-width:0}
+.story p{margin-bottom:16px;font-size:18px}
+.story p:first-of-type::first-letter{font:600 64px/.8 "Fraunces",Georgia,serif;float:left;color:var(--tom);margin:6px 10px 0 0}
+.card{background:var(--white);border-radius:18px;padding:26px 22px;border:1px solid var(--line)}
+.card h3{font-size:22px;color:var(--sam-d);margin-bottom:10px}
+.card p{color:var(--mut);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;list-style:none}
+.tags li{min-width:0;font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--sky);color:var(--sam-d)}
+.stack{display:grid;gap:16px}
+.stack>*{min-width:0}
+.contact{background:var(--sam);color:#fff}
+.contact .sh h2{color:#fff}
+.contact .sh p{color:#d2ddd5}
+.contact .sh .k{color:#f6c3ad}
+.ways{display:grid;gap:14px}
+.ways>*{min-width:0}
+.way{display:block;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:22px}
+a.way:hover{background:rgba(255,255,255,.13)}
+.way small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#f6c3ad;font-weight:700}
+.way b{display:block;font:600 24px/1.25 "Fraunces",Georgia,serif;margin-top:6px}
+.way span{display:block;color:#d2ddd5;font-size:15px;margin-top:6px}
+footer{background:var(--sam-d);color:#b9c7be;font-size:14px;padding:30px 0}
+footer b{display:block;color:#fff;font:600 18px/1.2 "Fraunces",Georgia,serif;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.facts ul{grid-template-columns:repeat(3,1fr);gap:28px;padding:18px 16px}
+.facts li{border-bottom:0;border-left:2px solid var(--tom);padding:6px 0 6px 18px}
+.menu{grid-template-columns:1fr 1fr;column-gap:48px}
+.split{grid-template-columns:1.25fr 1fr;align-items:start}
+.ways{grid-template-columns:repeat(3,1fr)}
+.sun{width:36vw;height:36vw;right:4%;top:30px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Carway-Roe Events, made by Abdul R. This isn't your live website.</div>
+<header id="top">
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Carway-Roe Events</b><small>Bespoke catering · Norfolk</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#connor">About Connor</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:07783480082">Call</a>
+</div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+<span class="sun" aria-hidden="true"></span>
+<div class="wrap">
+<span class="kick">Bespoke catering. Norfolk roots.</span>
+<h1 id="h1">Menus made for you, from <em>Norfolk</em> produce.</h1>
+<p>Private dining, weddings, parties and corporate events, cooked by executive chef Connor Carway-Roe. Based in the heart of Norfolk, travelling for events across the whole country and internationally.</p>
+<div class="row"><a class="btn" href="tel:07783480082">Call 07783 480082</a><a class="btn out" href="mailto:info@carwayroeevents.co.uk">Email us</a></div>
+</div>
+<div class="fields" aria-hidden="true"></div>
+</section>
+
+<div class="facts">
+<ul class="wrap">
+<li><b>Grew up in Norfolk</b><span>Connor has a passion for the county's local produce.</span></li>
+<li><b>Every menu bespoke</b><span>Made with the finest local and seasonal produce.</span></li>
+<li><b>Anywhere you are</b><span>Across the whole country and internationally.</span></li>
+</ul>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="sh"><span class="k">What we do</span><h2 id="svc-h">From an intimate dinner to a grand wedding</h2><p>Creativity, flavour and precision at every event, with a flexible menu to suit you and a well established team so everything runs professionally and smoothly.</p></div>
+<div class="menu">
+<div class="dish"><h3><i>01</i><span>Private dining</span></h3><p>Intimate private dining experiences, with a menu created around you and your guests.</p></div>
+<div class="dish"><h3><i>02</i><span>Weddings</span></h3><p>Grand wedding celebrations or something smaller, planned with you and served by an established team.</p></div>
+<div class="dish"><h3><i>03</i><span>Parties &amp; corporate events</span></h3><p>Bespoke menus for celebrations and company occasions, flexible and creative to suit the event.</p></div>
+<div class="dish"><h3><i>04</i><span>Drop-off catering</span></h3><p>For a more relaxed approach: restaurant-quality food, beautifully presented and ready to enjoy.</p></div>
+<div class="dish"><h3><i>05</i><span>Food styling &amp; consultancy</span></h3><p>Working closely with clients, brands and fellow creatives to bring culinary visions to life.</p></div>
+<div class="dish"><h3><i>06</i><span>Supper clubs &amp; seasonal events</span></h3><p>Seasonal supper clubs, canapé parties and Christmas drop-offs.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="connor" aria-labelledby="about-h">
+<div class="wrap split">
+<div>
+<div class="sh"><span class="k">Meet the chef</span><h2 id="about-h">Connor Carway-Roe</h2></div>
+<div class="story">
+<p>Executive chef Connor Carway-Roe grew up in Norfolk and has a passion for its local produce.</p>
+<p>After training as a chef and cooking in some of Norfolk's and the UK's best restaurants, Connor has a wealth of knowledge about food and flavours, inspired by travels across the world.</p>
+<p>He creates bespoke menus for each client using the finest local and seasonal produce, and has long-standing relationships with the county's best suppliers.</p>
+</div>
+</div>
+<div class="stack">
+<div class="card"><h3>Collaborations over the years</h3><p>Connor has collaborated with companies including:</p><ul class="tags"><li>Holkham Hall</li><li>Monica Vinader</li><li>Barefoot Retreats</li><li>Cals Coffee</li></ul></div>
+<div class="card"><h3>Planning a wedding or party?</h3><p>Connor keeps a recommended supplier directory to help with the rest of the day:</p><ul class="tags"><li>Photographers</li><li>Equipment hire</li><li>Florists</li><li>Bars</li><li>Venues</li><li>DJs &amp; bands</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<div class="sh"><span class="k">Get in touch</span><h2 id="contact-h">Let's plan your menu</h2><p>Please feel free to contact us by phone or email to see how we can help with your event.</p></div>
+<div class="ways">
+<a class="way" href="tel:07783480082"><small>Phone</small><b>07783 480082</b><span>Talk through your date and guests.</span></a>
+<a class="way" href="mailto:info@carwayroeevents.co.uk"><small>Email</small><b>info@carwayroeevents.co.uk</b><span>Send us the details of your occasion.</span></a>
+<div class="way"><small>Where we cater</small><b>The heart of Norfolk</b><span>Travelling for events across the whole country and internationally.</span></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Carway-Roe Events</b>Bespoke catering with Norfolk roots. Private dining, weddings, parties and corporate events.<br>Concept by Abdul R., web designer. Not the official website of Carway-Roe Events. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

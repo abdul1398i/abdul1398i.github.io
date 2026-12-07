@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mark Antony Windows – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf6ef;--oat:#efe7d9;--sage:#6f8a72;--fern:#2e4a38;--fern-d:#1f3326;--ox:#8c2f39;--ox-d:#6e2029;--ink:#20251f;--mut:#5d655c;--line:#ddd3c2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 17px/1.7 "Albert Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ox);outline-offset:3px}
+h1,h2,h3{font-family:"Gloock",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--oat);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--ivory);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;min-width:0;display:flex;align-items:center;gap:10px}
+.mono{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:22px 22px 4px 4px;background:var(--fern);color:var(--ivory);font:400 17px/1 "Gloock",Georgia,serif;letter-spacing:-.04em}
+.brand span{min-width:0}
+.brand b{display:block;font:400 22px/1.05 "Gloock",Georgia,serif;color:var(--fern-d)}
+.brand small{display:block;font-size:12px;font-weight:500;color:var(--mut);letter-spacing:.04em}
+nav{display:none;gap:26px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--fern-d)}
+nav a:hover{color:var(--ox)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 24px;border-radius:4px;background:var(--ox);color:#fff;border:2px solid var(--ox)}
+.btn:hover{background:var(--ox-d);border-color:var(--ox-d)}
+.btn.line{background:transparent;color:var(--fern-d);border-color:var(--fern)}
+.btn.line:hover{background:var(--fern);color:var(--ivory)}
+.bar .btn{flex:none;padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{padding:44px 0 64px}
+.hero .grid{display:grid;gap:40px;align-items:center}
+.hero .grid>*{min-width:0}
+.kick{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sage)}
+.hero h1{font-size:clamp(40px,11vw,76px);color:var(--fern-d);margin:12px 0 18px}
+.hero h1 em{font-style:normal;color:var(--ox)}
+.hero p{font-size:18px;color:var(--mut);max-width:540px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.row>*{min-width:0}
+/* two arched windows side by side: one for Mark, one for Antony */
+.arches{width:100%;max-width:330px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative}
+.arch{aspect-ratio:1/2;border-radius:999px 999px 6px 6px;border:10px solid var(--fern);background:linear-gradient(90deg,transparent 47%,var(--fern) 47% 53%,transparent 53%),linear-gradient(0deg,transparent 54%,var(--fern) 54% 57%,transparent 57%),linear-gradient(170deg,#dfe8dc,#b9cbb7);display:flex;align-items:flex-end;justify-content:center;padding-bottom:14px}
+.arch:nth-child(2){border-color:var(--ox);background:linear-gradient(90deg,transparent 47%,var(--ox) 47% 53%,transparent 53%),linear-gradient(0deg,transparent 54%,var(--ox) 54% 57%,transparent 57%),linear-gradient(170deg,#f3e3df,#d9b9b3)}
+.arch b{font:400 clamp(30px,9vw,44px)/1 "Gloock",Georgia,serif;color:var(--ink);background:var(--ivory);border-radius:4px;padding:2px 10px}
+.amp{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;font:400 28px/1 "Gloock",Georgia,serif;color:var(--ox);box-shadow:0 0 0 3px var(--oat)}
+section{padding:64px 0}
+.head{max-width:680px;margin-bottom:30px}
+.head small{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ox)}
+.head h2{font-size:clamp(32px,7.5vw,50px);color:var(--fern-d);margin:8px 0 12px}
+.head p{color:var(--mut)}
+.range{background:var(--fern);color:var(--ivory)}
+.range .head small{color:#e8b7bd}
+.range .head h2{color:var(--ivory)}
+.range .head p{color:#c9d6c9}
+.list{display:grid;gap:0;border-top:1px solid rgba(250,246,239,.2)}
+.list>*{min-width:0}
+.item{display:grid;gap:8px;padding:24px 0;border-bottom:1px solid rgba(250,246,239,.2)}
+.item>*{min-width:0}
+.item h3{font-size:clamp(28px,7vw,38px)}
+.item p{color:#d6e0d5}
+.item ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.item li{border:1px solid rgba(250,246,239,.35);border-radius:999px;padding:2px 12px;font-size:14px}
+.energy .grid{display:grid;gap:18px}
+.energy .grid>*{min-width:0}
+.e{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 22px}
+.e .n{display:block;font:400 clamp(40px,11vw,56px)/1 "Gloock",Georgia,serif;color:var(--ox);margin-bottom:8px}
+.e h3{font-size:22px;color:var(--fern-d);margin-bottom:6px}
+.e p{color:var(--mut)}
+.founders{background:var(--oat)}
+.founders .grid{display:grid;gap:30px}
+.founders .grid>*{min-width:0}
+.founders p+p{margin-top:14px}
+.duo{display:grid;gap:14px}
+.duo>*{min-width:0}
+.f{background:var(--ivory);border-radius:8px;padding:22px;display:flex;gap:16px;align-items:center}
+.f>*{min-width:0}
+.f i{flex:none;width:56px;height:56px;border-radius:28px 28px 4px 4px;display:grid;place-items:center;background:var(--fern);color:var(--ivory);font:400 24px/1 "Gloock",Georgia,serif;font-style:normal}
+.f:nth-child(2) i{background:var(--ox)}
+.f h3{font-size:22px;color:var(--fern-d)}
+.f a{color:var(--mut);text-decoration:none;font-weight:500}
+.f a:hover{color:var(--ox)}
+.tv{margin-top:26px;border:1px solid var(--line);border-left:5px solid var(--ox);background:var(--ivory);padding:20px 22px;border-radius:0 8px 8px 0}
+.tv small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ox)}
+.tv h3{font-size:24px;color:var(--fern-d);margin:4px 0 8px}
+.tv p{color:var(--mut)}
+.contact .cgrid{display:grid;gap:16px}
+.contact .cgrid>*{min-width:0}
+.c{border:1px solid var(--line);border-radius:8px;padding:24px 22px;background:#fff}
+.c h3{font-size:22px;color:var(--fern-d);margin-bottom:8px}
+.c p{color:var(--mut)}
+.c .big{display:inline-block;font:400 clamp(28px,7.5vw,36px)/1.2 "Gloock",Georgia,serif;color:var(--ox);text-decoration:none}
+.c a{font-weight:700;color:var(--fern)}
+footer{background:var(--fern-d);color:#b7c4b7;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:640px){
+ .energy .grid{grid-template-columns:1fr 1fr}
+ .duo{grid-template-columns:1fr 1fr}
+ .contact .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+ nav{display:flex}
+ .hero{padding:70px 0 90px}
+ .hero .grid{grid-template-columns:1.3fr 1fr}
+ section{padding:90px 0}
+ .item{grid-template-columns:300px 1fr;gap:30px;align-items:baseline}
+ .item h3{font-size:34px}
+ .energy .grid{grid-template-columns:repeat(3,1fr)}
+ .founders .grid{grid-template-columns:1.2fr 1fr;gap:56px}
+ .contact .cgrid{grid-template-columns:1.2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Mark Antony Windows, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><i class="mono" aria-hidden="true">MA</i><span><b>Mark Antony Windows</b><small>Shipley, West Sussex</small></span></a>
+ <nav aria-label="Main"><a href="#range">Our range</a><a href="#energy">Energy &amp; security</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01403732800">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap grid">
+ <div>
+  <span class="kick">Windows · doors · conservatories · repairs</span>
+  <h1 id="h1">Two names. <em>One local</em> window company.</h1>
+  <p>With over 30 years of combined experience, Mark Edwards and Antony Deakin joined forces to become Mark Antony Windows, supplying and installing PVC-U and aluminium products across the South East at competitive prices.</p>
+  <div class="row">
+   <a class="btn" href="tel:01403732800">Call 01403 732800</a>
+   <a class="btn line" href="mailto:info@markantonywindows.com">Ask for a free quote</a>
+  </div>
+ </div>
+ <div class="arches" aria-hidden="true">
+  <div class="arch"><b>M</b></div>
+  <div class="arch"><b>A</b></div>
+  <span class="amp">&amp;</span>
+ </div>
+</div></section>
+
+<section class="range" id="range" aria-labelledby="range-h"><div class="wrap">
+ <div class="head"><small>Our range</small><h2 id="range-h">Every aspect covered</h2>
+ <p>From complete conservatories, including design, project oversight and planning regulations, to minor repairs, locks and misted units.</p></div>
+ <div class="list">
+  <article class="item"><h3>Windows</h3><div><p>Traditional and modern styles that blend sympathetically with any home, secured on all four sides by a multi-point lock. Choose the contemporary Modus range or Rustique 3 triple glazing, in colours from Cream to Black Ash.</p>
+   <ul><li>Modus</li><li>Rustique 3 triple glazing</li><li>Metallic &amp; woodgrain finishes</li></ul></div></article>
+  <article class="item"><h3>Doors</h3><div><p>We supply and fit John Fredericks doors in a wide range of colours and designs, inward or outward opening, with as many as 14 locking points and anti-jemmy hinges. Low aluminium thresholds are available for wheelchair users.</p>
+   <ul><li>Suffolk collection</li><li>Palladio collection</li><li>Beaufort aluminium bi-folds</li></ul></div></article>
+  <article class="item"><h3>Conservatories</h3><div><p>Plan the design carefully and a conservatory can be enjoyed all year round, not just in the summer months. We handle design, project oversight and planning regulations.</p></div></article>
+  <article class="item"><h3>Repairs</h3><div><p>We take on the smaller jobs too: minor repairs, locks and condensated (misted) units.</p></div></article>
+ </div>
+</div></section>
+
+<section class="energy" id="energy" aria-labelledby="en-h"><div class="wrap">
+ <div class="head"><small>Energy &amp; security</small><h2 id="en-h">Warmer, quieter, safer</h2>
+ <p>Fitting the right windows is one of the most important energy-saving choices you can make for your home.</p></div>
+ <div class="grid">
+  <div class="e"><span class="n">A</span><h3>Energy rated</h3><p>Our windows are certified up to 'A' rating by the British Fenestration Rating Council's Energy Rating Scheme. Rustique 3 triple glazing is capable of A++.</p></div>
+  <div class="e"><span class="n">5</span><h3>Chamber profile</h3><p>Windows manufactured using the WHS Halo profile, with a five-chamber thermal system for extra protection against the elements.</p></div>
+  <div class="e"><span class="n">14</span><h3>Locking points</h3><p>Depending on the opening height, a door can include as many as 14 locking points, easily surpassing British Standards.</p></div>
+ </div>
+</div></section>
+
+<section class="founders" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:18px"><small>About us</small><h2 id="about-h">Your local window specialists</h2></div>
+  <p>Mark Antony Windows brings together Mark Edwards and Antony Deakin, who joined forces with over 30 years of combined experience.</p>
+  <p>Our aim is to provide the best service supplying and installing PVC-U and aluminium products in the South East, all at competitive prices. We care about the environment too, so all of our frames are recycled to create a number of PVC products.</p>
+  <div class="tv"><small>As seen on Channel 5</small><h3>Cowboy Builders</h3><p>We came to the rescue of a family in Southwater whose extension had been left half-finished, replacing all of the windows and doors so the building work could be completed. The episode was first broadcast in August 2011.</p></div>
+ </div>
+ <div class="duo">
+  <div class="f"><i>M</i><div><h3>Mark Edwards</h3><a href="tel:07786166229">07786 166229</a></div></div>
+  <div class="f"><i>A</i><div><h3>Antony Deakin</h3><a href="tel:07889889559">07889 889559</a></div></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact us</small><h2 id="contact-h">Free, no-obligation quotes</h2>
+ <p>Have a question about how our products or services can improve your home? Get in touch.</p></div>
+ <div class="cgrid">
+  <div class="c"><h3>Call the office</h3><a class="big" href="tel:01403732800">01403 732800</a><p>Or email <a href="mailto:info@markantonywindows.com">info@markantonywindows.com</a></p></div>
+  <div class="c"><h3>Find us</h3><p>Unit D, Greenacres<br>Saucelands Lane, Shipley<br>West Sussex RH13 8PU</p></div>
+  <div class="c"><h3>FENSA registered</h3><p>Registration number 30396.</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Mark Antony Windows. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

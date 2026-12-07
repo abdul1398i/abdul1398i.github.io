@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Absolute Marquees – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#17393a;--pine-d:#0f2829;--gold:#e3a72f;--gold-l:#f6e3b8;--chalk:#f6f5ef;--mist:#e2ebe7;--ink:#142526;--mut:#4f615e;--line:#d6e0dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--gold);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;font-weight:500}
+header{background:var(--pine);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.brand>span{min-width:0}
+.mark{flex:none;width:40px;height:30px;background:var(--gold);clip-path:polygon(0 100%,0 40%,50% 0,100% 40%,100% 100%,72% 100%,72% 62%,28% 62%,28% 100%)}
+.brand b{display:block;font:800 20px/1.05 "Bricolage Grotesque",Arial,sans-serif}
+.brand small{display:block;font-size:12px;color:#b9cfca;margin-top:3px}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#d4e3df}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:6px;background:var(--gold);color:var(--ink);border:2px solid var(--gold)}
+.btn:hover{background:#f0b94a;border-color:#f0b94a}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.ghost:hover{background:#fff;color:var(--pine)}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--pine);color:#fff;padding:48px 0 0;position:relative;overflow:hidden}
+.kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(38px,11vw,86px);margin:14px 0 18px;max-width:900px}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:620px;font-size:18px;color:#cfe0dc}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.scene{position:relative;height:150px;margin-top:40px}
+.scene::before{content:"";position:absolute;inset:0;background:#24504f;clip-path:polygon(0 70%,18% 38%,34% 58%,55% 22%,76% 52%,90% 34%,100% 46%,100% 100%,0 100%)}
+.scene::after{content:"";position:absolute;inset:0;background:#2f6461;clip-path:polygon(0 86%,22% 66%,46% 80%,70% 62%,100% 78%,100% 100%,0 100%)}
+.tent{position:absolute;z-index:1;left:50%;bottom:14px;transform:translateX(-50%);width:62%;max-width:420px;height:96px;background:repeating-linear-gradient(90deg,#fff 0 calc(16.66% - 2px),#d9e4e1 calc(16.66% - 2px) 16.66%);clip-path:polygon(0 100%,0 42%,50% 0,100% 42%,100% 100%)}
+.ground{height:16px;background:var(--chalk)}
+.facts{background:var(--chalk);padding:20px 0 6px}
+.facts ul{list-style:none;display:grid;gap:10px}
+.facts li{min-width:0;background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:6px;padding:12px 16px;font-weight:700}
+section{padding:64px 0}
+.head{max-width:660px;margin-bottom:30px}
+.head h2{font-size:clamp(32px,8.5vw,54px)}
+.head p{color:var(--mut);margin-top:10px}
+.grid{display:grid;gap:16px}
+.grid>*{min-width:0}
+.svc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 22px;position:relative}
+.svc i{font-style:normal;font:800 15px/1 "Bricolage Grotesque",Arial,sans-serif;color:var(--pine);background:var(--gold-l);border-radius:4px;padding:6px 8px;display:inline-block}
+.svc h3{font-size:25px;margin:14px 0 8px}
+.svc p{color:var(--mut);font-size:16px}
+.kit{background:var(--mist)}
+.kit .cols{display:grid;gap:28px}
+.kit .cols>*{min-width:0}
+.spec{background:var(--pine);color:#fff;border-radius:12px;padding:26px 22px}
+.spec h3{font-size:26px;margin-bottom:10px;color:var(--gold)}
+.spec p{color:#cfe0dc;font-size:16px;margin-bottom:10px}
+.spans{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.spans span{min-width:0;border:2px solid var(--gold);border-radius:6px;padding:4px 10px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{min-width:0;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:15px;padding:7px 12px}
+.about .cols{display:grid;gap:28px}
+.about .cols>*{min-width:0}
+.about p{color:var(--mut);margin-bottom:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 22px}
+.stat b{display:block;font:800 clamp(52px,14vw,80px)/1 "Bricolage Grotesque",Arial,sans-serif;color:var(--pine)}
+.stat span{display:block;margin-top:6px;color:var(--mut)}
+.stat hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.good{list-style:none;display:grid;gap:12px}
+.good li{min-width:0;background:#fff;border-radius:10px;padding:16px 18px;border:1px solid var(--line)}
+.good b{display:block}
+.good span{color:var(--mut);font-size:15px}
+.contact{background:var(--pine);color:#fff}
+.contact .head p{color:#cfe0dc}
+.box{background:var(--pine-d);border-radius:12px;padding:22px 20px}
+.box h3{font-size:20px;color:var(--gold);margin-bottom:6px}
+.box p{color:#e3eeeb}
+.box a{font-weight:700}
+footer{background:var(--ink);color:#a9bcb8;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .facts ul{grid-template-columns:repeat(3,1fr)}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .kit .cols,.about .cols{grid-template-columns:1fr 1fr;align-items:start}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:88px 0}
+ .scene{height:190px}
+ .tent{height:126px}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Absolute Marquees, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Absolute Marquees</b><small>Marquee hire · Carmarthenshire</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#kit">Marquees &amp; kit</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+441269843333">Call us</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+ <div class="wrap">
+  <span class="kicker">Independent · South Wales</span>
+  <h1>You organise it, <span>we'll cover it.</span></h1>
+  <p>Quality marquees for weddings, corporate events, county shows, parties and festivals, for private and commercial clients across Wales and England.</p>
+  <div class="row"><a class="btn" href="tel:+441269843333">Call 01269 843 333</a><a class="btn ghost" href="mailto:info@absolutemarquees.co.uk">Ask for a quote</a></div>
+ </div>
+ <div class="scene" aria-hidden="true"><div class="tent"></div></div>
+ <div class="ground" aria-hidden="true"></div>
+</section>
+<div class="facts"><div class="wrap"><ul><li>Over 20 years in the industry</li><li>Set up on grass, tarmac or concrete</li><li>Furniture, heating &amp; lighting too</li></ul></div></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="head"><h2>Marquees for every kind of event</h2><p>Tailored to your occasion, whether it's one special day or a large public event.</p></div>
+  <div class="grid three">
+   <article class="svc"><i>01</i><h3>Weddings</h3><p>Let us take care of the venue and decoration so you can take care of yourself. A marquee gives you freedom over size, design, guest numbers and location.</p></article>
+   <article class="svc"><i>02</i><h3>Corporate</h3><p>Leave the stress of organising to us. Our experienced staff will talk through your requirements and suggest your best options.</p></article>
+   <article class="svc"><i>03</i><h3>County shows</h3><p>A dedicated team with a wealth of experience, having supplied many county shows over the years.</p></article>
+   <article class="svc"><i>04</i><h3>Parties &amp; anniversaries</h3><p>Make it a day to remember, with a range of marquee types and accessories for your celebration.</p></article>
+   <article class="svc"><i>05</i><h3>Festivals</h3><p>A supplier you can trust. We've worked with a number of large festival organisers across the country.</p></article>
+   <article class="svc"><i>06</i><h3>Equipment hire</h3><p>Don't forget the finishing touches: tables, chairs, flooring, heaters and more, so nothing gets missed.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="kit" id="kit">
+ <div class="wrap cols">
+  <div class="spec">
+   <h3>Multi-span structures</h3>
+   <p>A modular system of high-grade aluminium frames with galvanised steel connections, built for strength and longevity.</p>
+   <div class="spans"><span>3m</span><span>6m</span><span>9m</span><span>12m</span><span>15m</span></div>
+   <p>Spans available in 3m bays, so your marquee can be as long as you need. We also have pagodas, sails, tunnels and large corporate marquees.</p>
+  </div>
+  <div>
+   <div class="head" style="margin-bottom:18px"><h2>Everything inside</h2><p>Equipment available to hire with your marquee:</p></div>
+   <div class="chips"><span>Tables &amp; chairs</span><span>Dance floors</span><span>Bar counters &amp; units</span><span>Walkways</span><span>White linen tablecloths</span><span>White 3-seater sofas</span><span>Solid entrance doors</span><span>Carpets</span><span>Ivory pleated linings</span><span>Black starlight linings</span><span>Rattan sofa sets</span><span>Picnic benches</span><span>Marquee heaters</span><span>Heras fencing</span><span>Stage sections</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>Independent, from Carmarthenshire</h2></div>
+   <p>Absolute Marquees is an independent marquee hire and supply company based near Llandybie, Ammanford. We supply quality marquees to private and commercial clients in Wales and England.</p>
+   <p>Our fully trained, loyal staff make short work of the build, and any new product is fully tested first in our own workshop and demonstration area.</p>
+   <p>We count a number of county councils, annual festival shows and concerts among our clients, and we give private customers exactly the same level of service.</p>
+  </div>
+  <div>
+   <div class="stat"><b>20+</b><span>years' experience in marquee hire</span><hr><span>We can deliver and set up on almost any surface: grass, concrete, or even over a pool.</span></div>
+   <ul class="good" style="margin-top:16px">
+    <li><b>Weddings</b><span>Normally set up by the Thursday before the big day.</span></li>
+    <li><b>Long-term hire</b><span>Available for over a year, at good prices.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Get a quote</h2><p>Tell us about your event and we'll advise on the size and layout you need.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Phone</h3><p><a href="tel:+441269843333">01269 843 333</a></p></div>
+   <div class="box"><h3>Email</h3><p><a href="mailto:info@absolutemarquees.co.uk">info@absolutemarquees.co.uk</a></p></div>
+   <div class="box"><h3>Find us</h3><p>Lexington Court, Milo<br>Nr Llandybie, Ammanford<br>Carmarthenshire SA18 3NX</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Absolute Marquees. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fiesta Marquee Hire – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff7ee;--peach:#fde6d6;--coral:#e4572e;--coral-d:#b93d19;--teal:#127475;--teal-d:#0b5455;--sun:#ffc857;--ink:#1f2933;--mut:#58616b;--line:#f0dccb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--teal-d);color:#e6f4f3;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:400 25px/1 "DM Serif Display",Georgia,serif;color:var(--coral)}
+.brand small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:15px;padding:13px 22px;border-radius:14px;background:var(--coral);color:#fff;border:2px solid var(--coral)}
+.btn:hover{background:var(--coral-d);border-color:var(--coral-d)}
+.btn.alt{background:#fff;color:var(--teal-d);border-color:var(--teal)}
+.btn.alt:hover{background:var(--teal);color:#fff}
+.bar .btn{padding:8px 14px;font-size:14px;white-space:nowrap}
+.bunting{height:26px;background:
+ linear-gradient(var(--ink),var(--ink)) 0 0/100% 2px no-repeat,
+ conic-gradient(from -30deg at 16px 100%,var(--coral) 0 60deg,transparent 0) 0 2px/96px 24px repeat-x,
+ conic-gradient(from -30deg at 16px 100%,var(--sun) 0 60deg,transparent 0) 32px 2px/96px 24px repeat-x,
+ conic-gradient(from -30deg at 16px 100%,var(--teal) 0 60deg,transparent 0) 64px 2px/96px 24px repeat-x}
+.hero{padding:44px 0 56px}
+.hero .cols{display:grid;gap:28px}
+.hero .cols>*{min-width:0}
+.tag{display:inline-block;background:var(--sun);color:var(--ink);font-size:13px;font-weight:800;border-radius:999px;padding:5px 12px}
+.hero h1{font-size:clamp(38px,10.5vw,78px);margin:16px 0 18px}
+.hero h1 em{color:var(--teal)}
+.hero p{font-size:18px;color:var(--mut);max-width:560px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.visit{background:var(--teal);color:#fff;border-radius:24px;padding:26px 22px;position:relative;overflow:hidden}
+.visit::after{content:"";position:absolute;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;background:rgba(255,200,87,.35)}
+.visit h2{font-size:32px;position:relative;z-index:1}
+.visit p{color:#d8efee;font-size:16px;margin-top:8px;position:relative;z-index:1}
+.ticks{list-style:none;display:grid;gap:8px;margin-top:16px;position:relative;z-index:1}
+.ticks li{min-width:0;padding-left:28px;position:relative;font-weight:600;font-size:15px}
+.ticks li::before{content:"";position:absolute;left:2px;top:5px;width:14px;height:8px;border-left:3px solid var(--sun);border-bottom:3px solid var(--sun);transform:rotate(-45deg)}
+section{padding:64px 0}
+.head{max-width:660px;margin-bottom:30px}
+.head h2{font-size:clamp(32px,8.5vw,52px)}
+.head p{color:var(--mut);margin-top:10px}
+.frame{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;gap:16px}
+.grid>*{min-width:0}
+.card{background:var(--cream);border-radius:18px;padding:24px 22px;border:1px solid var(--line)}
+.card h3{font-size:25px;margin-bottom:8px;color:var(--teal-d)}
+.card p{color:var(--mut);font-size:16px}
+.shapes{display:flex;gap:10px;margin-bottom:14px}
+.shapes span{flex:none;width:30px;height:30px;background:var(--coral)}
+.shapes .l{clip-path:polygon(0 0,40% 0,40% 60%,100% 60%,100% 100%,0 100%)}
+.shapes .t{clip-path:polygon(0 0,100% 0,100% 40%,70% 40%,70% 100%,30% 100%,30% 40%,0 40%)}
+.shapes .h{clip-path:polygon(0 0,32% 0,32% 34%,68% 34%,68% 0,100% 0,100% 100%,68% 100%,68% 66%,32% 66%,32% 100%,0 100%)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{min-width:0;background:var(--peach);border-radius:999px;font-size:15px;font-weight:600;padding:7px 14px}
+.about .cols{display:grid;gap:28px}
+.about .cols>*{min-width:0}
+.about p{color:var(--mut);margin-bottom:14px}
+.badge{background:var(--ink);color:#fff;border-radius:20px;padding:26px 22px}
+.badge b{display:block;font:400 30px/1.1 "DM Serif Display",Georgia,serif;color:var(--sun)}
+.badge p{color:#c9d1d9;margin:10px 0 0;font-size:16px}
+.area{background:var(--coral);color:#fff}
+.area .head p{color:#ffe3d8}
+.counties{display:grid;gap:10px;margin-bottom:22px}
+.counties span{min-width:0;background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px;font-weight:800}
+.area .chips span{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;font-weight:400}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.box h3{font-size:22px;margin-bottom:6px}
+.box p{color:var(--mut)}
+.box a{color:var(--coral-d);font-weight:800}
+footer{background:var(--ink);color:#b8c1ca;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .hero .cols{grid-template-columns:1.25fr .75fr;align-items:center}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .about .cols{grid-template-columns:1.2fr .8fr;align-items:start}
+ .counties{grid-template-columns:repeat(4,1fr)}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Fiesta Marquee Hire, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><b>Fiesta</b><small>Marquee hire · Wokingham</small></a>
+  <nav aria-label="Main"><a href="#marquees">Marquees</a><a href="#about">About</a><a href="#area">Area</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+441189775455">Call us</a>
+ </div>
+ <div class="bunting" aria-hidden="true"></div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap cols">
+  <div>
+   <span class="tag">Based near Reading</span>
+   <h1>Marquees for a few guests <em>or hundreds</em></h1>
+   <p>Fiesta Marquee Hire specialise in the hire of marquees and furniture to help your function succeed. Whatever the size of your event, we'll provide a comprehensive package.</p>
+   <div class="row"><a class="btn" href="tel:+441189775455">Call 0118 977 5455</a><a class="btn alt" href="mailto:info@fiestamarqueehire.com">Email us</a></div>
+  </div>
+  <aside class="visit">
+   <h2>Free site visits</h2>
+   <p>We'll come and see your site, talk through your event and the options available, and prepare your quotation.</p>
+   <ul class="ticks"><li>Superior quality equipment</li><li>Efficient personnel</li><li>Year-round availability</li><li>Versatile range of sizes</li><li>Regularly maintained equipment</li><li>Awkward location specialists</li></ul>
+  </aside>
+ </div>
+</section>
+
+<section class="frame" id="marquees">
+ <div class="wrap">
+  <div class="head"><h2>Clearspan marquees, no guy ropes</h2><p>Our range is made up entirely of aluminium-framed clearspan structures: no space-restricting centre poles, and no external ropes or stakes to trip over.</p></div>
+  <div class="grid three">
+   <article class="card"><div class="shapes" aria-hidden="true"><span class="l"></span><span class="t"></span><span class="h"></span></div><h3>Shaped to your site</h3><p>Modular lengths for each standard width give many sizes, and L, T or H layouts can be built to fit your space.</p></article>
+   <article class="card"><h3>Almost anywhere</h3><p>We build on grass and on paved or hard surfaces, often over swimming pools, plants and rockeries, and in most cases right up against buildings.</p></article>
+   <article class="card"><h3>Made yours</h3><p>An extensive range of coloured internal linings and finishes, plus flooring, thermostatically controlled warm-air heating and a choice of lighting.</p></article>
+  </div>
+  <div class="head" style="margin:44px 0 16px"><h3 style="font-size:28px">For every occasion</h3></div>
+  <div class="chips"><span>Weddings</span><span>Parties</span><span>Bar mitzvahs</span><span>Social occasions</span><span>Sporting events</span><span>Business promotions</span><span>Banquets &amp; balls</span><span>Exhibitions</span><span>Concerts</span><span>Temporary storage</span></div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>About Fiesta</h2></div>
+   <p>As a professional company we provide a complete service and have almost every item you'll need for your event, from the marquee itself to the furniture inside it.</p>
+   <p>Our clients include major national and international companies, government departments and agencies.</p>
+   <p>Our marquees are regularly delivered and put up across Berkshire, Hampshire and Surrey, from our base near Reading.</p>
+  </div>
+  <div class="badge"><b>Built to British Standards</b><p>All Fiesta structures conform to British Standards, with flame-retardant covers and internal linings.</p></div>
+ </div>
+</section>
+
+<section class="area" id="area">
+ <div class="wrap">
+  <div class="head"><h2>Where we deliver</h2><p>From Hungerford in West Berkshire to Chiswick in West London, and from Milton Keynes and Aylesbury down to Godalming in Surrey.</p></div>
+  <div class="counties"><span>Berkshire</span><span>Surrey</span><span>Hampshire</span><span>Buckinghamshire</span><span>Hertfordshire</span><span>Oxfordshire</span><span>London</span></div>
+  <div class="chips"><span>Reading</span><span>Wokingham</span><span>Bracknell</span><span>Camberley</span><span>Aldershot</span><span>Crowthorne</span><span>Maidenhead</span><span>Windsor</span><span>Basingstoke</span><span>Pangbourne</span><span>Henley</span><span>Newbury</span><span>Woking</span><span>and many more</span></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Arrange your site visit</h2><p>Call or email to make an enquiry or book a free visit.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Phone</h3><p><a href="tel:+441189775455">0118 977 5455</a></p></div>
+   <div class="box"><h3>Email</h3><p><a href="mailto:info@fiestamarqueehire.com">info@fiestamarqueehire.com</a></p></div>
+   <div class="box"><h3>Address</h3><p>24 Sandy Lane<br>Wokingham<br>RG41 4DB</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Fiesta Marquee Hire. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

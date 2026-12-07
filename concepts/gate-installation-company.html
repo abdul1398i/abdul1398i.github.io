@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Gate Installation Company – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Overpass:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--iron:#17181b;--iron-2:#222428;--iron-3:#2e3136;--ember:#d6622c;--ember-l:#f08a4b;--steel:#a5adb3;--zinc:#e8eaeb;--paper:#f6f5f2;--ink:#17181b;--mut:#5d636a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 "Overpass",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--ember-l);outline-offset:3px}
+h1,h2,h3{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ember);color:#fff;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--iron);color:#fff;border-bottom:1px solid var(--iron-3)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;min-width:0;display:flex;align-items:center;gap:12px}
+/* little gate icon */
+.ico{flex:none;width:34px;height:34px;border:3px solid var(--ember);border-radius:17px 17px 2px 2px;background:repeating-linear-gradient(90deg,var(--ember) 0 3px,transparent 3px 8px)}
+.brand span{min-width:0}
+.brand b{display:block;font:800 21px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;font-size:12px;color:var(--steel);margin-top:3px}
+nav{display:none;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--zinc)}
+nav a:hover{color:var(--ember-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:700;font-size:16px;padding:14px 24px;background:var(--ember);color:#fff;border:2px solid var(--ember);border-radius:3px}
+.btn:hover{background:var(--ember-l);border-color:var(--ember-l)}
+.btn.out{background:transparent;border-color:var(--steel);color:#fff}
+.btn.out:hover{border-color:#fff;background:#fff;color:var(--iron)}
+.bar .btn{flex:none;padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 75% 90%,rgba(214,98,44,.35),transparent 60%),var(--iron);color:#fff;padding:46px 0 0;overflow:hidden}
+.hero .grid{display:grid;gap:40px;align-items:end}
+.hero .grid>*{min-width:0}
+.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ember-l)}
+.hero h1{font-size:clamp(50px,15vw,104px);font-weight:900;margin:12px 0 16px}
+.hero h1 span{color:var(--ember)}
+.hero p{font-size:18px;color:#cfd3d6;max-width:560px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
+.row>*{min-width:0}
+/* double wrought iron gate in CSS */
+.gate{width:100%;max-width:340px;margin:0 auto;position:relative}
+.posts{display:grid;grid-template-columns:18px 1fr 18px;align-items:end}
+.post{height:100%;min-height:220px;background:linear-gradient(90deg,#3a3d43,#55595f 50%,#3a3d43);position:relative}
+.post::before{content:"";position:absolute;left:-4px;right:-4px;top:-14px;height:14px;background:#55595f;border-radius:3px 3px 0 0}
+.leaves{aspect-ratio:1/1;display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:50% 50% 0 0/22% 22% 0 0;overflow:hidden;position:relative}
+.leaves i{border:5px solid #0d0e10;border-top:0;background:linear-gradient(0deg,transparent 30%,#0d0e10 30% 33%,transparent 33% 70%,#0d0e10 70% 73%,transparent 73%),repeating-linear-gradient(90deg,#0d0e10 0 5px,transparent 5px 22px)}
+.leaves::after{content:"";position:absolute;left:0;right:0;top:0;height:100%;border-radius:inherit;border:6px solid #0d0e10;border-bottom:0;pointer-events:none}
+.ground{height:14px;background:var(--iron-3)}
+section{padding:64px 0}
+.head{max-width:700px;margin-bottom:30px}
+.head small{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
+.head h2{font-size:clamp(38px,9vw,62px);margin:8px 0 12px}
+.head p{color:var(--mut)}
+.steps{background:var(--iron-2);color:#fff;padding:0}
+.steps ol{list-style:none;display:grid;counter-reset:s}
+.steps li{counter-increment:s;padding:22px 16px;border-top:1px solid var(--iron-3);display:flex;gap:14px;align-items:baseline;min-width:0}
+.steps li::before{flex:none;content:"0" counter(s);font:900 30px/1 "Big Shoulders Display",sans-serif;color:var(--ember)}
+.steps li span{min-width:0}
+.steps b{display:block;font:800 22px/1.1 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.steps em{font-style:normal;color:var(--steel);font-size:15px}
+.svc{display:grid;gap:2px;background:var(--zinc);border:2px solid var(--zinc)}
+.svc>*{min-width:0}
+.s{background:#fff;padding:26px 22px}
+.s h3{font-size:30px;margin-bottom:10px}
+.s h3::after{content:"";display:block;width:40px;height:4px;background:var(--ember);margin-top:10px}
+.s p{color:var(--mut)}
+.s ul{list-style:none;margin-top:12px;font-size:15px}
+.s li{padding:5px 0;border-bottom:1px dashed var(--zinc)}
+.s li::before{content:"— ";color:var(--ember)}
+.timber{background:var(--iron);color:#fff}
+.timber .head p{color:#c3c8cc}
+.woods{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.woods li{padding:10px 16px;border:1px solid var(--iron-3);border-radius:3px;font-weight:600;background:repeating-linear-gradient(100deg,rgba(255,255,255,.03) 0 6px,transparent 6px 14px),var(--iron-2)}
+.about .grid{display:grid;gap:30px}
+.about .grid>*{min-width:0}
+.about p+p{margin-top:14px}
+.badges{display:grid;gap:12px}
+.badges>*{min-width:0}
+.b{border-left:5px solid var(--ember);background:#fff;padding:18px 20px}
+.b strong{display:block;font:800 24px/1.1 "Big Shoulders Display",sans-serif;text-transform:uppercase}
+.b span{color:var(--mut);font-size:15px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:18px}
+.areas li{background:var(--zinc);padding:4px 12px;border-radius:3px;font-size:15px;font-weight:600}
+.contact{background:var(--iron);color:#fff}
+.contact .head p{color:#c3c8cc}
+.cgrid{display:grid;gap:14px}
+.cgrid>*{min-width:0}
+.c{background:var(--iron-2);border-top:4px solid var(--ember);padding:22px}
+.c h3{font-size:24px;margin-bottom:8px}
+.c p{color:#d5d9dc}
+.c a{text-decoration:none;border-bottom:2px solid var(--ember)}
+.c .big{font:800 clamp(30px,8vw,40px)/1.1 "Big Shoulders Display",sans-serif;border:0;color:var(--ember-l)}
+footer{background:#0d0e10;color:#8f969c;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:640px){
+ .steps ol{grid-template-columns:1fr 1fr}
+ .svc{grid-template-columns:1fr 1fr}
+ .badges{grid-template-columns:1fr 1fr}
+ .cgrid{grid-template-columns:1fr 1fr}
+}
+@media (min-width:920px){
+ nav{display:flex}
+ .hero{padding-top:70px}
+ .hero .grid{grid-template-columns:1.3fr 1fr}
+ .hero .grid>div:first-child{padding-bottom:70px}
+ section{padding:90px 0}
+ .steps ol{grid-template-columns:repeat(4,1fr)}
+ .steps li{border-top:0;border-left:1px solid var(--iron-3);padding:28px 22px}
+ .svc{grid-template-columns:repeat(3,1fr)}
+ .about .grid{grid-template-columns:1.2fr 1fr;gap:56px}
+ .cgrid{grid-template-columns:1.2fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for The Gate Installation Company, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><i class="ico" aria-hidden="true"></i><span><b>The Gate Installation Company</b><small>Sharnbrook, Bedfordshire</small></span></a>
+ <nav aria-label="Main"><a href="#gates">Gates</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01234782500">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap grid">
+ <div>
+  <span class="kick">Designed · made · fitted · automated</span>
+  <h1 id="h1">Gates made <span>by hand</span> in Bedfordshire</h1>
+  <p>We design, manufacture and install individual wrought iron and wooden gates, railings and ironwork to your exact requirements, and automate them for keypad or automatic access.</p>
+  <div class="row">
+   <a class="btn" href="tel:01234782500">Call 01234 782500</a>
+   <a class="btn out" href="mailto:info@gateinstallation.co.uk">Ask for a free quote</a>
+  </div>
+ </div>
+ <div class="gate" aria-hidden="true">
+  <div class="posts"><i class="post"></i><div class="leaves"><i></i><i></i></div><i class="post"></i></div>
+  <div class="ground"></div>
+ </div>
+</div></section>
+
+<section class="steps" aria-label="How we work"><div class="wrap">
+ <ol>
+  <li><span><b>Design</b><em>Guidance from the initial design stage to the finished installation.</em></span></li>
+  <li><span><b>Hand craft</b><em>Made by our skilled blacksmiths or joiners in our own workshops.</em></span></li>
+  <li><span><b>Finish</b><em>Galvanised and painted or powder coated, or timber preserved or painted.</em></span></li>
+  <li><span><b>Install &amp; automate</b><em>Fitted, commissioned, and you're shown how everything works.</em></span></li>
+ </ol>
+</div></section>
+
+<section id="gates" aria-labelledby="gates-h"><div class="wrap">
+ <div class="head"><small>What we do</small><h2 id="gates-h">Gates, and everything around them</h2>
+ <p>Whether you need a gate for a driveway, garden, entrance, estate or park, no job is too big or too small. Domestic, commercial, agricultural, security, equestrian and landscape work all welcome.</p></div>
+ <div class="svc" id="services">
+  <article class="s"><h3>Wrought iron gates</h3><p>Single or double driveway gates and railings, produced to your exact requirements.</p></article>
+  <article class="s"><h3>Gate automation</h3><p>A complete automation package for your existing gates or new timber or iron gates from our workshop.</p>
+   <ul><li>Underground kits for swing gates</li><li>External kits for swing or sliding gates</li><li>Keypad, video or audio entry</li><li>Electric deadlocks</li></ul></article>
+  <article class="s"><h3>Restoration &amp; repairs</h3><p>Shotblasting, welding including cast welding, on-site repairs and realigning old gates. We also restore gates damaged in insurance claims.</p></article>
+  <article class="s"><h3>Railings &amp; fencing</h3><p>Railings, fencing, balconies, balustrades, church handrails and enclosures, with decorative finials to match.</p></article>
+  <article class="s"><h3>Commercial &amp; security</h3><p>Security gates large or small, palisade fencing, barriers, bollards, height restriction barriers and automation for gates up to 8m long.</p></article>
+  <article class="s"><h3>Fabrication</h3><p>Bespoke domestic and commercial steelwork, from fire escapes, walkways and stairs to mezzanine platforms and security doors and grilles.</p></article>
+ </div>
+</div></section>
+
+<section class="timber" aria-labelledby="wood-h"><div class="wrap">
+ <div class="head"><small>Wooden gates</small><h2 id="wood-h">Not just iron</h2>
+ <p>Our joiners produce an extensive range of gates in solid timber, and every one can be automated just like our ironwork.</p></div>
+ <ul class="woods"><li>Seasoned oak</li><li>Green oak</li><li>Sapele</li><li>Pressure-treated softwood</li></ul>
+</div></section>
+
+<section class="about" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:18px"><small>About us</small><h2 id="about-h">Blacksmiths, joiners and engineers</h2></div>
+  <p>We're based at Stoke Mill Industrial Estate in Sharnbrook, with our own fabrication and joinery workshops where every gate is made to meet each client's needs.</p>
+  <p>Our team are time-served, qualified engineers with many years' experience in metal fabrication, manufacturing and installation, and we'll always give you unbiased, professional advice.</p>
+  <p>Design and manufacture of gates is our main business, but the team also has vast experience in access control and CCTV installation and servicing.</p>
+  <ul class="areas" aria-label="Areas"><li>Bedfordshire</li><li>Buckinghamshire</li><li>Hertfordshire</li><li>Northamptonshire</li><li>Cambridgeshire</li></ul>
+ </div>
+ <div class="badges">
+  <div class="b"><strong>Free on-site quotes</strong><span>No-obligation survey and quotation, however unique your requirements.</span></div>
+  <div class="b"><strong>Annual maintenance</strong><span>Servicing for any automated wrought iron or wooden gate.</span></div>
+  <div class="b"><strong>Access control &amp; CCTV</strong><span>Installed and serviced by our own team.</span></div>
+  <div class="b"><strong>Small works to big contracts</strong><span>From a simple side gate to local council and government contracts.</span></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact</small><h2 id="contact-h">Let's talk gates</h2>
+ <p>Tell us what you have in mind and we'll arrange a free, no-obligation on-site survey and quotation.</p></div>
+ <div class="cgrid">
+  <div class="c"><h3>Call</h3><p><a class="big" href="tel:01234782500">01234 782500</a></p></div>
+  <div class="c"><h3>Email</h3><p><a href="mailto:info@gateinstallation.co.uk">info@gateinstallation.co.uk</a></p></div>
+  <div class="c"><h3>Workshop</h3><p>Unit 23, Stoke Mill Industrial Estate<br>Mill Road, Sharnbrook<br>Bedfordshire MK44 1NN</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of The Gate Installation Company. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

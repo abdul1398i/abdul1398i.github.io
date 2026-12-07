@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Easyfit Hearing Aids – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lexend:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e5a61;--teal-d:#093f44;--sun:#f3c246;--sun-l:#fdf1cf;--aqua:#eaf5f4;--aqua2:#d3ebe8;--ink:#14292b;--mut:#4b6264;--line:#cfe2df;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 18px/1.65 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Lexend",Verdana,system-ui,sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.015em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--teal-d);color:#e4f3f1;font-size:14px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.bar>*{min-width:0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand>*{min-width:0}
+.ear{flex:none;width:38px;height:38px;border-radius:50%;background:var(--teal);position:relative}
+.ear::before,.ear::after{content:"";position:absolute;border-radius:50%;border:3px solid var(--sun);border-left-color:transparent;border-bottom-color:transparent;transform:rotate(45deg)}
+.ear::before{inset:9px}
+.ear::after{inset:3px;opacity:.55}
+.brand b{display:block;font:700 18px/1.1 "Lexend",Verdana,sans-serif;color:var(--teal-d)}
+.brand small{display:block;font-size:13px;color:var(--mut);margin-top:3px}
+nav{display:none;gap:26px;font-weight:700;font-size:16px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:600 17px/1.2 "Lexend",Verdana,sans-serif;padding:16px 24px;border-radius:12px;background:var(--sun);color:var(--teal-d);border:2px solid var(--sun);text-align:center}
+.btn:hover{background:#f7d064;border-color:#f7d064}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.out:hover{border-color:var(--sun);color:var(--sun)}
+.bar .btn{padding:10px 14px;font-size:15px;white-space:nowrap;background:var(--teal);border-color:var(--teal);color:#fff}
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden;padding:56px 0 64px}
+.hero .wrap{position:relative;z-index:1}
+.rings{position:absolute;right:-140px;bottom:-140px;width:340px;height:340px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(243,194,70,.0) 0 22px,rgba(243,194,70,.28) 22px 25px)}
+.kick{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}
+.hero h1{font-size:clamp(34px,8.6vw,62px);margin:14px 0 18px;max-width:800px}
+.hero p{color:#d5ecea;font-size:19px;max-width:620px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.row>*{min-width:0}
+.free{margin-top:14px;font-size:15px;color:#bfe0dc}
+.trust{background:var(--sun-l);border-bottom:1px solid #f0dfa8}
+.trust ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:22px 16px}
+.trust li{min-width:0;font-size:15px;color:var(--mut)}
+.trust b{display:block;font:600 17px/1.25 "Lexend",Verdana,sans-serif;color:var(--teal-d)}
+section{padding:72px 0}
+.sh{max-width:680px;margin-bottom:32px}
+.sh .k{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.sh h2{font-size:clamp(28px,7vw,46px);color:var(--teal-d);margin:8px 0 12px}
+.sh p{color:var(--mut)}
+.grid{display:grid;gap:16px}
+.grid>*{min-width:0}
+.s{background:var(--aqua);border-radius:18px;padding:26px 22px;position:relative}
+.s h3{font-size:22px;color:var(--teal-d);margin-bottom:8px}
+.s p{color:var(--mut);font-size:17px}
+.s .n{display:inline-flex;width:40px;height:40px;border-radius:50%;background:var(--white);color:var(--teal);font:700 17px/40px "Lexend",sans-serif;justify-content:center;margin-bottom:14px;border:2px solid var(--aqua2)}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;list-style:none}
+.brands li{min-width:0;font-size:14px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--white);color:var(--teal-d)}
+.incl{background:var(--aqua)}
+.list{display:grid;gap:12px;list-style:none}
+.list li{min-width:0;display:flex;gap:14px;align-items:flex-start;background:var(--white);border-radius:14px;padding:18px;border:1px solid var(--line)}
+.list li>*{min-width:0}
+.tick{flex:none;width:28px;height:28px;border-radius:50%;background:var(--teal);position:relative;margin-top:2px}
+.tick::after{content:"";position:absolute;left:9px;top:6px;width:7px;height:12px;border:solid var(--sun);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.list b{display:block;font:600 18px/1.3 "Lexend",Verdana,sans-serif;color:var(--teal-d)}
+.list span{color:var(--mut);font-size:16px}
+.small{margin-top:16px;font-size:15px;color:var(--mut)}
+.split{display:grid;gap:30px}
+.split>*{min-width:0}
+.quote{font:500 clamp(22px,5.4vw,30px)/1.35 "Lexend",Verdana,sans-serif;color:var(--teal-d);border-left:5px solid var(--sun);padding-left:20px;margin:6px 0 22px}
+.about p{margin-bottom:14px}
+.reg{background:var(--teal-d);color:#fff;border-radius:18px;padding:26px 22px}
+.reg small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--sun);font-weight:700}
+.reg b{display:block;font:600 24px/1.25 "Lexend",Verdana,sans-serif;margin:8px 0}
+.reg p{color:#cfe6e3;font-size:16px;margin:0}
+.visit{background:var(--teal);color:#fff}
+.visit .sh h2{color:#fff}
+.visit .sh .k{color:var(--sun)}
+.visit .sh p{color:#d5ecea}
+.places{display:grid;gap:14px}
+.places>*{min-width:0}
+.pl{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:22px}
+.pl small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--sun);font-weight:700}
+.pl h3{font-size:22px;margin:8px 0 6px}
+.pl p{color:#d5ecea;font-size:16px}
+.pl a{color:#fff;font-weight:700}
+.big{display:block;font:600 26px/1.2 "Lexend",Verdana,sans-serif;text-decoration:none;margin:6px 0}
+.away{margin-top:22px;font-size:16px;color:#cfe6e3;max-width:760px}
+footer{background:var(--teal-d);color:#b5d3cf;font-size:15px;padding:30px 0}
+footer b{display:block;color:#fff;font:600 18px/1.2 "Lexend",Verdana,sans-serif;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.trust ul{grid-template-columns:repeat(4,1fr);gap:24px}
+.grid{grid-template-columns:repeat(2,1fr)}
+.list{grid-template-columns:repeat(2,1fr)}
+.split{grid-template-columns:1.4fr 1fr;align-items:start}
+.places{grid-template-columns:repeat(3,1fr)}
+.rings{width:46vw;height:46vw;right:-8vw;bottom:-14vw}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Easyfit Hearing Aids, made by Abdul R. This isn't your live website.</div>
+<header id="top">
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="ear" aria-hidden="true"></span><span><b>Easyfit Hearing Aids</b><small>Tonbridge · Home visits</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#included">What's included</a><a href="#about">About Perry</a><a href="#visit">Contact</a></nav>
+<a class="btn" href="tel:08009995358">Call</a>
+</div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+<span class="rings" aria-hidden="true"></span>
+<div class="wrap">
+<span class="kick">Independent hearing care · Kent, Sussex &amp; SE London</span>
+<h1 id="h1">Hearing tests and hearing aids in the comfort of your own home.</h1>
+<p>Testing, fitting and ongoing aftercare from Peregrine (Perry) White, an HCPC-registered Hearing Aid Dispenser based in Tonbridge.</p>
+<div class="row"><a class="btn" href="tel:08009995358">Call free 0800 999 5358</a><a class="btn out" href="mailto:info@easyfithearing.co.uk">Book a free hearing test</a></div>
+<p class="free">Free from UK landlines and mobiles.</p>
+</div>
+</section>
+
+<div class="trust">
+<ul class="wrap">
+<li><b>HCPC registered</b>Registration HAD 01395</li>
+<li><b>60-day money back</b>Full refund, no admin charges</li>
+<li><b>Lifetime aftercare</b>Included in the price</li>
+<li><b>Six manufacturers</b>Matched to your hearing</li>
+</ul>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+<div class="wrap">
+<div class="sh"><span class="k">How we can help</span><h2 id="svc-h">Hearing care that comes to you</h2><p>Based in Tonbridge and within easy reach of Bromley, East Grinstead, Maidstone, Orpington, Sevenoaks and Tunbridge Wells.</p></div>
+<div class="grid">
+<div class="s"><span class="n">1</span><h3>Hearing tests at home</h3><p>A full hearing care service in West Kent, East Sussex, south-east London and parts of West Sussex and Surrey: testing, fitting and aftercare at home.</p></div>
+<div class="s"><span class="n">2</span><h3>Or visit a branch</h3><p>Not everyone wants a home visit. We offer hearing tests and a full hearing consultation at our Tonbridge base or at Paine &amp; Hunter Opticians in East Dulwich.</p></div>
+<div class="s"><span class="n">3</span><h3>Hearing aids at realistic prices</h3><p>Digital hearing aids from six major UK manufacturers, closely matched to your hearing loss and personal circumstances.</p><ul class="brands"><li>Oticon</li><li>Phonak</li><li>ReSound</li><li>Signia</li><li>Starkey</li><li>Widex</li></ul></div>
+<div class="s"><span class="n">4</span><h3>Tinnitus therapy</h3><p>Information on the tinnitus sound generators that a number of manufacturers offer as part of their hearing aid software.</p></div>
+</div>
+</div>
+</section>
+
+<section class="incl" id="included" aria-labelledby="inc-h">
+<div class="wrap">
+<div class="sh"><span class="k">Purchase with confidence</span><h2 id="inc-h">What's included in our prices</h2><p>Digital hearing aids at realistic prices, with quality service and lifetime aftercare included.</p></div>
+<ul class="list">
+<li><span class="tick" aria-hidden="true"></span><span><b>Your hearing test and fitting</b><span>Plus a discussion of your particular areas of difficulty and advice on the most appropriate aids.</span></span></li>
+<li><span class="tick" aria-hidden="true"></span><span><b>Aftercare for life</b><span>Retesting and reprogramming for as long as you wear your new hearing aids.</span></span></li>
+<li><span class="tick" aria-hidden="true"></span><span><b>60-day money-back guarantee</b><span>All monies paid returned, with no admin charges and no charges for batteries, wax filters or domes used.</span></span></li>
+<li><span class="tick" aria-hidden="true"></span><span><b>Two years of batteries</b><span>Enough to power a new pair of hearing aids for two years.</span></span></li>
+<li><span class="tick" aria-hidden="true"></span><span><b>One price for every model in a range</b><span>From invisible styles to miniature receiver-in-the-canal aids, the price is the same.</span></span></li>
+<li><span class="tick" aria-hidden="true"></span><span><b>Manufacturer's warranty</b><span>A minimum of two years on every hearing aid dispensed.</span></span></li>
+</ul>
+<p class="small">You will still need to insure your hearing aids against loss or accidental damage.</p>
+</div>
+</section>
+
+<section class="about" id="about" aria-labelledby="about-h">
+<div class="wrap split">
+<div>
+<div class="sh"><span class="k">About us</span><h2 id="about-h">An independent business, with truly personal aftercare</h2></div>
+<p class="quote">We want every patient of Easyfit Hearing to feel important, understood, reassured and pleased about their interaction with our company.</p>
+<p>Easyfit Hearing Aids Limited is run by director Peregrine (Perry) White, who provides the hearing care services himself. At the hearing test we give appropriate advice about the benefits you can expect from the hearing aids we propose.</p>
+<p>The fitting includes detailed instructions on using and caring for your hearing aids, and a follow-up visit is available when needed to explain anything that still remains unclear.</p>
+</div>
+<div class="reg"><small>Registered dispenser</small><b>Peregrine White RHAD</b><p>Registered as a Hearing Aid Dispenser with the Health and Care Professions Council. Registration number HAD 01395.</p></div>
+</div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+<div class="wrap">
+<div class="sh"><span class="k">Book your free hearing test</span><h2 id="visit-h">Call, email or visit</h2><p>Email or call and a dispenser will contact you to talk through technology, prices or the process of getting new hearing aids.</p></div>
+<div class="places">
+<div class="pl"><small>Freephone &amp; email</small><a class="big" href="tel:08009995358">0800 999 5358</a><p><a href="mailto:info@easyfithearing.co.uk">info@easyfithearing.co.uk</a></p></div>
+<div class="pl"><small>Tonbridge</small><h3>Hearing Test Centre</h3><p>24 Gorham Drive, Tonbridge TN9 2DU<br>Home visits and appointments: <a href="tel:01732368280">01732 368280</a></p></div>
+<div class="pl"><small>East Dulwich</small><h3>Paine &amp; Hunter Opticians</h3><p>Hearing Test Day Centre</p><p>55 Lordship Lane, London SE22 8EP<br>Telephone <a href="tel:02082991464">020 8299 1464</a></p></div>
+</div>
+<p class="away">Live in North London, Bedfordshire, Hertfordshire or Essex? We work with an independent home-visiting dispenser there and will happily pass on your details.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Easyfit Hearing Aids Ltd</b>Hearing care in Kent, Sussex and south-east London. Company reg. no. 8992334.<br>Concept by Abdul R., web designer. Not the official website of Easyfit Hearing Aids. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>
