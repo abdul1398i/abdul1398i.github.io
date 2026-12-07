@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stilwell Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f1ea;--white:#fffdf8;--ink:#1f2326;--graph:#3a4046;--mut:#5d646a;--pine:#c9a26a;--pine-l:#efe3cf;--red:#c8432a;--line:#d9d3c6;--grid:rgba(31,35,38,.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.025em}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#d8d3c8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:2px solid var(--ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.sq{width:34px;height:34px;flex:none;border:3px solid var(--ink);position:relative}
+.sq::before{content:"";position:absolute;left:4px;top:4px;width:12px;height:20px;background:var(--pine)}
+.sq::after{content:"";position:absolute;right:4px;bottom:4px;width:8px;height:8px;background:var(--red)}
+.brand span{min-width:0}
+.brand b{display:block;font-size:18px;line-height:1;letter-spacing:-.02em}
+.brand small{display:block;color:var(--mut);margin-top:5px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--graph)}
+nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;background:var(--red);color:#fff;border:2px solid var(--red)}
+.btn:hover{background:#a9361f;border-color:#a9361f}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.bar .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+.hero{padding:48px 0 56px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;border-bottom:2px solid var(--ink)}
+.hero .grid{display:grid;gap:28px}
+.hero .grid>*{min-width:0}
+.tag{display:inline-block;border:1.5px solid var(--ink);padding:5px 10px;background:var(--white)}
+.hero h1{font-size:clamp(36px,9vw,66px);margin:18px 0 16px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p.lede{font-size:18px;color:var(--graph);max-width:580px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.spec{background:var(--white);border:2px solid var(--ink);padding:20px;align-self:start}
+.spec h2{font-size:15px;margin-bottom:12px}
+.spec dl{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:8px 14px;font-size:15px}
+.spec dt{color:var(--mut)}
+.spec dd{font-weight:500;overflow-wrap:anywhere}
+.dim{display:flex;align-items:center;gap:8px;margin-top:16px;color:var(--mut)}
+.dim::before,.dim::after{content:"";flex:1;height:0;border-top:1.5px dashed var(--mut)}
+section{padding:60px 0}
+.sh{max-width:640px;margin-bottom:28px}
+.sh .mono{color:var(--red)}
+.sh h2{font-size:clamp(28px,6vw,44px);margin:8px 0 10px}
+.sh p{color:var(--mut)}
+.cut{list-style:none;border-top:2px solid var(--ink)}
+.cut li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.cut .n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px;color:var(--red);padding-top:4px}
+.cut h3{font-size:22px}
+.cut p{grid-column:2;color:var(--mut);font-size:16px}
+.shop{background:var(--ink);color:#e9e5dc}
+.shop .grid{display:grid;gap:28px}
+.shop .grid>*{min-width:0}
+.shop .sh h2{color:#fff}
+.shop .sh .mono{color:var(--pine)}
+.shop p{color:#bfc3c6;margin-bottom:14px}
+.shop blockquote{border-left:4px solid var(--pine);padding:4px 0 4px 16px;font-size:clamp(21px,5vw,28px);line-height:1.3;color:#fff;margin-bottom:20px;font-weight:500}
+.facts{display:grid;gap:12px}
+.fact{border:1.5px solid #4a5056;padding:18px}
+.fact .mono{color:var(--pine);display:block;margin-bottom:6px}
+.fact p{margin:0;color:#e9e5dc;font-size:16px}
+.why .list{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.w{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--pine);padding:22px 20px}
+.w h3{font-size:19px;margin-bottom:6px}
+.w p{color:var(--mut);font-size:16px}
+.contact{background:var(--pine-l);border-top:2px solid var(--ink)}
+.contact .grid{display:grid;gap:16px}
+.contact .grid>*{min-width:0}
+.card{background:var(--white);border:2px solid var(--ink);padding:22px 20px}
+.card h3{font-size:18px;margin-bottom:10px}
+.card p{color:var(--graph);font-size:16px;margin-bottom:8px;overflow-wrap:anywhere}
+.card a.big{display:block;font-size:clamp(26px,7vw,32px);font-weight:700;text-decoration:none;letter-spacing:-.02em;color:var(--red);margin-bottom:6px}
+.card a.mail{font-weight:700;overflow-wrap:anywhere}
+.card.dark{background:var(--ink);color:#fff}
+.card.dark h3,.card.dark p{color:#e9e5dc}
+.card .btn{margin-top:12px}
+footer{background:var(--ink);color:#a7abaf;font-size:14px;padding:28px 0;text-align:center}
+footer b{color:#fff;font-size:17px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:76px 0 80px}
+.hero .grid{grid-template-columns:1.45fr 1fr;align-items:center}
+.cut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.shop .grid{grid-template-columns:1.2fr 1fr}
+.why .list{grid-template-columns:repeat(3,minmax(0,1fr))}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Stilwell Joinery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="sq" aria-hidden="true"></span><span><b>Stilwell Joinery</b><small class="mono">Purpose-made joinery</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#workshop">Workshop</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:07834770118">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap grid">
+<div>
+<span class="tag mono">Commercial &amp; domestic · Sampford Peverell, Devon</span>
+<h1>Purpose-made joinery, built to <em>your exact specification</em></h1>
+<p class="lede">Stilwell Joinery is a family-run business with over forty years' experience. From bespoke kitchens to shop fronts, staircases to custom furniture, we handle every aspect of joinery manufacture.</p>
+<div class="cta"><a class="btn" href="tel:07834770118">Call 07834 770118</a><a class="btn ghost" href="#contact">Free no-obligation quote</a></div>
+</div>
+<aside class="spec" aria-label="At a glance">
+<h2 class="mono">Job sheet</h2>
+<dl>
+<dt>Experience</dt><dd>40+ years</dd>
+<dt>Work</dt><dd>Commercial &amp; domestic</dd>
+<dt>Timbers</dt><dd>Hardwoods &amp; softwoods</dd>
+<dt>Finish</dt><dd>To the customer's exact specifications</dd>
+<dt>Quotes</dt><dd>Free, no obligation</dd>
+</dl>
+<p class="dim mono">Made in our workshop</p>
+</aside>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="mono">Services</p><h2>Everything joinery, made to measure</h2><p>Hard or softwoods, standard or unusual openings, sizes you just can't buy. Every piece is made in our own workshop.</p></div>
+<ol class="cut">
+<li><span class="n">01</span><h3>Windows</h3><p>Any type or style of window, in hard or softwoods, for any size or shape of opening. We can also replicate existing windows, allowing for regulations on insulation and double glazing.</p></li>
+<li><span class="n">02</span><h3>Doors &amp; frames</h3><p>Made to a high specification for insulation, fire regulations and glazing where required. We can match any style or type, in sizes you just can't buy.</p></li>
+<li><span class="n">03</span><h3>Staircases</h3><p>From an economy staircase with MDF treads and risers to a grand oak centrepiece. Technical help with measurements, and a fitting service if you need it.</p></li>
+<li><span class="n">04</span><h3>Furniture</h3><p>Simple bookcases, television units and wardrobes, through to lavish custom veneer and hardwood designs for any space.</p></li>
+<li><span class="n">05</span><h3>Kitchens</h3><p>Bespoke kitchens designed around your needs, in any shape and style and a wide variety of hard and softwoods. All handmade in our workshop.</p></li>
+<li><span class="n">06</span><h3>Shop fronts</h3><p>Most shop fronts need planning permission, so we work straight from approved drawings to your exact specification. Supply and fit, including glazing.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="shop" id="workshop">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="mono">About us</p><h2>A family business with the workshop to match</h2></div>
+<blockquote>Everything we make is finished to a very high standard, and to your exact specifications.</blockquote>
+<p>Stilwell Joinery is a highly skilled, family-run company with over forty years' experience in purpose-made joinery, both commercial and domestic.</p>
+<p>A good-sized workshop and substantial machinery mean we can take on large orders of joinery as well as one-off pieces, making every product unique and affordable.</p>
+</div>
+<div class="facts">
+<div class="fact"><span class="mono">Large work</span><p>Our large, well-equipped workshop handles big shop fronts and arched frames, which can be assembled and sent to site completed.</p></div>
+<div class="fact"><span class="mono">Period &amp; listed</span><p>We can exactly match specialist mouldings for skirting and architraves in old, and particularly listed, properties.</p></div>
+<div class="fact"><span class="mono">Made by us</span><p>Everything in our gallery has been made exclusively by us, in our workshop.</p></div>
+</div>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh"><p class="mono">Why Stilwell</p><h2>Why choose us</h2></div>
+<div class="list">
+<div class="w"><h3>Over forty years' experience</h3><p>A family-run business working in purpose-made joinery, commercial and domestic.</p></div>
+<div class="w"><h3>Any size, any style</h3><p>We match existing designs and make the sizes you just can't buy off the shelf.</p></div>
+<div class="w"><h3>Made and fitted</h3><p>Fitting services for staircases, and supply and fit for shop fronts, including glazing.</p></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="mono">Contact</p><h2>Ask for a free, no-obligation quote</h2><p>For more information on any of our services, or to arrange an appointment, please call or email.</p></div>
+<div class="grid">
+<div class="card dark"><h3>Call us</h3><a class="big" href="tel:07834770118">07834 770118</a><p>Speak to Trevor Stilwell about your project.</p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:info@stilwelljoinery.co.uk">info@stilwelljoinery.co.uk</a></p><p>Trevor Stilwell: <a class="mail" href="mailto:trevor@stilwelljoinery.co.uk">trevor@stilwelljoinery.co.uk</a></p><a class="btn" href="mailto:info@stilwelljoinery.co.uk">Email for a quote</a></div>
+<div class="card"><h3>Find us</h3><p>Stilwell Joinery<br>The Firs<br>Sampford Peverell<br>Devon EX16 7ED</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Stilwell Joinery</b>The Firs, Sampford Peverell, Devon EX16 7ED.<br>Concept by Abdul R., web designer. Not the official website of Stilwell Joinery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

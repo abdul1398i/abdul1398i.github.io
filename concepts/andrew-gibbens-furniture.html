@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Andrew Gibbens Furniture – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ebony:#1b1512;--ebony-2:#241c18;--walnut:#5b3b27;--brass:#b8935a;--brass-l:#d8bd8c;--parch:#f4ede2;--parch-2:#ebe1d1;--ink:#231c17;--mut:#6b5e53;--line:#d9ccb8;--cream:#efe6d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--parch);color:var(--ink);font:400 17px/1.7 "Jost",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.005em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--ebony);color:#d7cbb8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px;border-bottom:1px solid #3a2f28}
+header{background:var(--ebony);color:var(--cream)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;line-height:1}
+.brand small{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--brass);margin-top:6px}
+nav{display:none;gap:28px;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+nav a{text-decoration:none;color:#bfb2a0}
+nav a:hover{color:var(--brass-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:15px 24px;background:var(--brass);color:var(--ebony);border:1px solid var(--brass)}
+.btn:hover{background:var(--brass-l);border-color:var(--brass-l)}
+.btn.line{background:transparent;color:var(--cream);border-color:rgba(216,189,140,.55)}
+.btn.line:hover{border-color:var(--brass-l)}
+.bar .btn{padding:10px 14px;font-size:12px;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 50% 0,#33261f 0,var(--ebony) 70%);color:var(--cream);padding:64px 0 72px;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass)}
+.hero h1{font-size:clamp(40px,10vw,80px);font-weight:500;margin:18px auto 20px;max-width:860px}
+.hero h1 i{color:var(--brass-l)}
+.hero p{font-size:18px;color:#c9bcab;max-width:620px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;margin:40px auto 0;max-width:520px;color:var(--brass);font-size:12px;letter-spacing:.24em;text-transform:uppercase}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:rgba(184,147,90,.5)}
+.mats{background:var(--walnut);color:var(--cream);padding:18px 0}
+.mats ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:20px}
+.mats li{min-width:0}
+section{padding:72px 0}
+section.tight{padding-top:0}
+.sh{max-width:640px;margin-bottom:34px}
+.sh.c{text-align:center;margin-left:auto;margin-right:auto}
+.sh .eyebrow{color:var(--walnut)}
+.sh h2{font-size:clamp(34px,7.5vw,54px);margin:10px 0 12px;color:var(--ebony)}
+.sh p{color:var(--mut)}
+.intro p{font-size:19px;color:var(--ink);max-width:740px;margin:0 auto 18px}
+.intro p:first-of-type::first-letter{font-family:"Cormorant Garamond",Georgia,serif;float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--walnut)}
+.works{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.work{display:grid;grid-template-columns:36px minmax(0,1fr);gap:4px 16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.work .n{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:22px;color:var(--brass)}
+.work h3{font-size:26px;color:var(--ebony)}
+.work p{grid-column:2;color:var(--mut);font-size:16px}
+.joinery{margin-top:34px;background:var(--parch-2);padding:26px 22px}
+.joinery h3{font-size:24px;margin-bottom:6px}
+.joinery p{color:var(--mut);font-size:16px;margin-bottom:14px}
+.joinery ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.joinery li{border:1px solid var(--line);background:var(--parch);padding:6px 12px;font-size:14px}
+.story{background:var(--ebony-2);color:var(--cream)}
+.story .grid{display:grid;gap:36px}
+.story .grid>*{min-width:0}
+.story .sh h2{color:#fff}
+.story .sh .eyebrow{color:var(--brass)}
+.story p{color:#c9bcab;margin-bottom:16px}
+.story blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(24px,6vw,34px);line-height:1.3;color:var(--brass-l);margin:0 0 24px;padding-top:18px;border-top:1px solid rgba(184,147,90,.4)}
+.years{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:rgba(184,147,90,.35);border:1px solid rgba(184,147,90,.35)}
+.years div{background:var(--ebony-2);padding:22px 18px;min-width:0}
+.years b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;font-weight:500;line-height:1;color:#fff}
+.years span{font-size:14px;color:#b3a593}
+.styles{margin-top:26px}
+.styles h3{font-size:22px;color:#fff;margin-bottom:10px}
+.styles ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.styles li{border:1px solid rgba(184,147,90,.45);color:var(--brass-l);padding:5px 12px;font-size:14px}
+.why .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.why .grid>div{border-top:2px solid var(--brass);padding-top:18px;min-width:0}
+.why h3{font-size:25px;color:var(--ebony);margin-bottom:6px}
+.why p{color:var(--mut);font-size:16px}
+.contact{background:var(--parch-2);border-top:1px solid var(--line)}
+.contact .grid{display:grid;gap:18px}
+.contact .grid>*{min-width:0}
+.card{background:var(--parch);border:1px solid var(--line);padding:26px 22px}
+.card h3{font-size:24px;color:var(--ebony);margin-bottom:10px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px;overflow-wrap:anywhere}
+.card a.big{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,8vw,38px);font-weight:600;text-decoration:none;color:var(--walnut);margin-bottom:6px}
+.card a.mail{color:var(--walnut);font-weight:500;overflow-wrap:anywhere}
+.card.dark{background:var(--ebony);border-color:var(--ebony)}
+.card.dark h3,.card.dark a.big{color:var(--brass-l)}
+.card.dark p{color:#c9bcab}
+.card .btn{margin-top:12px}
+footer{background:var(--ebony);color:#a39684;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:var(--cream);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:600;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:96px 0 100px}
+.works{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.story .grid{grid-template-columns:1.25fr 1fr;align-items:start}
+.why .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Andrew Gibbens Furniture, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><b>Andrew Gibbens</b><small>Furniture · Canterbury</small></a>
+<nav aria-label="Main"><a href="#commissions">Commissions</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:01227711308">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="eyebrow">Bespoke furniture makers · Canterbury, Kent</p>
+<h1>Furniture tailored at every stage, <i>from inception to completion</i></h1>
+<p>Freestanding and fitted furniture, made by skilled craftsmen in a 500m² workshop just outside Canterbury, from a single piece to an entire room.</p>
+<div class="cta"><a class="btn" href="tel:01227711308">Call 01227 711308</a><a class="btn line" href="#commissions">See what we make</a></div>
+<p class="rule">Since 1983</p>
+</div>
+</section>
+
+<div class="mats" aria-label="Materials we work with">
+<ul class="wrap"><li>European Oak</li><li>Walnut</li><li>Macassar Ebony</li><li>Serpent wood</li><li>Teak</li><li>Leather</li><li>Glass</li><li>Metal</li><li>Parchment</li></ul>
+</div>
+
+<section class="intro">
+<div class="wrap">
+<p>Words such as luxury, bespoke, custom and hand-made are bandied about in the furniture business, but few companies truly offer a complete tailor-made service from inception to completion.</p>
+<p>Andrew Gibbens goes beyond traditional materials such as wood, leather and glass to develop pieces that draw on influences from many periods in furniture history. Commissioning bespoke furniture should be a rewarding and enjoyable experience.</p>
+</div>
+</section>
+
+<section id="commissions" class="tight">
+<div class="wrap">
+<div class="sh"><p class="eyebrow">Portfolio &amp; services</p><h2>What we make</h2><p>Furniture can be designed to include internal features to suit your needs, including mirrors and lighting.</p></div>
+<div class="works">
+<div class="work"><span class="n">i</span><h3>Handmade kitchen cabinets</h3><p>Kitchens that look great and work faultlessly day in, day out, with the best materials and the highest standards of construction.</p></div>
+<div class="work"><span class="n">ii</span><h3>Bedroom furniture</h3><p>Your bedroom space, individually designed around you.</p></div>
+<div class="work"><span class="n">iii</span><h3>Fitted storage</h3><p>Designed around your collection, from a wall-to-wall library to a walk-in wardrobe.</p></div>
+<div class="work"><span class="n">iv</span><h3>Freestanding storage</h3><p>Functional, innovative storage and display pieces that make the most of the space around you.</p></div>
+<div class="work"><span class="n">v</span><h3>Luxury &amp; designer furniture</h3><p>Wood, metal, glass, leather, parchment and more, sometimes with a secret compartment only you know about.</p></div>
+<div class="work"><span class="n">vi</span><h3>Garden furniture &amp; decking</h3><p>Bespoke outdoor pieces in highly durable hardwoods such as teak.</p></div>
+<div class="work"><span class="n">vii</span><h3>Oddballs</h3><p>Weird, wonderful, quirky: custom woodwork for the unusual brief.</p></div>
+<div class="work"><span class="n">viii</span><h3>Yachts &amp; studies</h3><p>From a writing desk for your study to a complete marine refit for your yacht.</p></div>
+</div>
+<div class="joinery">
+<h3>Joinery, made by furniture makers</h3>
+<p>A service we never intended to offer, but clients often ask. One stipulation: no softwoods for exterior joinery, so your investment lasts.</p>
+<ul><li>Staircases</li><li>Period style windows</li><li>Interior &amp; exterior doors</li><li>Church pews</li><li>Japanese tea houses</li><li>Fire surrounds</li><li>Entrance gates</li><li>Mouldings of all shapes and sizes</li></ul>
+</div>
+</div>
+</section>
+
+<section class="story" id="story">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="eyebrow">Our story</p><h2>From a humble workshop to 500m²</h2></div>
+<p>In 1983 a passion for the highest quality bespoke furniture led Andrew Gibbens to form a company committed to furniture that stood out from the crowd, through excellent craftsmanship and the use of both exotic and traditional materials.</p>
+<p>As demand for Andrew's furniture grew, the business moved from a small, humble workshop to a 500m² facility outside Canterbury. Special attention is paid to finish and texture, to bring out the natural beauty of every piece.</p>
+<p>Our team are highly skilled craftsmen, each with their own area of expertise, so every finished piece reflects a collective effort and pride.</p>
+<blockquote>Once, we were handed a didgeridoo and asked to make it a stand. A true blank canvas.</blockquote>
+</div>
+<div>
+<div class="years">
+<div><b>1983</b><span>company formed by Andrew Gibbens</span></div>
+<div><b>500m²</b><span>workshop facility</span></div>
+</div>
+<div class="styles">
+<h3>Our range of styles</h3>
+<ul><li>Traditional</li><li>Contemporary</li><li>Modern</li><li>Art Deco</li><li>Painted</li><li>Iconic</li><li>Period style</li><li>Designed by you</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh c"><p class="eyebrow">Why commission us</p><h2>Made for you alone</h2></div>
+<div class="grid">
+<div><h3>Every piece unique</h3><p>Each commission is created to your individual requirements, from one piece to a completely unique kitchen or bedroom.</p></div>
+<div><h3>Clients and designers</h3><p>We tailor our approach to whether you are a private client, an architect or an interior designer.</p></div>
+<div><h3>Near and far</h3><p>Based just outside Canterbury, we cater for clients in the South East and London, and further afield in cities such as Paris, Milan, New York and Dubai.</p></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="eyebrow">Contact</p><h2>Start your commission</h2><p>We're happy to discuss your individual requirements, no matter how precise or seemingly obscure your furniture needs may be.</p></div>
+<div class="grid">
+<div class="card dark"><h3>Call the workshop</h3><a class="big" href="tel:01227711308">01227 711308</a><p>Talk to our team about your piece.</p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:info@andrewgibbensfurniture.com">info@andrewgibbensfurniture.com</a></p><a class="btn" href="mailto:info@andrewgibbensfurniture.com">Send an enquiry</a></div>
+<div class="card"><h3>Visit</h3><p>Andrew Gibbens Furniture Ltd<br>Unit 35, Thomas Way<br>Lakesview International Business Park<br>Canterbury, Kent CT3 4JZ</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Andrew Gibbens Furniture</b>Unit 35, Thomas Way, Lakesview International Business Park, Canterbury CT3 4JZ.<br>Concept by Abdul R., web designer. Not the official website of Andrew Gibbens Furniture. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

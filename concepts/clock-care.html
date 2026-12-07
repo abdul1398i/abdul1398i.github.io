@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clock Care – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--night:#121c2e;--night-l:#1c2a42;--brass:#c39a4e;--brass-l:#e3c486;--brass-d:#8d6a2c;--ivory:#f7f1e3;--parch:#efe5cf;--ink:#1b2233;--mut:#5d6271;--line:#ddd1b6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 19px/1.6 "EB Garamond",Georgia,"Times New Roman",serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass-l);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Cinzel",Georgia,serif;font-weight:700;line-height:1.15;letter-spacing:.02em;overflow-wrap:break-word}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:#0b1220;color:#d8cfb8;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:8px 16px}
+header{background:var(--night);border-bottom:1px solid rgba(195,154,78,.35)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0;color:#fff}
+.brand>span{min-width:0}
+.mini{width:36px;height:36px;flex:none;border-radius:50%;border:3px solid var(--brass);background:var(--ivory);position:relative}
+.mini::before,.mini::after{content:"";position:absolute;left:50%;bottom:50%;background:var(--night);transform-origin:50% 100%;border-radius:2px}
+.mini::before{width:3px;height:9px;margin-left:-1.5px;transform:rotate(-55deg)}
+.mini::after{width:2px;height:12px;margin-left:-1px;transform:rotate(60deg)}
+.brand b{display:block;font-family:"Cinzel",Georgia,serif;font-size:19px;font-weight:700;letter-spacing:.06em;line-height:1}
+.brand small{display:block;font-size:14px;font-style:italic;color:var(--brass-l);margin-top:4px}
+nav{display:none;gap:26px;font-family:"Cinzel",Georgia,serif;font-size:14px;letter-spacing:.08em}
+nav a{text-decoration:none;color:#cfd4de}
+nav a:hover{color:var(--brass-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:"Cinzel",Georgia,serif;font-weight:700;font-size:15px;letter-spacing:.06em;padding:14px 22px;border-radius:2px;background:var(--brass);color:var(--night);border:2px solid var(--brass)}
+.btn:hover{background:var(--brass-l);border-color:var(--brass-l)}
+.btn.line{background:transparent;color:var(--brass-l);border-color:rgba(227,196,134,.6)}
+.btn.line:hover{border-color:var(--brass-l);background:rgba(227,196,134,.08)}
+.bar .btn{padding:9px 14px;font-size:13px;white-space:nowrap}
+.hero{background:var(--night) radial-gradient(ellipse at 80% 40%,var(--night-l),transparent 60%);color:#fff;padding:52px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:44px;align-items:center}
+.hero .wrap>div{min-width:0}
+.k1{font-family:"Cinzel",Georgia,serif;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+.hero h1{font-size:clamp(30px,7.6vw,56px);margin:14px 0 20px}
+.hero h1 em{font-family:"EB Garamond",Georgia,serif;font-weight:400;letter-spacing:0;color:var(--brass-l)}
+.hero p{font-size:20px;color:#cdd3dd;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.dial{justify-self:center;position:relative;width:min(280px,74vw);aspect-ratio:1;border-radius:50%;border:12px solid var(--brass);box-shadow:0 0 0 2px var(--brass-d),0 0 0 9px var(--night),0 0 0 10px rgba(195,154,78,.5),0 24px 60px rgba(0,0,0,.45);background:radial-gradient(circle,var(--ivory) 0 68%,transparent 68.5%),repeating-conic-gradient(from -1.5deg,var(--night) 0 3deg,transparent 3deg 30deg),repeating-conic-gradient(from -.4deg,#9c8a66 0 .8deg,transparent .8deg 6deg),var(--ivory)}
+.dial i{position:absolute;font-family:"Cinzel",Georgia,serif;font-style:normal;font-weight:700;font-size:clamp(15px,4.4vw,22px);color:var(--night);transform:translate(-50%,-50%);line-height:1}
+.dial .n12{left:50%;top:21%}.dial .n3{left:79%;top:50%}.dial .n6{left:50%;top:79%}.dial .n9{left:21%;top:50%}
+.dial .h,.dial .m{position:absolute;left:50%;bottom:50%;transform-origin:50% 100%;background:var(--night);border-radius:3px}
+.dial .h{width:6px;height:25%;margin-left:-3px;transform:rotate(-55deg)}
+.dial .m{width:4px;height:36%;margin-left:-2px;transform:rotate(60deg)}
+.dial .p{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 3px var(--night)}
+.band{background:var(--parch);border-bottom:1px solid var(--line)}
+.band .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;padding-top:16px;padding-bottom:16px;text-align:center;font-style:italic;color:var(--mut)}
+.band b{font-style:normal;font-family:"Cinzel",Georgia,serif;font-size:14px;letter-spacing:.08em;color:var(--ink)}
+.band span{min-width:0}
+section{padding:70px 0}
+.sh{max-width:640px;margin-bottom:34px}
+.sh .k{font-family:"Cinzel",Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.18em;color:var(--brass-d)}
+.sh .k::after{content:"";display:inline-block;vertical-align:middle;width:48px;height:1px;background:var(--brass);margin-left:12px}
+.sh h2{font-size:clamp(26px,6vw,42px);margin:10px 0 12px;color:var(--night)}
+.sh p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.s{background:#fff;border:1px solid var(--line);border-top:3px solid var(--brass);padding:24px 22px;min-width:0}
+.s h3{font-size:20px;color:var(--night);margin-bottom:8px}
+.s p{color:var(--mut);font-size:18px}
+.s ul{list-style:none;margin-top:10px}
+.s li{color:var(--ink);font-size:18px;padding-left:18px;position:relative}
+.s li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--brass)}
+.types{margin-top:22px;border:1px solid var(--line);background:var(--parch);padding:20px 22px}
+.types h3{font-size:16px;color:var(--night);margin-bottom:12px;letter-spacing:.06em}
+.types ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.types li{background:var(--ivory);border:1px solid var(--line);padding:4px 12px;font-size:17px}
+.maker{background:var(--night);color:#d6dbe4}
+.maker .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.maker .grid>div{min-width:0}
+.maker .sh h2{color:#fff}
+.maker .sh .k{color:var(--brass)}
+.maker p{margin-bottom:14px;color:#cdd3dd}
+.creds{list-style:none;display:grid;gap:12px}
+.creds li{border:1px solid rgba(195,154,78,.4);padding:16px 18px}
+.creds li b{display:block;font-family:"Cinzel",Georgia,serif;color:var(--brass);font-size:14px;letter-spacing:.1em;margin-bottom:2px}
+.creds li span{color:#e6e9ef}
+.bench{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.job{background:#fff;border:1px solid var(--line);border-left:4px solid var(--night);padding:22px;min-width:0}
+.job small{display:block;font-family:"Cinzel",Georgia,serif;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--brass-d);margin-bottom:6px}
+.job h3{font-size:19px;color:var(--night);margin-bottom:8px}
+.job p{color:var(--mut);font-size:18px}
+.why{background:var(--parch)}
+.why ul{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.why li{padding:4px 0 4px 34px;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:50%;border:2px solid var(--brass-d);background:radial-gradient(circle,var(--brass-d) 0 3px,transparent 3.5px)}
+.why b{display:block;color:var(--night)}
+.why span{color:var(--mut)}
+.visit .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.card{border:1px solid var(--line);background:#fff;padding:26px 22px;min-width:0}
+.card h3{font-size:18px;color:var(--night);margin-bottom:10px}
+.card p{color:var(--mut);margin-bottom:10px}
+.card .big{display:block;font-family:"Cinzel",Georgia,serif;font-size:28px;font-weight:700;color:var(--night);text-decoration:none}
+.card .mail{color:var(--night);font-weight:500;overflow-wrap:anywhere}
+.card.dk{background:var(--night);border-color:var(--night)}
+.card.dk h3,.card.dk .big,.card.dk .mail{color:#fff}
+.card.dk p{color:#cdd3dd}
+.card .cta{margin-top:16px}
+footer{background:#0b1220;color:#a9b1c0;font-size:16px;padding:32px 0;text-align:center}
+footer b{color:var(--brass-l);font-family:"Cinzel",Georgia,serif;font-size:18px;letter-spacing:.06em;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:86px 0 96px}
+.hero .wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.dial{width:330px}
+.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.maker .grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.bench{grid-template-columns:repeat(2,minmax(0,1fr))}
+.why ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Clock Care, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mini" aria-hidden="true"></span><span><b>Clock Care Ltd</b><small>Tonbridge, Kent</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#maker">The clockmaker</a><a href="#bench">Past work</a><a href="#visit">Visit</a></nav>
+<a class="btn" href="tel:01732359006">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<p class="k1">Tonbridge · Kent</p>
+<h1>Longcase &amp; antique clocks, <em>repaired and restored with care</em></h1>
+<p>Clock Care Ltd is run by John Mathieson, a trained horological conservator and restorer. We can make most parts for your clock if they're missing or unrepairable, but prefer to keep original parts, which can often be repaired.</p>
+<div class="cta"><a class="btn" href="tel:01732359006">Call 01732 359006</a><a class="btn line" href="#visit">Book an appointment</a></div>
+</div>
+<div class="dial" aria-hidden="true"><i class="n12">XII</i><i class="n3">III</i><i class="n6">VI</i><i class="n9">IX</i><span class="h"></span><span class="m"></span><span class="p"></span></div>
+</div>
+</section>
+
+<div class="band"><div class="wrap"><span><b>Workshop visits by appointment only</b></span><span>Serving Tonbridge, Tunbridge Wells, Sevenoaks, Maidstone, Crawley, Orpington &amp; Oxted</span></div></div>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="k">I · Services</p><h2>Repairs, restoration &amp; care</h2><p>We carry out repairs, replace worn and damaged parts, and restore and conserve the clocks found in the home.</p></div>
+<div class="svc">
+<div class="s"><h3>Longcase clock repairs</h3><p>Grandfather and grandmother clocks are grand pieces of furniture as well as precision instruments. They need to be secured against a wall and not moved, so the inner workings keep their efficiency.</p></div>
+<div class="s"><h3>Antique clock repairs</h3><p>Antique clocks are lovely ornaments and collectors' items, and even more valuable when looked after and kept fully working through regular winding. Small knocks and movement can cause damage.</p></div>
+<div class="s"><h3>Conservation &amp; restoration</h3><p>John examines, documents and researches solutions to your clock's problem before any treatment, so the proper treatment is carried out. He can also advise on handling, displaying and maintaining your clock at home.</p></div>
+<div class="s"><h3>Clock maintenance</h3><ul><li>Maintenance for long-term preservation</li><li>Cleaning, polishing and lubrication</li><li>Winding and setting</li></ul></div>
+</div>
+<div class="types">
+<h3>Clocks we work on</h3>
+<ul><li>Longcase (grandfather) clocks</li><li>English dial clocks</li><li>Bracket clocks</li><li>Carriage clocks</li><li>Mystery clocks</li><li>French clocks</li><li>Vienna regulators</li></ul>
+</div>
+</div>
+</section>
+
+<section class="maker" id="maker">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">II · The clockmaker</p><h2>John Mathieson</h2></div>
+<p>Since leaving school, John has always worked on precision instruments. He served a three-year apprenticeship in photographic repairs, then worked for British Airways as a senior technician repairing aircraft flight instruments.</p>
+<p>He went on to study the conservation and restoration of antique clocks for two years at West Dean College, and became the first St Roche's scholarship student. John is a professional clockmaker and the owner of Clock Care Ltd.</p>
+</div>
+<ul class="creds">
+<li><b>BHI</b><span>Accredited member of the British Horological Institute</span></li>
+<li><b>Guild</b><span>Member of the British Watch and Clockmakers Guild</span></li>
+<li><b>West Dean</b><span>Two years studying antique clock conservation and restoration</span></li>
+<li><b>BA</b><span>Former senior technician on aircraft flight instruments</span></li>
+</ul>
+</div>
+</section>
+
+<section id="bench">
+<div class="wrap">
+<div class="sh"><p class="k">III · From the workbench</p><h2>Previous work</h2><p>A few of the clocks that have passed through the Tonbridge workshop.</p></div>
+<div class="bench">
+<div class="job"><small>Restoration</small><h3>Eight-day longcase, Still, Old &amp; Co., Bristol, circa 1780</h3><p>To conserve the original paintwork, new Adam and Eve automata were made using the originals as templates, along with a complete serpent and collet that was missing, new automata driving levers and a new nag's head and lever for the moon-age dial.</p></div>
+<div class="job"><small>Restoration</small><h3>Strike work for Paul Garnier</h3><p>New quarter and hour racks, flirt piece, gathering pallets, repeat lever, fly lock, rack hook, stop work for the striking barrel and bell hammer return springs. CAD drawings helped produce some of the parts.</p></div>
+<div class="job"><small>Conservation</small><h3>Small silver-cased carriage clock, hallmarked London 1911</h3><p>Completely dismantled and inspected, pivots burnished, barrel teeth corrected, going train and barrel bushed, platform escapement adjusted, then cleaned and reassembled with appropriate lubricants.</p></div>
+<div class="job"><small>Restoration</small><h3>Guilmet mystery clock</h3><p>Restoration work on a Guilmet mystery clock, one of the mystery clocks among the many types we repair.</p></div>
+</div>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh"><p class="k">IV · Why Clock Care</p><h2>Care for the whole clock</h2></div>
+<ul>
+<li><b>Original parts kept where possible</b><span>Original parts can often be repaired, and that's what we prefer.</span></li>
+<li><b>Parts made when needed</b><span>We can make most parts if they're missing or unrepairable.</span></li>
+<li><b>Research before treatment</b><span>Each clock is examined and documented before any work begins.</span></li>
+<li><b>Accredited and trained</b><span>BHI accredited member, trained at West Dean College.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">V · Visit</p><h2>Book an appointment</h2><p>Visits to the workshop in Tonbridge are by appointment only. Get in touch to book a time to bring your clock along, so we can examine it and see what repairs are needed.</p></div>
+<div class="grid">
+<div class="card dk"><h3>Telephone</h3><a class="big" href="tel:01732359006">01732 359006</a><div class="cta"><a class="btn" href="tel:01732359006">Call now</a></div></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:john@clockcare.co.uk">john@clockcare.co.uk</a></p><div class="cta"><a class="btn" href="mailto:john@clockcare.co.uk">Send an email</a></div></div>
+<div class="card"><h3>Areas served</h3><p>Tonbridge, Tunbridge Wells, Sevenoaks, Maidstone, Crawley, Orpington and Oxted.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Clock Care Ltd</b>Clock repair, conservation &amp; restoration in Tonbridge, Kent. Registered in England No. 5262966.<br>Concept by Abdul R., web designer. Not the official website of Clock Care. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

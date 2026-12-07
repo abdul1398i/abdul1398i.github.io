@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sunny Brow Day Care – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf5ea;--paper:#fffdf8;--ink:#3b2a20;--mut:#6f5b4d;--honey:#f2b134;--honey-l:#fbe3a8;--terra:#c4553b;--terra-d:#9c3f2a;--sage:#6f8f62;--sage-l:#e3ecdc;--blush:#f7e4d6;--line:#ecdcc8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#f3e6d6;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.sun{width:40px;height:40px;flex:none;border-radius:50%;background:radial-gradient(circle,var(--honey) 0 44%,transparent 45%),repeating-conic-gradient(var(--honey) 0 12deg,transparent 12deg 30deg)}
+.brand b{display:block;font-family:"Fraunces",Georgia,serif;font-size:20px;font-weight:700;line-height:1.05}
+.brand small{display:block;font-size:12.5px;color:var(--mut);margin-top:3px}
+nav{display:none;gap:6px;font-size:15px;font-weight:700}
+nav a{text-decoration:none;color:var(--mut);padding:8px 14px;border-radius:999px}
+nav a:hover{background:var(--blush);color:var(--terra-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:15px;padding:14px 24px;border-radius:999px;background:var(--terra);color:#fff;border:2px solid var(--terra)}
+.btn:hover{background:var(--terra-d);border-color:var(--terra-d)}
+.btn.soft{background:transparent;color:var(--terra-d);border-color:var(--terra)}
+.btn.soft:hover{background:var(--blush)}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+.hero{padding:48px 0 60px;background:radial-gradient(circle at 92% 8%,var(--honey-l) 0 120px,transparent 121px),var(--cream);overflow:hidden}
+.hero .wrap{display:grid;gap:36px}
+.hero .k1{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);background:var(--sage-l);padding:5px 12px;border-radius:999px}
+.hero h1{font-size:clamp(36px,8.6vw,62px);margin:16px 0 16px}
+.hero h1 i{font-style:italic;font-weight:500;color:var(--terra)}
+.hero p{font-size:18px;color:var(--mut);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;list-style:none}
+.chips li{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--mut);min-width:0}
+.chips b{display:block;font-family:"Fraunces",Georgia,serif;font-size:21px;color:var(--ink);line-height:1.15}
+.house{min-width:0;max-width:420px;width:100%;justify-self:center}
+.roof{height:70px;background:var(--terra);clip-path:polygon(50% 0,100% 100%,0 100%);margin:0 -4px}
+.floors{background:var(--paper);border:3px solid var(--terra);border-top:none;border-radius:0 0 18px 18px;padding:10px;display:grid;gap:10px}
+.floors a{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;border-radius:12px;padding:14px 16px;min-width:0}
+.floors a span{min-width:0}
+.floors b{display:block;font-family:"Fraunces",Georgia,serif;font-size:19px;line-height:1.2}
+.floors small{font-size:13px;color:var(--mut)}
+.floors em{font-style:normal;font-weight:800;font-size:13px;white-space:nowrap}
+.f1{background:var(--honey-l)}.f2{background:var(--blush)}.f3{background:var(--sage-l)}
+.lawn{height:16px;background:var(--sage);border-radius:0 0 10px 10px;margin:0 -10px}
+section{padding:64px 0}
+.sh{max-width:640px;margin-bottom:30px}
+.sh .k{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.sh h2{font-size:clamp(30px,6.4vw,44px);margin:8px 0 12px}
+.sh p{color:var(--mut)}
+.rooms{background:var(--paper)}
+.rlist{display:grid;gap:16px}
+.room{border-radius:20px;padding:26px 22px;display:grid;gap:8px;border:1px solid var(--line);min-width:0}
+.room .lvl{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.room h3{font-size:26px}
+.room p{color:var(--mut);font-size:16px}
+.room .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:6px}
+.room .tags li{background:rgba(255,255,255,.75);border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:700}
+.room.f1{background:#fdf0cf}.room.f2{background:var(--blush)}.room.f3{background:var(--sage-l)}
+.fund{margin-top:18px;border:2px dashed var(--honey);border-radius:16px;padding:20px 22px;color:var(--mut);font-size:16px}
+.fund h3{font-size:19px;color:var(--ink);margin-bottom:6px}
+.days .grid{display:grid;gap:16px}
+.tile{background:var(--paper);border-radius:20px;padding:24px 22px;border:1px solid var(--line)}
+.tile h3{font-size:22px;margin-bottom:8px}
+.tile p{color:var(--mut);font-size:16px}
+.tile .ico{width:44px;height:44px;border-radius:14px;margin-bottom:14px;display:grid;place-items:center;font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:20px;color:#fff}
+.story{background:var(--ink);color:#f1e5d8}
+.story .grid{display:grid;gap:34px}
+.story .sh h2{color:#fff}
+.story .sh .k{color:var(--honey)}
+.story p{color:#dccbb9;margin-bottom:14px}
+.tl{list-style:none;display:grid;gap:0;border-left:3px solid var(--honey);margin-left:8px}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--ink);border:3px solid var(--honey)}
+.tl b{display:block;font-family:"Fraunces",Georgia,serif;font-size:26px;color:var(--honey);line-height:1.1}
+.tl span{color:#dccbb9;font-size:16px}
+.aims{list-style:none;display:grid;gap:10px;margin-top:6px}
+.aims li{padding-left:28px;position:relative}
+.aims li::before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;background:var(--honey)}
+.why .grid{display:grid;gap:14px}
+.w{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:16px;padding:18px;border:1px solid var(--line)}
+.w i{flex:none;width:12px;height:12px;margin-top:9px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 5px var(--sage-l)}
+.w div{min-width:0}
+.w b{display:block;font-size:17px}
+.w span{color:var(--mut);font-size:15.5px}
+.visit{background:var(--blush)}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--paper);border-radius:20px;padding:24px 22px;min-width:0}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font-family:"Fraunces",Georgia,serif;font-size:30px;font-weight:700;color:var(--terra-d);text-decoration:none;margin:4px 0 8px}
+.card a.mail{font-weight:800;color:var(--terra-d);overflow-wrap:anywhere}
+.card.call{background:var(--terra);color:#fff}
+.card.call h3,.card.call a.big{color:#fff}
+.card.call p{color:#fbe0d6}
+.card.call .btn{background:#fff;color:var(--terra-d);border-color:#fff}
+footer{background:var(--ink);color:#cdb9a6;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Fraunces",Georgia,serif;font-size:19px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:76px 0 84px}
+.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}
+.days .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story .grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.why .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Sunny Brow Day Care, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="sun" aria-hidden="true"></span><span><b>Sunny Brow Day Care</b><small>Greenside, Kendal</small></span></a>
+<nav aria-label="Main"><a href="#rooms">Our rooms</a><a href="#story">Our story</a><a href="#visit">Visit us</a></nav>
+<a class="btn" href="tel:01539729437">Call us</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="k1">Full day care · Kendal · since 1989</span>
+<h1>A safe, happy place to learn, grow <i>and have fun</i></h1>
+<p>One of the longest running full day care nurseries in Kendal, in a light and airy Victorian house above the town centre, with a large secluded garden. Outstanding care and education for children from three months to five years old.</p>
+<div class="cta"><a class="btn" href="tel:01539729437">Call 01539 729437</a><a class="btn soft" href="#rooms">See our rooms</a></div>
+<ul class="chips">
+<li><b>1989</b>established in Kendal</li>
+<li><b>Outstanding</b>Ofsted rating</li>
+<li><b>Family-run</b>Peter, Val &amp; Adam</li>
+</ul>
+</div>
+<div class="house" aria-label="Our three floors">
+<div class="roof" aria-hidden="true"></div>
+<div class="floors">
+<a class="f1" href="#rooms"><span><b>Hill Top</b><small>Top floor · babies</small></span><em>0–2</em></a>
+<a class="f2" href="#rooms"><span><b>Never Never Land</b><small>First floor · toddlers</small></span><em>2–3</em></a>
+<a class="f3" href="#rooms"><span><b>Pre-School</b><small>Ground floor · nearly at school</small></span><em>3–5</em></a>
+<div class="lawn" aria-hidden="true"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="rooms" id="rooms">
+<div class="wrap">
+<div class="sh"><p class="k">Our rooms</p><h2>Growing up, one floor at a time</h2><p>Children start at the top of the house and work their way down to the ground floor, with each floor set up for their age and stage.</p></div>
+<div class="rlist">
+<div class="room f1"><span class="lvl">Top floor · 3 months to 2 years</span><h3>Hill Top</h3><p>Babies follow their own routine for feeding and sleeping. They move from Flopsie Bunnies to Mrs Tiggywinkles once they're walking, then on to Peter Rabbit, where song and dance, painting and crafts begin, and meals are shared around the table with friends.</p><ul class="tags"><li>1 adult to 3 children</li><li>Own feeding &amp; sleep routines</li></ul></div>
+<div class="room f2"><span class="lvl">First floor · 2 to 3 years</span><h3>Never Never Land</h3><p>A more structured day, eating and taking breaks together, with a nap after lunch if it's still needed. In the Tinkerbell and Peter Pan rooms children enjoy sand, water, construction, art and playdough. We'll work closely with you on toilet training, with minimum fuss.</p><ul class="tags"><li>1 adult to 4 children</li><li>Toilet training support</li></ul></div>
+<div class="room f3"><span class="lvl">Ground floor · 3 to 5 years</span><h3>Pre-School</h3><p>Preparation for primary school begins in earnest, following the EYFS with a different theme every week. There's a full messy area, role play with dressing-up clothes, a quiet corner, a carpet area and a computer area, plus 'free flow' access to the garden.</p><ul class="tags"><li>EYFS themes each week</li><li>Free-flow garden access</li></ul></div>
+</div>
+<div class="fund"><h3>Funded hours</h3>Children can start their free 30 hours the term after they turn 3, with a valid eligibility code from HMRC; if you don't meet the 30 hours criteria, the standard 15 hours are still available. Eligible two-year-olds can get 15 funded hours too. We offer all-year-round care, or term time only.</div>
+</div>
+</section>
+
+<section class="days">
+<div class="wrap">
+<div class="sh"><p class="k">Every day</p><h2>Fresh air and fresh food</h2></div>
+<div class="grid">
+<div class="tile"><span class="ico" style="background:var(--terra)" aria-hidden="true">F</span><h3>Made fresh daily</h3><p>All our food has always been freshly made every day. Toddlers and pre-school children sit down together for a two-course hot lunch, with fruit and water at 9.30 and 2 o'clock.</p></div>
+<div class="tile"><span class="ico" style="background:var(--sage)" aria-hidden="true">G</span><h3>A big secluded garden</h3><p>Several garden areas suitable for every age, a large sandpit, and our very own garden classroom, the Octagon, where small groups play, learn and have fun.</p></div>
+<div class="tile"><span class="ico" style="background:var(--honey)" aria-hidden="true">P</span><h3>Stay in the loop</h3><p>Through our secure online platform, Famly, you can see your child's learning journey, your accounts and bookings, and message the staff looking after your child.</p></div>
+</div>
+</div>
+</section>
+
+<section class="story" id="story">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Our story</p><h2>A family nursery on Greenside</h2></div>
+<p>Sunny Brow is a family business. Peter is Managing Director, and his wife Val and Adam are both Directors. All three are very hands on, and more often than not they're in and around the nursery.</p>
+<p>The nursery is a three-storey Victorian building with tall ceilings and large windows, overlooking a large, secluded garden in the conservation area above Kendal town centre, just off Underbarrow Road.</p>
+<ul class="aims">
+<li>A safe, happy place where children learn, grow and have fun.</li>
+<li>Every child valued as an individual, with their own needs catered for.</li>
+<li>Independence and social skills that prepare children for school and life ahead.</li>
+<li>Lots of laughter and lots of fun.</li>
+</ul>
+</div>
+<ol class="tl">
+<li><b>1989</b><span>Sunny Brow is established in Kendal.</span></li>
+<li><b>2003</b><span>Peter and Val Graveson take over the nursery.</span></li>
+<li><b>2006</b><span>In July, they finish refurbishing the premises on Greenside and move the whole nursery to this one site.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why parents choose us</p><h2>Little things that matter</h2></div>
+<div class="grid">
+<div class="w"><i aria-hidden="true"></i><div><b>Rated Outstanding by Ofsted</b><span>Outstanding care and education, from birth to five.</span></div></div>
+<div class="w"><i aria-hidden="true"></i><div><b>Close ratios</b><span>One adult to three babies in Hill Top, and one to four in Never Never Land.</span></div></div>
+<div class="w"><i aria-hidden="true"></i><div><b>Ready for school</b><span>Table manners, a drinking fountain and a structured day, so the step up to primary feels familiar.</span></div></div>
+<div class="w"><i aria-hidden="true"></i><div><b>Easy to reach</b><span>Plentiful private parking at the bottom of our driveway, outside Kendal's one-way system.</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">Visit us</p><h2>Come and see Sunny Brow</h2><p>We're open from 8am, and closed for one week between Christmas Eve and New Year's Day, and on all Bank Holidays.</p></div>
+<div class="grid">
+<div class="card call"><h3>Give us a ring</h3><a class="big" href="tel:01539729437">01539 729437</a><p>Call us to ask about a place for your child.</p></div>
+<div class="card"><h3>Send an email</h3><p><a class="mail" href="mailto:peter@sunnybrowdaycare.co.uk">peter@sunnybrowdaycare.co.uk</a></p><p style="margin-top:14px"><a class="btn" href="mailto:peter@sunnybrowdaycare.co.uk">Email Peter</a></p></div>
+<div class="card"><h3>Find us</h3><p>Sunny Brow Day Care<br>Bankfield, Greenside<br>Kendal LA9 5DR</p><p>From the town centre lights, turn left onto Allhallows Lane and continue up the steep hill. We're 100 metres after the crossroads, on the left.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Sunny Brow Day Care</b>Bankfield, Greenside, Kendal LA9 5DR.<br>Concept by Abdul R., web designer. Not the official website of Sunny Brow Day Care. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

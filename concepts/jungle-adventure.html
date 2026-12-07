@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Jungle Adventure – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--jungle:#244a17;--jungle-d:#173210;--leaf:#557f1f;--lime:#a6ce39;--lime-l:#eaf5c9;--sun:#ffd23f;--mango:#ff8a1f;--mango-d:#e0700a;--sky:#fdfdf0;--white:#fff;--ink:#1d2a14;--mut:#55624a;--line:#dfe8c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--sky);color:var(--ink);font:400 16.5px/1.65 "Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--mango);outline-offset:3px;border-radius:8px}
+h1,h2,h3{font-family:"Fredoka","Trebuchet MS",sans-serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--jungle-d);color:#d8e9b4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:4px solid var(--lime)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:11px;min-width:0}
+.mark{width:42px;height:42px;flex:none;border-radius:0 60% 0 60%;background:var(--leaf);position:relative;transform:rotate(-8deg)}
+.mark::after{content:"";position:absolute;left:8px;top:8px;width:26px;height:26px;border-radius:0 60% 0 60%;background:var(--lime)}
+.brand b{display:block;font-family:"Fredoka",sans-serif;font-size:22px;font-weight:700;line-height:1;color:var(--jungle)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+nav{display:none;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--leaf)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:"Fredoka",sans-serif;font-weight:600;font-size:17px;padding:13px 24px;border-radius:16px;background:var(--mango);color:#fff;border:3px solid var(--mango);box-shadow:0 4px 0 var(--mango-d)}
+.btn:hover{background:var(--mango-d);border-color:var(--mango-d)}
+.btn.lime{background:var(--lime);border-color:var(--lime);color:var(--jungle-d);box-shadow:0 4px 0 #7fa424}
+.btn.lime:hover{background:#b8db55;border-color:#b8db55}
+.bar .btn{padding:8px 16px;font-size:15px;white-space:nowrap}
+.hero{background:var(--jungle);color:#fff;position:relative;overflow:hidden;padding:54px 0 96px}
+.lf{position:absolute;border-radius:0 100% 0 100%;opacity:.9}
+.l1{width:180px;height:180px;background:var(--leaf);top:-50px;right:-60px;transform:rotate(20deg)}
+.l2{width:120px;height:120px;background:var(--lime);top:70px;right:-50px;transform:rotate(-30deg);opacity:.55}
+.l3{width:150px;height:150px;background:var(--leaf);bottom:20px;left:-80px;transform:rotate(60deg)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:40px;background:radial-gradient(circle at 30px 40px,var(--sky) 29px,transparent 30px) 0 0/60px 40px repeat-x}
+.hero .wrap{position:relative;z-index:1}
+.k1{display:inline-block;background:var(--sun);color:var(--jungle-d);font-family:"Fredoka",sans-serif;font-weight:600;font-size:15px;padding:4px 14px;border-radius:999px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(38px,9.6vw,72px);margin:18px 0 16px;max-width:780px}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:18px;color:#dbeac2;max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.awards{margin-top:-18px;position:relative;z-index:2}
+.awards ul{list-style:none;display:grid;gap:12px}
+.awards li{background:var(--white);border:3px solid var(--sun);border-radius:20px;padding:14px 16px;display:flex;gap:12px;align-items:center;min-width:0}
+.awards li i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--sun);box-shadow:inset 0 0 0 6px #ffe27a}
+.awards li span{min-width:0;font-size:14.5px;color:var(--mut)}
+.awards li b{display:block;font-family:"Fredoka",sans-serif;font-size:18px;color:var(--jungle);line-height:1.2}
+section{padding:62px 0}
+.sh{max-width:660px;margin-bottom:28px}
+.sh .k{font-family:"Fredoka",sans-serif;font-weight:600;font-size:16px;color:var(--mango-d)}
+.sh h2{font-size:clamp(32px,7vw,50px);margin:4px 0 10px;color:var(--jungle)}
+.sh p{color:var(--mut)}
+.play .grid{display:grid;gap:16px}
+.pc{background:var(--white);border-radius:24px;padding:24px 22px;border:2px solid var(--line);min-width:0}
+.pc .dot{width:50px;height:50px;border-radius:18px;margin-bottom:14px}
+.pc h3{font-size:24px;color:var(--jungle);margin-bottom:6px}
+.pc p{color:var(--mut);font-size:15.5px}
+.parties{background:var(--lime-l)}
+.pk{display:grid;gap:16px}
+.p{background:var(--white);border-radius:24px;padding:26px 22px;min-width:0;border:3px solid var(--lime)}
+.p.prem{border-color:var(--mango);background:#fff8ef}
+.p .tag{display:inline-block;font-family:"Fredoka",sans-serif;font-weight:600;font-size:14px;padding:3px 12px;border-radius:999px;background:var(--lime);color:var(--jungle-d)}
+.p.prem .tag{background:var(--mango);color:#fff}
+.p h3{font-size:27px;color:var(--jungle);margin:10px 0 12px}
+.p ul{list-style:none;display:grid;gap:8px}
+.p li{padding-left:26px;position:relative;font-size:15.5px}
+.p li::before{content:"";position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:0 60% 0 60%;background:var(--leaf)}
+.p.prem li::before{background:var(--mango)}
+.addon{margin-top:16px;background:var(--jungle);color:#e6f2cf;border-radius:24px;padding:22px;display:grid;gap:14px}
+.addon h3{font-size:24px;color:var(--sun)}
+.addon p{font-size:15.5px}
+.week{display:grid;gap:10px}
+.d{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:start;background:var(--white);border-radius:18px;padding:14px 16px;border:2px solid var(--line)}
+.d b{font-family:"Fredoka",sans-serif;font-size:20px;color:var(--leaf);line-height:1.3}
+.d ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.d li{background:var(--lime-l);border-radius:10px;padding:4px 10px;font-size:14.5px;color:var(--jungle);min-width:0}
+.week-note{margin-top:14px;font-size:15px;color:var(--mut)}
+.story{background:var(--jungle);color:#dbeac2}
+.story .grid{display:grid;gap:30px}
+.story .sh h2{color:#fff}
+.story .sh .k{color:var(--sun)}
+.story p{margin-bottom:14px}
+.big{font-family:"Fredoka",sans-serif;font-weight:700;font-size:clamp(72px,20vw,128px);line-height:.95;color:var(--lime)}
+.big small{display:block;font-size:22px;color:#fff;font-weight:600;margin-top:6px}
+.why .grid{display:grid;gap:14px}
+.w{background:var(--white);border-radius:20px;padding:20px;border-left:8px solid var(--lime);min-width:0}
+.w:nth-child(even){border-left-color:var(--sun)}
+.w h3{font-size:21px;color:var(--jungle);margin-bottom:4px}
+.w p{color:var(--mut);font-size:15.5px}
+.rules{margin-top:20px;background:#fff8d6;border:2px dashed var(--sun);border-radius:20px;padding:20px 22px}
+.rules h3{font-size:20px;color:var(--jungle);margin-bottom:10px}
+.rules ul{list-style:none;display:grid;gap:6px}
+.rules li{font-size:15px;color:var(--mut);padding-left:20px;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--mango)}
+.visit{background:var(--lime-l)}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--white);border-radius:24px;padding:24px 22px;min-width:0}
+.card h3{font-size:23px;color:var(--jungle);margin-bottom:8px}
+.card p{color:var(--mut);font-size:15.5px;margin-bottom:8px}
+.card a.tel{display:block;font-family:"Fredoka",sans-serif;font-size:34px;font-weight:700;color:#fff;text-decoration:none;margin:2px 0 8px}
+.card a.mail{font-weight:600;color:var(--leaf);overflow-wrap:anywhere}
+.card.call{background:var(--mango)}
+.card.call h3{color:#fff}
+.card.call p{color:#fff3e4}
+footer{background:var(--jungle-d);color:#b5cc8c;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Fredoka",sans-serif;font-size:22px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:84px 0 120px}
+.l1{width:300px;height:300px;top:-80px;right:-60px}
+.l2{width:180px;height:180px;top:150px;right:120px}
+.awards ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+.play .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pk{grid-template-columns:repeat(2,minmax(0,1fr))}
+.addon{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.week{grid-template-columns:repeat(5,minmax(0,1fr))}
+.d{grid-template-columns:minmax(0,1fr)}
+.story .grid{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:center}
+.why .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Jungle Adventure, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Jungle Adventure</b><small>Soft play · Stanway, Colchester</small></span></a>
+<nav aria-label="Main"><a href="#play">Play</a><a href="#parties">Parties</a><a href="#classes">Classes</a><a href="#visit">Visit</a></nav>
+<a class="btn" href="tel:01206561032">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<span class="lf l1" aria-hidden="true"></span><span class="lf l2" aria-hidden="true"></span><span class="lf l3" aria-hidden="true"></span>
+<div class="wrap">
+<span class="k1">Multi award winning · Stanway, Colchester</span>
+<h1>The family soft play venue <span>offering so much more</span></h1>
+<p>Soft play, creative sessions, classes, birthday parties and the Congo Coffee House, all within easy reach of the A12. With over 100 car park spaces, and parking included in your admission.</p>
+<div class="cta"><a class="btn" href="tel:01206561032">Call 01206 561032</a><a class="btn lime" href="#parties">Birthday parties</a></div>
+</div>
+</section>
+
+<div class="wrap awards">
+<ul>
+<li><i aria-hidden="true"></i><span><b>Over 14 awards</b>and the talk of Colchester for over 15 years</span></li>
+<li><i aria-hidden="true"></i><span><b>Essex Mums' Favourite Day Out: Indoors</b>Essex Mums Awards 2014</span></li>
+<li><i aria-hidden="true"></i><span><b>New Business Award</b>Colchester Business Awards 2012</span></li>
+</ul>
+</div>
+
+<section class="play" id="play">
+<div class="wrap">
+<div class="sh"><p class="k">Play &amp; visit</p><h2>A wild day out, rain or shine</h2><p>Pick your date and session time, enter your names and your children's ages, and you're booked. Arriving a little late? Just ring the doorbell and we'll let you in.</p></div>
+<div class="grid">
+<div class="pc"><span class="dot" style="background:var(--lime)" aria-hidden="true"></span><h3>Soft play zones</h3><p>Equipment made, supplied and installed by a soft play industry specialist, with areas for different ages and heights.</p></div>
+<div class="pc"><span class="dot" style="background:var(--sun)" aria-hidden="true"></span><h3>Creative mornings</h3><p>Monday, Tuesday and Wednesday mornings from 10am: sensory trays, arts and crafts, and dressing-up fun in our Imagination Station, with a new theme each week.</p></div>
+<div class="pc"><span class="dot" style="background:var(--mango)" aria-hidden="true"></span><h3>Arts &amp; Crafts extra</h3><p>Pre-book your child's place in an 'Arts &amp; Crafts' session when you book, and they'll make a lovely keepsake to take home.</p></div>
+<div class="pc"><span class="dot" style="background:var(--leaf)" aria-hidden="true"></span><h3>Congo Coffee House</h3><p>Lavazza coffee, Clipper tea and healthy snacks, and we'll happily amend a dish to suit allergy needs. Pre-book special dishes for a saving.</p></div>
+</div>
+</div>
+</section>
+
+<section class="parties" id="parties">
+<div class="wrap">
+<div class="sh"><p class="k">Birthday parties</p><h2>King or Queen of the Jungle for the day</h2><p>We absolutely love hosting children's birthday parties, and we never rush them: once your party ends, you're welcome to stay and play for longer. Our party rooms have had a jungle makeover too.</p></div>
+<div class="pk">
+<div class="p"><span class="tag">Standard</span><h3>Jungle Play Party</h3><ul>
+<li>Admission for the birthday child, their friends and family</li>
+<li>Your own designated Birthday Party Host</li>
+<li>A jungle-themed party room</li>
+<li>A party buffet with sandwiches, crisps, carrot and cucumber batons, pitta pizzas and garlic bread</li>
+<li>Unlimited water and squash for the children</li>
+</ul></div>
+<div class="p prem"><span class="tag">Premium</span><h3>Jungle Play Party</h3><ul>
+<li>A buffet banquet fit for a Jungle King or Queen</li>
+<li>A VIP seating area with your own private concierge</li>
+<li>A visit from one of our very special characters</li>
+<li>Party invitations, plus a Jungle Slush for every child</li>
+<li>An adult sandwich platter for grown-up guests</li>
+</ul></div>
+</div>
+<div class="addon"><div><h3>Fun, Games &amp; Disco</h3><p>Add even more variety to a Standard or Premium party. We only offer a limited number, so book early.</p></div><a class="btn" href="tel:01206561032">Book a party</a></div>
+</div>
+</section>
+
+<section id="classes">
+<div class="wrap">
+<div class="sh"><p class="k">Term-time classes</p><h2>Something on every weekday</h2><p>Classes for little ones, and performing arts for ages 3 to 18, run at Jungle Adventure during term time.</p></div>
+<div class="week">
+<div class="d"><b>Mon</b><ul><li>Hartbeeps</li><li>Creative morning</li></ul></div>
+<div class="d"><b>Tue</b><ul><li>Baby Ballet</li><li>Glow Bambino</li><li>Creative morning</li></ul></div>
+<div class="d"><b>Wed</b><ul><li>Hartbeeps</li><li>Creative morning</li></ul></div>
+<div class="d"><b>Thu</b><ul><li>Make Believe (evenings, ages 3–18)</li></ul></div>
+<div class="d"><b>Fri</b><ul><li>Teenie Rockets</li><li>Tappy Toes</li><li>Little Baby Line Dance</li></ul></div>
+</div>
+<p class="week-note">Run a class yourself? Rooms are available to hire Monday to Friday. Email <a class="mail" style="color:var(--leaf);font-weight:600;overflow-wrap:anywhere" href="mailto:admin@jungleadventure.co.uk">admin@jungleadventure.co.uk</a>.</p>
+</div>
+</section>
+
+<section class="story">
+<div class="wrap grid">
+<div class="big">Over 14<small>awards won</small></div>
+<div>
+<div class="sh"><p class="k">About us</p><h2>The hub of the local community</h2></div>
+<p>Jungle Adventure is a multi award winning family soft play centre in Stanway, and has been the talk of Colchester for over 15 years. Along the way we've been voted Essex Mums' Favourite Day Out: Indoors, and Best Indoor Play Centre in Essex by Primary Times.</p>
+<p>We're more than a soft play centre. Local regiments visit us for their families' "Return from Tour" parties, and we work closely with additional needs schools and local mainstream schools, supporting their fundraising too.</p>
+</div>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why families choose us</p><h2>Clean, safe and friendly</h2></div>
+<div class="grid">
+<div class="w"><h3>Hygienically clean</h3><p>We leave no soft play ball unsanitised, constantly cleaning, hoovering, dusting and fogging the venue.</p></div>
+<div class="w"><h3>Checked every day</h3><p>Daily inspections of the premises and equipment before we open, plus annual safety inspections by a soft play specialist.</p></div>
+<div class="w"><h3>Nothing half-hearted</h3><p>From a coffee made the way you like it to decorating the venue for a party, our team will do it for you.</p></div>
+</div>
+<div class="rules"><h3>Good to know before you come</h3><ul>
+<li>Children must be with a responsible adult aged 18 or over at all times.</li>
+<li>Socks must be worn, and shoes removed, on the play equipment.</li>
+<li>At peak times we run a 1 hour 30 minute stay and play.</li>
+<li>Food and drink from our Congo Coffee House only, except jars of baby food.</li>
+</ul></div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">Visit</p><h2>Come and find us</h2><p>Pre-book your visit online, or call reception and we'll be happy to help.</p></div>
+<div class="grid">
+<div class="card call"><h3>Call reception</h3><a class="tel" href="tel:01206561032">01206 561032</a><p>Bookings, parties and general enquiries.</p></div>
+<div class="card"><h3>Email us</h3><p><a class="mail" href="mailto:enquiries@jungleadventure.co.uk">enquiries@jungleadventure.co.uk</a></p><p style="margin-top:14px"><a class="btn lime" href="mailto:enquiries@jungleadventure.co.uk">Send an email</a></p></div>
+<div class="card"><h3>Find us</h3><p>Jungle Adventure<br>Peartree Retail Park, Moss Road<br>Stanway, Colchester CO3 0LE</p><p>Easy to reach from the A12, with over 100 car park spaces. Please enter your vehicle registration at reception.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Jungle Adventure</b>Peartree Retail Park, Moss Road, Stanway, Colchester CO3 0LE.<br>Concept by Abdul R., web designer. Not the official website of Jungle Adventure. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

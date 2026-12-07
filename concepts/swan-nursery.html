@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Swan Nursery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;1,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1e3a2f;--forest-d:#142a21;--moss:#4d6a3c;--fern:#8ba86b;--fern-l:#dfe8d2;--mist:#eef1e8;--cream:#f8f6ef;--bark:#6e5340;--amber:#d6a142;--ink:#1d2a23;--mut:#58665d;--line:#d9dfd0;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.7 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"Spectral",Georgia,serif;font-weight:600;line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--forest-d);color:#cfdccf;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--forest);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:38px;height:38px;flex:none;border-radius:50% 50% 50% 8px;background:var(--fern);position:relative}
+.mark::after{content:"";position:absolute;left:50%;top:7px;bottom:7px;width:2px;margin-left:-1px;background:var(--forest);transform:rotate(-35deg)}
+.brand b{display:block;font-family:"Spectral",Georgia,serif;font-size:21px;font-weight:600;line-height:1}
+.brand small{display:block;font-size:12.5px;color:#b9cdb8;margin-top:4px;letter-spacing:.04em}
+nav{display:none;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:#cfdccf}
+nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 24px;border-radius:3px;background:var(--amber);color:var(--forest-d);border:2px solid var(--amber)}
+.btn:hover{background:#e4b55e;border-color:#e4b55e}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.line:hover{border-color:#fff}
+.bar .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--forest);color:#fff;text-align:center;padding:56px 0 110px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;background:linear-gradient(135deg,transparent 50%,var(--cream) 50%) 0 100%/48px 64px repeat-x,linear-gradient(225deg,transparent 50%,var(--cream) 50%) 0 100%/48px 64px repeat-x}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:22px;height:64px;opacity:.5;background:linear-gradient(135deg,transparent 50%,var(--moss) 50%) 24px 100%/64px 64px repeat-x,linear-gradient(225deg,transparent 50%,var(--moss) 50%) 24px 100%/64px 64px repeat-x}
+.hero .wrap{position:relative;z-index:1}
+.k1{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--fern)}
+.hero h1{font-size:clamp(36px,8.4vw,64px);margin:16px auto 18px;max-width:820px}
+.hero h1 i{font-style:italic;font-weight:500;color:var(--amber)}
+.hero p{font-size:18px;color:#cddbcd;max-width:620px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:-34px auto 0;max-width:860px;position:relative;z-index:2}
+.facts div{background:var(--white);padding:16px 14px;text-align:center;min-width:0}
+.facts b{display:block;font-family:"Spectral",Georgia,serif;font-size:24px;color:var(--forest);line-height:1.2}
+.facts span{font-size:13.5px;color:var(--mut)}
+section{padding:64px 0}
+.sh{max-width:640px;margin-bottom:30px}
+.sh .k{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--moss)}
+.sh h2{font-size:clamp(30px,6.4vw,44px);margin:6px 0 12px;color:var(--forest)}
+.sh p{color:var(--mut)}
+.split{display:grid;gap:18px}
+.pane{border-top:4px solid var(--moss);background:var(--white);padding:24px 22px;border-radius:0 0 6px 6px;min-width:0}
+.pane.out{border-top-color:var(--amber);background:var(--fern-l)}
+.pane h3{font-size:24px;color:var(--forest);margin-bottom:12px}
+.pane ul{list-style:none;display:grid;gap:9px}
+.pane li{padding-left:24px;position:relative;color:var(--ink);font-size:16px}
+.pane li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:8px;border-radius:50% 0;background:var(--moss)}
+.pane.out li::before{background:var(--bark)}
+.sessions{background:var(--mist)}
+.sgrid{display:grid;gap:22px}
+.times{background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;min-width:0}
+.times h3{font-size:21px;color:#fff;background:var(--moss);padding:14px 20px}
+.times dl{display:grid;grid-template-columns:minmax(0,1fr) auto}
+.times dt,.times dd{padding:12px 20px;border-bottom:1px solid var(--line);font-size:16px}
+.times dt{font-weight:700;min-width:0}
+.times dd{color:var(--mut);text-align:right;white-space:nowrap}
+.times p{padding:14px 20px;font-size:15px;color:var(--mut)}
+.club{background:var(--forest);color:#d4e0d3;border-radius:6px;padding:26px 22px;min-width:0}
+.club .k{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.club h3{font-size:26px;color:#fff;margin:6px 0 10px}
+.club p{font-size:16px;margin-bottom:14px}
+.club ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.club li{border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 12px;font-size:14px;color:#fff}
+.areas{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:18px}
+.areas li{background:var(--white);border:1px solid var(--line);border-radius:3px;padding:6px 12px;font-size:14.5px;color:var(--forest)}
+.story .grid{display:grid;gap:34px}
+.story p{color:var(--mut);margin-bottom:14px}
+.story blockquote{font-family:"Spectral",Georgia,serif;font-style:italic;font-size:clamp(22px,5.4vw,29px);line-height:1.4;color:var(--forest);padding:4px 0 4px 20px;border-left:3px solid var(--amber);margin:4px 0 18px}
+.story cite{display:block;font-style:normal;font-family:"Karla",sans-serif;font-size:14px;font-weight:700;color:var(--moss);margin-top:8px}
+.rings{list-style:none;display:grid;gap:12px}
+.rings li{display:flex;gap:16px;align-items:baseline;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:16px 18px;min-width:0}
+.rings b{flex:none;font-family:"Spectral",Georgia,serif;font-size:26px;color:var(--bark);line-height:1}
+.rings span{color:var(--mut);font-size:16px;min-width:0}
+.why{background:var(--fern-l)}
+.why .grid{display:grid;gap:14px}
+.wy{background:var(--white);border-radius:6px;padding:22px 20px;border-left:4px solid var(--moss)}
+.wy h3{font-size:20px;color:var(--forest);margin-bottom:6px}
+.wy p{color:var(--mut);font-size:16px}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px 22px;min-width:0}
+.card h3{font-size:21px;color:var(--forest);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font-family:"Spectral",Georgia,serif;font-size:30px;font-weight:600;color:#fff;text-decoration:none;margin:2px 0 8px}
+.card a.mail{font-weight:700;color:var(--moss);overflow-wrap:anywhere}
+.card.call{background:var(--moss);border-color:var(--moss)}
+.card.call h3{color:#fff}
+.card.call p{color:#dfe8d2}
+footer{background:var(--forest-d);color:#a9bca9;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Spectral",Georgia,serif;font-size:20px;font-weight:600;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:86px 0 130px}
+.facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+.story .grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.why .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Swan Nursery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Swan Nursery</b><small>Nursery &amp; Forest School · Roydon</small></span></a>
+<nav aria-label="Main"><a href="#days">Our days</a><a href="#sessions">Sessions</a><a href="#story">Our story</a><a href="#visit">Contact</a></nav>
+<a class="btn" href="tel:01379644588">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="k1">Nursery &amp; Forest School · near Diss, Norfolk</p>
+<h1>A small, friendly nursery <i>in a woodland setting</i></h1>
+<p>Established in 1990, the Swan has an excellent reputation in South Norfolk and North Suffolk. Our purpose-built nursery sits in a one-acre garden with its own Forest School in the woods, about a mile west of Diss.</p>
+<div class="cta"><a class="btn" href="tel:01379644588">Call Michelle on 01379 644 588</a><a class="btn line" href="#days">Explore the Swan</a></div>
+</div>
+</section>
+
+<div class="wrap">
+<div class="facts">
+<div><b>1990</b><span>established</span></div>
+<div><b>1 : 5</b><span>adults to children for most of the day</span></div>
+<div><b>1 acre</b><span>of secure garden</span></div>
+<div><b>Good</b><span>at our last Ofsted</span></div>
+</div>
+</div>
+
+<section id="days">
+<div class="wrap">
+<div class="sh"><p class="k">Our days</p><h2>Outdoors every day, cosy indoors</h2><p>We aim to get the children outdoors each day, with free flow and free choice between activities, and music and movement sessions every day.</p></div>
+<div class="split">
+<div class="pane"><h3>Indoors</h3><ul>
+<li>A 'messy' room for water, the sand-pit, painting and crafts</li>
+<li>A large play room for construction toys, home corner and imaginative play</li>
+<li>A quiet area for reading and learning</li>
+<li>A separate area for group activities</li>
+</ul></div>
+<div class="pane out"><h3>Outdoors</h3><ul>
+<li>A Forest School in the woods, and a log cabin for older children</li>
+<li>A large patio for bikes, tractors, prams and ride-ons</li>
+<li>A playground with climbing frames, playhouse and football pitch</li>
+<li>A wild flower garden and a raised area for growing vegetables</li>
+<li>An outdoor classroom and all-weather garden</li>
+</ul></div>
+</div>
+<ul class="areas" aria-label="Areas of learning">
+<li>Communication &amp; Language</li><li>Physical Development</li><li>Personal, Social &amp; Emotional</li><li>Literacy</li><li>Mathematics</li><li>Understanding the World</li><li>Expressive Arts &amp; Design</li>
+</ul>
+</div>
+</section>
+
+<section class="sessions" id="sessions">
+<div class="wrap">
+<div class="sh"><p class="k">Sessions</p><h2>Times to suit your family</h2><p>We know parents' and children's needs vary, and we aim to fit around different circumstances as flexibly as we can. Open Monday to Friday, 8.00am to 4.30pm, and during the school half term holidays.</p></div>
+<div class="sgrid">
+<div class="times"><h3>Session times</h3>
+<dl>
+<dt>Full day</dt><dd>9am – 3.45pm</dd>
+<dt>Morning session</dt><dd>9am – 12pm</dd>
+<dt>Lunchtime</dt><dd>12pm – 12.45pm</dd>
+<dt>Afternoon session</dt><dd>12.45pm – 3.45pm</dd>
+<dt>Early start</dt><dd>8am or 8.30am</dd>
+<dt>After school</dt><dd>to 4.30pm</dd>
+</dl>
+<p>Children aged 3–5 can receive 15 hours, with many entitled to 30 hours of funded early education a week. Two year old funding is also available, and we're happy to help with the guidelines. For fees and a registration form, please contact Michelle.</p>
+</div>
+<div class="club"><p class="k">Holiday Club</p><h3>Fun outdoors, up to age 8</h3><p>Open 8am to 4.30pm for one week at Easter, every half term and five weeks through the summer holidays. A great way to keep children busy and safe while you work. Contact us to request a holiday form.</p>
+<ul><li>Den building</li><li>Gardening</li><li>Wood work</li><li>Nature garden</li><li>Tennis &amp; football</li><li>Climbing</li><li>Cooking</li><li>Water &amp; sand play</li><li>Crafts galore</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="story" id="story">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Our story</p><h2>Rooted in Roydon</h2></div>
+<blockquote>“Please have a good look at our website and then call to arrange a visit.”<cite>Michelle Bowgen</cite></blockquote>
+<p>The Swan Nursery School was established in 1990 and moved to its semi-rural home in Roydon in 2006. The building was specially designed as a nursery, with easy access to the outdoor play areas, and everything is safely enclosed in a one-acre garden.</p>
+<p>We're in a quiet lane surrounded by trees, between Roydon and Bressingham, with our own car park and ample parking.</p>
+</div>
+<ol class="rings">
+<li><b>1990</b><span>The Swan Nursery School is established.</span></li>
+<li><b>2006</b><span>Our purpose-built nursery and Forest School open in Roydon.</span></li>
+<li><b>2017</b><span>We develop a small Forest School site.</span></li>
+<li><b>2018</b><span>An all-weather garden joins our outdoor classroom.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why parents choose the Swan</p><h2>Small, settled and caring</h2></div>
+<div class="grid">
+<div class="wy"><h3>A stable team</h3><p>All our children are cared for by qualified, highly experienced staff, and most of our team have been at the Swan for over 4 years.</p></div>
+<div class="wy"><h3>Plenty of grown-ups</h3><p>For most of the school day we keep a very high staff ratio of one adult to five children.</p></div>
+<div class="wy"><h3>Ofsted registered</h3><p>Our last Ofsted inspection was classed as “Good”. Our registration number is EY335553.</p></div>
+</div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Come and visit</h2><p>We'd be very pleased to hear from you with any enquiries.</p></div>
+<div class="grid">
+<div class="card call"><h3>Call Michelle</h3><a class="big" href="tel:01379644588">01379 644 588</a><p>Monday to Friday, 8.00am to 4.30pm.</p></div>
+<div class="card"><h3>Email us</h3><p><a class="mail" href="mailto:michelle@swannursery.co.uk">michelle@swannursery.co.uk</a></p><p style="margin-top:14px"><a class="btn" href="mailto:michelle@swannursery.co.uk">Send an email</a></p></div>
+<div class="card"><h3>Find us</h3><p>Swan Nursery School<br>Hall Lane, Roydon<br>near Diss, Norfolk IP22 5XL</p><p>About a mile and a half outside Diss, with our own car park.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Swan Nursery</b>Hall Lane, Roydon, near Diss, Norfolk IP22 5XL.<br>Concept by Abdul R., web designer. Not the official website of Swan Nursery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

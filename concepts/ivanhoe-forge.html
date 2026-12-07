@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ivanhoe Forge – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--iron:#141619;--iron-2:#1d2024;--steel:#2b3036;--plate:#3a4047;--zinc:#9aa3ab;--frost:#e8ebee;--ember:#ff6a2b;--amber:#ffb347;--ink:#eef0f2;--mut:#aab2ba;--paper:#f2f3f4;--dark:#1a1d21;--dmut:#535b63;--line:#d5d9dd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--dark);font:400 17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:"Oswald","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:#000;color:#cfd4d8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--iron);color:var(--ink);border-bottom:3px solid var(--ember)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:70px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.anvil{width:40px;height:40px;flex:none;border-radius:50%;background:radial-gradient(circle at 50% 60%,var(--amber) 0 22%,var(--ember) 23% 42%,var(--steel) 43%)}
+.brand span{min-width:0}
+.brand b{display:block;font-family:"Oswald",sans-serif;font-size:21px;font-weight:700;line-height:1;text-transform:uppercase;letter-spacing:.04em}
+.brand small{display:block;font-size:12px;color:var(--zinc);margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:none;gap:24px;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+nav a{text-decoration:none;color:var(--zinc)}
+nav a:hover{color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:"Oswald",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:16px;padding:13px 22px;background:var(--ember);color:#160a04;border:2px solid var(--ember)}
+.btn:hover{background:var(--amber);border-color:var(--amber)}
+.btn.out{background:transparent;color:var(--ink);border-color:var(--plate)}
+.btn.out:hover{border-color:var(--zinc)}
+.bar .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 85% 110%,rgba(255,106,43,.35),transparent 55%),linear-gradient(180deg,var(--iron),var(--iron-2));color:var(--ink);padding:52px 0 0;overflow:hidden}
+.hero .wrap{display:grid;gap:30px}
+.hero .wrap>*{min-width:0}
+.k{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--amber)}
+.hero h1{font-size:clamp(38px,10vw,76px);margin:14px 0 18px}
+.hero h1 span{color:var(--ember)}
+.hero p{font-size:18px;color:var(--mut);max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stamp{align-self:end;justify-self:start;border:3px solid var(--ember);padding:18px 22px;text-align:center;transform:rotate(-3deg);margin-bottom:8px}
+.stamp b{display:block;font-family:"Oswald",sans-serif;font-size:56px;line-height:1;color:var(--ink)}
+.stamp span{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-top:6px}
+.strip{margin-top:44px;background:var(--steel);border-top:1px solid var(--plate)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.strip li{padding:16px 14px;border-right:1px solid var(--plate);border-bottom:1px solid var(--plate);font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:15px;color:var(--frost)}
+.strip li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--ember);margin-right:10px;vertical-align:middle}
+section{padding:64px 0}
+.sh{max-width:680px;margin-bottom:30px}
+.sh .k{color:#c4501c}
+.sh h2{font-size:clamp(30px,7vw,48px);margin:8px 0 12px}
+.sh p{color:var(--dmut)}
+.plates{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.plate{background:#fff;border:1px solid var(--line);padding:26px 22px;position:relative}
+.plate::before,.plate::after{content:"";position:absolute;top:10px;width:7px;height:7px;border-radius:50%;background:#c3c9ce}
+.plate::before{left:10px}
+.plate::after{right:10px}
+.plate h3{font-size:22px;margin-bottom:8px}
+.plate p{color:var(--dmut);font-size:16px}
+.plate.hot{background:var(--iron);border-color:var(--iron);color:var(--ink)}
+.plate.hot p{color:var(--mut)}
+.plate.hot h3{color:var(--amber)}
+.history{background:var(--iron);color:var(--ink)}
+.history .sh h2{color:#fff}
+.history .sh .k{color:var(--amber)}
+.history .grid{display:grid;gap:32px}
+.history .grid>*{min-width:0}
+.history p{color:var(--mut);margin-bottom:14px}
+.time{list-style:none;border-left:3px solid var(--ember);padding-left:20px;display:grid;gap:22px}
+.time li{position:relative}
+.time li::before{content:"";position:absolute;left:-29px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--iron);border:3px solid var(--ember)}
+.time b{font-family:"Oswald",sans-serif;font-size:26px;color:#fff;display:block;line-height:1.1}
+.time span{color:var(--mut);font-size:16px}
+.team{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.team div{background:var(--steel);padding:12px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}
+.team b{color:#fff;font-weight:600}
+.team span{color:var(--zinc);font-size:15px}
+.acc{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--ember);padding:10px 14px;font-size:15px;font-weight:500;min-width:0}
+.jobs{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:3px solid var(--dark)}
+.job{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
+.job h3{font-size:20px}
+.job p{color:var(--dmut);font-size:16px}
+.job small{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#c4501c;font-weight:600}
+.contact{background:linear-gradient(180deg,var(--iron-2),var(--iron));color:var(--ink)}
+.contact .sh h2{color:#fff}
+.contact .sh .k{color:var(--amber)}
+.contact .sh p{color:var(--mut)}
+.contact .grid{display:grid;gap:16px}
+.contact .grid>*{min-width:0}
+.card{background:var(--steel);padding:24px 22px;border-top:4px solid var(--ember)}
+.card h3{font-size:18px;color:var(--amber);margin-bottom:10px}
+.card p{color:var(--frost);font-size:16px;overflow-wrap:anywhere}
+.card a.big{display:block;font-family:"Oswald",sans-serif;font-size:clamp(28px,8vw,36px);font-weight:600;text-decoration:none;color:#fff;margin-bottom:6px}
+.card a.mail{font-weight:600;color:#fff;overflow-wrap:anywhere}
+.card .btn{margin-top:14px}
+footer{background:#000;color:#8e969d;font-size:14px;padding:28px 0;text-align:center}
+footer b{color:#fff;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:18px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding-top:84px}
+.hero .wrap{grid-template-columns:1fr auto}
+.strip ul{grid-template-columns:repeat(4,minmax(0,1fr))}
+.plates{grid-template-columns:repeat(3,minmax(0,1fr))}
+.history .grid{grid-template-columns:1.2fr 1fr}
+.jobs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Ivanhoe Forge, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="anvil" aria-hidden="true"></span><span><b>Ivanhoe Forge</b><small>Seaton Delaval · Est. 1961</small></span></a>
+<nav aria-label="Main"><a href="#expertise">Expertise</a><a href="#history">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:01912370676">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<p class="k">Steel fabrication · North East England</p>
+<h1>Steelwork, staircases &amp; balustrades, <span>from design to installation</span></h1>
+<p>Ivanhoe Forge Limited is one of the most established sub-contractors in the steel fabrication industry in North East England. We offer a complete package of design, detailing, fabrication and erection.</p>
+<div class="cta"><a class="btn" href="tel:01912370676">Call 0191 237 0676</a><a class="btn out" href="mailto:enquiry@ivanhoeforge.co.uk">Request a quotation</a></div>
+</div>
+<div class="stamp" aria-label="Established 1961"><b>1961</b><span>Established</span></div>
+</div>
+<div class="strip">
+<ul class="wrap">
+<li>Structural steel</li><li>Secondary steel</li><li>Staircases</li><li>Balustrades</li>
+</ul>
+</div>
+</section>
+
+<section id="expertise">
+<div class="wrap">
+<div class="sh"><p class="k">Expertise</p><h2>What we make and fit</h2><p>Mild and stainless steel, fabricated in our workshop or on site, backed by comprehensive Quality Management Systems.</p></div>
+<div class="plates">
+<div class="plate hot"><h3>Structural steelwork</h3><p>Beams, columns, rafters and roof trusses, with a complete design, detailing, fabrication and erection service.</p></div>
+<div class="plate"><h3>Secondary steelwork</h3><p>Windposts, trimming, brickwork supports and more.</p></div>
+<div class="plate"><h3>Balustrades &amp; handrails</h3><p>In mild steel and stainless steel.</p></div>
+<div class="plate"><h3>Feature staircases</h3><p>Including timber treads, glass balustrades, stainless steel and aluminium, with high-quality finishes.</p></div>
+<div class="plate"><h3>Utility staircases</h3><p>Utility staircases in mild and stainless steel.</p></div>
+<div class="plate"><h3>On-site welding</h3><p>Available on a dayworks basis: welding, burning, cutting and erection. BIM compliant for smooth multi-trade delivery.</p></div>
+</div>
+</div>
+</section>
+
+<section class="history" id="history">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">About Ivanhoe Forge</p><h2>From gates and railings to structural steel</h2></div>
+<p>Ivanhoe Forge was established in 1961, at first specialising in gates, railings, fire escapes and agricultural metalwork.</p>
+<p>A commitment to offering clients a greater range of services has driven the continual development of our workforce, workshops and services. Most of our work is in the construction industry, from structural steelwork to utility and feature staircases and balustrades.</p>
+<div class="team">
+<div><b>Phil Turner</b><span>Managing Director</span></div>
+<div><b>Jacqueline Brooks</b><span>Office Manager</span></div>
+<div><b>Carl Birkett</b><span>Project Coordinator / H&amp;S Manager</span></div>
+<div><b>Gary Brown</b><span>Contracts Manager</span></div>
+<div><b>Ian Dobson</b><span>Workshop Manager</span></div>
+</div>
+</div>
+<ol class="time">
+<li><b>1961</b><span>Established, making gates, railings, fire escapes and agricultural metalwork.</span></li>
+<li><b>1971</b><span>Became a limited company, Ivanhoe Forge Limited.</span></li>
+<li><b>Workshop</b><span>A fully equipped workshop, with steel shotblasting and painting, powder coating and galvanizing services.</span></li>
+<li><b>Hundreds of projects</b><span>Many years' experience across many hundreds of projects.</span></li>
+</ol>
+</div>
+</section>
+
+<section class="acc">
+<div class="wrap">
+<div class="sh"><p class="k">Accreditation &amp; quality</p><h2>Accredited, trained and audited</h2><p>The highest standards of workmanship, expertise and safety matter on every project, so we hold a wide range of accreditations.</p></div>
+<ul class="chips">
+<li>Constructionline member</li>
+<li>CITB member</li>
+<li>'BuildingConfidence' registered</li>
+<li>Externally audited by Achilles &amp; CHAS</li>
+<li>CE marking for structural steel</li>
+<li>SSSTS-qualified site supervisors</li>
+<li>CSCS card holders on site</li>
+<li>IPAF-qualified staff</li>
+<li>Qualified banksmen &amp; slingers</li>
+<li>NEBOSH-qualified H&amp;S Officer</li>
+<li>All staff fire trained</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<div class="sh"><p class="k">Portfolio</p><h2>Selected projects</h2><p>A small selection from the many projects we have worked on. Ask us about any of them.</p></div>
+<div class="jobs">
+<div class="job"><small>Wates · Leeds</small><h3>3 Wellington Place</h3><p>Architectural metalwork and balustrades</p></div>
+<div class="job"><small>Robertson · Whitley Bay</small><h3>Spanish City</h3><p>Steelwork, balustrades and staircases</p></div>
+<div class="job"><small>Robertson · Newcastle</small><h3>Newcastle University</h3><p>Metalwork, balustrades and staircase</p></div>
+<div class="job"><small>Shepherd Construction · Newcastle</small><h3>55° North</h3><p>Feature wall, stainless steel balustrade and handrails, and secondary steelwork</p></div>
+<div class="job"><small>Sir Robert McAlpine · Newcastle</small><h3>Newcastle Airport</h3><p>Structural and secondary steelwork, balustrades, handrails, feature and utility staircases</p></div>
+<div class="job"><small>Galliford Try · Southampton</small><h3>East Street Student Accommodation</h3><p>Staircases, balustrades, steelwork and architectural metalwork</p></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Talk to us about your project</h2><p>If you have any questions about what we do, get in touch and we'll be happy to answer them or provide a quotation.</p></div>
+<div class="grid">
+<div class="card"><h3>Call</h3><a class="big" href="tel:01912370676">0191 237 0676</a><p>Ivanhoe Forge Limited</p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:enquiry@ivanhoeforge.co.uk">enquiry@ivanhoeforge.co.uk</a></p><a class="btn" href="mailto:enquiry@ivanhoeforge.co.uk">Request a quotation</a></div>
+<div class="card"><h3>Workshop</h3><p>Ivanhoe Forge Limited<br>Station Road<br>Seaton Delaval<br>Northumberland NE25 0QB</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Ivanhoe Forge</b>Station Road, Seaton Delaval, Northumberland NE25 0QB.<br>Concept by Abdul R., web designer. Not the official website of Ivanhoe Forge. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>
