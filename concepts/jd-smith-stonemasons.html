@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>J D Smith Stonemasons – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--whin:#23262a;--whin-2:#2e3237;--slate:#454b52;--sand:#cdb48a;--sand-d:#a8803f;--ashlar:#efe7d8;--paper:#f7f3ec;--white:#fffdf9;--ink:#1d1f22;--mut:#5f5a52;--line:#e2d8c6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 "Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+h1,h2,h3{font-family:"Cinzel",Georgia,serif;font-weight:600;line-height:1.15;letter-spacing:.01em;overflow-wrap:break-word}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#e3dccd;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--whin);color:#fff;border-bottom:3px solid var(--sand)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.brand>span:last-child{min-width:0}
+.mark{flex:none;width:44px;height:44px;border:2px solid var(--sand);display:grid;place-items:center;font:700 13px/1 "Cinzel",serif;color:var(--sand);letter-spacing:.04em;position:relative}
+.mark::after{content:"";position:absolute;inset:3px;border:1px solid rgba(205,180,138,.45)}
+.brand b{display:block;font:600 17px/1.15 "Cinzel",serif}
+.brand small{display:block;font-size:12px;color:#bdb6a8;margin-top:3px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:none;gap:26px;font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:#d9d2c4}
+nav a:hover{color:var(--sand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.02em;padding:14px 22px;background:var(--sand);color:var(--ink);border:2px solid var(--sand)}
+.btn:hover{background:#dcc59d;border-color:#dcc59d}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.out:hover{border-color:var(--sand);color:var(--sand)}
+.bar .btn{padding:10px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--whin);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(0,0,0,.28) 2px,transparent 2px),linear-gradient(90deg,rgba(0,0,0,.28) 2px,transparent 2px);background-size:132px 58px;opacity:.9}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,var(--sand) 0 46px,var(--sand-d) 46px 48px)}
+.hero .wrap{position:relative;z-index:1}
+.k1{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sand)}
+.hero h1{font-size:clamp(32px,8.4vw,62px);margin:16px 0 18px;max-width:820px}
+.hero h1 span{color:var(--sand)}
+.hero p.lead{font-size:18px;color:#d9d3c7;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.plaques{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:40px;max-width:840px}
+.plaque{border:1px solid rgba(205,180,138,.55);background:rgba(35,38,42,.78);padding:16px 18px;min-width:0}
+.plaque b{display:block;font:700 24px/1.1 "Cinzel",serif;color:var(--sand)}
+.plaque span{font-size:15px;color:#cfc8ba}
+section{padding:66px 0}
+.sh{max-width:680px;margin-bottom:34px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sand-d)}
+.sh h2{font-size:clamp(27px,6.2vw,42px);margin:8px 0 12px;color:var(--whin)}
+.sh p{color:var(--mut)}
+.blocks{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.blk{background:var(--white);border:1px solid var(--line);border-bottom:4px solid var(--sand);padding:22px 20px;min-width:0}
+.blk .num{font:700 14px/1 "Cinzel",serif;color:var(--sand-d);letter-spacing:.1em}
+.blk h3{font-size:20px;color:var(--whin);margin:8px 0 8px}
+.blk p{color:var(--mut);font-size:16px}
+.blk.dark{background:var(--whin-2);border-color:var(--whin-2);border-bottom-color:var(--sand)}
+.blk.dark h3{color:#fff}
+.blk.dark p{color:#cfc8ba}
+.mats{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mats b{font-size:14px;color:var(--whin);margin-right:4px}
+.mats span{background:var(--ashlar);border:1px solid var(--line);padding:5px 12px;font-size:14px;color:var(--whin)}
+.history{background:var(--ashlar)}
+.history .grid{display:grid;gap:34px}
+.history .grid>div{min-width:0}
+.history p{color:var(--mut);margin-bottom:14px}
+.history blockquote{font:600 clamp(20px,5vw,27px)/1.35 "Cinzel",serif;color:var(--whin);border-top:2px solid var(--sand);border-bottom:2px solid var(--sand);padding:18px 0;margin:4px 0 24px;text-align:center}
+.walling{background:var(--whin);color:#fff;padding:24px 22px}
+.walling h3{font-size:18px;color:var(--sand);margin-bottom:14px}
+.walling ul{list-style:none;display:grid;gap:10px}
+.walling li{border-left:3px solid var(--sand);padding-left:12px;color:#e3dccd}
+.walling p{color:#bdb6a8;font-size:15px;margin:18px 0 0}
+.why ul{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.why li{background:var(--white);border:1px solid var(--line);padding:18px 18px 18px 54px;position:relative;min-width:0}
+.why li::before{content:"";position:absolute;left:18px;top:21px;width:20px;height:14px;background:var(--sand);box-shadow:0 0 0 2px var(--white),0 0 0 3px var(--sand-d)}
+.why li b{display:block;color:var(--whin);font-size:17px}
+.why li span{color:var(--mut);font-size:15px}
+.contact{background:var(--whin);color:#fff}
+.contact .sh h2{color:#fff}
+.contact .sh p{color:#cfc8ba}
+.contact .grid{display:grid;gap:14px}
+.card{border:1px solid rgba(205,180,138,.5);padding:24px 22px;min-width:0}
+.card h3{font-size:17px;color:var(--sand);margin-bottom:8px}
+.card p{color:#cfc8ba;font-size:16px}
+.card a.big{display:block;font:700 26px/1.2 "Cinzel",serif;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.card a.mail{font-weight:700;color:#fff;overflow-wrap:anywhere}
+.card.call{background:var(--sand);border-color:var(--sand)}
+.card.call h3,.card.call a.big{color:var(--ink)}
+.card.call p{color:#3d3428}
+footer{background:#16181b;color:#a8a194;font-size:14px;padding:30px 0;text-align:center}
+footer b{font-family:"Cinzel",serif;color:var(--sand);font-size:18px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:88px 0 96px}
+.plaques{grid-template-columns:repeat(3,minmax(0,1fr))}
+.blocks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.history .grid{grid-template-columns:1.4fr 1fr}
+.why ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for J D Smith Stonemasons, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">JDS</span><span><b>J D Smith Stonemasons</b><small>Edinburgh &amp; the Lothians</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#history">Our history</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:01875815575">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="k1">Stonemasons · Edinburgh &amp; the Lothians</p>
+<h1>Preserving Edinburgh's stonework, <span>since 1975</span></h1>
+<p class="lead">A full stonemasonry service, from the initial planning stage to final completion: stone repair and conservation, lime pointing, chimneys, walls, bridges, carving and cleaning.</p>
+<div class="cta"><a class="btn" href="tel:01875815575">Call 01875 815575</a><a class="btn out" href="#services">Our services</a></div>
+<div class="plaques">
+<div class="plaque"><b>1975</b><span>established in Edinburgh</span></div>
+<div class="plaque"><b>3 generations</b><span>a locally owned, family-run business</span></div>
+<div class="plaque"><b>FMB</b><span>members of the Federation of Master Builders and Constructionline</span></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="k">Services</p><h2>Every part of the stonemason's craft</h2><p>Our masons are trained in-house and hands-on, and can reproduce practically anything in stone. Tell us your vision, or have your designer or architect relay it to us.</p></div>
+<div class="blocks">
+<div class="blk dark"><span class="num">I</span><h3>Stone construction &amp; repair</h3><p>Construction and repair jobs, small or large, with materials dressed, cut and carved to your exact specification, plus detailed assessments of the repairs your building may need.</p></div>
+<div class="blk"><span class="num">II</span><h3>Stone conservation</h3><p>An approach tailored to each project, always starting with small-scale trials: recarving missing elements, stabilising facades, indents and replacements, and salt removal.</p></div>
+<div class="blk"><span class="num">III</span><h3>Lime pointing</h3><p>We use only lime for pointing, traditional or newer methods. Lime lets moisture out through the masonry and gives buildings the flexibility to move.</p></div>
+<div class="blk"><span class="num">IV</span><h3>Walls, buildings &amp; chimneys</h3><p>Stone dressing, indenting, re-pointing and rebuilding for walls, buildings and chimney stacks showing signs of wear and tear.</p></div>
+<div class="blk"><span class="num">V</span><h3>Lithomex repairs</h3><p>Colour-matched, lime-based repairs for eroded stone, formulated to dry and flex at the same rate as the stone itself.</p></div>
+<div class="blk"><span class="num">VI</span><h3>Garden &amp; rubble walls</h3><p>Re-pointing in lime mortar, replacing eroded stones with reclaimed or new stone, or a full rebuild from the ground up.</p></div>
+<div class="blk"><span class="num">VII</span><h3>Bridges &amp; structures</h3><p>Local authority approved structural work, including stone bridge repairs, crack stitching and stabilising foundations.</p></div>
+<div class="blk"><span class="num">VIII</span><h3>Carving &amp; lettering</h3><p>Natural sandstone inscriptions and lettering, and carvings for headstones, monuments and memorials, with a bespoke emblem if you wish.</p></div>
+<div class="blk dark"><span class="num">IX</span><h3>Stone cleaning</h3><p>The non-abrasive DOFF stone cleaning system, suited to historic buildings, so the stone is cleaned without altering its character.</p></div>
+</div>
+<div class="mats"><b>We work in</b><span>Natural sandstone</span><span>Granite</span><span>Marble</span><span>Slate</span><span>Limestone</span></div>
+</div>
+</section>
+
+<section class="history" id="history">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Our history</p><h2>Three generations of Edinburgh stonemasons</h2></div>
+<blockquote>Traditional stonemasonry skills and crafts, combined with the best of modern technology</blockquote>
+<p>J D Smith Stonemasons Ltd was established in 1975 with one chief goal: to provide a full stonemasonry service that preserves Edinburgh's beautiful historical appearance.</p>
+<p>Over three generations as a family business, we have taken on everything from full building stonemasonry services for the general public, the private sector and local councils, to complex work on bridges and entire structures.</p>
+<p>We are an independent, locally owned business employing locally trained stonemasons and craftsmen, and we are always willing to pass the craft on to future stonemasons to keep the tradition alive.</p>
+</div>
+<div class="walling">
+<h3>Walling we build &amp; repair</h3>
+<ul><li>Dry stone walling</li><li>Ashlar block</li><li>Coursed rubble</li><li>Square walling</li><li>Garden and rubble walls</li></ul>
+<p>Whether it's a new fireplace, new masonry while renovating your home, or the conservation of a historic building, we're only a phone call away.</p>
+</div>
+</div>
+</section>
+
+<section class="why" id="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why J D Smith</p><h2>One team, from first plans to final sign-off</h2></div>
+<ul>
+<li><b>Fully public liability insured</b><span>And we undertake insurance work if required.</span></li>
+<li><b>FMB &amp; Constructionline members</b><span>Members of The Federation of Master Builders and Constructionline.</span></li>
+<li><b>Local authority approved</b><span>For bridges and structures, working with all the designated organisations.</span></li>
+<li><b>Kept in the loop at every stage</b><span>From budgeting to design, building, installation and completion, with detailed drawings and plans shared throughout.</span></li>
+<li><b>We work with your professionals</b><span>Our masons liaise with your builder or architect so the contract runs smoothly.</span></li>
+<li><b>Lime, not cement</b><span>Lime pointing and lime-based lithomex repairs that let moisture out through the masonry.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Discuss your project</h2><p>Call or email to talk through your stonework, from a chimney stack or garden wall to a full restoration.</p></div>
+<div class="grid">
+<div class="card call"><h3>Call the office</h3><a class="big" href="tel:01875815575">01875 815575</a><p>Or call our mobile on <a href="tel:07543160237">07543 160237</a>.</p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:justin@jdsmithstonemasons.co.uk">justin@jdsmithstonemasons.co.uk</a></p></div>
+<div class="card"><h3>Registered address</h3><p>J D Smith Stonemasons Ltd<br>6 Newhailes Business Park<br>Newhailes Road, Musselburgh<br>EH21 6RH</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>J D Smith Stonemasons Ltd</b>6 Newhailes Business Park, Newhailes Road, Musselburgh EH21 6RH. Registered in Scotland, company number SC548915.<br>Concept by Abdul R., web designer. Not the official website of J D Smith Stonemasons. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

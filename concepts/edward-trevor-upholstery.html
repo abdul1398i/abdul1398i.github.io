@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Edward Trevor Upholstery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#47203d;--plum-d:#2e1428;--velvet:#5e2b51;--mustard:#d9a640;--blush:#f5e7e0;--linen:#fbf7f2;--teal:#1f5452;--ink:#2a1626;--mut:#6d5866;--line:#e8d8d2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--linen);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#ecdbe4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--linen);border-bottom:1px dashed #cdb3bd}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:40px;height:40px;flex:none;border-radius:50%;background-color:var(--plum);background-image:radial-gradient(circle,var(--mustard) 2px,transparent 2.5px);background-size:13px 13px;background-position:0 0;border:2px solid var(--plum)}
+.brand span{min-width:0}
+.brand b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px;letter-spacing:.06em;text-transform:uppercase}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--velvet)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 24px;border-radius:4px;background:var(--mustard);color:var(--plum-d);border:2px solid var(--mustard)}
+.btn:hover{background:#e6b95c;border-color:#e6b95c}
+.btn.line{background:transparent;color:#fff;border:2px dashed rgba(255,255,255,.55)}
+.btn.line:hover{border-color:#fff}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+.hero{background-color:var(--plum);background-image:radial-gradient(circle,rgba(0,0,0,.38) 3px,transparent 4px),radial-gradient(circle,rgba(0,0,0,.38) 3px,transparent 4px),linear-gradient(135deg,rgba(255,255,255,.05) 25%,transparent 25% 50%,rgba(255,255,255,.05) 50% 75%,transparent 75%);background-size:44px 44px,44px 44px,44px 44px;background-position:0 0,22px 22px,0 0;color:#fff;padding:54px 0 62px}
+.panel{background:rgba(46,20,40,.82);border:2px dashed rgba(217,166,64,.6);border-radius:6px;padding:30px 22px;max-width:760px}
+.k1{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mustard)}
+.hero h1{font-size:clamp(40px,10vw,76px);margin:12px 0 16px}
+.hero h1 i{color:var(--mustard)}
+.hero p{font-size:18px;color:#ecd9e3;max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.since{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:15px;color:#e5cfdb}
+.since b{color:var(--mustard);font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;margin-right:6px}
+section{padding:66px 0}
+.sh{max-width:660px;margin-bottom:32px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.sh h2{font-size:clamp(34px,7vw,52px);margin:6px 0 12px;color:var(--plum)}
+.sh p{color:var(--mut)}
+.svc{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.s{background:#fff;border-radius:8px;padding:8px;min-width:0}
+.s>div{border:1.5px dashed #d8bfc9;border-radius:5px;padding:18px 18px 20px;height:100%}
+.s h3{font-size:26px;color:var(--plum);margin-bottom:6px}
+.s p{color:var(--mut);font-size:16px}
+.s.feat{background:var(--teal)}
+.s.feat>div{border-color:rgba(255,255,255,.45)}
+.s.feat h3{color:#fff}
+.s.feat p{color:#d3e6e4}
+.also{margin-top:22px;background:var(--blush);border-radius:8px;padding:20px 22px}
+.also h3{font-size:22px;color:var(--plum);margin-bottom:10px}
+.also ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.also li{background:#fff;border-radius:999px;padding:6px 14px;font-size:14px;color:var(--plum)}
+.story{background:var(--blush)}
+.story .grid{display:grid;gap:32px}
+.story .grid>div{min-width:0}
+.story p{color:var(--mut);margin-bottom:14px}
+.story blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(26px,6vw,36px);line-height:1.2;color:var(--velvet);border-left:4px solid var(--mustard);padding-left:18px;margin:4px 0 22px}
+.swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sw{border-radius:8px;padding:18px 16px;color:#fff;min-width:0}
+.sw b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;line-height:1}
+.sw span{font-size:14px;opacity:.9}
+.sw.a{background:var(--plum)}
+.sw.b{background:var(--teal)}
+.sw.c{background:var(--mustard);color:var(--plum-d)}
+.sw.d{background:var(--velvet)}
+.why{list-style:none;display:grid;gap:14px}
+.why li{background:#fff;border-radius:8px;padding:18px 20px 18px 54px;position:relative;min-width:0}
+.why li::before{content:"";position:absolute;left:20px;top:22px;width:16px;height:16px;border-radius:50%;background:var(--mustard);box-shadow:0 0 0 4px #f6e3b9}
+.why b{display:block;color:var(--plum);font-size:17px}
+.why span{color:var(--mut);font-size:16px}
+.contact{background:var(--plum-d);color:#fff}
+.contact .sh h2{color:#fff}
+.contact .sh .k{color:var(--mustard)}
+.contact .sh p{color:#d8c3cf}
+.contact .grid{display:grid;gap:16px}
+.card{border:1.5px dashed rgba(217,166,64,.55);border-radius:8px;padding:24px 22px;min-width:0}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{color:#d8c3cf;font-size:16px}
+.card a.big{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:36px;font-weight:700;color:var(--mustard);text-decoration:none;overflow-wrap:anywhere;margin-bottom:6px}
+.card a.mail{font-weight:700;color:var(--mustard);overflow-wrap:anywhere}
+footer{background:var(--ink);color:#bfa7b6;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:90px 0 96px}
+.panel{padding:44px 42px}
+.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.story .grid{grid-template-columns:1.3fr 1fr}
+.why{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:1000px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Edward Trevor Upholstery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Edward Trevor</b><small>Bespoke upholsterer</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:02083612115">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="panel">
+<p class="k1">Bespoke upholstery · Pulloxhill</p>
+<h1>Anything that can be upholstered, <i>we will upholster</i></h1>
+<p>Bespoke sofas, chairs, headboards, ottomans and banquette seating, made to order, plus expert re-upholstery to make your favourite pieces like new again.</p>
+<div class="cta"><a class="btn" href="tel:02083612115">Call 020 8361 2115</a><a class="btn line" href="#services">Our services</a></div>
+<div class="since"><span><b>1966</b>trading since</span><span><b>90+</b>years' experience between us</span></div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="k">Our services</p><h2>Made to order, or made like new</h2><p>We can make furniture to any design of your choice, or give your old furniture a new look. If you prefer, bring us your own designs and we'll make them to your requirements.</p></div>
+<div class="svc">
+<div class="s feat"><div><h3>Bespoke sofas</h3><p>Made to order using only the best materials, with a 10-year guarantee on frames and workmanship. We'll guide you on design, size, colour and fittings every step of the way.</p></div></div>
+<div class="s"><div><h3>Re-upholstery</h3><p>This is where the business started. New fillings, new fabric, re-polishing and repairs where needed. A picture is all we need to give you an estimate.</p></div></div>
+<div class="s"><div><h3>Beds &amp; headboards</h3><p>Bespoke upholstered beds and headboards, made to your design.</p></div></div>
+<div class="s"><div><h3>Chairs</h3><p>Bespoke chairs made to order, and dining chairs re-upholstered.</p></div></div>
+<div class="s"><div><h3>Ottomans, cubes &amp; coffee tables</h3><p>Made to complement your sofa or corner unit, creating the perfect space to relax or entertain.</p></div></div>
+<div class="s"><div><h3>Benches &amp; banquettes</h3><p>Bench and banquette seating in any shape, buttoned or fluted.</p></div></div>
+<div class="s"><div><h3>Cushions</h3><p>New cushions for seats and backs, or just new fillings if that's all you need.</p></div></div>
+<div class="s"><div><h3>Home cinema walling</h3><p>Cover the walls in luxurious fabric for a stylish setting that also helps to soundproof the room.</p></div></div>
+<div class="s"><div><h3>Commercial &amp; office</h3><p>Breakout, waiting, canteen and bar areas, office and banquet seating, from 1 metre to 1,000 metres or more. Curves, circles, buttoned or fluted.</p></div></div>
+</div>
+<div class="also">
+<h3>Who we work with</h3>
+<ul><li>Interior designers</li><li>Architects</li><li>Private clients</li><li>Commercial clients</li><li>Joinery &amp; shop fitting companies</li></ul>
+</div>
+</div>
+</section>
+
+<section class="story" id="about">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">About us</p><h2>Trading successfully since 1966</h2></div>
+<blockquote>“If the work isn't good enough for my home then it isn't good enough for yours.”</blockquote>
+<p>Edward Trevor Upholstery is a highly skilled team of craftsmen with over 90 years of experience between us. We provide all aspects of bespoke upholstered furniture, and our work speaks for itself.</p>
+<p>Our ethos is to provide you with the quality furniture you require, on time and on budget. Alongside making your furniture, we can offer a vast selection of fabric and leather.</p>
+</div>
+<div class="swatches" aria-label="At a glance">
+<div class="sw a"><b>1966</b><span>Trading since</span></div>
+<div class="sw b"><b>90+</b><span>Years' experience between us</span></div>
+<div class="sw c"><b>10 yr</b><span>Guarantee on sofa frames &amp; workmanship</span></div>
+<div class="sw d"><b>Luton</b><span>And the surrounding areas</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="sh"><p class="k">Why choose us</p><h2>A service you can trust and rely on</h2></div>
+<ul class="why">
+<li><b>Completely bespoke</b><span>Traditional or modern, made to your design or ours, with luxurious cushioning and materials.</span></li>
+<li><b>Fabric &amp; leather choice</b><span>A vast selection of fabric and leather to choose from.</span></li>
+<li><b>Easy estimates</b><span>Send us a picture of your piece and we can give you an estimate.</span></li>
+<li><b>Build, supply and fit</b><span>We'll fit our own furniture, or work alongside joinery, building and shop fitting companies.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact us</p><h2>Let's talk about your piece</h2><p>We operate throughout Luton and its surrounding areas. No job is too big for us.</p></div>
+<div class="grid">
+<div class="card"><h3>Call us</h3><a class="big" href="tel:02083612115">020 8361 2115</a><p>For new pieces, re-upholstery or commercial seating.</p></div>
+<div class="card"><h3>Email us</h3><p><a class="mail" href="mailto:info@edwardtrevorupholstery.co.uk">info@edwardtrevorupholstery.co.uk</a></p><p style="margin-top:8px">Attach a photo for a re-upholstery estimate.</p></div>
+<div class="card"><h3>Find us</h3><p>Edward Trevor Upholstery<br>Unit 3, Pulloxhill Business Park<br>Greenfield Road, Pulloxhill<br>MK45 5EU</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Edward Trevor Upholstery</b>Unit 3, Pulloxhill Business Park, Greenfield Road, Pulloxhill MK45 5EU.<br>Concept by Abdul R., web designer. Not the official website of Edward Trevor Upholstery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

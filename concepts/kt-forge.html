@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>K.T. Forge – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--coal:#121214;--iron:#1e1f23;--plate:#2a2c31;--steel:#9aa1ab;--steel-l:#d7dbe0;--ember:#ff6a1a;--flame:#ffb547;--slag:#f2f0ec;--ink:#17181b;--mut:#5c6068;--line:#dcdad5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--slag);color:var(--ink);font:400 17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:#000;color:#d0d3d8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--coal);color:#fff;border-bottom:1px solid #2c2d31}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:40px;height:30px;flex:none;background:linear-gradient(180deg,var(--steel-l),var(--steel));clip-path:polygon(0 0,100% 0,100% 30%,72% 42%,66% 100%,34% 100%,28% 42%,0 30%)}
+.brand span{min-width:0}
+.brand b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:24px;line-height:1;text-transform:uppercase}
+.brand small{display:block;font-size:12px;color:var(--steel);margin-top:3px;letter-spacing:.08em;text-transform:uppercase}
+nav{display:none;gap:24px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--steel-l)}
+nav a:hover{color:var(--flame)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;padding:12px 22px;background:var(--ember);color:#fff;border:2px solid var(--ember)}
+.btn:hover{background:#ff8237;border-color:#ff8237}
+.btn.out{background:transparent;border-color:#55585f;color:var(--steel-l)}
+.btn.out:hover{border-color:var(--steel-l)}
+.bar .btn{padding:8px 14px;font-size:16px;white-space:nowrap}
+.hero{background:var(--coal);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;bottom:-260px;width:760px;height:520px;margin-left:-380px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,150,40,.55),rgba(255,90,20,.25) 45%,transparent 75%)}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 6px)}
+.hero .wrap{position:relative;z-index:1}
+.k1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--flame)}
+.hero h1{font-size:clamp(46px,13vw,104px);margin:12px 0 18px;max-width:900px}
+.hero h1 span{display:block;background:linear-gradient(90deg,var(--flame),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;color:#c9ccd2;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ingots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:40px;max-width:680px}
+.ingot{background:linear-gradient(180deg,#34363c,#25272b);border-top:3px solid var(--ember);padding:14px 16px;min-width:0}
+.ingot b{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:34px;line-height:1;color:#fff}
+.ingot span{font-size:14px;color:var(--steel)}
+.ingot.wide{grid-column:1/-1}
+section{padding:66px 0}
+.sh{max-width:700px;margin-bottom:30px}
+.sh .k{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+.sh h2{font-size:clamp(38px,9vw,64px);margin:6px 0 12px;color:var(--ink)}
+.sh p{color:var(--mut)}
+.proc{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;background:var(--line);border:2px solid var(--line)}
+.p{background:#fff;padding:24px 22px;min-width:0;position:relative}
+.p .n{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;font-size:15px;color:var(--ember);letter-spacing:.1em}
+.p h3{font-size:30px;margin:4px 0 8px}
+.p p{color:var(--mut);font-size:16px}
+.p.hot{background:var(--iron);color:#fff}
+.p.hot p{color:#b9bdc4}
+.metal{margin-top:18px;background:var(--plate);color:#fff;padding:22px;display:grid;gap:10px}
+.metal h3{font-size:24px;color:var(--flame)}
+.metal ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.metal li{border:1px solid #4a4d54;padding:6px 12px;font-size:15px;color:var(--steel-l)}
+.made{background:var(--iron);color:#fff}
+.made .sh h2{color:#fff}
+.made .sh p{color:#b9bdc4}
+.made .grid{display:grid;gap:30px}
+.made .grid>div{min-width:0}
+.made h3{font-size:26px;color:var(--flame);margin-bottom:12px}
+.parts{list-style:none;columns:1;column-gap:28px}
+.parts li{break-inside:avoid;padding:8px 0 8px 22px;border-bottom:1px solid #33353a;position:relative;color:var(--steel-l);font-size:16px}
+.parts li::before{content:"";position:absolute;left:0;top:16px;width:10px;height:10px;background:var(--ember);transform:rotate(45deg)}
+.ind{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.ind li{background:#2c2e33;padding:8px 13px;font-size:15px;color:#e5e7ea;border-left:3px solid var(--flame)}
+.about .grid{display:grid;gap:30px}
+.about .grid>div{min-width:0}
+.about p{color:var(--mut);margin-bottom:14px}
+.about blockquote{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:clamp(24px,6vw,32px);line-height:1.2;color:var(--ink);border-left:5px solid var(--ember);padding-left:18px;margin:4px 0 22px}
+.why{list-style:none;display:grid;gap:12px}
+.why li{background:#fff;border:1px solid var(--line);padding:16px 18px 16px 50px;position:relative;min-width:0}
+.why li::before{content:"";position:absolute;left:18px;top:21px;width:14px;height:14px;background:var(--ember);box-shadow:0 0 0 4px #ffd9c2}
+.why b{display:block;font-weight:600}
+.why span{color:var(--mut);font-size:15px}
+.clients{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cl{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:2px solid var(--ink)}
+.cl li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500;min-width:0}
+.contact{background:var(--coal);color:#fff;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-180px;top:-180px;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,26,.35),transparent)}
+.contact .wrap{position:relative;z-index:1}
+.contact .sh h2{color:#fff}
+.contact .sh p{color:#b9bdc4}
+.contact .grid{display:grid;gap:16px}
+.card{background:var(--iron);border:1px solid #303238;padding:24px 22px;min-width:0}
+.card h3{font-size:24px;margin-bottom:10px;color:var(--flame)}
+.card p{color:#c2c6cc;font-size:16px;margin-bottom:6px}
+.card a.big{display:block;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:38px;font-weight:800;color:#fff;text-decoration:none;overflow-wrap:anywhere;line-height:1.1}
+.card a.mail{font-weight:600;color:#fff;overflow-wrap:anywhere}
+footer{background:#000;color:#8e939b;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:22px;text-transform:uppercase;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:92px 0 96px}
+.ingots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ingot.wide{grid-column:auto}
+.proc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.made .grid{grid-template-columns:1.3fr 1fr}
+.parts{columns:2}
+.about .grid{grid-template-columns:1.2fr 1fr}
+.cl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:1000px){.proc{grid-template-columns:repeat(3,minmax(0,1fr))}.cl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for K.T. Forge, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>K.T. Forge</b><small>Engineering blacksmiths · Rotherham</small></span></a>
+<nav aria-label="Main"><a href="#forging">Forging</a><a href="#work">Our work</a><a href="#clients">Clients</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:01709829340">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="k1">Steel forging · Hot forming · Cold forming</p>
+<h1>Engineering blacksmiths <span>forging steel since 1960</span></h1>
+<p>Open die, drop, press, upset and roll forging, plus swaging, in all steel types, from prototypes and small production runs to parts and repairs. Based at Barbot Hall Industrial Estate, Rotherham.</p>
+<div class="cta"><a class="btn" href="tel:01709829340">Call 01709 829 340</a><a class="btn out" href="#forging">What we do</a></div>
+<div class="ingots">
+<div class="ingot"><b>1960</b><span>Forging steel since</span></div>
+<div class="ingot"><b>1988</b><span>Established</span></div>
+<div class="ingot wide"><b>Hot &amp; cold</b><span>Forming of carbon, alloy and stainless steel</span></div>
+</div>
+</div>
+</section>
+
+<section id="forging">
+<div class="wrap">
+<div class="sh"><p class="k">We do</p><h2>Forging processes</h2><p>Virtually all metals that can be moulded or drawn out may be forged, by first heating and then hammering them into the desired shape.</p></div>
+<div class="proc">
+<div class="p hot"><span class="n">01</span><h3>Open die, hammer or smith forging</h3><p>The workpiece is struck on a stationary anvil and shaped by the smith between strokes. Suited to short runs and custom work.</p></div>
+<div class="p"><span class="n">02</span><h3>Drop forging (closed die)</h3><p>The metal is first heated, then shaped by forcing it into the contours of a die.</p></div>
+<div class="p"><span class="n">03</span><h3>Press forging</h3><p>Slow, continuous pressure that works the complete workpiece, not just its surface. Done hot or cold.</p></div>
+<div class="p"><span class="n">04</span><h3>Upset forging</h3><p>Increases the diameter of a workpiece by compressing its length. Used for parts such as bolts and couplings.</p></div>
+<div class="p"><span class="n">05</span><h3>Roll forging</h3><p>Bar stock reduced in thickness and increased in length, for parts such as axles, tapered levers and leaf springs.</p></div>
+<div class="p"><span class="n">06</span><h3>Swaging</h3><p>The dimensions of an item are altered by forcing it into a die or dies, usually cold.</p></div>
+</div>
+<div class="metal"><h3>We work with</h3><ul><li>Carbon steel</li><li>Alloy steel</li><li>Stainless steel</li><li>Aluminium silicon bronze</li><li>Bronze</li></ul></div>
+</div>
+</section>
+
+<section class="made" id="work">
+<div class="wrap">
+<div class="sh"><p class="k">Our work</p><h2>Worked on</h2><p>From engineering parts and repairs to prototypes and small production runs.</p></div>
+<div class="grid">
+<div>
+<ul class="parts">
+<li>Anti-roll bars</li><li>Automotive leaf springs</li><li>Box tongs up to 12 inches</li><li>Bracket work</li><li>Davit arms</li><li>Engineering parts and repairs</li><li>Off-standard bolts</li><li>Forge test pieces</li><li>Heat exchanger fabrication</li><li>Jominy test pieces</li><li>Main leafs for locomotives</li><li>Prototypes and small production runs</li><li>Shackles up to 40kg</li><li>Special hooks</li><li>Sporting gun parts</li><li>Torsion bars</li>
+</ul>
+</div>
+<div>
+<h3>Industries served</h3>
+<ul class="ind"><li>Oil-related industry</li><li>Automotive</li><li>Transportation</li><li>Ship building</li><li>Heavy plant engineering</li><li>Vehicle springs</li><li>Steel works equipment</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Why forged</p><h2>Stronger by design</h2></div>
+<blockquote>Forging improves toughness and strength by improving the orientation of the metal grain structure.</blockquote>
+<p>Repeated heating and hammering makes the metal denser, and the grain "flow lines" follow the contour of the finished part. A billet, wrought bar, cast or sintered ingot can all be forged.</p>
+<p>KT Forge Limited was established in 1988 and works from Unit 14, Springfield Close, on Barbot Hall Industrial Estate in Rotherham.</p>
+</div>
+<ul class="why">
+<li><b>Forging steel since 1960</b><span>Steel forging, hot forming and cold forming.</span></li>
+<li><b>All steel types</b><span>Carbon, alloy and stainless, plus bronze and aluminium silicon bronze.</span></li>
+<li><b>Prototypes to production</b><span>Prototypes and small production runs, as well as engineering parts and repairs.</span></li>
+<li><b>A long list of clients</b><span>Across rail, steel, engineering, education and local government.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="clients" id="clients">
+<div class="wrap">
+<div class="sh"><p class="k">Worked for</p><h2>Our clients include</h2></div>
+<ul class="cl">
+<li>British Waterways</li><li>Bridon International</li><li>C F Booth Engineering Ltd</li><li>Europa Engineering</li><li>Firth Rixson Super Alloys</li><li>MAN Diesel Ltd</li><li>MBH Analytical Ltd</li><li>MSI Quality Forgings</li><li>National Railway Museum</li><li>National Railways</li><li>OutoKumpu Stainless Ltd</li><li>Rotherham Metropolitan Borough Council</li><li>Sheffield Hallam University</li><li>Tata Steels</li><li>Tinsley Bridge Ltd</li><li>Wavin Pipeline Services</li><li>William Cook</li><li>And many more</li>
+</ul>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Talk to the forge</h2><p>Call, email or write to us about your forging requirements.</p></div>
+<div class="grid">
+<div class="card"><h3>Telephone</h3><a class="big" href="tel:01709829340">01709 829 340</a><p>Fax: 01709 837 192</p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:info@ktforge.co.uk">info@ktforge.co.uk</a></p></div>
+<div class="card"><h3>Address</h3><p>KT Forge Limited<br>Unit 14, Springfield Close<br>Mangham Way, Barbot Hall Industrial Estate<br>Rotherham S61 4RL</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>K.T. Forge</b>Unit 14, Springfield Close, Mangham Way, Barbot Hall Industrial Estate, Rotherham S61 4RL.<br>Concept by Abdul R., web designer. Not the official website of K.T. Forge. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

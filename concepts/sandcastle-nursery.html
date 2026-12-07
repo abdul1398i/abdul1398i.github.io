@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sandcastle Nursery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#14506a;--sea:#1f7a99;--surf:#9fd3e6;--sky:#e6f4f9;--sand:#f3e2b8;--sand-d:#d6ac5e;--coral:#e2775c;--coral-d:#c95f45;--shell:#fffaf1;--white:#fff;--ink:#17323f;--mut:#4f6670;--line:#e4dccb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--shell);color:var(--ink);font:400 17px/1.7 "Mulish",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Quicksand",system-ui,sans-serif;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--deep);color:#d6ecf3;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:11px;min-width:0}
+.brand>span:last-child{min-width:0}
+.mark{width:40px;height:40px;flex:none;border-radius:10px;background:var(--sky);position:relative;overflow:hidden}
+.mark::before{content:"";position:absolute;left:8px;right:8px;bottom:8px;height:16px;background:var(--sand-d);border-radius:2px 2px 0 0}
+.mark::after{content:"";position:absolute;left:8px;width:6px;bottom:22px;height:7px;background:var(--sand-d);box-shadow:9px 0 0 var(--sand-d),18px 0 0 var(--sand-d)}
+.brand b{display:block;font-family:"Quicksand",system-ui,sans-serif;font-size:20px;font-weight:700;line-height:1.1;color:var(--deep)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+nav{display:none;gap:24px;font-size:15px;font-weight:600}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--sea)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:12px;background:var(--coral);color:#fff;border:2px solid var(--coral)}
+.btn:hover{background:var(--coral-d);border-color:var(--coral-d)}
+.btn.out{background:transparent;color:var(--deep);border-color:var(--deep)}
+.btn.out:hover{background:var(--deep);color:#fff}
+.bar .btn{padding:9px 16px;font-size:14px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--sky) 0%,#d3ecf5 60%,var(--sand) 100%);padding:50px 0 120px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;left:-15%;right:-15%;border-radius:50% 50% 0 0}
+.hero::before{bottom:-30px;height:90px;background:var(--surf);opacity:.7}
+.hero::after{bottom:-70px;height:110px;background:var(--shell)}
+.hero .wrap{position:relative;z-index:1}
+.k1{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--deep);background:var(--white);border-radius:999px;padding:5px 14px}
+.hero h1{font-size:clamp(36px,9vw,64px);margin:16px 0 18px;max-width:800px;color:var(--deep)}
+.hero h1 span{color:var(--coral)}
+.hero p{font-size:18px;color:var(--mut);max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:34px;max-width:700px}
+.tiles div{background:rgba(255,255,255,.75);border-radius:14px;padding:12px 14px;min-width:0}
+.tiles b{display:block;font-family:"Quicksand",system-ui,sans-serif;font-size:22px;font-weight:700;color:var(--sea);line-height:1.2}
+.tiles span{font-size:14px;color:var(--mut)}
+section{padding:64px 0}
+.sh{max-width:660px;margin-bottom:30px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral)}
+.sh h2{font-size:clamp(30px,6.5vw,44px);margin:8px 0 12px;color:var(--deep)}
+.sh p{color:var(--mut)}
+.rooms{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.r{background:var(--white);border-radius:18px;padding:24px 22px;border:1px solid var(--line);min-width:0;position:relative;overflow:hidden}
+.r::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--sea)}
+.r.b2::before{background:var(--sand-d)}
+.r.b3::before{background:var(--coral)}
+.r.b4::before{background:var(--surf)}
+.r h3{font-size:22px;color:var(--deep);margin-bottom:6px}
+.r p{color:var(--mut);font-size:16px}
+.fund{margin-top:18px;background:var(--sky);border-radius:18px;padding:22px;display:grid;gap:10px}
+.fund h3{font-size:19px;color:var(--deep)}
+.fund ul{list-style:none;display:grid;gap:8px}
+.fund li{padding-left:24px;position:relative;color:var(--ink);font-size:16px}
+.fund li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:var(--coral)}
+.story{background:var(--sand)}
+.story .grid{display:grid;gap:28px}
+.story .grid>div{min-width:0}
+.story p{color:#4c4a3c;margin-bottom:14px}
+.story .sh .k{color:var(--coral-d)}
+.sandy{background:var(--white);border-radius:18px;padding:24px 22px}
+.sandy h3{font-size:22px;color:var(--deep);margin-bottom:8px}
+.sandy p{color:var(--mut);font-size:16px;margin-bottom:10px}
+.why{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.w{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
+.w b{display:block;font-family:"Quicksand",system-ui,sans-serif;font-size:19px;color:var(--deep);margin-bottom:6px}
+.w p{color:var(--mut);font-size:16px}
+.w.hl{background:var(--deep);border-color:var(--deep)}
+.w.hl b{color:#fff}
+.w.hl p{color:#cfe6ee}
+.visit{background:var(--sky)}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--white);border-radius:18px;padding:24px 22px;min-width:0}
+.card h3{font-size:20px;color:var(--deep);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font-family:"Quicksand",system-ui,sans-serif;font-size:30px;font-weight:700;color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.card a.mail{font-weight:700;color:var(--sea);overflow-wrap:anywhere}
+.card.call{background:var(--coral)}
+.card.call h3{color:#fff}
+.card.call p{color:#fff1ec}
+.hours{list-style:none;display:grid;gap:6px;font-size:16px;color:var(--ink)}
+.hours li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.hours li span{min-width:0}
+footer{background:var(--deep);color:#b6d3de;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Quicksand",system-ui,sans-serif;font-size:19px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:84px 0 150px}
+.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fund{grid-template-columns:1fr 2fr;align-items:start}
+.story .grid{grid-template-columns:1.3fr 1fr}
+.why{grid-template-columns:repeat(3,minmax(0,1fr))}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Sandcastle Nursery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>Sandcastle Nursery</b><small>Lane End Road, High Wycombe</small></span></a>
+<nav aria-label="Main"><a href="#rooms">Rooms</a><a href="#story">Our story</a><a href="#why">Why Sandcastle</a><a href="#visit">Visit us</a></nav>
+<a class="btn" href="tel:01494474848">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="k1">High Wycombe's first day nursery</p>
+<h1>Caring for children in a <span>loving and learning</span> environment since 1991</h1>
+<p>Quality daycare in a fully renovated Victorian school, so parents can get on with their working lives free from anxiety about their child's welfare.</p>
+<div class="cta"><a class="btn" href="tel:01494474848">Call 01494 474848</a><a class="btn out" href="#rooms">See our rooms</a></div>
+<div class="tiles">
+<div><b>1991</b><span>first opened</span></div>
+<div><b>8am–6pm</b><span>every weekday</span></div>
+<div><b>Good</b><span>in all areas, Ofsted March 2024</span></div>
+<div><b>Funded</b><span>places for 2, 3 &amp; 4 year olds</span></div>
+</div>
+</div>
+</section>
+
+<section id="rooms">
+<div class="wrap">
+<div class="sh"><p class="k">Our rooms</p><h2>The full range of early years care and education</h2><p>Each room has its own daily routine, and activities are planned for the short, medium and long term, following the Early Years Foundation Stage.</p></div>
+<div class="rooms">
+<div class="r"><h3>Baby Rooms</h3><p>Our babies have rooms of their own, with a daily routine our staff follow for each room.</p></div>
+<div class="r b2"><h3>Toddler Rooms</h3><p>Separate toddler rooms, each with its own daily routine. You can meet the staff too when you visit.</p></div>
+<div class="r b3"><h3>Pre-School Room</h3><p>Structured, planned activities following the Early Years Foundation Stage, with support for children with special needs.</p></div>
+<div class="r b4"><h3>Outdoor play</h3><p>Our children love outdoor activities, whatever the weather, with external play areas to explore.</p></div>
+</div>
+<div class="fund">
+<h3>Fees &amp; funding</h3>
+<ul>
+<li>Early Education Funding for two, three and four year olds, according to the government's eligibility criteria.</li>
+<li>Tax-free childcare can significantly reduce costs for those eligible.</li>
+<li>Prices are fully inclusive, with no additional charges.</li>
+<li>Earlier sessions from 7.30am, subject to availability.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="story" id="story">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">Our story</p><h2>A Victorian school, made into a nursery</h2></div>
+<p>The Sandcastle Nursery opened in 1991, to give babies and young children a safe haven while their parents pursued their careers, confident their children were being well looked after.</p>
+<p>We're housed in a completely renovated Victorian school building, which for 98 years was the Sands First School. It sits to the west of High Wycombe at the upper end of Lane End Road, where Mill End Road, Chapel Lane and New Road meet at a mini-roundabout: handy for the town and for Junction 4 of the M40.</p>
+<p>Whether it's snow in winter, Easter, a summer campfire, Halloween or our annual Christmas show, the nursery celebrates with all the children.</p>
+</div>
+<div class="sandy">
+<h3>Meet Flat Sandy</h3>
+<p>Flat Sandy loves to travel. Whenever our children go on an outing, to a special occasion or on holiday with their families, Flat Sandy goes too.</p>
+<p>Then the children can tell us all about their adventures together. There's even Flat Sandy's own Children's Guide to the Nursery, for little ones who still need convincing.</p>
+</div>
+</div>
+</section>
+
+<section id="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why Sandcastle</p><h2>The little things that make a difference</h2><p>Many of our parents say it's the little things we do to help out whenever we can. We'll always try to be flexible and helpful, whatever comes up.</p></div>
+<div class="why">
+<div class="w hl"><b>Good in all areas</b><p>Our latest Ofsted report, from March 2024, rates us Good in all areas. We also hold an award from the Buckinghamshire Quality Scheme.</p></div>
+<div class="w"><b>A key person for every child</b><p>You'll always know the key person looking after your child, and you'll always hear what has happened during the day.</p></div>
+<div class="w"><b>A long-serving team</b><p>Many of our staff have been with us for ten, fifteen, even twenty years, and we encourage further training for everyone.</p></div>
+<div class="w"><b>Checked and trained</b><p>All staff are DBS cleared, and hold paediatric first aid and safeguarding qualifications, renewed every 3 years.</p></div>
+<div class="w"><b>Stay in the loop</b><p>Registered families can log in to our secure Parental Portal to check booked sessions, their account and their child's recent activities.</p></div>
+<div class="w"><b>Book ahead</b><p>A place is guaranteed as soon as the booking fee is received, no matter how far in advance.</p></div>
+</div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sh"><p class="k">Visit us</p><h2>Come and see for yourself</h2><p>We always welcome enquiries for places, and we'll be pleased to talk through what you need and arrange a show-round.</p></div>
+<div class="grid">
+<div class="card call"><h3>Call the nursery</h3><a class="big" href="tel:01494474848">01494 474848</a><p>Ring us to talk about places or to book a show-round.</p></div>
+<div class="card"><h3>Opening times</h3><ul class="hours"><li><span>Monday to Friday</span><span>8am–6pm</span></li><li><span>Earlier sessions</span><span>from 7.30am</span></li></ul><p style="margin-top:10px">Closed on statutory holidays and between Christmas and New Year. Earlier sessions subject to availability.</p></div>
+<div class="card"><h3>Find us</h3><p>The Sandcastle Nursery<br>Sands First School Building<br>Lane End Road<br>High Wycombe, Bucks HP12 4JF</p><p><a class="mail" href="mailto:info@sandcastlenursery.co.uk">info@sandcastlenursery.co.uk</a></p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Sandcastle Nursery</b>Sands First School Building, Lane End Road, High Wycombe HP12 4JF.<br>Concept by Abdul R., web designer. Not the official website of Sandcastle Nursery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>
