@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Netley Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#24372d;--forest-d:#18261f;--moss:#5f7f4c;--hill:#89a36f;--cream:#fbf6ec;--hay:#f2e3c2;--oak:#b86a2c;--oak-d:#8f4f1d;--ink:#221f1a;--mut:#625c51;--line:#e3d8c3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--hay);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--forest);color:var(--cream)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:700 22px/1 "Fraunces",serif}
+.brand small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--hill);margin-top:4px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--hay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;background:var(--oak);color:#fff;border:2px solid var(--oak);border-radius:4px}
+.btn:hover{background:var(--oak-d);border-color:var(--oak-d)}
+.btn.out{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn.out:hover{background:var(--forest);color:var(--cream)}
+.bar .btn{flex:none;padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{padding:44px 0 56px}
+.hero .grid{display:grid;gap:34px;align-items:center}
+.hero .grid>*{min-width:0}
+.kick{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--moss)}
+.hero h1{font-size:clamp(38px,10vw,70px);color:var(--forest);margin:12px 0 16px}
+.hero h1 i{color:var(--oak)}
+.hero p{max-width:560px;font-size:18px;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+/* Shropshire hills and a five-bar gate, drawn in CSS */
+.scene{position:relative;width:100%;max-width:420px;margin:0 auto;aspect-ratio:4/3.2;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#f6d9a0,#fbeed3 60%)}
+.scene .sun{position:absolute;left:62%;top:14%;width:20%;aspect-ratio:1;border-radius:50%;background:#f3b956}
+.scene .h1{position:absolute;left:-30%;right:10%;top:44%;height:90%;border-radius:50%;background:var(--hill)}
+.scene .h2{position:absolute;left:30%;right:-40%;top:52%;height:90%;border-radius:50%;background:var(--moss)}
+.scene .h3{position:absolute;left:-10%;right:-10%;top:74%;height:60%;border-radius:50% 50% 0 0;background:var(--forest)}
+.scene .post{position:absolute;bottom:10%;width:5%;height:36%;background:var(--oak-d);border-radius:2px 2px 0 0}
+.scene .post.l{left:16%}.scene .post.r{right:16%}
+.scene .gate{position:absolute;left:21%;right:21%;bottom:13%;aspect-ratio:2/1;overflow:hidden;background:linear-gradient(90deg,transparent 93%,var(--oak) 93%),repeating-linear-gradient(180deg,var(--oak) 0 10%,transparent 10% 22.5%)}
+.scene .gate::before,.scene .gate::after{content:"";position:absolute;top:0;bottom:0;width:7%;background:var(--oak)}
+.scene .gate::before{left:0}
+.scene .gate::after{right:0;width:111.8%;height:9%;top:auto;bottom:0;left:0;transform-origin:0 100%;transform:rotate(-26.57deg)}
+.grain{height:14px;background:repeating-linear-gradient(90deg,var(--oak) 0 22px,var(--oak-d) 22px 24px,#c97f42 24px 50px,var(--oak-d) 50px 51px)}
+section{padding:64px 0}
+.head{max-width:680px;margin-bottom:30px}
+.head small{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--oak-d);margin-bottom:6px}
+h2{font-size:clamp(32px,8vw,50px);color:var(--forest)}
+.head p{color:var(--mut);margin-top:10px}
+.feature{display:grid;gap:16px}
+.fcard{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.fcard h3{font-size:26px;color:var(--forest);margin-bottom:8px}
+.fcard p{color:var(--mut);font-size:16px}
+.more{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line);list-style:none}
+.more li{min-width:0;padding:14px 0;border-bottom:1px solid var(--line);color:var(--mut);font-size:16px}
+.more b{color:var(--forest);font-weight:700;margin-right:6px}
+.about{background:var(--forest);color:#dfe6dc}
+.about h2{color:var(--cream)}
+.about .head small{color:var(--hay)}
+.about .grid{display:grid;gap:30px}
+.about .grid>*{min-width:0}
+.about p+p{margin-top:12px}
+.facts{display:grid;gap:12px}
+.fact{min-width:0;border:1px solid #3b5446;border-radius:14px;padding:18px}
+.fact b{display:block;font:700 23px/1.1 "Fraunces",serif;color:var(--hay);margin-bottom:4px}
+.fact{font-size:15px;color:#c8d3c4}
+.steps{display:grid;gap:14px;list-style:none;counter-reset:n}
+.steps li{min-width:0;background:var(--hay);border-radius:14px;padding:22px;counter-increment:n}
+.steps li::before{content:counter(n);display:block;font:700 40px/1 "Fraunces",serif;color:var(--oak);margin-bottom:8px}
+.steps h3{font-size:21px;color:var(--forest);margin-bottom:4px}
+.steps p{font-size:15px;color:var(--mut)}
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact .grid{display:grid;gap:14px}
+.box{min-width:0;border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--cream)}
+.box h3{font-size:22px;color:var(--forest);margin-bottom:6px}
+.box a{color:var(--oak-d);font-weight:700}
+footer{background:var(--forest-d);color:#b5c2b0;font-size:14px;padding:24px 0;text-align:center}
+@media (min-width:780px){
+ nav{display:flex}
+ .hero{padding:70px 0 80px}
+ .hero .grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+ .feature{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .more{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+ .about .grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:86px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Netley Joinery, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>Netley Joinery</b><small>Bespoke joinery, Shropshire</small></a>
+ <nav aria-label="Main"><a href="#make">What we make</a><a href="#about">About</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01743718414">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap grid">
+ <div>
+  <span class="kick">Dorrington, near Shrewsbury</span>
+  <h1 id="h1">Bespoke joinery from the <i>Shropshire hills</i></h1>
+  <p>A family joinery business making wooden windows, doors, staircases, driveway gates, kitchens and much more. Residential and commercial, interior and exterior, for Shropshire, the Midlands and North Wales.</p>
+  <div class="row">
+   <a class="btn" href="tel:01743718414">Call for a free quotation</a>
+   <a class="btn out" href="mailto:info@netleyjoinery.co.uk">Email us</a>
+  </div>
+ </div>
+ <div class="scene" aria-hidden="true"><i class="sun"></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="post l"></i><i class="post r"></i><i class="gate"></i></div>
+</div></section>
+<div class="grain" aria-hidden="true"></div>
+
+<section id="make" aria-labelledby="make-h"><div class="wrap">
+ <div class="head"><small>What we make</small><h2 id="make-h">Every commission as individual as the client</h2>
+ <p>New or replacement custom timber products, made by skilled craftsmen using only the finest materials.</p></div>
+ <div class="feature">
+  <div class="fcard"><h3>Wooden windows</h3><p>Fixed, casement, bay and sash windows in softwoods and hardwoods, made to your specification for modern or historic properties, with installation if needed. We're often asked to make and fit Georgian windows for historic houses.</p></div>
+  <div class="fcard"><h3>Doors</h3><p>From a flush door in a modern style to a solid oak door in the Georgian style, plus French doors, shop doors, fire doors and barn conversion doors. Frames supplied too.</p></div>
+  <div class="fcard"><h3>Driveway gates</h3><p>Made to measure using only traditional methods of construction, for gardens, driveways, country estates, farms and commercial properties. Gates can be automated with full remote control.</p></div>
+ </div>
+ <ul class="more">
+  <li><b>Staircases.</b> Bespoke contemporary and classic designs.</li>
+  <li><b>Bespoke kitchens.</b> Stylish, functional and hand painted.</li>
+  <li><b>Furniture.</b> Dining tables, cupboards, radiator covers and more.</li>
+  <li><b>Log cabins.</b> From a woodland shelter to a log home.</li>
+  <li><b>Exteriors.</b> Garden furniture and children's play equipment.</li>
+  <li><b>Conservation joinery.</b> Restoring period and heritage properties.</li>
+  <li><b>Bespoke bars.</b> Commercial or residential, conception to completion.</li>
+  <li><b>Shop fronts &amp; interiors.</b> For well-known high street retailers.</li>
+  <li><b>Woodcutting service.</b> Timber cut to your exact length, width and thickness.</li>
+ </ul>
+</div></section>
+
+<section class="about" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:16px"><small>About us</small><h2 id="about-h">A family business at Netley Old Hall Farm</h2></div>
+  <p>Netley Joinery is a family business nestled within the Shropshire hills near Dorrington, well placed to serve Shropshire, the Midlands and North Wales. We pride ourselves on meticulous attention to detail and on being flexible to meet what our clients expect.</p>
+  <p>Many of our expert craftsmen have been with us for some years, and all have been trained to very high standards. Our project team works closely with you, so the design we create together is exclusive to you.</p>
+ </div>
+ <div class="facts">
+  <div class="fact"><b>Some 50 years</b>of experience in bespoke joinery and carpentry</div>
+  <div class="fact"><b>Commercial joinery</b>for construction companies and educational institutions</div>
+  <div class="fact"><b>High street shops</b>renovations for brands including Fat Face and Pets at Home</div>
+ </div>
+</div></section>
+
+<section id="how" aria-labelledby="how-h"><div class="wrap">
+ <div class="head"><small>How it works</small><h2 id="how-h">From a phone call to the finished piece</h2></div>
+ <ol class="steps">
+  <li><h3>Call us</h3><p>Talk to us about your project. We'll discuss the details and ask for some rough measurements.</p></li>
+  <li><h3>Receive your quote</h3><p>Once everything is priced up, we email you a quote at a reasonable and fair price.</p></li>
+  <li><h3>Final measurements</h3><p>A member of our team visits to take final measurements before production begins.</p></li>
+  <li><h3>Love your new piece</h3><p>Enjoy your bespoke joinery from Netley Joinery, and tell your friends.</p></li>
+ </ol>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact us</small><h2 id="contact-h">Ask for a free quotation</h2></div>
+ <div class="grid">
+  <div class="box"><h3>Telephone</h3><p><a href="tel:01743718414">01743 718414</a><br><a href="tel:01743718832">01743 718832</a></p></div>
+  <div class="box"><h3>Email</h3><p><a href="mailto:info@netleyjoinery.co.uk">info@netleyjoinery.co.uk</a></p></div>
+  <div class="box"><h3>Workshop</h3><p>Netley Joinery (Shrewsbury) Ltd<br>Netley Old Hall Farm<br>Dorrington, Shrewsbury<br>Shropshire SY5 7JY</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Netley Joinery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

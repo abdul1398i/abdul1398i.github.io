@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>RG Windows – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--hague:#1f3345;--hague-d:#14222f;--cream:#f8f5ee;--stone:#ebe5d8;--brass:#b5893f;--brass-l:#dcc08c;--ink:#1c2329;--mut:#5b646d;--glass:#8fa9ba}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.7 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:"Libre Caslon Display","Times New Roman",serif;font-weight:400;line-height:1.08}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--stone);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream);border-bottom:3px double var(--brass-l)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;min-width:0}
+.brand b{display:block;font:400 27px/1 "Libre Caslon Display",serif;color:var(--hague)}
+.brand small{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-top:5px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--hague)}
+nav a:hover{color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.02em;padding:13px 24px;background:var(--brass);color:#fff;border:2px solid var(--brass)}
+.btn:hover{background:var(--hague-d);border-color:var(--hague-d)}
+.btn.line{background:transparent;color:var(--cream);border-color:var(--brass-l)}
+.btn.line:hover{background:var(--cream);color:var(--hague)}
+.bar .btn{flex:none;padding:8px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--hague);color:var(--cream);padding:46px 0 60px;text-align:center}
+/* Georgian fanlight drawn in CSS */
+.fan{width:100%;max-width:300px;aspect-ratio:2/1;margin:0 auto 30px;border:10px solid var(--cream);border-bottom-width:12px;border-radius:300px 300px 0 0;background:repeating-conic-gradient(from 270deg at 50% 100%,var(--glass) 0deg 15deg,var(--cream) 15deg 18deg);position:relative;overflow:hidden}
+.fan::after{content:"";position:absolute;left:50%;bottom:0;width:30%;aspect-ratio:2/1;transform:translateX(-50%);border-radius:100px 100px 0 0;background:var(--cream)}
+.hero .kick{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-l)}
+.hero h1{font-size:clamp(40px,10.5vw,78px);margin:12px auto 18px;max-width:900px}
+.hero h1 i{color:var(--brass-l)}
+.hero p{max-width:640px;margin:0 auto;font-size:18px;color:#d6dde3}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.hero .small{margin-top:18px;font-size:14px;color:var(--brass-l)}
+section{padding:64px 0}
+.head{max-width:680px;margin-bottom:30px}
+.head small{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:8px}
+h2{font-size:clamp(32px,8vw,52px);color:var(--hague)}
+.head p{color:var(--mut);margin-top:10px}
+.tiers{display:grid;gap:18px}
+.tier{min-width:0;background:#fff;border:1px solid var(--stone);padding:28px 24px;position:relative}
+.tier .n{font:400 46px/1 "Libre Caslon Display",serif;color:var(--brass)}
+.tier h3{font-size:28px;color:var(--hague);margin:10px 0 10px}
+.tier p{color:var(--mut);font-size:16px}
+.tier.main{background:var(--hague);border-color:var(--hague);color:#d6dde3}
+.tier.main h3{color:#fff}
+.tier.main p{color:#cdd6de}
+.feats{display:grid;gap:0;margin-top:36px;border-top:1px solid var(--brass-l)}
+.feat{min-width:0;display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--brass-l)}
+.feat b{font:400 22px/1.2 "Libre Caslon Display",serif;color:var(--hague)}
+.feat span{color:var(--mut);font-size:16px}
+.about{background:var(--stone)}
+.about .grid{display:grid;gap:30px}
+.about .grid>*{min-width:0}
+.about p{color:var(--mut)}
+.about p+p{margin-top:12px}
+.quote{border-left:4px solid var(--brass);padding:8px 0 8px 20px;font:400 clamp(26px,6.5vw,36px)/1.2 "Libre Caslon Display",serif;color:var(--hague)}
+.areas .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{min-width:0;background:#fff;border:1px solid var(--stone);padding:4px 12px;font-size:14px;color:var(--hague)}
+.chips li.key{background:var(--hague);border-color:var(--hague);color:#fff}
+.contact{background:var(--hague-d);color:#d6dde3}
+.contact h2{color:#fff}
+.contact .head small{color:var(--brass-l)}
+.contact .grid{display:grid;gap:14px}
+.box{min-width:0;border:1px solid #33495d;padding:22px}
+.box h3{font-size:24px;color:#fff;margin-bottom:6px}
+.box a{color:var(--brass-l);font-weight:600}
+footer{background:var(--hague-d);border-top:1px solid #33495d;color:#a9b6c1;font-size:14px;padding:24px 0;text-align:center}
+@media (min-width:780px){
+ nav{display:flex}
+ .hero{padding:60px 0 80px}
+ .tiers{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .feat{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:baseline;gap:24px}
+ .about .grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
+ .contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:88px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for RG Windows, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><b>RG Windows</b><small>Timber sash window specialists</small></a>
+ <nav aria-label="Main"><a href="#services">Our service</a><a href="#about">About us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01784465459">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1"><div class="wrap">
+ <div class="fan" aria-hidden="true"></div>
+ <span class="kick">West &amp; South West London</span>
+ <h1 id="h1">Traditional timber sash windows, <i>repaired, refurbished or made new</i></h1>
+ <p>Box-sash and casement windows from Richmond, Twickenham, Kew and Barnes to Wimbledon, Kingston and Putney. We preserve the character of your home by replicating all the original features.</p>
+ <div class="row">
+  <a class="btn" href="tel:01784465459">Book a free visit</a>
+  <a class="btn line" href="mailto:info@rgwindows.co.uk">Email us</a>
+ </div>
+ <p class="small">Free, no-obligation visit from one of our experts, without the high-power sales pitch.</p>
+</div></section>
+
+<section id="services" aria-labelledby="svc-h"><div class="wrap">
+ <div class="head"><small>Our service</small><h2 id="svc-h">Three ways we look after your windows</h2>
+ <p>Whether your windows need an overhaul or a full replacement, every job gets new draught-excluding beads, unbreakable polyester sash cords and solid brass or chrome fittings with two dual-position key-operated locks.</p></div>
+ <div class="tiers">
+  <div class="tier"><span class="n">I</span><h3>Overhauls &amp; draught proofing</h3><p>We overhaul your existing sashes and box frames: new beads with integral draught excluders, re-cording, rebalancing and new fittings. No more rattling or draughts, and better insulation.</p></div>
+  <div class="tier"><span class="n">II</span><h3>Reinstatement &amp; part replacement</h3><p>For a sound original box frame with tired sashes. We repair and repaint the frame, replace the lower sill in hardwood if needed, and replace one or both sashes, single or double glazed.</p></div>
+  <div class="tier main"><span class="n">III</span><h3>Full replacement</h3><p>New windows and box frame, spray painted and glazed with Low E, argon-filled double glazed units. Original glazing bars and sash horns are copied, then fitted by an experienced specialist.</p></div>
+ </div>
+ <div class="feats">
+  <div class="feat"><b>No minimum charge</b><span>There's no minimum charge for our sash windows, and no job is too small.</span></div>
+  <div class="feat"><b>A finish that breathes</b><span>Replacement windows are spray finished in micro-porous water-based paint, so the timber can breathe and is more weather resistant and easy to maintain.</span></div>
+  <div class="feat"><b>Building Regulations</b><span>Full replacements comply with Part L. Installations are registered with the Local Planning Authority, inspected by Building Control and certified with your Local Authority.</span></div>
+ </div>
+</div></section>
+
+<section class="about" id="about" aria-labelledby="about-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:16px"><small>About us</small><h2 id="about-h">Quality craftsmanship, traditional joinery</h2></div>
+  <p>Changing your windows influences the look of your home and can help reduce heating bills too, so it's important to get it right. Some firms offer high-quality sash windows at a high price; others offer low quality at a lower one. That's where we come in.</p>
+  <p>We're proud that most of our work comes through recommendation and returning customers. So shop around, get other quotes, then phone us for a free visit. You'll be in for a pleasant surprise.</p>
+ </div>
+ <p class="quote">Excellent craftsmanship at a competitive price.</p>
+</div></section>
+
+<section class="areas" id="areas" aria-labelledby="areas-h"><div class="wrap">
+ <div class="head"><small>Where we work</small><h2 id="areas-h">London areas we cover</h2></div>
+ <ul class="chips">
+  <li class="key">Richmond</li><li class="key">Twickenham</li><li class="key">Kew</li><li class="key">Barnes</li><li class="key">Wimbledon</li><li class="key">Kingston</li><li class="key">Putney</li>
+  <li>Acton</li><li>Battersea</li><li>Balham</li><li>Barnet</li><li>Bayswater</li><li>Belgravia</li><li>Chelsea</li><li>Chiswick</li><li>Clapham</li><li>Ealing</li><li>Earlsfield</li><li>Fulham</li><li>Hammersmith</li><li>Ham</li><li>Hampton</li><li>Harrow</li><li>Heathrow</li><li>Islington</li><li>Kensington</li><li>Knightsbridge</li><li>London Bridge</li><li>Maida Vale</li><li>Marylebone</li><li>Mayfair</li><li>Morden</li><li>Notting Hill</li><li>Pimlico</li><li>Shepherds Bush</li><li>St Johns Wood</li><li>Southfields</li><li>South Kensington</li><li>Surbiton</li><li>Tooting</li><li>Victoria</li><li>Wandsworth</li><li>Westminster</li>
+ </ul>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact us</small><h2 id="contact-h">Arrange your free visit</h2></div>
+ <div class="grid">
+  <div class="box"><h3>Telephone</h3><p>Office <a href="tel:01784465459">01784 465459</a><br>Mobile <a href="tel:07811130406">07811 130406</a></p></div>
+  <div class="box"><h3>Email</h3><p><a href="mailto:info@rgwindows.co.uk">info@rgwindows.co.uk</a></p></div>
+  <div class="box"><h3>Address</h3><p>RG Windows Ltd<br>Norfolk House<br>Staines, Middlesex<br>TW18 2AW</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of RG Windows. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

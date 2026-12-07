@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Films in Bloom – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#19171c;--night2:#26222a;--petal:#f4e6e2;--blush:#e9cfc9;--rose:#b86e72;--rose-d:#94525a;--cream:#fcf8f5;--sage:#a9b59c;--txt:#231f24;--mut:#6a5f63;--line:#ead9d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--txt);font:400 17px/1.7 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04}
+h1 em,h2 em{color:var(--rose)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.note{background:var(--petal);color:var(--txt);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.brand>span{min-width:0}
+.bloom{flex:none;width:34px;height:34px;position:relative}
+.bloom::before,.bloom::after{content:"";position:absolute;inset:0;border-radius:50% 0;background:var(--rose);opacity:.85}
+.bloom::after{transform:rotate(90deg);background:var(--blush);opacity:.9;mix-blend-mode:multiply}
+.brand b{display:block;font:400 26px/1 "Instrument Serif",Georgia,serif}
+.brand small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-top:4px}
+nav{display:none;gap:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--rose-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:500;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:14px 24px;background:var(--rose);color:#fff;border:1px solid var(--rose)}
+.btn:hover{background:var(--rose-d);border-color:var(--rose-d)}
+.btn.thin{background:transparent;color:var(--petal);border-color:rgba(244,230,226,.5)}
+.btn.thin:hover{border-color:var(--petal)}
+.bar .btn{padding:9px 14px;font-size:12px;white-space:nowrap}
+.hero{background:var(--night);color:var(--petal);position:relative}
+.hero::before,.hero::after{content:"";display:block;height:22px;background:repeating-linear-gradient(90deg,transparent 0 10px,rgba(244,230,226,.22) 10px 22px,transparent 22px 32px) center/auto 10px no-repeat,var(--night2)}
+.screen{padding:56px 0 64px;background:radial-gradient(ellipse at 80% 20%,rgba(184,110,114,.32),transparent 55%),radial-gradient(ellipse at 10% 90%,rgba(169,181,156,.18),transparent 50%)}
+.kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--blush)}
+.hero h1{font-size:clamp(44px,12vw,92px);margin:16px 0 20px;max-width:820px}
+.hero h1 em{color:#e7a9ac}
+.hero p{max-width:560px;font-size:18px;color:#d9cbcc}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.rec{background:var(--petal);padding:22px 0}
+.rec ul{list-style:none;display:grid;gap:12px;text-align:center}
+.rec li{min-width:0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--rose-d)}
+section{padding:68px 0}
+.head{max-width:640px;margin-bottom:30px}
+.head h2{font-size:clamp(38px,9vw,60px)}
+.head p{color:var(--mut);margin-top:10px}
+.grid{display:grid;gap:20px}
+.grid>*{min-width:0}
+.frame{border-top:1px solid var(--txt);padding-top:18px}
+.frame span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+.frame h3{font-size:30px;margin:8px 0 8px}
+.frame p{color:var(--mut);font-size:16px}
+.story{background:var(--petal)}
+.story .cols{display:grid;gap:30px}
+.story .cols>*{min-width:0}
+.story p{color:var(--mut);margin-bottom:14px}
+.quote{background:var(--night);color:var(--petal);padding:30px 26px;position:relative}
+.quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:repeating-linear-gradient(180deg,var(--rose) 0 10px,transparent 10px 18px)}
+.quote p{font:italic 400 clamp(26px,6.5vw,34px)/1.2 "Instrument Serif",Georgia,serif;color:var(--petal);margin:0}
+.quote small{display:block;margin-top:14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blush)}
+.tv{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tv li{border:1px solid var(--rose);color:var(--rose-d);font-size:14px;padding:5px 12px;min-width:0}
+.price{display:grid;gap:22px}
+.price>*{min-width:0}
+.from{background:var(--night);color:var(--petal);padding:30px 26px;text-align:center}
+.from small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blush)}
+.from b{display:block;font:400 clamp(60px,16vw,96px)/1 "Instrument Serif",Georgia,serif;margin:6px 0}
+.from span{color:#d9cbcc;font-size:15px}
+.extras{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+.extras span{background:#fff;border:1px solid var(--line);font-size:15px;padding:6px 12px;min-width:0}
+.price p{color:var(--mut)}
+.contact{background:var(--night);color:var(--petal)}
+.contact h2{color:var(--petal)}
+.contact .head p{color:#d9cbcc}
+.card{border:1px solid rgba(244,230,226,.22);padding:24px 22px}
+.card h3{font-size:26px;margin-bottom:6px}
+.card p{color:#d9cbcc;font-size:16px}
+.card a{color:#e7a9ac;font-weight:500}
+footer{background:var(--night2);color:#b7a9ab;font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .rec ul{grid-template-columns:repeat(3,1fr)}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .story .cols{grid-template-columns:1.15fr .85fr;align-items:start}
+ .price{grid-template-columns:.8fr 1.2fr;align-items:center}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:92px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Films in Bloom, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="bloom" aria-hidden="true"></span><span><b>Films in Bloom</b><small>Wedding films · UK &amp; worldwide</small></span></a>
+  <nav aria-label="Main"><a href="#approach">Approach</a><a href="#story">Our story</a><a href="#collections">Collections</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="mailto:elissa@filmsinbloom.co.uk">Enquire</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="screen">
+  <div class="wrap">
+   <span class="kick">New Alresford, Hampshire · Filming across the UK &amp; worldwide</span>
+   <h1>A wedding film that is <em>uniquely yours</em></h1>
+   <p>Every couple and their story is unique, so we won't mould your story to fit our style. Discreet, unobtrusive filming that captures the beautifully natural moments of your day.</p>
+   <div class="row"><a class="btn" href="mailto:elissa@filmsinbloom.co.uk">Check your date</a><a class="btn thin" href="#collections">Collections</a></div>
+  </div>
+ </div>
+</section>
+<div class="rec"><div class="wrap"><ul><li>Featured in the top 2 UK wedding filmmakers in Country Life magazine</li><li>Recommended wedding filmmaker for Blenheim Palace</li><li>The Wedding Industry Awards 2018, regional winner</li></ul></div></div>
+
+<section id="approach">
+ <div class="wrap">
+  <div class="head"><h2>How we <em>film</em></h2><p>Storytelling for the beautiful, raw and profoundly important moments in your life.</p></div>
+  <div class="grid three">
+   <article class="frame"><span>Scene one</span><h3>Discreet &amp; unobtrusive</h3><p>Our style is quiet and natural. When couples thank us because they barely noticed we were there, we know we've done our job well.</p></article>
+   <article class="frame"><span>Scene two</span><h3>Beginning to end</h3><p>We're part of the process from the very start, working with you to shape a film around your story, not ours.</p></article>
+   <article class="frame"><span>Scene three</span><h3>Anywhere you marry</h3><p>We're happy to travel, and have filmed every type of wedding throughout the UK and around the world.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>Hi, I'm <em>Elissa</em></h2></div>
+   <p>I set up my passion project, Films in Bloom, in 2010. I've been obsessed with filmmaking since I was little, and turned it into a career as an Associate Producer on television, which I did for many years.</p>
+   <p>While working on Saturday Kitchen I married Rob. We hired a photographer and popped up a camera for guest messages, but didn't think we could stretch the budget to a videographer. It's the only regret we have, and from that, the idea for Films in Bloom was born.</p>
+   <p>I wanted to tell the stories of real people in a more hands-on, creative way. My team and I would love to help make the perfect film for you.</p>
+   <ul class="tv" aria-label="Television work"><li>Richard &amp; Judy</li><li>Saturday Kitchen</li></ul>
+  </div>
+  <div class="quote"><p>"Every couple and their story is unique, therefore we will work with you to create a wedding film that is uniquely yours."</p><small>Films in Bloom</small></div>
+ </div>
+</section>
+
+<section id="collections">
+ <div class="wrap price">
+  <div class="from"><small>Collections from</small><b>£1,900</b><span>with bespoke packages to suit each couple</span></div>
+  <div>
+   <div class="head" style="margin-bottom:0"><h2>Collections</h2></div>
+   <p style="margin-top:12px">We'll work with you to explore the options that best suit your needs and budget. Enhancements are available on request:</p>
+   <div class="extras"><span>Aerial footage</span><span>Cranes</span><span>Dedicated Steadicam operators</span><span>Expanded film crews</span></div>
+   <p>To keep the quality of our work as high as possible, we take on a limited number of commissions each year, so it's worth getting in touch early to secure your date.</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Let us tell <em>your story</em></h2><p>Get in touch to talk about your wedding, wherever it is.</p></div>
+  <div class="grid">
+   <div class="card"><h3>Email</h3><p><a href="mailto:elissa@filmsinbloom.co.uk">elissa@filmsinbloom.co.uk</a></p></div>
+   <div class="card"><h3>Phone</h3><p><a href="tel:+447800849417">07800 849417</a></p></div>
+   <div class="card"><h3>Based in</h3><p>New Alresford, Hampshire<br>Filming throughout the UK and worldwide</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Films in Bloom. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

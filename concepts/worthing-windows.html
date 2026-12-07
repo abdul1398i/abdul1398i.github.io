@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Worthing Windows – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0f5f7a;--sea-d:#0a3d50;--sky:#e4f2f7;--sand:#f6efe2;--coral:#e4694a;--coral-d:#c4502f;--sun:#f6c453;--ink:#13232b;--mut:#536670;--line:#d4e3e9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font:400 17px/1.65 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2,h3{font-family:"Lexend",system-ui,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--sand);color:var(--ink);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:#fff;box-shadow:0 1px 0 var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{text-decoration:none;min-width:0;display:flex;align-items:center;gap:10px}
+.mark{flex:none;width:32px;height:32px;border-radius:8px;background:linear-gradient(90deg,transparent 46%,#fff 46% 54%,transparent 54%),linear-gradient(0deg,transparent 46%,#fff 46% 54%,transparent 54%),var(--sea)}
+.brand span{min-width:0}
+.brand b{display:block;font:700 19px/1.05 "Lexend",sans-serif;color:var(--sea-d)}
+.brand small{display:block;font-size:12px;color:var(--mut)}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--sea-d)}
+nav a:hover{color:var(--coral-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:13px 22px;background:var(--coral);color:#fff;border:2px solid var(--coral);border-radius:999px}
+.btn:hover{background:var(--coral-d);border-color:var(--coral-d)}
+.btn.alt{background:#fff;color:var(--sea-d);border-color:var(--sea)}
+.btn.alt:hover{background:var(--sea);color:#fff}
+.bar .btn{flex:none;padding:8px 16px;font-size:14px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--sky),#fff);padding:46px 0 0;overflow:hidden}
+.hero .grid{display:grid;gap:34px;align-items:end}
+.hero .grid>*{min-width:0}
+.kick{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:500;color:var(--sea)}
+.hero h1{font-size:clamp(38px,10vw,72px);color:var(--sea-d);margin:16px 0}
+.hero h1 span{color:var(--coral)}
+.hero p{max-width:570px;font-size:18px;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;list-style:none}
+.pills li{min-width:0;font-size:14px;font-weight:500;color:var(--sea-d);background:#fff;border-radius:8px;padding:6px 12px;box-shadow:0 1px 0 var(--line)}
+/* conservatory drawn in CSS */
+.cons{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1/0.82}
+.cons .sun{position:absolute;right:6%;top:0;width:28%;aspect-ratio:1;border-radius:50%;background:var(--sun);opacity:.9}
+.cons .roof{position:absolute;left:4%;right:4%;top:18%;height:28%;background:repeating-linear-gradient(90deg,#bfe0ec 0 17%,#fff 17% 19%);clip-path:polygon(50% 0,100% 100%,0 100%);border-bottom:0}
+.cons .glass{position:absolute;left:8%;right:8%;top:46%;height:34%;border:5px solid #fff;background:repeating-linear-gradient(90deg,#a9d5e5 0 22%,#fff 22% 25%);box-shadow:0 0 0 1px var(--line)}
+.cons .wall{position:absolute;left:6%;right:6%;top:80%;height:12%;background:var(--coral-d);background-image:repeating-linear-gradient(0deg,transparent 0 8px,rgba(255,255,255,.35) 8px 9px)}
+.waves{height:34px;margin-top:-6px;background:radial-gradient(circle at 20px -6px,transparent 22px,var(--sea) 23px) 0 0/40px 34px repeat-x}
+section{padding:64px 0}
+.head{max-width:680px;margin-bottom:30px}
+.head small{display:block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-d);margin-bottom:6px}
+h2{font-size:clamp(30px,7.5vw,48px);color:var(--sea-d)}
+.head p{color:var(--mut);margin-top:10px}
+.prod{display:grid;gap:16px}
+.tile{min-width:0;background:var(--sky);border-radius:18px;padding:24px}
+.tile h3{font-size:23px;color:var(--sea-d);margin-bottom:8px}
+.tile p{color:var(--mut);font-size:16px}
+.tile.dark{background:var(--sea);color:#e0eef3}
+.tile.dark h3{color:#fff}
+.tile.dark p{color:#d3e6ee}
+.story{background:var(--sand)}
+.story .grid{display:grid;gap:34px}
+.story .grid>*{min-width:0}
+.story p{color:var(--mut)}
+.story p+p{margin-top:12px}
+.line{list-style:none;position:relative;padding-left:26px}
+.line::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--coral)}
+.line li{position:relative;padding-bottom:22px}
+.line li::before{content:"";position:absolute;left:-26px;top:5px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--coral)}
+.line b{display:block;font:700 22px/1.1 "Lexend",sans-serif;color:var(--sea-d)}
+.line span{display:block;color:var(--mut);font-size:16px}
+.pledge{margin-top:22px;background:#fff;border-radius:18px;padding:22px}
+.pledge h3{font-size:20px;color:var(--sea-d);margin-bottom:8px}
+.pledge ul{padding-left:20px;color:var(--mut)}
+.motto{margin-top:18px;font:600 22px/1.3 "Lexend",sans-serif;color:var(--coral-d)}
+.areas .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.chips li{min-width:0;border:2px solid var(--sea);color:var(--sea-d);border-radius:999px;padding:6px 18px;font-weight:700}
+.areas p{color:var(--mut);margin-top:16px}
+.contact{background:var(--sea-d);color:#d3e6ee}
+.contact h2{color:#fff}
+.contact .head small{color:var(--sun)}
+.contact .grid{display:grid;gap:14px}
+.box{min-width:0;background:rgba(255,255,255,.06);border-radius:18px;padding:22px}
+.box h3{font-size:20px;color:#fff;margin-bottom:6px}
+.box a{color:var(--sun);font-weight:700}
+footer{background:var(--sea-d);border-top:1px solid rgba(255,255,255,.12);color:#a9c5d1;font-size:14px;padding:24px 0;text-align:center}
+@media (min-width:780px){
+ nav{display:flex}
+ .hero{padding-top:70px}
+ .hero .grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+ .hero .grid>div:first-child{padding-bottom:56px}
+ .prod{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .story .grid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+ .contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ section{padding:86px 0}
+}
+@media (min-width:1000px){.prod{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Worthing Windows, made by Abdul R. This isn't your live website.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top"><i class="mark" aria-hidden="true"></i><span><b>Worthing Windows</b><small>Windows, doors &amp; conservatories</small></span></a>
+ <nav aria-label="Main"><a href="#products">Products</a><a href="#story">Our story</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+ <a class="btn" href="tel:01903215115">Call us</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1" style="padding-bottom:0"><div class="wrap grid">
+ <div>
+  <span class="kick">Worthing &amp; West Sussex</span>
+  <h1 id="h1">Made to measure, <span>not made to fit</span></h1>
+  <p>Windows, doors, conservatories and orangeries for homes across Worthing and West Sussex, with a total design, planning and installation service and no pushy sales.</p>
+  <div class="row">
+   <a class="btn" href="tel:01903215115">Call 01903 215115</a>
+   <a class="btn alt" href="mailto:sales@worthingwindows.co.uk">Email an enquiry</a>
+  </div>
+  <ul class="pills"><li>Trading since 1991</li><li>A-rating as standard</li><li>Help with planning</li></ul>
+ </div>
+ <div class="cons" aria-hidden="true"><i class="sun"></i><i class="roof"></i><i class="glass"></i><i class="wall"></i></div>
+</div>
+<div class="waves" aria-hidden="true"></div>
+</section>
+
+<section id="products" aria-labelledby="prod-h"><div class="wrap">
+ <div class="head"><small>What we fit</small><h2 id="prod-h">Clear pricing. Clear quality.</h2>
+ <p>We give our best price from the start, with no compromise on quality, in uPVC, aluminium and timber to suit your home and budget.</p></div>
+ <div class="prod">
+  <div class="tile dark"><h3>Conservatories</h3><p>From a low-cost lean-to to a P-shape, plus Victorian, Georgian, gable, lantern and T-shape styles. Roofs in polycarbonate or glass, or the LivinROOF and SolidROOF systems.</p></div>
+  <div class="tile"><h3>Orangeries</h3><p>An extra room more than a conservatory: brick and glass with a tall roof that helps keep the temperature consistent all year. LivinRoom, uPVC, aluminium and timber.</p></div>
+  <div class="tile"><h3>Windows</h3><p>Casement, French, tilt and turn, and vertical slider windows in uPVC, aluminium, timber or timber-style uPVC. We can match your existing Georgian windows too.</p></div>
+  <div class="tile"><h3>Doors</h3><p>Composite, uPVC, timber and timber-alternative doors, plus bifold doors in any colour you choose, in widths of up to 15 metres.</p></div>
+  <div class="tile"><h3>Pergolas &amp; verandas</h3><p>Pergolas to cover a patio or work as a car port, and verandas that carry your conservatory glazing out into the garden for a sheltered spot outdoors.</p></div>
+  <div class="tile"><h3>Roofline</h3><p>New soffits, fascias and matching cladding in a huge range of styles and colours, to complete the fresh look of new windows and doors.</p></div>
+ </div>
+</div></section>
+
+<section class="story" id="story" aria-labelledby="story-h"><div class="wrap grid">
+ <div>
+  <div class="head" style="margin-bottom:16px"><small>Our story</small><h2 id="story-h">A keeper, not a get-rich-quick outfit</h2></div>
+  <p>Worthing Windows was founded by a former regional director of a big national firm and a trained joiner, window fitter and manufacturer. Both had a strong commitment to, and knowledge of, the local area.</p>
+  <p>Our fitters are all local too. They're polite, hardworking in all weathers, show up on time and clear up afterwards, so you won't know they've been. All they ask is a nice brew.</p>
+  <p class="motto">Local company, local people, local service.</p>
+ </div>
+ <div>
+  <ol class="line">
+   <li><b>1991</b><span>We began trading as a small company, from a small shop in Worthing's North Street.</span></li>
+   <li><b>1995</b><span>We became Worthing Windows, with a fully managed team and a separate department for each part of every project.</span></li>
+  </ol>
+  <div class="pledge"><h3>Our founding pledges</h3><ul><li>No heavy sales pressure on any customer</li><li>All work covered by a 10-year guarantee</li><li>A personal touch</li></ul></div>
+ </div>
+</div></section>
+
+<section class="areas" id="areas" aria-labelledby="areas-h"><div class="wrap">
+ <div class="head"><small>Areas we cover</small><h2 id="areas-h">Right up your street</h2></div>
+ <ul class="chips"><li>Worthing</li><li>Ferring</li><li>Goring</li><li>Lancing</li><li>Sompting</li><li>Shoreham</li></ul>
+ <p>Based in Worthing on the West Sussex coast, we serve a large section of the south coast. Outside these areas? Get in touch: if we can help, we will.</p>
+</div></section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h"><div class="wrap">
+ <div class="head"><small>Contact us</small><h2 id="contact-h">Talk to us about your home</h2></div>
+ <div class="grid">
+  <div class="box"><h3>Phone &amp; email</h3><p><a href="tel:01903215115">01903 215115</a><br><a href="mailto:sales@worthingwindows.co.uk">sales@worthingwindows.co.uk</a></p></div>
+  <div class="box"><h3>Opening hours</h3><p>Monday to Friday<br>9am to 5pm</p></div>
+  <div class="box"><h3>Address</h3><p>73 Salvington Road<br>Worthing, West Sussex<br>BN13 2JD</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of Worthing Windows. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

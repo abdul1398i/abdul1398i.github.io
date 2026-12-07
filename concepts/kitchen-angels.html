@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kitchen Angels – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--berry:#6b1d3f;--berry-d:#4a1029;--rose:#c9577a;--blush:#fbece6;--blush2:#f6dcd2;--gold:#e0a63c;--cream:#fffaf5;--ink:#2b1620;--mut:#6d5560;--line:#efd3c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.note{background:var(--berry-d);color:#f7dbe4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--cream);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.bar>*{min-width:0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand>*{min-width:0}
+.halo{flex:none;width:34px;height:38px;position:relative}
+.halo::before{content:"";position:absolute;left:3px;top:0;width:28px;height:10px;border:3px solid var(--gold);border-radius:50%}
+.halo::after{content:"";position:absolute;left:5px;top:15px;width:24px;height:23px;background:var(--berry);border-radius:12px 12px 4px 4px}
+.brand b{display:block;font:700 22px/1 "Fraunces",Georgia,serif;color:var(--berry)}
+.brand small{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+nav{display:none;gap:24px;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--berry)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:16px;padding:14px 24px;border-radius:999px;background:var(--berry);color:#fff;border:2px solid var(--berry)}
+.btn:hover{background:var(--berry-d);border-color:var(--berry-d)}
+.btn.out{background:transparent;color:var(--berry)}
+.btn.out:hover{background:var(--blush)}
+.bar .btn{padding:9px 16px;font-size:14px;white-space:nowrap}
+.hero{background:var(--blush);position:relative;overflow:hidden;padding:52px 0 64px}
+.hero::before{content:"";position:absolute;width:300px;height:110px;border:14px solid rgba(224,166,60,.35);border-radius:50%;right:-80px;top:24px;transform:rotate(-12deg)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:34px}
+.hero .wrap>*{min-width:0}
+.tag{display:inline-block;background:#fff;color:var(--berry);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid var(--line)}
+.hero h1{font-size:clamp(38px,9.5vw,72px);color:var(--berry-d);margin:18px 0 16px}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero p{color:var(--mut);font-size:18px;max-width:560px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.menu{background:#fff;border-radius:22px;padding:26px 22px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(74,16,41,.35);max-width:440px}
+.menu h2{font-size:24px;color:var(--berry);text-align:center}
+.menu .sub{text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:4px 0 16px}
+.menu ul{list-style:none}
+.menu li{padding:10px 0;border-top:1px dashed var(--line);font-size:16px}
+.menu li b{display:block;font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:18px}
+.menu li span{color:var(--mut);font-size:14px}
+.menu .ft{font-size:14px;color:var(--mut);text-align:center;margin-top:12px}
+section{padding:68px 0}
+.sh{max-width:660px;margin-bottom:32px}
+.sh .k{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.sh h2{font-size:clamp(32px,7vw,50px);color:var(--berry-d);margin:8px 0 12px}
+.sh p{color:var(--mut)}
+.occ{display:grid;gap:14px}
+.occ>*{min-width:0}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px}
+.card h3{font-size:23px;color:var(--berry);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px}
+.card.hl{background:var(--berry);border-color:var(--berry);color:#fff}
+.card.hl h3{color:var(--gold)}
+.card.hl p{color:#f2d7e1}
+.story{background:var(--berry-d);color:#f6e3ea}
+.story .grid{display:grid;gap:30px}
+.story .grid>*{min-width:0}
+.story .sh .k{color:var(--gold)}
+.story .sh h2{color:#fff}
+.story p{color:#e7c9d4;margin-bottom:14px}
+.people{list-style:none;display:grid;gap:12px}
+.people li{background:rgba(255,255,255,.07);border-radius:16px;padding:18px 18px;border-left:4px solid var(--gold)}
+.people b{display:block;font:500 20px/1.2 "Fraunces",Georgia,serif;color:#fff;margin-bottom:4px}
+.people span{font-size:15px;color:#ddbfca}
+.areas{background:var(--blush2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.chips li{min-width:0;background:#fff;color:var(--berry);font-weight:700;border-radius:999px;padding:10px 18px;font-size:16px}
+.areas .aside{margin-top:20px;color:var(--mut);font-size:16px;max-width:640px}
+.contact .grid{display:grid;gap:14px}
+.contact .grid>*{min-width:0}
+.contact .card a.big{display:block;font:700 26px/1.2 "Fraunces",Georgia,serif;color:var(--berry-d);text-decoration:none}
+.contact .card a.mail{font-weight:700;color:var(--berry)}
+footer{background:var(--ink);color:#c7b3bb;font-size:14px;text-align:center;padding:30px 0}
+footer b{display:block;font:700 20px/1 "Fraunces",Georgia,serif;color:#fff;margin-bottom:8px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:84px 0 92px}
+.hero .wrap{grid-template-columns:1.3fr 1fr;align-items:center}
+.occ{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story .grid{grid-template-columns:1.2fr 1fr;align-items:start}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+section{padding:92px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Kitchen Angels, made by Abdul R. This isn't your live website.</div>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="halo" aria-hidden="true"></span><span><b>Kitchen Angels</b><small>Caterers &amp; personal chefs · Newbury</small></span></a>
+<nav aria-label="Main"><a href="#occasions">Occasions</a><a href="#about">About us</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+448456447769">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div>
+<span class="tag">Newbury, Berkshire · catering across the UK</span>
+<h1>Good food, <em>heavenly</em> service, memories that last</h1>
+<p>Personal chefs and party catering for weddings, christenings, hog roasts and dinner parties. Tell us your taste and your budget, and our chefs will design the menu around you.</p>
+<div class="row"><a class="btn" href="mailto:info@kitchen-angels.com">Email your event</a><a class="btn out" href="tel:+448456447769">08456 447769</a></div>
+</div>
+<div class="menu">
+<h2>The Hog Roast</h2>
+<p class="sub">From our sample menu</p>
+<ul>
+<li><b>Spit roast pig</b><span>with apple and coriander sauce</span></li>
+<li><b>Spit roast lamb in rosemary</b><span>served with mint sauce</span></li>
+<li><b>Haunches of venison</b><span>with a red onion marmalade</span></li>
+<li><b>Beef ribs</b><span>with horseradish sauce</span></li>
+</ul>
+<p class="ft">In a burger bun, or as the main of a formal sit-down meal.</p>
+</div>
+</div>
+</section>
+
+<section id="occasions">
+<div class="wrap">
+<div class="sh"><p class="k">Occasions</p><h2>Whatever you're celebrating</h2><p>From intimate dinners to grand lunches, we take care of any catering you need for your special occasion.</p></div>
+<div class="occ">
+<div class="card hl"><h3>Weddings</h3><p>Sit-down wedding breakfasts, or a wedding BBQ, cold finger buffet, hog roast or themed day. Let us know your budget and we'll design the menu around your plans.</p></div>
+<div class="card"><h3>Christenings</h3><p>A lavish fine-dining set-up or a casual buffet: our chefs will put together a proposal based on your requirements.</p></div>
+<div class="card"><h3>Hog roasts &amp; BBQs</h3><p>Spit roasts carved on the day, plus barbecue parties for family reunions, birthdays and even weddings.</p></div>
+<div class="card"><h3>Private dinner parties</h3><p>A personal chef in your own home, from a candle-lit dinner for two to a celebration for a crowd, in any cuisine you prefer.</p></div>
+<div class="card"><h3>Corporate events</h3><p>Team building, hospitality, product launches, business lunches and canapé functions, buffet style or sit-down.</p></div>
+<div class="card"><h3>Hampers, gardens &amp; bars</h3><p>Picnic hampers for Royal Ascot and Henley Regatta, garden parties in the sun or a marquee, and a complete outside bar service.</p></div>
+</div>
+</div>
+</section>
+
+<section class="story" id="about">
+<div class="wrap grid">
+<div>
+<div class="sh" style="margin-bottom:18px"><p class="k">About us</p><h2>Seasoned chefs, tailored to you</h2></div>
+<p>Kitchen Angels is a catering company of seasoned chefs whose backgrounds span more than 20 years of culinary experience, from restaurants in the Middle East, the US, the UK and Europe.</p>
+<p>We believe in the power of good food. A thoughtfully planned dining experience leaves guests with memories they'll want to take away with them for a very long time, and our strength lies in orchestrating events tailored to each client's taste and budget.</p>
+<p>Our chefs guide you every step of the way in designing your menu, including any special dietary requirements.</p>
+</div>
+<ul class="people" aria-label="Our people">
+<li><b>Peter Pudaite</b><span>Founder. His passion for food is shaped by having lived and worked in over 10 countries across 4 continents.</span></li>
+<li><b>Hassen Guerroudj</b><span>Consultant Chef, heading up the Kitchen Angels team of chefs.</span></li>
+<li><b>Summer balls &amp; team days</b><span>We've organised summer balls for Oxford colleges including Lincoln, Exeter and Christ Church, and team-building sessions for companies in Newbury.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="areas" id="areas">
+<div class="wrap">
+<div class="sh"><p class="k">Where we cater</p><h2>From Berkshire to the whole UK</h2></div>
+<ul class="chips"><li>Berkshire</li><li>London</li><li>Hampshire</li><li>Oxfordshire</li><li>Surrey</li><li>Dorset</li><li>East Sussex</li><li>All of the UK</li></ul>
+<p class="aside">Indoors, outdoors or under canvas, our personal chefs come to you.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Get in touch</p><h2>Tell us about your event</h2><p>Call us so we can talk through the catering you need, or email your date, guest numbers and ideas.</p></div>
+<div class="grid">
+<div class="card"><h3>Call</h3><a class="big" href="tel:+448456447769">08456 447769</a></div>
+<div class="card"><h3>Email</h3><a class="mail" href="mailto:info@kitchen-angels.com">info@kitchen-angels.com</a></div>
+<div class="card"><h3>Registered address</h3><p>Kitchen Angels<br>2 Old Bath Road<br>Newbury RG14 1QL</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Kitchen Angels</b>2 Old Bath Road, Newbury RG14 1QL.<br>Concept by Abdul R., web designer. Not the official website of Kitchen Angels. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

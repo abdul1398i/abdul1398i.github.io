@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AJ Limos – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--jet:#0d0d10;--coal:#18181d;--coal2:#222228;--pearl:#f5f3ef;--silver:#c3c6cc;--steel:#8d9199;--carpet:#a3182a;--carpet-d:#7d1020;--txt:#1b1b20;--mut:#5f6168;--line:#e2dfd9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--pearl);color:var(--txt);font:400 17px/1.65 "Red Hat Display",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;overflow-wrap:anywhere}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--carpet);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Cinzel","Times New Roman",Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--coal2);color:var(--silver);font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--jet);color:var(--pearl);border-bottom:1px solid #2c2c33}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.brand>span{min-width:0}
+.emblem{flex:none;width:40px;height:40px;border:2px solid var(--silver);border-radius:50%;display:grid;place-items:center;font:700 14px/1 "Cinzel",serif;color:var(--silver);letter-spacing:.04em}
+.brand b{display:block;font:700 22px/1 "Cinzel",serif;letter-spacing:.08em}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);margin-top:5px}
+nav{display:none;gap:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--silver)}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:15px 24px;background:var(--carpet);color:#fff;border:2px solid var(--carpet);border-radius:2px}
+.btn:hover{background:var(--carpet-d);border-color:var(--carpet-d)}
+.btn.chrome{background:transparent;color:var(--pearl);border-color:var(--silver)}
+.btn.chrome:hover{background:rgba(195,198,204,.12)}
+.bar .btn{padding:9px 14px;font-size:12px;white-space:nowrap}
+.hero{background:radial-gradient(ellipse at 70% 0%,rgba(195,198,204,.16),transparent 55%),linear-gradient(180deg,var(--jet),var(--coal));color:var(--pearl);padding:56px 0 0;overflow:hidden}
+.kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--silver)}
+.hero h1{font-size:clamp(30px,8vw,68px);margin:16px 0 18px;max-width:860px}
+.hero h1 span{color:var(--silver)}
+.hero p{max-width:580px;font-size:18px;color:#cfd1d6}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.carpet{margin:52px auto 0;max-width:520px;height:90px;background:linear-gradient(90deg,transparent 0 6px,rgba(255,255,255,.14) 6px 8px,transparent 8px calc(100% - 8px),rgba(255,255,255,.14) calc(100% - 8px) calc(100% - 6px),transparent 0),linear-gradient(180deg,var(--carpet-d),var(--carpet));clip-path:polygon(34% 0,66% 0,100% 100%,0 100%)}
+.why{background:var(--coal);color:var(--pearl);padding:22px 0;border-top:1px solid #2c2c33}
+.why ul{list-style:none;display:grid;gap:10px}
+.why li{min-width:0;font-size:15px;color:var(--silver);padding-left:20px;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--carpet);transform:rotate(45deg)}
+section{padding:66px 0}
+.head{max-width:660px;margin-bottom:32px}
+.head h2{font-size:clamp(30px,7.5vw,48px)}
+.head p{color:var(--mut);margin-top:10px}
+.grid{display:grid;gap:18px}
+.grid>*{min-width:0}
+.car{background:#fff;border:1px solid var(--line);padding:24px 22px 22px;position:relative}
+.car::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;background:linear-gradient(90deg,var(--steel),var(--silver),var(--steel))}
+.car small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--carpet)}
+.car h3{font-size:21px;margin:8px 0 8px}
+.car p{color:var(--mut);font-size:16px}
+.car .seats{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);padding:4px 10px}
+.incl{background:var(--jet);color:var(--pearl)}
+.incl h2{color:var(--pearl)}
+.incl .head p{color:#b9bcc2}
+.perk{border:1px solid #2f2f37;padding:22px 20px;background:var(--coal)}
+.perk h3{font-size:18px;margin-bottom:6px;color:#fff}
+.perk p{color:#b9bcc2;font-size:15px}
+.perk.red{border-color:var(--carpet);background:linear-gradient(160deg,var(--carpet-d),#4d0a14)}
+.perk.red p{color:#f3d6da}
+.about .cols{display:grid;gap:30px}
+.about .cols>*{min-width:0}
+.about p{color:var(--mut);margin-bottom:14px}
+.cere{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.cere span{background:#fff;border:1px solid var(--line);padding:6px 12px;font-size:15px;min-width:0}
+.plate{background:var(--coal);color:var(--pearl);padding:30px 24px;text-align:center;border:1px solid #2c2c33}
+.plate small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--steel)}
+.plate b{display:block;font:700 clamp(56px,15vw,84px)/1 "Cinzel",serif;color:var(--silver);margin:8px 0}
+.plate span{color:#cfd1d6}
+.plate hr{border:0;border-top:1px solid #34343c;margin:20px 0}
+.faq{display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);padding:16px 18px;min-width:0}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{color:var(--mut);margin-top:8px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1px solid var(--line);background:#fff;padding:5px 11px;font-size:14px;min-width:0}
+.contact{background:var(--coal2);color:var(--pearl)}
+.contact h2{color:var(--pearl)}
+.contact .head p{color:#b9bcc2}
+.box{border:1px solid #3a3a42;padding:24px 22px}
+.box h3{font-size:19px;margin-bottom:8px}
+.box p{color:#cfd1d6;font-size:16px}
+.box a{color:#fff;font-weight:700}
+footer{background:var(--jet);color:var(--steel);font-size:14px;padding:26px 0;text-align:center}
+@media (min-width:760px){
+ nav{display:flex}
+ .why ul{grid-template-columns:repeat(3,1fr)}
+ .grid.three{grid-template-columns:repeat(3,1fr)}
+ .grid.four{grid-template-columns:repeat(4,1fr)}
+ .about .cols{grid-template-columns:1.2fr .8fr;align-items:start}
+ .faq{grid-template-columns:1fr 1fr;align-items:start}
+ .contact .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:90px 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for AJ Limos, made by Abdul R. This isn't your live website.</div>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="emblem" aria-hidden="true">AJ</span><span><b>AJ Limos</b><small>Wedding cars · Manchester</small></span></a>
+  <nav aria-label="Main"><a href="#fleet">Our cars</a><a href="#included">Included</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="tel:+447867864030">Call us</a>
+ </div>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <span class="kick">Manchester · Weddings since 2003</span>
+  <h1>Rolls-Royce, Bentley &amp; classic wedding cars, <span>with the red carpet rolled out</span></h1>
+  <p>AJ Limos is exclusively a wedding car hire service. Whether it's a Town Hall or church wedding, or a traditional Mehndi, Barat and Walima, we're here to make your ride a truly remarkable experience.</p>
+  <div class="row"><a class="btn" href="tel:+447867864030">Call 0786 786 4030</a><a class="btn chrome" href="#fleet">See the cars</a></div>
+ </div>
+ <div class="carpet" aria-hidden="true"></div>
+</section>
+<div class="why"><div class="wrap"><ul><li>Winner, Best Wedding Transport Supplier North West UK 2014</li><li>Professional, well-dressed, fully trained chauffeurs</li><li>We can beat or match any genuine quote</li></ul></div></div>
+
+<section id="fleet">
+ <div class="wrap">
+  <div class="head"><h2>The wedding cars</h2><p>White wedding cars and limousines, with other colours arranged on special request. You're welcome to come and see the cars before you book.</p></div>
+  <div class="grid three">
+   <article class="car"><small>Our most popular</small><h3>Rolls-Royce Phantom EWB</h3><p>Extended wheelbase, 300mm longer than a standard Phantom for extra legroom. Sea shell leather interior, black piano dashboard and a Dolby cinema system.</p></article>
+   <article class="car"><small>Luxury</small><h3>Rolls-Royce Phantom Series I</h3><p>Pearl white with 21" alloy wheels, a tilt and slide sunroof, cross-banded burr veneer and a sea shell corn silk hide interior.</p><span class="seats">Seats 4</span></article>
+   <article class="car"><small>Classic</small><h3>Beauford Classic 1929</h3><p>A real head-turner in white metallic with classic wired alloy wheels. Convertible, finished in cream leather with black linen.</p><span class="seats">Seats 4</span></article>
+   <article class="car"><small>Classic</small><h3>Bramwith Landaulet Royal</h3><p>The queen of classic cars, in cream leather with a black touch, with room for six royal guests.</p><span class="seats">Seats 6</span></article>
+   <article class="car"><small>Luxury</small><h3>Bentley Flying Spur</h3><p>Pearl white, cream leather and walnut dash, heated and cooling rear seats, double glazing and rear entertainment screens.</p><span class="seats">Seats 4</span></article>
+   <article class="car"><small>Limousines</small><h3>Baby Bentley Chrysler Limos</h3><p>Two white stretched limousines in two-tone silver leather, with a bar, Dolby sound and TV screens, and a star diamond ceiling in one.</p><span class="seats">Seats 8</span></article>
+  </div>
+ </div>
+</section>
+
+<section class="incl" id="included">
+ <div class="wrap">
+  <div class="head"><h2>Included on your day</h2><p>Complete wedding packages, catered to your personal needs, including Mehndi, Barat and Walima functions.</p></div>
+  <div class="grid four">
+   <div class="perk red"><h3>Red carpet</h3><p>We roll out the luxury red carpet for the bride, groom and special guests.</p></div>
+   <div class="perk"><h3>Car décor</h3><p>Bows and ribbons included in the price, and personalised printed ribbons can be used.</p></div>
+   <div class="perk"><h3>Juices &amp; soft drinks</h3><p>Complimentary healthy juices and soft drinks to keep your energy high.</p></div>
+   <div class="perk"><h3>Two cars or more</h3><p>A special discount when you hire two or more limousines, and packages for long-distance travel.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap cols">
+  <div>
+   <div class="head"><h2>Built on commitment &amp; passion</h2></div>
+   <p>AJ Limos has been offering wedding cars since 2003, focusing exclusively on weddings and related events. A wedding day is one of the most special occasions of your life, and we deal with every booking with care to give it that special feel.</p>
+   <p>We make you feel extra special on your big day, whichever ceremony you're celebrating.</p>
+   <div class="cere"><span>Town Hall weddings</span><span>Church weddings</span><span>Mehndi</span><span>Barat</span><span>Walima</span></div>
+  </div>
+  <div class="plate"><small>Weddings since</small><b>2003</b><span>Exclusively a wedding car service</span><hr><span>Best Wedding Transport Supplier, North West UK 2014</span></div>
+ </div>
+</section>
+
+<section id="faq" style="background:#ebe8e2">
+ <div class="wrap">
+  <div class="head"><h2>Good to know</h2></div>
+  <div class="faq">
+   <details><summary>Can we see the cars before booking?</summary><p>Yes, we recommend and welcome you to see the limousines and wedding cars before hiring.</p></details>
+   <details><summary>Can we change the journey plan after booking?</summary><p>Yes, journey plans can be changed once a booking is made. Terms and conditions apply.</p></details>
+   <details><summary>Do you serve champagne?</summary><p>We operate a no-alcohol and no-smoking policy in all our cars, but we do provide healthy juices and soft drinks.</p></details>
+   <details><summary>Do you travel outside Manchester?</summary><p>Yes, we provide a nationwide service on special request, with extra packages for long-distance travel.</p></details>
+  </div>
+  <div class="chips" aria-label="Areas we mainly cover"><span>Manchester</span><span>Bolton</span><span>Bury</span><span>Oldham</span><span>Rochdale</span><span>Stockport</span><span>Salford</span><span>Wigan</span><span>Preston</span><span>Blackburn</span><span>Burnley</span><span>Liverpool</span><span>Warrington</span><span>Chester</span><span>Macclesfield</span><span>Huddersfield</span><span>Lancashire</span><span>Cheshire</span><span>North Wales</span><span>and nationwide on request</span></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="head"><h2>Book your wedding car</h2><p>Call or email for quotes and bookings, and we'll get back to you as soon as possible.</p></div>
+  <div class="grid">
+   <div class="box"><h3>Phone</h3><p><a href="tel:+447867864030">0786 786 4030</a><br><a href="tel:+447867862131">0786 786 2131</a></p></div>
+   <div class="box"><h3>Email</h3><p><a href="mailto:info@ajlimos.co.uk">info@ajlimos.co.uk</a></p></div>
+   <div class="box"><h3>Find us</h3><p>22 Textile Street<br>Manchester<br>M12 5DJ</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Concept by Abdul R., web designer. Not the official website of AJ Limos. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>
