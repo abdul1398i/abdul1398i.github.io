@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-huItqpxKm83hbtBkD36V1k2MeO3z4qL+8CQaUXGDnao='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Payment received | Front Door Web</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  :root { --bg:#f2f4f7; --surface:#ffffff; --ink:#111a2b; --muted:#56607a; --line:#d9dee7; --accent:#ff5a1f; --ok:#1f9d55;
+    --display:"Familjen Grotesk", "Arial Narrow", Arial, sans-serif; --body:Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 var(--body); }
+  .wrap { max-width:640px; margin:0 auto; padding:40px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); display:grid; gap:22px; }
+  .brand { font-family:var(--display); font-weight:700; font-size:1.2rem; text-decoration:none; color:var(--ink); }
+  .brand span { color:var(--accent); }
+  .tick { width:64px; height:64px; border-radius:50%; background:var(--ok); color:#fff; display:grid; place-items:center; font-size:34px; font-weight:700; }
+  h1 { font-family:var(--display); font-size:clamp(2rem, 6vw, 2.6rem); line-height:1.1; margin:0; text-wrap:balance; }
+  h2 { font-family:var(--display); font-size:1.2rem; margin:0 0 6px; }
+  p, ol { margin:0; } ol { padding-left:1.2em; display:grid; gap:6px; } .muted { color:var(--muted); }
+  section { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:20px; display:grid; gap:8px; }
+  dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:4px 14px; } dt { color:var(--muted); } dd { margin:0; overflow-wrap:anywhere; }
+  .btn { display:inline-flex; justify-self:start; background:var(--accent); color:#fff; font-weight:600; text-decoration:none; padding:12px 20px; border-radius:10px; }
+  footer { color:var(--muted); font-size:.9rem; } a { color:var(--ink); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="brand" href="./">Front Door <span>Web</span></a>
+  <div class="tick" aria-hidden="true">✓</div>
+  <h1>Payment received. Thank you!</h1>
+  <p class="muted">Stripe has emailed you a receipt. Your order is confirmed and I'll be in touch by email today.</p>
+
+  <section id="summary" hidden>
+    <h2>Your order</h2>
+    <dl>
+      <dt>Business</dt><dd id="s-business"></dd>
+      <dt>Order</dt><dd id="s-need"></dd>
+      <dt>Reference</dt><dd id="s-ref"></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>What happens next</h2>
+    <ol>
+      <li>I start on your order and email you within one working day.</li>
+      <li>I send you a private preview link. Ask for any changes you like.</li>
+      <li>Once you're happy, it goes live.</li>
+    </ol>
+  </section>
+
+  <a class="btn" href="./">Back to the website</a>
+  <footer>© 2026 Front Door Web. All rights reserved. · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy notice</a></footer>
+</main>
+<script>
+  // Stripe sends customers here after paying (?session_id=...). Show their order and tell Abdul it's PAID (once).
+  const ORDER_URL = "https://script.google.com/macros/s/AKfycbx5KOS00D6sVrDK6Yw4fgyQJW--U4PbKjkNHYnUG-0741PZukA83S76veHxQ1sL_HEk2Q/exec";
+  const session = new URLSearchParams(location.search).get("session_id") || "";
+  let order = null;
+  try { order = JSON.parse(localStorage.getItem("fdw_order") || "null"); } catch (_) {}
+  if (order) {
+    document.getElementById("s-business").textContent = order.business;
+    document.getElementById("s-need").textContent = order.need;
+    document.getElementById("s-ref").textContent = order.ref;
+    document.getElementById("summary").hidden = false;
+  }
+  let notified = "";
+  try { notified = localStorage.getItem("fdw_paid") || ""; } catch (_) {}
+  if (order && session && notified !== order.ref) {
+    const paid = { company_hp: "", name: order.name, email: order.email, phone: order.phone || "", business: order.business,
+      need: "PAID: " + order.need, trade: "", area: "", website: "", wording: "", sections: "", colours: "", feel: "", files: [],
+      extra: "Stripe checkout completed. Order ref: " + order.ref + ". Stripe session: " + session +
+             ". Check the payment in your Stripe dashboard before starting work." };
+    fetch(ORDER_URL, { method: "POST", body: JSON.stringify(paid) })
+      .then(r => r.json()).then(out => { if (out.ok) try { localStorage.setItem("fdw_paid", order.ref); } catch (_) {} })
+      .catch(() => {});
+  }
+</script>
+</body>
+</html>

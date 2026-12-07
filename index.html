@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NaJLaGiVOXPZLkt3WHz4AelXXSl8hCH8btshNbyBpOg=' 'sha256-LAvg1QJFQ4lNwrLBHCP8kRCuqlt9waAAuAwpSSwUtHQ=' 'sha256-3hZ4c88I0RirBfKpw9cjT7REhkRNvMyIA46ANzP4snQ=' 'sha256-0JeaKOSxmdoHtvnhwKdKG5/0damCgInjMy+MMc1BCJI=' https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NaJLaGiVOXPZLkt3WHz4AelXXSl8hCH8btshNbyBpOg=' 'sha256-4yX7FJUvY7SK1hxA7v1AtJMQAn/XZgDFA6zYXwHfCgM=' 'sha256-3hZ4c88I0RirBfKpw9cjT7REhkRNvMyIA46ANzP4snQ=' 'sha256-0JeaKOSxmdoHtvnhwKdKG5/0damCgInjMy+MMc1BCJI=' https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Front Door Web builds fast, phone-friendly websites for UK small businesses. Order and pay online, and your site is live in 48 hours.">
 <title>Front Door Web | Websites for local businesses</title>
@@ -60,10 +60,17 @@
   .sec-head h2 { font-size:clamp(1.8rem, 4.5vw, 2.8rem); }
   .sec-head p { color:var(--muted); max-width:60ch; }
 
+  .designs { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:16px; margin-top:8px; }
+  .design { display:grid; gap:10px; text-decoration:none; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:10px; transition:transform .2s, box-shadow .2s; }
+  .design:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(0,0,0,.14); }
+  .design img { width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:9px; display:block; }
+  .design span { font-size:.92rem; color:var(--muted); padding:0 4px 4px; } .design b { color:var(--ink); }
   .extras { margin-top:28px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:12px; }
   .extra { border:1px solid var(--line); border-radius:12px; padding:16px 18px; display:grid; gap:4px; }
   .extra b { font-family:var(--mono); font-weight:500; font-size:1.2rem; font-variant-numeric:tabular-nums; }
   .extra span { color:var(--muted); font-size:.92rem; }
+  .extra .mini { justify-self:start; margin-top:6px; font-weight:600; font-size:.9rem; color:var(--accent); text-decoration:none; border:1px solid var(--accent); border-radius:999px; padding:4px 12px; }
+  .extra .mini:hover { background:var(--accent); color:var(--accent-ink); }
   .points { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:16px; }
   .point { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px; display:grid; gap:6px; }
   .point h3 { font-size:1.15rem; }
@@ -212,7 +219,7 @@
 
 <header><div class="wrap">
   <a class="brand" href="#top">Front Door <span>Web</span></a>
-  <nav><a href="#work">Websites</a><a href="#cinematic">3D sites</a><a href="#examples">Examples</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order &amp; pay</a></nav>
+  <nav><a href="#work">Websites</a><a href="#designs">Designs</a><a href="#cinematic">3D sites</a><a href="#examples">Examples</a><a href="#video">Video</a><a href="#autopilot">Autopilot</a><a href="#prices">Prices</a><a href="#order">Order &amp; pay</a></nav>
 </div></header>
 
 <main id="top">
@@ -224,7 +231,7 @@
         <h1>Your business online <em>in 48 hours.</em></h1>
         <p class="lead">Your website is your business's front door. I design every site from scratch around your business, and have it live within 48 hours of your order. Order and pay securely online, then I start building straight away.</p>
         <div class="facts"><span>Website from £249</span><span>Cinematic 3D sites <s>£899</s> £499</span><span>Live in 48 hours</span><span>Secure Stripe checkout</span></div>
-        <div class="actions"><a class="btn" href="#order">Order your website</a><a class="btn ghost" href="#cinematic">See 3D websites</a></div>
+        <div class="actions"><a class="btn" href="#order" data-item="Website (£249)">Order your website</a><a class="btn ghost" href="#cinematic">See 3D websites</a></div>
       </div>
       <div class="door-scene" aria-hidden="true">
         <div class="house">
@@ -273,13 +280,29 @@
   </div>
 </section>
 
+<section id="designs"><div class="wrap">
+  <div class="sec-head"><p class="label">Recent designs</p><h2>Every site designed from scratch.</h2><p>A few of the homepage designs I've made for UK businesses, each built around that business's own details. Tap one to explore it.</p></div>
+  <div class="designs">
+    <a class="design" href="concepts/craven-bakery.html" target="_blank" rel="noopener"><img src="img/work/craven-bakery.jpg" alt="Homepage design for a bakery in Skipton" width="640" height="400" loading="lazy"><span><b>Bakery</b> · Skipton</span></a>
+    <a class="design" href="concepts/sophie-hanna-flowers.html" target="_blank" rel="noopener"><img src="img/work/sophie-hanna-flowers.jpg" alt="Homepage design for a florist in London" width="640" height="400" loading="lazy"><span><b>Florist</b> · London</span></a>
+    <a class="design" href="concepts/essex-security-gates.html" target="_blank" rel="noopener"><img src="img/work/essex-security-gates.jpg" alt="Homepage design for a gate makers in Essex" width="640" height="400" loading="lazy"><span><b>Gate makers</b> · Essex</span></a>
+    <a class="design" href="concepts/millennium-marquees.html" target="_blank" rel="noopener"><img src="img/work/millennium-marquees.jpg" alt="Homepage design for a marquee hire in Cheshire" width="640" height="400" loading="lazy"><span><b>Marquee hire</b> · Cheshire</span></a>
+    <a class="design" href="concepts/cooks-carriages.html" target="_blank" rel="noopener"><img src="img/work/cooks-carriages.jpg" alt="Homepage design for a carriage hire in Essex" width="640" height="400" loading="lazy"><span><b>Carriage hire</b> · Essex</span></a>
+    <a class="design" href="concepts/rejuvemed.html" target="_blank" rel="noopener"><img src="img/work/rejuvemed.jpg" alt="Homepage design for a aesthetics clinic in Loughborough" width="640" height="400" loading="lazy"><span><b>Aesthetics clinic</b> · Loughborough</span></a>
+    <a class="design" href="concepts/hazlewood-locksmiths.html" target="_blank" rel="noopener"><img src="img/work/hazlewood-locksmiths.jpg" alt="Homepage design for a locksmith in Leicestershire" width="640" height="400" loading="lazy"><span><b>Locksmith</b> · Leicestershire</span></a>
+    <a class="design" href="concepts/abbey-wedding-warehouse.html" target="_blank" rel="noopener"><img src="img/work/abbey-wedding-warehouse.jpg" alt="Homepage design for a bridal shop in Leeds" width="640" height="400" loading="lazy"><span><b>Bridal shop</b> · Leeds</span></a>
+  </div>
+  <p class="example-note">Concept designs, made from each business's own public details. Yours is designed around your business.</p>
+  <div class="plan-actions"><a class="btn" href="#order" data-item="Website (£249)">Order your website</a></div>
+</div></section>
+
 <section id="cinematic-offer"><div class="wrap">
   <div class="prices">
     <div class="plan">
       <h3>Website</h3>
       <div class="price">£249 <small>one-off</small></div>
       <ul><li>Changes until you're happy</li><li>One-page site designed for your business</li><li>Live within 48 hours of getting your details</li><li>Your own web address, first year included</li><li>Contact form, map, hours, prices</li><li>Pay securely online when you order</li></ul>
-      <a class="btn" href="#order">Order your website</a>
+      <a class="btn" href="#order" data-item="Website (£249)">Order your website</a>
     </div>
     <div class="plan main">
       <span class="tag">Launch offer</span>
@@ -288,7 +311,7 @@
       <span class="offer">SAVE £400 · LAUNCH OFFER</span>
       <ul><li>A 3D opening scene built around your business</li><li>Up to 5 scroll-animated sections</li><li>Works on phones, tablets and computers</li><li>Changes until you're happy</li><li>Live on your own address within 7 days of getting your details</li><li>Your own web address, first year included</li><li>Pay securely online when you order</li></ul>
       <div class="plan-actions" id="examples">
-        <a class="btn" href="#order">Order your 3D website</a>
+        <a class="btn" href="#order" data-item="Cinematic 3D website (£499 launch offer)">Order your 3D website</a>
         <a class="btn ghost" href="concepts/map-developments.html" target="_blank" rel="noopener">See an example</a>
       </div>
       <p class="example-note">Example: a 3D preview made for a construction company. Yours is built around your own business.</p>
@@ -325,25 +348,28 @@
       <h3>Starter</h3>
       <div class="price">£75</div>
       <ul><li>5 short-form videos (up to 30s)</li><li>Edited from your clips and photos</li><li>Captions and music</li><li>Delivered in 3 days</li></ul>
+      <a class="btn ghost" href="#order" data-item="Video Starter: 5 videos (£75)">Order Starter</a>
     </div>
     <div class="plan main">
       <span class="tag">Best value</span>
       <h3>Growth</h3>
       <div class="price">£149</div>
       <ul><li>10 short-form videos</li><li>Scroll-stopping hooks written for you</li><li>Captions, music and on-screen text</li><li>Sized for TikTok, Reels and Shorts</li></ul>
+      <a class="btn ghost" href="#order" data-item="Video Growth: 10 videos (£149)">Order Growth</a>
     </div>
     <div class="plan">
       <h3>Premium</h3>
       <div class="price">£349 <small>a month</small></div>
       <ul><li>20 short-form videos a month</li><li>Monthly content calendar</li><li>Captions and copy for each post</li><li>Ongoing creative support, cancel any time</li></ul>
+      <a class="btn ghost" href="#order" data-item="Video Premium: 20 videos a month (£349)">Order Premium</a>
     </div>
   </div>
   <div class="extras" aria-label="Video extras">
-    <div class="extra"><b>£60</b><strong>Animated ad</strong><span>A 10–15 second motion-graphics ad for one of your products or offers.</span></div>
-    <div class="extra"><b>£90</b><strong>Podcast to clips</strong><span>Your episode turned into 5 captioned vertical clips of the best moments.</span></div>
-    <div class="extra"><b>£80</b><strong>YouTube edit</strong><span>One video up to 10 minutes: cuts, titles, music and captions.</span></div>
-    <div class="extra"><b>£12</b><strong>YouTube thumbnail</strong><span>A bold, readable thumbnail sized 1280×720.</span></div>
-    <div class="extra"><b>£249</b><strong>Social media management</strong><span>A month of posting on 2 platforms: planning, captions and scheduling.</span></div>
+    <div class="extra"><b>£60</b><strong>Animated ad</strong><span>A 10–15 second motion-graphics ad for one of your products or offers.</span><a class="mini" href="#order" data-item="Animated ad (£60)">Order</a></div>
+    <div class="extra"><b>£90</b><strong>Podcast to clips</strong><span>Your episode turned into 5 captioned vertical clips of the best moments.</span><a class="mini" href="#order" data-item="Podcast to clips (£90)">Order</a></div>
+    <div class="extra"><b>£80</b><strong>YouTube edit</strong><span>One video up to 10 minutes: cuts, titles, music and captions.</span><a class="mini" href="#order" data-item="YouTube edit (£80)">Order</a></div>
+    <div class="extra"><b>£12</b><strong>YouTube thumbnail</strong><span>A bold, readable thumbnail sized 1280×720.</span><a class="mini" href="#order" data-item="YouTube thumbnail (£12)">Order</a></div>
+    <div class="extra"><b>£249</b><strong>Social media management</strong><span>A month of posting on 2 platforms: planning, captions and scheduling.</span><a class="mini" href="#order" data-item="Social media management (£249/month)">Order</a></div>
   </div>
 </div></section>
 
@@ -354,6 +380,7 @@
       <h3>Google listing fix</h3>
       <div class="price">£39</div>
       <ul><li>Hours, phone, address and services checked and fixed</li><li>Christmas and New Year hours added</li><li>New listing set up with you if you don't have one</li></ul>
+      <a class="btn ghost" href="#order" data-item="Google listing fix (£39)">Order Google listing fix</a>
     </div>
     <div class="plan main">
       <span class="tag">Most popular</span>
@@ -368,11 +395,11 @@
     </div>
   </div>
   <div class="extras" aria-label="Extras">
-    <div class="extra"><b>£29</b><strong>Price list or menu</strong><span>A clean printable price list or menu, plus a phone-friendly version for Instagram.</span></div>
-    <div class="extra"><b>£49</b><strong>12 social media posts</strong><span>A month of ready-made posts in your colours: offers, opening hours, reviews.</span></div>
-    <div class="extra"><b>£19</b><strong>Christmas offer poster</strong><span>A window poster and matching social post for your Christmas deals and hours.</span></div>
-    <div class="extra"><b>£25</b><strong>Online booking button</strong><span>Your Fresha, Treatwell or booking link added to your Google listing and Instagram.</span></div>
-    <div class="extra"><b>£12</b><strong>Notion job tracker</strong><span>Enquiries, quotes, jobs, invoices and receipts in one Notion workspace, built for trade businesses. Set up in 5 minutes.</span></div>
+    <div class="extra"><b>£29</b><strong>Price list or menu</strong><span>A clean printable price list or menu, plus a phone-friendly version for Instagram.</span><a class="mini" href="#order" data-item="Price list or menu (£29)">Order</a></div>
+    <div class="extra"><b>£49</b><strong>12 social media posts</strong><span>A month of ready-made posts in your colours: offers, opening hours, reviews.</span><a class="mini" href="#order" data-item="12 social media posts (£49)">Order</a></div>
+    <div class="extra"><b>£19</b><strong>Christmas offer poster</strong><span>A window poster and matching social post for your Christmas deals and hours.</span><a class="mini" href="#order" data-item="Christmas offer poster (£19)">Order</a></div>
+    <div class="extra"><b>£25</b><strong>Online booking button</strong><span>Your Fresha, Treatwell or booking link added to your Google listing and Instagram.</span><a class="mini" href="#order" data-item="Online booking button (£25)">Order</a></div>
+    <div class="extra"><b>£12</b><strong>Notion job tracker</strong><span>Enquiries, quotes, jobs, invoices and receipts in one Notion workspace, built for trade businesses. Set up in 5 minutes.</span><a class="mini" href="#order" data-item="Notion job tracker (£12)">Order</a></div>
   </div>
 </div></section>
 
@@ -384,11 +411,13 @@
       <h3>Enquiry Autopilot</h3>
       <div class="price">£79 <small>one-off</small></div>
       <ul><li>Your own enquiry form for your website, Google profile and Facebook</li><li>Every enquiry lands in one tidy list on your phone</li><li>You get an alert the moment one comes in</li><li>The customer gets your reply straight away, even when you're on a job</li><li>Set up with you in about 10 minutes</li></ul>
+      <a class="btn ghost" href="#order" data-item="Enquiry Autopilot (£79)">Order Enquiry Autopilot</a>
     </div>
     <div class="plan">
       <h3>Review Booster</h3>
       <div class="price">£49 <small>one-off</small></div>
       <ul><li>Mark a job as done and the customer is asked for a Google review two days later</li><li>A polite email in your name, with your review link</li><li>More reviews help you show up higher on Google</li><li>Works on its own or with Enquiry Autopilot</li></ul>
+      <a class="btn ghost" href="#order" data-item="Review Booster (£49)">Order Review Booster</a>
     </div>
   </div>
 </div></section>
@@ -406,6 +435,7 @@
   <div class="sec-head"><p class="label">Pay</p><h2>Pay for your order.</h2><p>Already sent me your details, or been sent a mock-up? Pay here and I start building straight away. Payment is handled securely by Stripe: card, Apple Pay or Google Pay, with a receipt by email.</p></div>
   <div class="plan-actions">
     <a class="btn" href="https://buy.stripe.com/28EbJ160sei47LB7QA5Rm00" target="_blank" rel="noopener">Pay for your website (£249)</a>
+    <a class="btn ghost" href="https://buy.stripe.com/fZu3cv2Og6PC4zp5Is5Rm02" target="_blank" rel="noopener">Pay for your 3D website (£499)</a>
   </div>
 </div></section>
 
@@ -427,7 +457,7 @@
       </fieldset>
       <fieldset><legend>Your site</legend>
         <label for="type">What do you need?<select id="type" name="need">
-        <option>Website (£249)</option><option>Cinematic 3D website (£499 launch offer)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
+        <option>Website (£249)</option><option>Cinematic 3D website (£499 launch offer)</option><option>Enquiry Autopilot (£79)</option><option>Review Booster (£49)</option><option>Enquiry Autopilot + Review Booster (£128)</option><option>Google listing fix (£39)</option><option>Website + Google listing (£288)</option><option>Price list or menu (£29)</option><option>12 social media posts (£49)</option><option>Christmas offer poster (£19)</option><option>Online booking button (£25)</option><option>Free sample video</option><option>Notion job tracker (£12)</option><option>Video Starter: 5 videos (£75)</option><option>Video Growth: 10 videos (£149)</option><option>Video Premium: 20 videos a month (£349)</option><option>Animated ad (£60)</option><option>Podcast to clips (£90)</option><option>YouTube edit (£80)</option><option>YouTube thumbnail (£12)</option><option>Social media management (£249/month)</option><option>Not sure yet, just a question</option>
         </select></label>
         <div class="group" role="group" aria-labelledby="sections-label"><span id="sections-label" class="group-label">Sections you want</span>
           <div class="checks" id="sections">
@@ -476,7 +506,7 @@
         <li>You pay securely by card, Apple Pay or Google Pay (Stripe).</li>
         <li>I build your site, send you a private preview, make any changes you want, then it goes live.</li>
       </ol>
-      <div class="sent" id="sent" hidden><strong>Order received. Last step: payment.</strong><span id="pay-note">Pay securely below and I start building your site straight away.</span><a class="btn" id="pay-now" href="#pay" target="_blank" rel="noopener" hidden>Pay now</a></div>
+      <div class="sent" id="sent" hidden><strong>Order received.</strong><span id="pay-note">Pay securely below and I start building your site straight away.</span><a class="btn" id="pay-now" href="#pay" target="_blank" rel="noopener" hidden>Pay now</a></div>
       <p class="note">Rather email? Send your details and photos to:</p>
       <p class="email" id="contact-email"></p>
     </div>
@@ -490,8 +520,29 @@
   // Edit here: contact email shown to customers, and the Google Apps Script web app that saves orders.
   const CONTACT_EMAIL = "rjabdul540@gmail.com";
   const ORDER_URL = "https://script.google.com/macros/s/AKfycbx5KOS00D6sVrDK6Yw4fgyQJW--U4PbKjkNHYnUG-0741PZukA83S76veHxQ1sL_HEk2Q/exec";
-  // PAY_3D stays empty until the £499 Stripe link exists; 3D orders then get "I'll email you a payment link".
-  const PAY_WEB = "https://buy.stripe.com/28EbJ160sei47LB7QA5Rm00", PAY_3D = "";
+  // Checkout: each paid product's Stripe payment link (Stripe sends the customer to thanks.html afterwards).
+  const S = "https://buy.stripe.com/";
+  const PAY = {
+    "Website (£249)": "28EbJ160sei47LB7QA5Rm00", "Cinematic 3D website (£499 launch offer)": "fZu3cv2Og6PC4zp5Is5Rm02",
+    "Enquiry Autopilot (£79)": "dRm00j1Kc5Lye9ZdaU5Rm03", "Review Booster (£49)": "9B65kD60sa1Oc1R5Is5Rm04",
+    "Enquiry Autopilot + Review Booster (£128)": "7sYfZh88A2zm5DteeY5Rm05", "Google listing fix (£39)": "00w6oHfB2b5S4zpc6Q5Rm06",
+    "Website + Google listing (£288)": "3cIdR960s8XKgi7gn65Rm07", "Price list or menu (£29)": "aFa8wP1Kc6PC0j9gn65Rm08",
+    "12 social media posts (£49)": "aFa4gzewY0re5Dt6Mw5Rm09", "Christmas offer poster (£19)": "cNi8wP60s5Lyfe35Is5Rm0a",
+    "Online booking button (£25)": "4gM7sLbkM7TG5DtdaU5Rm0b", "Notion job tracker (£12)": "eVq7sL1Kcgqc1nd9YI5Rm0c",
+    "Video Starter: 5 videos (£75)": "6oU8wPbkM1viaXN8UE5Rm0d", "Video Growth: 10 videos (£149)": "eVq8wP1Kcfm83vl2wg5Rm0e",
+    "Video Premium: 20 videos a month (£349)": "dRmdR99cEa1O8PFeeY5Rm0j", "Animated ad (£60)": "3cI3cv2Og1vid5V4Eo5Rm0f",
+    "Podcast to clips (£90)": "3cIfZhbkM5Ly9TJ6Mw5Rm0g", "YouTube edit (£80)": "14A9AT4Wo4Hu7LB9YI5Rm0h",
+    "YouTube thumbnail (£12)": "7sY5kD2Og0reaXN2wg5Rm0i", "Social media management (£249/month)": "bJefZh60sb5Sc1Rc6Q5Rm0k",
+  };
+  // Local testing only: Stripe test-mode links (no real money), used when the page is served from localhost.
+  const PAY_TEST = { "Website (£249)": "https://buy.stripe.com/test_14A9AMeZih1r9Zm8oS3ZK00" };
+  const TESTING = location.hostname === "localhost" || location.hostname === "127.0.0.1";
+  const payLink = need => TESTING ? PAY_TEST[need] || "" : PAY[need] ? S + PAY[need] : "";
+  // "Order" buttons elsewhere on the page pick the product in the form.
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-item]");
+    if (a) document.getElementById("type").value = a.dataset.item;
+  });
   document.getElementById("contact-email").textContent = CONTACT_EMAIL;
 
   const f = document.getElementById("f"), photos = document.getElementById("photos"), thumbs = document.getElementById("thumbs");
@@ -548,15 +599,18 @@
       const res = await fetch(ORDER_URL, { method: "POST", body: JSON.stringify(order) });
       const out = await res.json();
       if (!out.ok) throw new Error(out.error);
-      // Checkout: website and 3D orders go straight to their Stripe payment page, with the customer's email and order ref filled in.
-      const link = /3D/.test(order.need) ? PAY_3D : order.need === "Website (£249)" ? PAY_WEB : "";  // "" -> emailed link
+      // Checkout: paid products go straight to their Stripe page (email + order ref filled in); thanks.html confirms payment.
+      const link = payLink(order.need);
       const payNow = document.getElementById("pay-now"), payNote = document.getElementById("pay-note");
       if (link) {
         const ref = (order.business.replace(/[^A-Za-z0-9]+/g, "-").slice(0, 40) + "-" + Date.now()).replace(/^-+/, "");
-        payNow.href = link + "?prefilled_email=" + encodeURIComponent(order.email) + "&client_reference_id=" + encodeURIComponent(ref);
-        payNow.textContent = "Pay " + (link === PAY_3D ? "£499" : "£249") + " securely";
-        payNote.textContent = "Pay securely by card, Apple Pay or Google Pay (Stripe). As soon as payment comes through, I start building your site.";
-        payNow.hidden = false;
+        const url = link + "?prefilled_email=" + encodeURIComponent(order.email) + "&client_reference_id=" + encodeURIComponent(ref);
+        try { localStorage.setItem("fdw_order", JSON.stringify({ ref, name: order.name, email: order.email, phone: order.phone, business: order.business, need: order.need })); } catch (_) {}
+        payNow.href = url; payNow.textContent = "Continue to secure payment";
+        payNote.textContent = "Order saved. Taking you to secure checkout (card, Apple Pay or Google Pay)...";
+        payNow.hidden = false; sent.hidden = false;
+        setTimeout(() => location.assign(url), 1200);
+        return;
       } else if (/free|question/i.test(order.need)) {
         payNow.hidden = true;
         payNote.textContent = "Thank you. I'll reply by email at the address you gave.";
