@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>P Young Electrical Services – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--char:#17191c;--char-2:#25292e;--orange:#ff6b1a;--orange-d:#c94e0b;--teal:#0e7c7e;--teal-l:#e2f2f1;--bg:#f3f3f1;--white:#fff;--ink:#17191c;--mut:#5b6068;--line:#dcdcd7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.02;letter-spacing:.005em;text-transform:uppercase}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.note{background:#000;color:#d8d8d4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--char);color:#fff;position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:10px;min-width:0}
+.brand>span:last-child{min-width:0}
+.mark{width:38px;height:38px;flex:none;border-radius:50%;background:var(--orange);color:var(--char);display:grid;place-items:center;font:700 17px/1 "Barlow Condensed",sans-serif}
+.brand b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:21px;font-weight:700;line-height:1;text-transform:uppercase}
+.brand small{display:block;font-size:12px;color:#b7bac0;margin-top:3px}
+nav{display:none;gap:22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:#c9ccd1}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:600;font-size:16px;padding:14px 22px;border-radius:3px;background:var(--orange);color:var(--char);border:2px solid var(--orange)}
+.btn:hover{background:#ff8540;border-color:#ff8540}
+.btn.out{background:transparent;color:var(--char);border-color:var(--char)}
+.btn.out:hover{background:var(--char);color:#fff}
+.bar .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+.hero{background:var(--white);padding:46px 0 54px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border:34px solid var(--orange);border-radius:50%;opacity:.12}
+.hero .grid{display:grid;gap:30px;position:relative;z-index:1}
+.hero .grid>div{min-width:0}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--char);color:#fff;font:700 15px/1 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:3px}
+.tag i{width:9px;height:9px;border-radius:50%;background:var(--orange);font-style:normal}
+.hero h1{font-size:clamp(42px,11.5vw,84px);margin:16px 0 16px}
+.hero h1 span{color:var(--orange-d)}
+.hero p{font-size:19px;color:var(--mut);max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.lines{background:var(--char);color:#fff;border-radius:4px;padding:22px;display:grid;gap:4px;align-self:start}
+.lines h2{font-size:22px;color:var(--orange);margin-bottom:6px}
+.line{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}
+.line span{font-size:14px;color:#b7bac0;text-transform:uppercase;letter-spacing:.08em}
+.line a{font:700 clamp(24px,7vw,30px)/1.1 "Barlow Condensed",sans-serif;text-decoration:none;color:#fff;overflow-wrap:anywhere}
+.line.free a{color:var(--orange)}
+.trust{background:var(--orange)}
+.trust ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;padding:14px 0;font-weight:600;font-size:15px;color:var(--char)}
+.trust li{min-width:0}
+.trust li::before{content:"■ ";font-size:10px;vertical-align:2px}
+section{padding:62px 0}
+.sh{max-width:680px;margin-bottom:28px}
+.sh .k{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+.sh h2{font-size:clamp(34px,8vw,54px);margin:6px 0 12px}
+.sh p{color:var(--mut)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.col{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:24px 22px;min-width:0}
+.col h3{font-size:28px;margin-bottom:4px}
+.col .sub{font-size:15px;color:var(--mut);margin-bottom:14px}
+.col ul{list-style:none;display:grid;gap:8px}
+.col li{padding-left:22px;position:relative;font-size:16px}
+.col li::before{content:"";position:absolute;left:0;top:8px;width:10px;height:10px;background:var(--orange)}
+.col.pl{border-top:5px solid var(--teal)}
+.col.el{border-top:5px solid var(--orange)}
+.col.pl li::before{background:var(--teal)}
+.col.pl .badge{display:inline-block;background:var(--teal-l);color:var(--teal);font-size:13px;font-weight:600;padding:3px 10px;border-radius:3px;margin-bottom:10px}
+.how{background:var(--char);color:#fff}
+.how .sh h2{color:#fff}
+.how .sh p{color:#b7bac0}
+.how .sh .k{color:var(--orange)}
+.steps{list-style:none;display:grid;gap:14px;counter-reset:s}
+.steps li{background:var(--char-2);border-radius:4px;padding:22px;position:relative;min-width:0;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font:700 44px/1 "Barlow Condensed",sans-serif;color:var(--orange);margin-bottom:8px}
+.steps h3{font-size:24px;margin-bottom:6px}
+.steps p{color:#c4c7cc;font-size:16px}
+.about .grid{display:grid;gap:30px}
+.about .grid>div{min-width:0}
+.about p{color:var(--mut);margin-bottom:14px}
+.who{background:var(--white);border:1px solid var(--line);border-left:5px solid var(--orange);border-radius:4px;padding:22px}
+.who b{display:block;font:700 26px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.who span{display:block;color:var(--mut);font-size:15px;margin-top:4px}
+.areas{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.areas li{background:var(--white);border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:15px;font-weight:500}
+.areas li.more{background:var(--char);border-color:var(--char);color:#fff}
+.contact{background:var(--white);border-top:1px solid var(--line)}
+.contact .grid{display:grid;gap:16px}
+.card{background:var(--bg);border-radius:4px;padding:24px 22px;min-width:0}
+.card h3{font-size:24px;margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font:700 34px/1.05 "Barlow Condensed",sans-serif;color:var(--char);text-decoration:none;overflow-wrap:anywhere}
+.card a.mail{font-weight:600;color:var(--orange-d);overflow-wrap:anywhere}
+.card.call{background:var(--orange)}
+.card.call p{color:var(--char)}
+footer{background:var(--char);color:#a9adb3;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font:700 21px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:76px 0 84px}
+.hero .grid{grid-template-columns:1.45fr 1fr;align-items:center}
+.cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.about .grid{grid-template-columns:1.1fr 1fr}
+.contact .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for P Young Electrical Services, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">PY</span><span><b>P Young Electrical</b><small>Electrical · Heating · Plumbing</small></span></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#callout">24hr call-out</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:08009247417">Freephone</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap grid">
+<div>
+<span class="tag"><i aria-hidden="true"></i>24 hour call-out · Lincoln</span>
+<h1>Electrical, heating &amp; plumbing, <span>day or night</span></h1>
+<p>A 24-hour domestic and commercial emergency call-out service for Lincoln and the surrounding area, from an NICEIC Approved Contractor with over 30 years' experience.</p>
+<div class="cta"><a class="btn" href="tel:08009247417">Call free on 0800 9247 417</a><a class="btn out" href="mailto:enquiries@pyoungelectricalservices.co.uk">Email for a quote</a></div>
+</div>
+<div class="lines">
+<h2>Three ways to call</h2>
+<div class="line free"><span>Freephone</span><a href="tel:08009247417">0800 9247 417</a></div>
+<div class="line"><span>Mobile</span><a href="tel:07885914307">07885 914307</a></div>
+<div class="line"><span>Office</span><a href="tel:01522683871">01522 683871</a></div>
+</div>
+</div>
+</section>
+<div class="trust"><div class="wrap"><ul>
+<li>NICEIC Approved Contractor</li><li>Over 30 years' experience</li><li>Free written estimates</li><li>All work fully guaranteed</li><li>Insurance approved</li>
+</ul></div></div>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="k">Services</p><h2>For homes &amp; businesses</h2><p>Advice on any electrical or plumbing job you need, in your house, conservatory, garage or even your garden.</p></div>
+<div class="cols">
+<div class="col el"><h3>Electrical</h3><p class="sub">Installations, upgrades and repairs</p>
+<ul><li>Full and part rewires</li><li>New wiring and cabling</li><li>Fuse board upgrades</li><li>New plug sockets</li><li>Shower units</li><li>Interior and exterior electrics</li><li>Security lighting</li><li>Smoke alarms and extractor fans</li></ul></div>
+<div class="col el"><h3>Testing &amp; alarms</h3><p class="sub">Domestic and commercial</p>
+<ul><li>Electrical inspecting and testing</li><li>Security and burglar alarms</li><li>Fire alarm installation</li><li>Disabled alarms</li><li>Alarm testing</li><li>CCTV</li></ul></div>
+<div class="col pl"><span class="badge">Not just electrics</span><h3>Plumbing &amp; heating</h3><p class="sub">Experience and expertise in both trades</p>
+<ul><li>Plumbing services</li><li>Heating services</li><li>Emergency heating and plumbing call-outs</li><li>Advice on any plumbing job</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="how" id="callout">
+<div class="wrap">
+<div class="sh"><p class="k">24 hour call-out</p><h2>How a call-out works</h2><p>Electrical, heating and plumbing emergencies covered around the clock, for homes and businesses in Lincoln and the surrounding area.</p></div>
+<ol class="steps">
+<li><h3>You call us</h3><p>We're always on hand to take your call personally, with expert advice if you need it.</p></li>
+<li><h3>You get a quote</h3><p>If a call-out is needed, we give you a quotation first. Once you approve it, the work goes ahead.</p></li>
+<li><h3>We fix it</h3><p>Our vehicles are fully stocked, so wherever possible the job is finished on the first visit.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="about" id="areas">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">About us</p><h2>A personal service, second to none</h2></div>
+<p>P. Young Electrical Services Ltd is based in South Hykeham, Lincoln, with over 30 years' experience in electrical installations and expertise in plumbing and heating too.</p>
+<p>Our aim is a personal service that's second to none, with your electrical work carried out by an expert, qualified electrician.</p>
+<div class="who"><b>Phil Young</b><span>P. Young Electrical Services Ltd · NICEIC Approved Contractor</span></div>
+</div>
+<div>
+<div class="sh"><p class="k">Areas covered</p><h2>Lincoln &amp; around</h2></div>
+<ul class="areas">
+<li>Lincoln</li><li>North Hykeham</li><li>South Hykeham</li><li>Bracebridge Heath</li><li>Waddington</li><li>Burton</li><li>Saxilby</li><li>Welton</li><li>Dunholme</li><li>Branston</li><li>Washingborough</li><li>Cherry Willingham</li><li class="more">Plus the surrounding area</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Get a free quotation</h2><p>For electrical or plumbing work, or an emergency call-out, get in touch.</p></div>
+<div class="grid">
+<div class="card call"><h3>Freephone</h3><a class="big" href="tel:08009247417">0800 9247 417</a><p>Or mobile <a href="tel:07885914307">07885 914307</a></p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:enquiries@pyoungelectricalservices.co.uk">enquiries@pyoungelectricalservices.co.uk</a></p><p>Office: <a href="tel:01522683871">01522 683871</a></p></div>
+<div class="card"><h3>Address</h3><p>P. Young Electrical Services Ltd<br>11a Briar House, Briar Close<br>South Hykeham, Lincoln<br>Lincolnshire LN6 9UE</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>P Young Electrical Services Ltd</b>11a Briar House, Briar Close, South Hykeham, Lincoln LN6 9UE. Company No. 7736399.<br>Concept by Abdul R., web designer. Not the official website of P Young Electrical Services. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

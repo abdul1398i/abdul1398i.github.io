@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>O'Rourke Bespoke Joinery – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3326;--forest-2:#2c4635;--oak:#cdbf98;--oak-d:#a99a70;--amber:#b06d2a;--lime:#f4f1e8;--stone:#e7e1d0;--ink:#1b241d;--mut:#5c6559;--line:#d8d0bb;--white:#fffefa}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--lime);color:var(--ink);font:400 17px/1.7 "Karla",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--ink);color:#e2dcc8;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--lime);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.brand>span:last-child{min-width:0}
+.mark{width:40px;height:34px;flex:none;position:relative;overflow:hidden}
+.mark::before{content:"";position:absolute;inset:0;background:var(--forest);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.mark::after{content:"";position:absolute;left:calc(50% - 2px);top:20%;bottom:0;width:4px;background:var(--oak)}
+.brand b{display:block;font-family:"Fraunces",Georgia,serif;font-size:20px;font-weight:600;line-height:1;color:var(--forest)}
+.brand small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:5px}
+nav{display:none;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--mut)}
+nav a:hover{color:var(--forest)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:15px;padding:14px 22px;border-radius:40px;background:var(--amber);color:#fff;border:2px solid var(--amber)}
+.btn:hover{background:#c27c36;border-color:#c27c36}
+.btn.out{background:transparent;color:var(--oak);border-color:var(--oak-d)}
+.btn.out:hover{border-color:var(--oak);color:#fff}
+.bar .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
+.hero{background:var(--forest);color:#fff;padding:54px 0 64px;position:relative;overflow:hidden}
+.hero .grid{display:grid;gap:40px;align-items:center}
+.hero .grid>div{min-width:0}
+.k1{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--oak)}
+.hero h1{font-size:clamp(36px,9vw,64px);margin:14px 0 18px}
+.hero h1 i{font-weight:500;color:var(--oak)}
+.hero p{font-size:18px;color:#d5dccf;max-width:580px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.truss{position:relative;width:100%;max-width:440px;aspect-ratio:2/1;margin:0 auto;overflow:hidden}
+.truss .o{position:absolute;inset:0;background:var(--oak);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.truss .i{position:absolute;inset:0;background:var(--forest);clip-path:polygon(50% 17%,88% 91%,12% 91%)}
+.truss .kp{position:absolute;left:calc(50% - 6px);width:12px;top:10%;bottom:0;background:var(--oak)}
+.truss .st{position:absolute;bottom:8%;width:33%;height:9px;background:var(--oak-d)}
+.truss .st.r{left:50%;transform-origin:left center;transform:rotate(-40deg)}
+.truss .st.l{right:50%;transform-origin:right center;transform:rotate(40deg)}
+.cap{text-align:center;font-size:14px;color:#aebaa8;margin-top:14px}
+.badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:36px;max-width:560px}
+.badges div{min-width:0;border-top:1px solid rgba(205,191,152,.45);padding-top:12px}
+.badges b{display:block;font-family:"Fraunces",Georgia,serif;font-size:28px;font-weight:600;color:var(--oak);line-height:1.1}
+.badges span{font-size:14px;color:#c3cdbd}
+section{padding:68px 0}
+.sh{max-width:660px;margin-bottom:32px}
+.sh .k{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.sh h2{font-size:clamp(30px,6.5vw,46px);margin:8px 0 12px;color:var(--forest)}
+.sh h2 i{font-weight:500}
+.sh p{color:var(--mut)}
+.ledger{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);border-top:2px solid var(--forest)}
+.ledger li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.ledger .n{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:26px;color:var(--amber);line-height:1}
+.ledger h3{font-size:22px;color:var(--forest);margin-bottom:6px}
+.ledger p{color:var(--mut);font-size:16px}
+.work{background:var(--stone)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.pj{background:var(--white);border-radius:4px;padding:24px 22px;border-left:4px solid var(--oak-d);min-width:0}
+.pj .loc{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.pj h3{font-size:21px;color:var(--forest);margin:6px 0 8px}
+.pj p{color:var(--mut);font-size:16px}
+.pj.lead{background:var(--forest-2);border-left-color:var(--oak)}
+.pj.lead h3{color:#fff}
+.pj.lead .loc{color:var(--oak)}
+.pj.lead p{color:#cfd8ca}
+.story .grid{display:grid;gap:34px}
+.story .grid>div{min-width:0}
+.story p{color:var(--mut);margin-bottom:14px}
+.story blockquote{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(22px,5.4vw,30px);line-height:1.35;color:var(--forest);margin:4px 0 22px;padding:0 0 0 20px;border-left:3px solid var(--amber)}
+.why{list-style:none;display:grid;gap:12px}
+.why li{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:18px 20px;min-width:0}
+.why b{display:block;font-family:"Fraunces",Georgia,serif;font-size:19px;font-weight:600;color:var(--forest);margin-bottom:2px}
+.why span{color:var(--mut);font-size:15px}
+.places{margin-top:30px;background:var(--forest);color:#fff;border-radius:4px;padding:22px}
+.places h3{font-size:20px;margin-bottom:12px;color:var(--oak)}
+.places ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.places li{border:1px solid rgba(205,191,152,.5);border-radius:30px;padding:5px 14px;font-size:14px;color:#e5eadf}
+.visit{background:var(--stone)}
+.visit .grid{display:grid;gap:16px}
+.card{background:var(--white);border-radius:4px;padding:24px 22px;min-width:0}
+.card h3{font-size:20px;color:var(--forest);margin-bottom:8px}
+.card p{color:var(--mut);font-size:16px;margin-bottom:8px}
+.card a.big{display:block;font-family:"Fraunces",Georgia,serif;font-size:28px;font-weight:600;color:var(--forest);text-decoration:none;overflow-wrap:anywhere}
+.card a.sm{font-weight:700;color:var(--forest);text-decoration:none;overflow-wrap:anywhere}
+.card a.mail{font-weight:700;color:var(--forest);overflow-wrap:anywhere}
+.card.call{background:var(--forest)}
+.card.call h3{color:var(--oak)}
+.card.call a.big,.card.call a.sm{color:#fff}
+.card.call p{color:#cfd8ca}
+footer{background:var(--ink);color:#b9c2b3;font-size:14px;padding:30px 0;text-align:center}
+footer b{color:#fff;font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:19px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:86px 0 96px}
+.hero .grid{grid-template-columns:1.25fr 1fr}
+.badges{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ledger{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.proj{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story .grid{grid-template-columns:1.2fr 1fr}
+.visit .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for O'Rourke Bespoke Joinery, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span><b>O'Rourke</b><small>Bespoke Joinery · Lincoln</small></span></a>
+<nav aria-label="Main"><a href="#services">What we make</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:01522274451">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap grid">
+<div>
+<p class="k1">Bespoke joinery · Saxilby, Lincoln</p>
+<h1>Bespoke joinery for building <i>&amp; conservation</i></h1>
+<p>A comprehensive, friendly joinery service, from green oak gable frames and porches to roof trusses, balconies and loft conversions.</p>
+<div class="cta"><a class="btn" href="tel:01522274451">Call 01522 274451</a><a class="btn out" href="mailto:enquiries@orourkebespokejoinery.com">Ask for a quote</a></div>
+<div class="badges">
+<div><b>35+</b><span>years' experience</span></div>
+<div><b>Guild</b><span>of Master Craftsmen members</span></div>
+<div><b>Oak</b><span>Green, European &amp; English</span></div>
+</div>
+</div>
+<div>
+<div class="truss" aria-hidden="true"><span class="o"></span><span class="i"></span><span class="st l"></span><span class="st r"></span><span class="kp"></span></div>
+<p class="cap">King post trusses, collars, purlins and full gable frames.</p>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap">
+<div class="sh"><p class="k">What we make</p><h2>Timber work, <i>made to fit the building</i></h2><p>Made to suit each project. Staircases, trusses and balconies in our portfolio were made on site.</p></div>
+<ul class="ledger">
+<li><span class="n">i</span><div><h3>Green oak frames &amp; gables</h3><p>Full gable frames and gable-end screens in Green Oak and European Oak, finished with Danish oil.</p></div></li>
+<li><span class="n">ii</span><div><h3>Porches</h3><p>Hardwood porches in Green Oak and European Oak, and softwood porches finished in paint.</p></div></li>
+<li><span class="n">iii</span><div><h3>Conservatories &amp; balconies</h3><p>Conservatories with featured oak trusses, sun balconies and Romeo and Juliet balconies.</p></div></li>
+<li><span class="n">iv</span><div><h3>Roof structures &amp; trusses</h3><p>King post, lattice and mono trusses, oak collars, purlins and rafters.</p></div></li>
+<li><span class="n">v</span><div><h3>Loft conversions</h3><p>Dormers, balconies with hardwood frames and French doors, and new staircases made to match the original.</p></div></li>
+<li><span class="n">vi</span><div><h3>Renovation joinery</h3><p>Oak architraves, skirtings, doors, door frames, floors and staircases, plus hand-made hardwood windows.</p></div></li>
+</ul>
+</div>
+</section>
+
+<section class="work" id="projects">
+<div class="wrap">
+<div class="sh"><p class="k">Portfolio</p><h2>Some of the projects we've worked on</h2></div>
+<div class="proj">
+<div class="pj lead"><span class="loc">Hough on the Hill</span><h3>New house, green oak gable</h3><p>A full gable frame with Romeo and Juliet balcony, and a side porch with mono trusses, all in Green Oak and European Oak finished with Danish oil.</p></div>
+<div class="pj"><span class="loc">Elsham</span><h3>Conservatory with oak trusses</h3><p>On a 17th-century Humberside estate: timber work hand crafted from Swiss oak, reclaimed bricks to match the house, reclaimed slate and hand-made hardwood windows.</p></div>
+<div class="pj"><span class="loc">Newark, Nottinghamshire</span><h3>Swimming pool extension</h3><p>English oak king post trusses, roof, staircase and balcony, and French oak doors and windows. The trusses, roof structure and balcony were made and put into position on site.</p></div>
+<div class="pj"><span class="loc">Lincolnshire</span><h3>19th-century farmhouse</h3><p>A full renovation in English oak, from architraves, skirtings and doors to floors, with the staircase made on site by us.</p></div>
+<div class="pj"><span class="loc">Lincoln</span><h3>Georgian house loft conversion</h3><p>A new master bedroom with walk-in wardrobes and a balcony, hardwood roof and French doors, reached by a staircase made to match the original.</p></div>
+<div class="pj"><span class="loc">Skellingthorpe</span><h3>Sun balcony</h3><p>A Romeo and Juliet sun balcony at Old Wood, made on site from green oak.</p></div>
+</div>
+</div>
+</section>
+
+<section class="story" id="about">
+<div class="wrap grid">
+<div>
+<div class="sh"><p class="k">About us</p><h2>The right skills for your building project</h2></div>
+<blockquote>A comprehensive, friendly, bespoke joinery service to the building and conservation sector.</blockquote>
+<p>O'Rourke Bespoke Joinery is run by Jim O'Rourke from Saxilby Enterprise Park, near Lincoln. With over 35 years' experience and membership of the Guild of Master Craftsmen, we bring the right skills to new builds, extensions, loft conversions and renovations.</p>
+<p>From a 17th-century estate to a Georgian house and a 19th-century farmhouse, our portfolio includes joinery made to match the existing building.</p>
+</div>
+<div>
+<ul class="why">
+<li><b>Over 35 years' experience</b><span>In joinery for the building and conservation sector.</span></li>
+<li><b>Guild of Master Craftsmen</b><span>Members of the Guild.</span></li>
+<li><b>Made on site</b><span>Staircases, trusses and balconies made and put into position on site.</span></li>
+<li><b>Very competitive prices</b><span>Ask for a quotation for your project.</span></li>
+</ul>
+</div>
+</div>
+<div class="wrap">
+<div class="places">
+<h3>Where we've worked</h3>
+<ul><li>Lincoln</li><li>South Park, Lincoln</li><li>St Johns, Lincoln</li><li>Hough on the Hill</li><li>Fulbeck</li><li>Nettleham</li><li>Skellingthorpe</li><li>Elsham</li><li>Newark, Nottinghamshire</li></ul>
+</div>
+</div>
+</section>
+
+<section class="visit" id="contact">
+<div class="wrap">
+<div class="sh"><p class="k">Contact</p><h2>Discuss your project</h2><p>If you'd like to talk through your project and get a competitive quote, please don't hesitate to get in touch.</p></div>
+<div class="grid">
+<div class="card call"><h3>Call Jim</h3><a class="big" href="tel:01522274451">01522 274451</a><p>Mobile: <a class="sm" href="tel:07831254461">07831 254461</a></p></div>
+<div class="card"><h3>Email</h3><p><a class="mail" href="mailto:enquiries@orourkebespokejoinery.com">enquiries@orourkebespokejoinery.com</a></p><p>Send a few details for a quotation.</p></div>
+<div class="card"><h3>Find us</h3><p>Jim O'Rourke<br>Unit 16, Stirlin Court<br>Saxilby Enterprise Park<br>LN1 2LR</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>O'Rourke Bespoke Joinery</b>Unit 16, Stirlin Court, Saxilby Enterprise Park, LN1 2LR.<br>Concept by Abdul R., web designer. Not the official website of O'Rourke Bespoke Joinery. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>

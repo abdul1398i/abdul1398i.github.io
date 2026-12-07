@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Emslie & Tarrant – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14284b;--navy-d:#0b1830;--chalk:#f8f6f0;--chalk-d:#ede8dc;--gold:#c49a45;--gold-l:#e3c27f;--sea:#6f9cbf;--white:#fff;--ink:#1a2332;--mut:#5a6372;--line:#e3ddd0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 17px/1.7 "Lato",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.08}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.note{background:var(--navy-d);color:#cdd6e4;font-size:13px;line-height:1.4;text-align:center;padding:8px 16px}
+header{background:var(--navy);color:#fff;border-bottom:1px solid rgba(196,154,69,.4)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:74px}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;min-width:0}
+.mark{width:42px;height:42px;flex:none;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:17px;color:var(--gold-l);letter-spacing:.02em}
+.brand span{min-width:0}
+.brand b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;line-height:1;letter-spacing:.01em}
+.brand small{display:block;font-size:11px;color:var(--gold-l);margin-top:4px;letter-spacing:.18em;text-transform:uppercase}
+nav{display:none;gap:26px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+nav a{text-decoration:none;color:#c9d2e1}
+nav a:hover{color:var(--gold-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:15px 24px;border-radius:2px;background:var(--gold);color:var(--navy-d);border:2px solid var(--gold)}
+.btn:hover{background:var(--gold-l);border-color:var(--gold-l)}
+.btn.out{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.out:hover{border-color:#fff}
+.bar .btn{padding:10px 14px;font-size:12px;white-space:nowrap}
+.hero{background:var(--navy);color:#fff;padding:56px 0 120px;position:relative;overflow:hidden;text-align:center}
+.hero::before{content:"";position:absolute;left:-5%;right:-5%;bottom:0;height:110px;background:var(--chalk);clip-path:polygon(0 70%,8% 52%,15% 60%,24% 34%,31% 44%,40% 26%,47% 40%,55% 22%,63% 38%,71% 30%,79% 48%,87% 40%,94% 58%,100% 50%,100% 100%,0 100%)}
+.hero::after{content:"";position:absolute;left:-5%;right:-5%;bottom:0;height:60px;background:var(--sea);opacity:.35;clip-path:polygon(0 60%,20% 45%,40% 62%,60% 44%,80% 60%,100% 46%,100% 100%,0 100%)}
+.hero .wrap{position:relative;z-index:1}
+.est{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-l);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:6px 4px}
+.hero h1{font-size:clamp(42px,11vw,84px);margin:20px auto 18px;max-width:860px;font-weight:600}
+.hero h1 i{color:var(--gold-l)}
+.hero p{font-size:18px;color:#cdd6e4;max-width:620px;margin:0 auto}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;justify-content:center}
+.stats{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:42px auto 0;max-width:760px}
+.stats div{min-width:0}
+.stats b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;line-height:1;color:var(--gold-l)}
+.stats span{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b7c2d4}
+section{padding:66px 0}
+.sh{max-width:680px;margin-bottom:34px}
+.sh .k{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.sh h2{font-size:clamp(34px,8vw,52px);margin:8px 0 12px;color:var(--navy)}
+.sh p{color:var(--mut)}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.st{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;padding:24px 0;border-bottom:1px solid var(--line)}
+.st .n{font-family:"Cormorant Garamond",Georgia,serif;font-size:40px;font-weight:700;color:var(--gold);line-height:1}
+.st h3{font-size:27px;color:var(--navy);margin-bottom:6px}
+.st p{color:var(--mut);font-size:16px}
+.types{margin-top:30px;background:var(--white);border:1px solid var(--line);padding:22px}
+.types h3{font-size:22px;color:var(--navy);margin-bottom:12px}
+.types ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.types li{border:1px solid var(--gold);color:var(--navy);padding:5px 12px;font-size:14px}
+.history{background:var(--navy);color:#fff}
+.history .sh h2{color:#fff}
+.history .sh p{color:#b7c2d4}
+.history .grid{display:grid;gap:34px}
+.tl{list-style:none;border-left:2px solid var(--gold);padding-left:22px;display:grid;gap:26px}
+.tl li{position:relative;min-width:0}
+.tl li::before{content:"";position:absolute;left:-30px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--navy);border:2px solid var(--gold)}
+.tl b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;line-height:1;color:var(--gold-l);margin-bottom:4px}
+.tl span{color:#d3dbe8;font-size:16px}
+.history blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(26px,6.5vw,36px);line-height:1.25;color:#fff;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:22px 0;margin-bottom:18px}
+.history p.body{color:#c4cede;font-size:16px}
+.why{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.w{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--gold);padding:22px;min-width:0}
+.w h3{font-size:24px;color:var(--navy);margin-bottom:6px}
+.w p{color:var(--mut);font-size:16px}
+.areas{background:var(--chalk-d)}
+.areas .grid{display:grid;gap:14px}
+.ar{background:var(--white);padding:22px;border:1px solid var(--line);min-width:0}
+.ar h3{font-size:24px;color:var(--navy)}
+.ar p{color:var(--mut);font-size:16px}
+.offices{display:grid;gap:16px}
+.of{background:var(--white);border:1px solid var(--line);padding:26px 22px;min-width:0}
+.of .lbl{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.of h3{font-size:30px;color:var(--navy);margin:4px 0 10px}
+.of p{color:var(--mut);margin-bottom:10px;overflow-wrap:anywhere}
+.of a.big{display:block;font-size:27px;font-weight:900;color:var(--navy);text-decoration:none;overflow-wrap:anywhere;margin-bottom:6px}
+.of a.mail{font-weight:700;color:var(--navy);overflow-wrap:anywhere}
+.of.main{background:var(--navy);border-color:var(--navy)}
+.of.main h3,.of.main a.big,.of.main a.mail{color:#fff}
+.of.main p{color:#c4cede}
+.promise{margin-top:20px;text-align:center;color:var(--mut);font-size:16px}
+footer{background:var(--navy-d);color:#9eabc0;font-size:14px;padding:32px 0;text-align:center}
+footer b{color:#fff;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;display:block;margin-bottom:6px}
+@media(min-width:760px){
+nav{display:flex}
+.hero{padding:86px 0 150px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+.history .grid{grid-template-columns:1fr 1.1fr}
+.why{grid-template-columns:repeat(3,minmax(0,1fr))}
+.areas .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.offices{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="note">Free homepage concept for Emslie & Tarrant, made by Abdul R. This isn't your live website.</div>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">E&amp;T</span><span><b>Emslie &amp; Tarrant</b><small>Eastbourne · Est. 1970</small></span></a>
+<nav aria-label="Main"><a href="#selling">Selling</a><a href="#history">Our history</a><a href="#areas">Areas</a><a href="#offices">Offices</a></nav>
+<a class="btn" href="tel:01323727527">Call</a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<p class="est">Independent estate agents · Eastbourne</p>
+<h1>Proven traditions, <i>with a fresh look</i></h1>
+<p>Established in 1970, we specialise in the sale of residential property in Eastbourne and the surrounding Downland areas, from our Town Centre and Meads Village offices.</p>
+<div class="cta"><a class="btn" href="mailto:info@emslietarrant.co.uk?subject=Free%20valuation">Book a free valuation</a><a class="btn out" href="tel:01323727527">Call the office</a></div>
+<div class="stats">
+<div><b>1970</b><span>Established in Eastbourne</span></div>
+<div><b>2</b><span>Town Centre &amp; Meads offices</span></div>
+<div><b>50+ years</b><span>Combined staff experience</span></div>
+</div>
+</div>
+</section>
+
+<section id="selling">
+<div class="wrap">
+<div class="sh"><p class="k">Selling your home</p><h2>Someone who knows your market</h2><p>Selling may be your largest asset, so it's worth choosing your agent carefully. Each of our sales negotiators works hard to achieve the best price and keep you informed at all times.</p></div>
+<div class="steps">
+<div class="st"><span class="n">1</span><div><h3>Free valuation</h3><p>Tell us about your property and we'll call you to book an appointment to value it.</p></div></div>
+<div class="st"><span class="n">2</span><div><h3>Presentation &amp; particulars</h3><p>Full colour sales details with internal and external photography, and a bespoke brochure if required.</p></div></div>
+<div class="st"><span class="n">3</span><div><h3>Marketing</h3><p>Your home on Rightmove, in print advertising, and in the illuminated window displays of our prominent offices.</p></div></div>
+<div class="st"><span class="n">4</span><div><h3>Viewings</h3><p>Conducted or accompanied by one of our experienced negotiators, if required, with feedback within 24 hours.</p></div></div>
+<div class="st"><span class="n">5</span><div><h3>Matching buyers</h3><p>When we receive your instructions, we contact suitable registered buyers by phone and send them your details straight away.</p></div></div>
+<div class="st"><span class="n">6</span><div><h3>Kept informed</h3><p>A senior member of staff reports to you personally on progress, on a regular basis agreed with you.</p></div></div>
+</div>
+<div class="types">
+<h3>Homes we sell</h3>
+<ul><li>Starter homes</li><li>Family homes</li><li>Bungalows</li><li>Flats &amp; apartments</li><li>Seafront properties</li><li>Country houses</li><li>Executive houses</li></ul>
+</div>
+</div>
+</section>
+
+<section class="history" id="history">
+<div class="wrap">
+<div class="sh"><p class="k">Our history</p><h2>An Eastbourne agent with an excellent pedigree</h2><p>Emslie &amp; Tarrant is one of the town's largest established agents, and proud of its long-standing reputation in the community.</p></div>
+<div class="grid">
+<ol class="tl">
+<li><b>1970</b><span>Formed by James Emslie and Bernard Tarrant, specialising in residential sales in Eastbourne and the surrounding downland villages.</span></li>
+<li><b>2002</b><span>James, who had continued the business with his wife Sarah, retires and Robert Townsend joins the company.</span></li>
+<li><b>2006</b><span>The Cornfield Road office is refurbished, with a new shop front, illuminated window displays and specialist estate agency software.</span></li>
+<li><b>Two offices</b><span>The Town Centre office by the War Memorial roundabout, and the Meads office in the heart of Meads Village.</span></li>
+</ol>
+<div>
+<blockquote>“An approachable independent agency that blends traditional values with innovative technology.”</blockquote>
+<p class="body">Robert has kept the company's traditional reputation while moving it forward with new technology. We've been well supported by local people for many years, and look forward to continuing that relationship for many more.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="why">
+<div class="wrap">
+<div class="sh"><p class="k">Why choose us</p><h2>Real local agents</h2><p>The knowledge, commitment and integrity to provide the best possible service.</p></div>
+<div class="why">
+<div class="w"><h3>Every home, equal care</h3><p>Whether it's a studio flat or a large country house, every property is marketed with the same enthusiasm.</p></div>
+<div class="w"><h3>Feedback within 24 hours</h3><p>Strict practices make sure you hear from us within 24 hours of each viewing.</p></div>
+<div class="w"><h3>A quick response</h3><p>We're always happy to hear from you, and guarantee to respond to enquiries within 24 hours.</p></div>
+</div>
+</div>
+</section>
+
+<section class="areas" id="areas">
+<div class="wrap">
+<div class="sh"><p class="k">Areas we cover</p><h2>Eastbourne and the Downland</h2><p>We sell homes across Eastbourne and the surrounding Downland areas.</p></div>
+<div class="grid">
+<div class="ar"><h3>Eastbourne town centre</h3><p>Our Cornfield Road office sits in a prominent spot by the War Memorial roundabout, in the heart of the town.</p></div>
+<div class="ar"><h3>Meads Village</h3><p>Our Meads office on Meads Street sits in the heart of Meads Village.</p></div>
+<div class="ar"><h3>The Downland villages</h3><p>Homes in the surrounding Downland areas, including country and executive houses.</p></div>
+</div>
+</div>
+</section>
+
+<section id="offices">
+<div class="wrap">
+<div class="sh"><p class="k">Contact us</p><h2>Two offices, one friendly welcome</h2><p>Visitors to our offices are always greeted with a friendly, responsive and professional welcome.</p></div>
+<div class="offices">
+<div class="of main"><span class="lbl">Town Centre office</span><h3>Cornfield Road</h3><a class="big" href="tel:01323727527">01323 727527</a><p>40 Cornfield Road, Eastbourne, East Sussex BN21 4QH</p><p><a class="mail" href="mailto:info@emslietarrant.co.uk">info@emslietarrant.co.uk</a></p></div>
+<div class="of"><span class="lbl">Meads office</span><h3>Meads Street</h3><a class="big" href="tel:01323728100">01323 728100</a><p>40 Meads Street, Eastbourne, East Sussex BN20 7RG</p><p><a class="mail" href="mailto:info@emslietarrant.co.uk">info@emslietarrant.co.uk</a></p></div>
+</div>
+<p class="promise">Call either office or email us for a free valuation. We respond to all enquiries within 24 hours.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><b>Emslie &amp; Tarrant</b>40 Cornfield Road, Eastbourne BN21 4QH · 40 Meads Street, Eastbourne BN20 7RG.<br>Concept by Abdul R., web designer. Not the official website of Emslie & Tarrant. Design © 2026 Front Door Web.</div></footer>
+</body>
+</html>
